@@ -13,13 +13,13 @@ permalink: /careers/01/science-lob-2/
 - **Before this:** [Step 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the game's own calendar, read from the game clock in the flight record: "Y1 D13 04:46" means Year 1, Day 13, 04:46 (a Kerbin day has 6 hours and a year 426 days). This flight had almost no warp, so the two clocks ran side by side.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D13 04:46" means Year 1, Day 13, 04:46 (a Kerbin day has 6 hours and a year 426 days). This flight had almost no warp, so the two clocks ran side by side.
 
 ## Mission objective
 
 Earn new science from subjects no earlier flight had taken, and finish two part-test [contracts](https://wiki.kerbalspaceprogram.com/wiki/Contract) on the same flight:
 
-- **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)** (contract id f9015fbd): stage a TD-12 decoupler on the ground. Reward K$4,725, 1 science and 0.9 reputation. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+- **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)** (contract id f9015fbd): stage a TD-12 decoupler on the ground. Reward K$4,725, 1 science and 0.9 reputation. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 - **Test Heat Shield (1.25m) at the Launch Site** (contract id e4131ad6): test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward K$4,725, 1 science and 0.9 reputation.
 - **Science from a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket)**, all of it recovered: Materials Study in space near Kerbin, Materials Study flying at Kerbin, Temperature Scan over the Grasslands, and Atmospheric Pressure Scan flying at Kerbin. The values read before launch were 25, 17.5, 5.6 and 8.4, together 56.5.
 
@@ -54,7 +54,7 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
   <figcaption>Science Sounding 2 in the Vehicle Assembly Building, side view.</figcaption>
 </figure>
 
-Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2.craft) (save it as `Science Lob 2.craft` in your save's `Ships/VAB` folder). (The craft kept its first name in the game's files, from before we called these flights soundings.)
+Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2.craft) (save it as `Science Lob 2.craft` in your save's `Ships/VAB` folder). (The craft kept its first name in the save's files, from before we called these flights soundings.)
 
 ## What it takes to build it
 
@@ -88,13 +88,13 @@ Flight time is in seconds after lift-off; UTC is the clock time. One flight plan
 | 49.5 | Plan steps 5 and 6 | The Thumper has burned out; throttle 70 % and stage 3: six parts come off (decoupler, the Thumper, four winglets) and the Swivel lights (24 parts, 8.44 metric tons) | UTC 12:53:48<br>PST 23 Dec 04:53:48<br>Y1 D13 04:47 |
 | 139.3 | Plan steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | UTC 12:55:17<br>PST 23 Dec 04:55:17<br>Y1 D13 04:48 |
 | not recorded | `ksp_science run`, then Close Doors | Science Jr. A: "Materials Study while in space near Kerbin", taken at 100,039 m on the way up, value if recovered 25 | UTC not recorded<br>PST not recorded<br>not recorded |
-| 170 to 389 | Warp | 50 times on rails, 5 s real, 3 min 40 s of game time | UTC 12:55:48 to 12:55:53<br>PST 23 Dec 04:55:48 to 04:55:53<br>Y1 D13 04:49 to 04:52 |
+| 170 to 389 | Warp | 50 times on rails, 5 s real, 3 min 40 s of Kerbin time | UTC 12:55:48 to 12:55:53<br>PST 23 Dec 04:55:48 to 04:55:53<br>Y1 D13 04:49 to 04:52 |
 | 423.5 | `ksp_node` and execute | The aiming node: 175 m/s prograde, 17 s ahead | UTC 12:56:02<br>PST 23 Dec 04:56:02<br>Y1 D13 04:53 |
 | 447 | Program ended | Burn done: 175 m/s, residual 0.019 m/s. Orbit apoapsis 270.7 km, periapsis -595.3 km (a sounding flight that falls into the atmosphere) | UTC 12:56:26<br>PST 23 Dec 04:56:26<br>Y1 D13 04:53 |
 | 454 | `ksp_land` with `deorbit=false` and `stage=true` | The atmospheric landing program started | UTC 12:56:32<br>PST 23 Dec 04:56:32<br>Y1 D13 04:53 |
-| 456 to 619 | Warp | 50 times on rails, 4 s real, 2 min 43 s of game time | UTC 12:56:34 to 12:56:38<br>PST 23 Dec 04:56:34 to 04:56:38<br>Y1 D13 04:53 to 04:56 |
+| 456 to 619 | Warp | 50 times on rails, 4 s real, 2 min 43 s of Kerbin time | UTC 12:56:34 to 12:56:38<br>PST 23 Dec 04:56:34 to 04:56:38<br>Y1 D13 04:53 to 04:56 |
 | 644.5 | Staging | Stage 2 fired before the entry: the part below the parachutes dropped (24 parts before) | UTC 12:56:39<br>PST 23 Dec 04:56:39<br>Y1 D13 04:57 |
-| 669.6 | Situation | Enters the atmosphere at 1,551 m/s; 3 times physics warp for 22 s of game time | UTC 12:57:04<br>PST 23 Dec 04:57:04<br>Y1 D13 04:57 |
+| 669.6 | Situation | Enters the atmosphere at 1,551 m/s; 3 times physics warp for 22 s of Kerbin time | UTC 12:57:04<br>PST 23 Dec 04:57:04<br>Y1 D13 04:57 |
 | 711 | Parachutes | Two Mk2-R parachutes out at 11,137 m and 384 m/s (7.5 g) | UTC 12:57:31<br>PST 23 Dec 04:57:31<br>Y1 D13 04:58 |
 | not recorded | `ksp_science run` three times | The three flying readings at 130 m/s, 5,801 m above sea level, 5,076 m above the ground, over the Grasslands: Materials Study 17.5, Temperature Scan 5.6, Atmospheric Pressure Scan 8.4 | UTC not recorded<br>PST not recorded<br>not recorded |
 | 776.5 | Parachutes | Fully deployed at 95 m/s and 997 m above the ground; open at 3.8 m/s | UTC 12:58:36<br>PST 23 Dec 04:58:36<br>Y1 D13 04:59 |
@@ -121,12 +121,12 @@ Flight time is in seconds after lift-off; UTC is the clock time. One flight plan
 | Atmospheric Pressure Scan, flying at Kerbin (barometer) | 8.4 |
 | Two contract rewards | 2 |
 
-- **Program totals: funds, science and reputation:** K$661,487 / 7.9 / 167.9 at the start of the flight record; K$677,863 / 66.5 / 169.7 at the end. Science: +58.6 (+2 from the two contracts, then +56.5 at recovery, shown as 56.6 by rounding in the game's own read-outs).
+- **Program totals: funds, science and reputation:** K$661,487 / 7.9 / 167.9 at the start of the flight record; K$677,863 / 66.5 / 169.7 at the end. Science: +58.6 (+2 from the two contracts, then +56.5 at recovery, shown as 56.6 by rounding in the read-outs).
 - **Afterwards:** 45 science was spent on a new research node (General Construction) at 13:03:53 UTC (05:03:53 PST on 23 December; Y1 D13 05:04), taking science to 21.5.
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |

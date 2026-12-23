@@ -17,7 +17,7 @@ Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside the
 
 ## Mission objective
 
-Reach [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin) with no crew aboard, and prove a round trip (de-orbit, entry, parachute, recovery) before any kerbal rides the same launcher. The contract is **Orbit Kerbin!** (advance K$16,800; K$31,200, 10 reputation and 6 science on completion). (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+Reach [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin) with no crew aboard, and prove a round trip (de-orbit, entry, parachute, recovery) before any kerbal rides the same launcher. The contract is **Orbit Kerbin!** (advance K$16,800; K$31,200, 10 reputation and 6 science on completion). (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 Three craft were flown, each for a different reason:
 
@@ -63,9 +63,9 @@ Flown in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/), th
 
 **The simulator showed why the limit.** With the Thumper at full thrust, three runs tumbled at Mach 1.0 to 1.2, at 9 to 10 km, right after the Thumper was dropped, even with the wheel working. The 80 % limit is a patch; the real cure is the winglets of **Stability**. In two limited runs the craft reached orbit (80.0 by 78.5 km), de-orbited (42.7 m/s, the wheel pointing within 1 degree, [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 30 km), opened its parachute (fully open about 997 m above ground), and landed at 1.1 to 1.2 m/s. The only target missed was [heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature): a battery reached 95 % of its limit on the way up. Moving the battery, the thermometer and the antenna onto the wheel, clipped into the probe and the shield, passed every target (hottest kept part 68 %), and that is the design that flew.
 
-**Flown in the live flight** by Margaret H, launched at 06:59 UTC (22:59 PST on 22 December; Year 1, Day 1, 04:05 on the Kerbin clock). Orbit 79.9 by 78.5 km, inclination 0.73. The de-orbit burn (42.7 m/s at game time 15,960) was pointed within 1 degree, the periapsis 31.1 km; the probe separated, entered shield first, and opened its parachute at 167 m/s and 8,996 m (fully open 652 m above the ground at 58 m/s).
+**Flown in the live flight** by Margaret H, launched at 06:59 UTC (22:59 PST on 22 December; Year 1, Day 1, 04:05 on the Kerbin clock). Orbit 79.9 by 78.5 km, inclination 0.73. The de-orbit burn (42.7 m/s at Kerbin time 15,960) was pointed within 1 degree, the periapsis 31.1 km; the probe separated, entered shield first, and opened its parachute at 167 m/s and 8,996 m (fully open 652 m above the ground at 58 m/s).
 
-**The loss.** At 07:34:27 UTC (23:34:27 PST on 22 December; Year 1, Day 1, 04:40 on the Kerbin clock), at 346 m above sea level and 4.3 m/s under a fully open parachute, the bridge reported "structural failure at Small Inline Reaction Wheel" and the game reported that the vessel "crashed through terrain". The probe core exploded and the mission was lost. The landing was also far from the intended place (about 700 km west of the space center): a rule of thumb for where a burn lands, used instead of the planner's own prediction, was wrong for a burn at that point of the orbit.
+**The loss.** At 07:34:27 UTC (23:34:27 PST on 22 December; Year 1, Day 1, 04:40 on the Kerbin clock), at 346 m above sea level and 4.3 m/s under a fully open parachute, the bridge reported "structural failure at Small Inline Reaction Wheel" and the flight data reported that the vessel "crashed through terrain". The probe core exploded and the mission was lost. The landing was also far from the intended place (about 700 km west of the space center): a rule of thumb for where a burn lands, used instead of the planner's own prediction, was wrong for a burn at that point of the orbit.
 
 **What we know about the cause:**
 
@@ -132,7 +132,7 @@ Craft files: [Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-1.
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (UTC / PST / Kerbin date) |
 | --- | --- | --- |
@@ -196,7 +196,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 | 137 | Situation | Flying to sub-orbital | 08:24:37<br>23 Dec 00:24:37<br>Y1 D1 05:31 |
 | 383 | Program: execute maneuver node | The aiming burn, 85 m/s prograde, in 16 s | 08:28:43<br>23 Dec 00:28:43<br>Y1 D1 05:35 |
 | 405 | Program ended | Burn done: 85 m/s, residual 0.016. Orbit 266.3 km by minus 597 km (a sounding flight that falls into the atmosphere) | 08:29:04<br>23 Dec 00:29:04<br>Y1 D1 05:35 |
-| 411 to 416 | Program: landing, with a warp | The landing program started; 100 times on rails, 3 s real, 3 min 33 s of game time | 08:29:11 to 08:29:15<br>23 Dec 00:29:11 to 00:29:15<br>Y1 D1 05:35 to 05:39 |
+| 411 to 416 | Program: landing, with a warp | The landing program started; 100 times on rails, 3 s real, 3 min 33 s of Kerbin time | 08:29:11 to 08:29:15<br>23 Dec 00:29:11 to 00:29:15<br>Y1 D1 05:35 to 05:39 |
 | 678 | Staging | Stage 1 fired before entry: the probe separates from what is below | 08:29:16<br>23 Dec 00:29:16<br>Y1 D1 05:40 |
 | 703 | Situation | Enters the atmosphere at 1,539 m/s | 08:29:41<br>23 Dec 00:29:41<br>Y1 D1 05:40 |
 | 744 | Parachutes | Two Mk2-R parachutes out at 12,280 m and 404 m/s (7.9 g) | 08:30:07<br>23 Dec 00:30:07<br>Y1 D1 05:41 |

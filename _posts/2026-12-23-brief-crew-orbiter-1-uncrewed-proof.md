@@ -16,7 +16,7 @@ categories: brief
 | Recovered | 08:16 UTC (00:16 PST on 23 December); Kerbin date Year 1, Day 1, 05:22 |
 | Orbit | 84.2 by 80.0 km, inclination 0.64 |
 | Result | Success: landed at 0.3 m/s |
-| Program funds | Server record: -K$6,705 roll-out, +K$24,000 first-time award (return from orbit), +K$2,568 recovery. K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
+| Program funds | Server record: -K$6,705 roll-out, +K$24,000 first-time award (return from orbit), +K$2,568 recovery. K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
 | Science | Not recorded |
 | Anomalies | [R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4) found: the landing prediction before a burn answers "does not come down into any air" |
 

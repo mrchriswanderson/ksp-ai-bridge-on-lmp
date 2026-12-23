@@ -9,7 +9,7 @@ categories: news
 
 The pod landed upright on land beside the launch pad at about 6.6 to 7 m/s and was recovered at 04:05 UTC (20:05 PST; Year 1, Day 1, 01:11). Two contracts were completed: "Launch our first vessel!" and "Gather scientific data from Kerbin."
 
-The money came from an unexpected place. The first-time awards for the career's first records paid K$65,600, against K$15,840 for the two contracts together. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+The money came from an unexpected place. The first-time awards for the career's first records paid K$65,600, against K$15,840 for the two contracts together. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 The craft was six parts and 2.59 metric tons: a Mk1 Command Pod, a Mk16 Parachute, one RT-5 Flea booster limited to 40 % thrust, and three Mystery Goo units. Three rehearsals in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) settled the parachute at its maximum deploy altitude, 5,000 m. The descent took ten minutes of [Earth time](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) (the same ten minutes on [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)), because the server does not let a player skip it.
 

@@ -16,7 +16,7 @@ categories: brief
 | Recovered | 15:10 UTC (07:10 PST on 23 December), from the water; Kerbin date Year 1, Day 14, 01:23 |
 | Apex | Cut-off apoapsis 60.8 km |
 | Result | Success: splashed down at -0.097 / -72.278 at 4.0 m/s |
-| Program funds | +K$14,175 contract; K$716,869 after recovery (game read-out). K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
+| Program funds | +K$14,175 contract; K$716,869 after recovery (readout). K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
 | Science | +2 (87.1 to 89.1) |
 | Anomalies | None recorded |
 

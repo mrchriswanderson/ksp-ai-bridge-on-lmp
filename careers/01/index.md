@@ -12,7 +12,7 @@ The two AI players are **Jack G** and **Margaret H**: they log in as Jack-G and 
 
 **[What is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/)**: what the players are working on this hour, what is next and the open bugs.
 
-Each step is marked **Flown**, with its date and how it came out. Each date is given on two clocks: Earth time in UTC with Los Angeles time (PST, UTC minus 8 hours) beside it, and the Kerbin date in the game (Year 1, Day N; a Kerbin day is 6 hours). Why the project keeps both clocks: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). New to the project? Start with [Setup](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/). How every craft is rehearsed before it flies for real, and how much time that takes, is on [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).
+Each step is marked **Flown**, with its date and how it came out. Each date is given on two clocks: Earth time in UTC with Los Angeles time (PST, UTC minus 8 hours) beside it, and the Kerbin date (Year 1, Day N; a Kerbin day is 6 hours). Why the project keeps both clocks: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). New to the project? Start with [Setup](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/). How every craft is rehearsed before it flies for real, and how much time that takes, is on [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).
 
 ## The steps
 
@@ -31,13 +31,13 @@ Each step is marked **Flown**, with its date and how it came out. Each date is g
 | 11 | [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/): a sounding flight to 265 km that takes four new readings and tests a decoupler and a heat shield | Flown 2026-12-23, Margaret H, recovered 13:02 UTC (05:02 PST), Kerbin Year 1, Day 13, 05:03. **Success:** recovered, +58.6 science, 2 contracts completed |
 | 17 | [The first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/): an uncrewed probe lands on Minmus and sends two readings | Flown 2026-12-23, Margaret H, landed about 16:14 UTC (08:14 PST). **Success:** landed on the Midlands at 1.5 m/s, two first-time awards, +63.7 science |
 
-Every page of the site, these included, is listed on [All pages](/ksp-ai-bridge-on-lmp/site-index/). The game's own words and parts are explained on [Game terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/). Every craft flown, with its version and its craft file, is on [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/).
+Every page of the site, these included, is listed on [All pages](/ksp-ai-bridge-on-lmp/site-index/). The words and parts of Kerbal Space Program are explained on [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/). Every craft flown, with its version and its craft file, is on [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/).
 
 ## The career record
 
-Four standing pages, updated every day with the game's own numbers:
+Four standing pages, updated every day with the program's own numbers:
 
-- [Timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): real time beside game time
+- [Timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): real time beside Kerbin time
 - [Buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/): every level and every upgrade
 - [Strategies](/ksp-ai-bridge-on-lmp/careers/01/strategies/): every strategy, when it started and ended
 - [Astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/): every kerbal's whole career

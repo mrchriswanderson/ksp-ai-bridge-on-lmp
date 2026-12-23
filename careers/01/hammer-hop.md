@@ -13,12 +13,12 @@ permalink: /careers/01/hammer-hop/
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 01:40 reads Year 1, Day 1, 01:40 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 01:40 reads Year 1, Day 1, 01:40 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's mission clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
 ## Mission objective
 
-Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where the game counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)):
+Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where Kerbin counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)):
 
-- **Escape the atmosphere!** Needs a flight above 70 km. Advance K$11,200, completion K$20,800, 8 reputation, 4 science. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) It would have expired within about a day, so this hop was flown first.
+- **Escape the atmosphere!** Needs a flight above 70 km. Advance K$11,200, completion K$20,800, 8 reputation, 4 science. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) It would have expired within about a day, so this hop was flown first.
 - **Haul [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) into flight above Kerbin.** The Mk16 parachute must be flying between 6,000 and 9,000 m at 200 to 280 m/s, which the fall back from space passes through. Advance K$8,438, completion K$21,094, 5 reputation, 2 science.
 
 It is done when the craft and its pilot are recovered and the two contracts above read "Completed".
@@ -49,9 +49,9 @@ Stages: stage 2 the Hammer, stage 1 the decoupler, stage 0 the parachute. The [t
 
 **Why the Hammer is limited to 40 %.** At full thrust the Hammer gives 11 to 13 g at burnout, far over the 6 g target we set. At 40 % it gives 4.7 to 5.0 g, and the apex is still above 80 km.
 
-**What it cost to unlock.** Engineering 101 (the decoupler and the thermometer) and Basic Rocketry (the Hammer): 10 science, and no funds. On this server a researched part needs no second purchase (the game setting "No entry purchase required on research", see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)), so the parts' one-time unlock fees (K$1,600, K$2,500 and K$1,200) were not charged: the server's funds record shows no such charge. Only the unlock fee is skipped: the craft still paid the normal price of its parts when it rolled out (K$3,432 in the server's record).
+**What it cost to unlock.** Engineering 101 (the decoupler and the thermometer) and Basic Rocketry (the Hammer): 10 science, and no funds. On this server a researched part needs no second purchase (the server setting "No entry purchase required on research", see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)), so the parts' one-time unlock fees (K$1,600, K$2,500 and K$1,200) were not charged: the server's funds record shows no such charge. Only the unlock fee is skipped: the craft still paid the normal price of its parts when it rolled out (K$3,432 in the server's record).
 
-**The craft was flown seven times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) first.** The simulator is a separate save on the same game install, with no server and no consequences. Its runs, in order:
+**The craft was flown seven times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) first.** The simulator is a separate save on the same Kerbal Space Program install, with no server and no consequences. Its runs, in order:
 
 | Run | Result | What it showed |
 | --- | --- | --- |
@@ -110,7 +110,7 @@ The whole flight took about 9 minutes in real time, with no warps.
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. The flight plan was named `hammer-hop-server` and had seven steps. The game's flight record keeps each step and its result; the plan text itself was not saved.
+Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. The flight plan was named `hammer-hop-server` and had seven steps. The flight record keeps each step and its result; the plan text itself was not saved.
 
 | Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date
 
 ## Mission results
 
-Read from the game:
+Read from the flight data:
 
 | Item | Result |
 | --- | --- |
@@ -184,7 +184,7 @@ No kerbal was lost in the career. What the simulator taught:
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-pad.png" alt="Hammer Hop 1 on the launch pad at night, Valentina Kerman aboard">
-  <figcaption>On the pad at night, with Valentina Kerman aboard. The game's own screen is shown, with the AI Bridge panel put away.</figcaption>
+  <figcaption>On the pad at night, with Valentina Kerman aboard. The flight screen is shown, with the AI Bridge panel put away.</figcaption>
 </figure>
 
 <figure>

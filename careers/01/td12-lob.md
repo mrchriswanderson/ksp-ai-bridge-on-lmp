@@ -13,11 +13,11 @@ permalink: /careers/01/td12-lob/
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) (the same sounding-flight profile)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D5 01:38 reads Year 1, Day 5, 01:38 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December). By this flight the players' time warps had moved the Kerbin clock ahead of the Earth clock, so the Kerbin dates here are read from the game's own flight record.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D5 01:38 reads Year 1, Day 5, 01:38 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's mission clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December). By this flight the players' time warps had moved the Kerbin clock ahead of the Earth clock, so the Kerbin dates here are read from the flight record.
 
 ## Mission objective
 
-Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler on a sub-orbital trajectory over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler between 140 and 150 km, on a [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) path. It had been held since 04:10 UTC (20:10 PST on 22 December; Kerbin Y1 D1 01:16) because no craft type could do it. The reward: K$49,500, 10.9 reputation and 6 science. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler on a sub-orbital trajectory over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler between 140 and 150 km, on a [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) path. It had been held since 04:10 UTC (20:10 PST on 22 December; Kerbin Y1 D1 01:16) because no craft type could do it. The reward: K$49,500, 10.9 reputation and 6 science. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 ## The vehicle, and why
 
@@ -37,7 +37,7 @@ Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD
   <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
 
-Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.craft) (save it as `TD12 Lob.craft` in your save's `Ships/VAB` folder). (The craft kept its first name in the game's files, from before we called these flights soundings.)
+Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.craft) (save it as `TD12 Lob.craft` in your save's `Ships/VAB` folder). (The craft kept its first name in the save's files, from before we called these flights soundings.)
 
 ## What it takes to build it
 
@@ -51,7 +51,7 @@ Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.cra
 ## Flight profile
 
 1. The whole ascent is one flight plan: the Thumper out at 49.5 seconds; the Swivel at 70 % throttle until the [apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) passes 265,000 m (cut-off at 136.8 seconds, apoapsis 265.3 km, 696 m/s left).
-2. Warp to 30 seconds before the apoapsis (242.6 seconds of game time, announced in the chat). A prograde node of 85 m/s, 22 seconds ahead, aims the fall at the grasslands. **The prediction tool did not include the unburned node** (it showed a landing on mountains), so the prediction is read again after the burn: -0.187 / -77.754, inside the planned envelope.
+2. Warp to 30 seconds before the apoapsis (242.6 seconds of Kerbin time, announced in the chat). A prograde node of 85 m/s, 22 seconds ahead, aims the fall at the grasslands. **The prediction tool did not include the unburned node** (it showed a landing on mountains), so the prediction is read again after the burn: -0.187 / -77.754, inside the planned envelope.
 3. The test plan: wait until the altitude is below 146,000 m and the vertical speed below -1 m/s, stage the decoupler, then `ksp_land` with `deorbit=false`. The TD-12 fired at 632.7 seconds, at 146 km, falling and sub-orbital. The contract completed there.
 4. Entry at 1,536 m/s; the parachutes semi-open at 12.3 km and 404 m/s (7.9 g), fully open 999 m above ground at 82 m/s.
 5. Landing at 3.2 m/s on the grasslands at 0.181 / -77.747. Recovered at 10:36:08 (02:36:08 PST on 23 December; Kerbin Y1 D5 01:57).
@@ -60,7 +60,7 @@ The same flight plan was first flown in [the simulator](/ksp-ai-bridge-on-lmp/ca
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 5 (Y1 D5) and the hour and minute on Kerbin's clock. Two flight plans flew this sounding flight. `lob-ascent-server` had eight steps: stage the Thumper; pitch 90, heading 270; wait for an altitude above 400 m; pitch 89, heading 270; wait for the Thumper to burn out; throttle 70 % and stage the Swivel; wait for an apoapsis above 265,000 m; throttle 0. `td12-stage-and-land` had three: wait for an altitude below 146,000 m and a vertical speed below -1 m/s; stage the TD-12; land. The game's flight record keeps each step and its result; the plan text itself was not saved.
+Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 5 (Y1 D5) and the hour and minute on Kerbin's clock. Two flight plans flew this sounding flight. `lob-ascent-server` had eight steps: stage the Thumper; pitch 90, heading 270; wait for an altitude above 400 m; pitch 89, heading 270; wait for the Thumper to burn out; throttle 70 % and stage the Swivel; wait for an apoapsis above 265,000 m; throttle 0. `td12-stage-and-land` had three: wait for an altitude below 146,000 m and a vertical speed below -1 m/s; stage the TD-12; land. The flight record keeps each step and its result; the plan text itself was not saved.
 
 | Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
@@ -68,14 +68,14 @@ Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date
 | 12.6 | Steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 | 10:21:57<br>23 Dec 02:21:57<br>Y1 D5 01:39 |
 | 49.5 | Steps 5 and 6 | The Thumper has burned out; throttle 70 % and stage 2: six parts come off (decoupler, Thumper, four winglets) and the Swivel lights (24 parts, 8.26 metric tons) | 10:22:34<br>23 Dec 02:22:34<br>Y1 D5 01:39 |
 | 136.8 | Steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to sub-orbital | 10:24:01<br>23 Dec 02:24:01<br>Y1 D5 01:41 |
-| 141 to 357 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time | 10:24:06 to 10:24:11<br>23 Dec 02:24:06 to 02:24:11<br>Y1 D5 01:41 to 01:44 |
+| 141 to 357 | Warp | 50 times on rails, 5 s real, 3 min 36 s of Kerbin time | 10:24:06 to 10:24:11<br>23 Dec 02:24:06 to 02:24:11<br>Y1 D5 01:41 to 01:44 |
 | 388 to 394 | `ksp_node` | The aiming node is set (twice) | 10:24:17 to 10:24:22<br>23 Dec 02:24:17 to 02:24:22<br>Y1 D5 01:45 |
 | 406 | `ksp_execute_node` | 85 m/s prograde | 10:24:34<br>23 Dec 02:24:34<br>Y1 D5 01:45 |
 | 422 | Program ended | Burn done: 85 m/s, residual 0.016. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 265.3 km by minus 596.4 km (a sounding flight that falls into the atmosphere) | 10:24:50<br>23 Dec 02:24:50<br>Y1 D5 01:45 |
 | 425 | Second plan, step 1 | Waits for an altitude below 146,000 m and a vertical speed below -1 m/s | 10:24:53<br>23 Dec 02:24:53<br>Y1 D5 01:45 |
 | 633 | Step 1 done, step 2 | The altitude condition is met, falling at 146 km: the TD-12 is staged and 15 parts come off. "Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin." completes (K$49,500) | 10:28:21<br>23 Dec 02:28:21<br>Y1 D5 01:49 |
 | 633 | Step 3 | Atmospheric landing program started | 10:28:21<br>23 Dec 02:28:21<br>Y1 D5 01:49 |
-| 690 | Situation | Enters the atmosphere at 1,536 m/s; 3 times physics warp for 22 s of game time | 10:29:18<br>23 Dec 02:29:18<br>Y1 D5 01:50 |
+| 690 | Situation | Enters the atmosphere at 1,536 m/s; 3 times physics warp for 22 s of Kerbin time | 10:29:18<br>23 Dec 02:29:18<br>Y1 D5 01:50 |
 | 718.5 | [Heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) peak | The Mystery Goo's skin is the hottest part of the flight, at 23.7 km: 660 °C (1,221 °F, 934 K), 77.8 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest.) | 10:29:32<br>23 Dec 02:29:32<br>Y1 D5 01:50 |
 | 731 | Parachutes | Out at 12,282 m and 405 m/s (7.9 g) | 10:29:44<br>23 Dec 02:29:44<br>Y1 D5 01:51 |
 | 812 | Parachutes | Fully deployed at 82 m/s and 1,733 m | 10:31:06<br>23 Dec 02:31:06<br>Y1 D5 01:52 |
@@ -95,7 +95,7 @@ Only this live flight was under way: a flying player holds the other player's wa
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |

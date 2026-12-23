@@ -1,10 +1,10 @@
 ---
 layout: page
-title: "Game terms and parts"
+title: "Terms and parts"
 permalink: /careers/01/game-terms/
 ---
 
-A reader's index of the Kerbal Space Program words used in the Career 1 pages, each with a plain one-line meaning and a link to the game's wiki. The step pages link a word to this page or to the wiki the first time it appears.
+A reader's index of the Kerbal Space Program words used in the Career 1 pages, each with a plain one-line meaning and a link to the Kerbal Space Program wiki. The step pages link a word to this page or to the wiki the first time it appears.
 
 ## Worlds
 
@@ -38,16 +38,16 @@ A reader's index of the Kerbal Space Program words used in the Career 1 pages, e
 | Thrust-to-weight ratio | How hard the engines push compared with the craft's weight | [Thrust-to-weight ratio](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) |
 | Mission elapsed time (MET) | The time since lift-off | [Terminology](https://wiki.kerbalspaceprogram.com/wiki/Terminology) |
 | Staging | Firing the next group of engines, decouplers or parachutes | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) |
-| Free return | A path past a moon that the moon's gravity bends back home | [Free-return trajectory](https://en.wikipedia.org/wiki/Free-return_trajectory) (Wikipedia; the game's wiki has no page for it) |
+| Free return | A path past a moon that the moon's gravity bends back home | [Free-return trajectory](https://en.wikipedia.org/wiki/Free-return_trajectory) (Wikipedia; the Kerbal Space Program wiki has no page for it) |
 | Sounding flight | A flight up to the edge of space on an arc, with instruments, back down without orbiting and recovered: what a real sounding rocket does | [Sounding rocket](https://en.wikipedia.org/wiki/Sounding_rocket), [Sub-orbital spaceflight](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
 
 ## Heat and temperature
 
-The game reports temperature in [Kelvin](https://en.wikipedia.org/wiki/Kelvin) (K). The Career 1 pages also give degrees Celsius (°C) and degrees Fahrenheit (°F), and heat is shown as a percent of the part's limit. The conversions are °C = K - 273.15 and °F = °C x 9/5 + 32.
+The flight data shows temperature in [Kelvin](https://en.wikipedia.org/wiki/Kelvin) (K). The Career 1 pages also give degrees Celsius (°C) and degrees Fahrenheit (°F), and heat is shown as a percent of the part's rated limit. The conversions are °C = K - 273.15 and °F = °C x 9/5 + 32.
 
 | Term | What it is | Example |
 | --- | --- | --- |
-| Temperature in K | What the game reports for a part | 1,200 K = 927 °C = 1,700 °F |
+| Temperature in K | What the flight data shows for a part | 1,200 K = 927 °C = 1,700 °F |
 | Temperature in °C and °F | The same temperature, converted | 313 K = 40 °C = 104 °F |
 | Heat as a percent | The part's temperature as a share of its limit; a part is destroyed at 100 % | 1,141 K of a 1,200 K limit = 95 % |
 
@@ -90,7 +90,7 @@ This list comes from the part names recorded in the 13 craft files flown so far 
 
 ## Spaceflight terms
 
-The real space-program words behind the game, with a Wikipedia page for each.
+The real space-program words behind Kerbal Space Program, with a Wikipedia page for each.
 
 | Term | What it means | Wikipedia |
 | --- | --- | --- |
@@ -122,9 +122,9 @@ The real space-program words behind the game, with a Wikipedia page for each.
 
 ## Real-world counterparts
 
-For the backstory of each unlock, here is a real spacecraft, engine or technology that a game part resembles. This is our own comparison, "comparable to", not a statement that the game's designers copied it. Every page is on Wikipedia.
+For the backstory of each unlock, here is a real spacecraft, engine or technology that a Kerbal Space Program part resembles. This is our own comparison, "comparable to", not a statement that the part's designers copied it. Every page is on Wikipedia.
 
-| Game part | Comparable to | What the real one did |
+| Kerbal Space Program part | Comparable to | What the real one did |
 | --- | --- | --- |
 | Mk1 Command Pod | [Project Mercury](https://en.wikipedia.org/wiki/Project_Mercury) | A one-person capsule, with about 100 cubic feet of space, that flew crewed missions between May 1961 and May 1963 |
 | Stayputnik probe core | [Sputnik 1](https://en.wikipedia.org/wiki/Sputnik_1) | Launched on 4 October 1957 as the first artificial Earth satellite, a polished sphere about 58 cm across |

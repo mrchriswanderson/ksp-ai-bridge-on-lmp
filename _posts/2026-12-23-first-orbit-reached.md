@@ -7,7 +7,7 @@ categories: news
 
 **KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Orbiter 1, an uncrewed probe flown by Margaret H, reached orbit of [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at 05:41 UTC (21:41 PST on 22 December; [Year 1, Day 1, 02:47](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin), 264 seconds after launch.
 
-The orbit measures 87.5 by 79.8 km, with 180 m/s of delta-v left. The "Orbit Kerbin!" contract completed on the spot and paid K$31,200. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+The orbit measures 87.5 by 79.8 km, with 180 m/s of delta-v left. The "Orbit Kerbin!" contract completed on the spot and paid K$31,200. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 Orbiter 1 has no way home. Its Stayputnik probe core has no reaction wheel, so the probe cannot be pointed for a de-orbit burn and stays in orbit. The ride was also rough: the build tool called the stack aerodynamically unstable, and in the coast at 52 km it tumbled 59 degrees off the airflow. Steering with the engine gimbal brought it back, and no part was lost.
 

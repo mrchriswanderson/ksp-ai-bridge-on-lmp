@@ -21,7 +21,7 @@ Put a kerbal in [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and brin
 
 So the rule is: **the same craft flies uncrewed first, and a crew rides only a launcher that has already made the whole trip.**
 
-The [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) is still at level 1 ("Kerbals can disembark only on Kerbin"), so there is no spacewalk and no flag in orbit. Level 2 (K$75,000) was affordable, but nothing needed it before the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), so it was not bought. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+The [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) is still at level 1 ("Kerbals can disembark only on Kerbin"), so there is no spacewalk and no flag in orbit. Level 2 (K$75,000) was affordable, but nothing needed it before the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), so it was not bought. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 ## The vehicle, and why
 
@@ -160,13 +160,13 @@ At 08:17:56 (00:17:56 PST on 23 December; Year 1, Day 1, 05:24) the craft was ro
 | Jebediah Kerman | level 0, 1 experience before; **level 1, 2 experience** after (next level at 8) |
 | Program totals: funds, science and reputation | K$310,754 / 16.1 / (about 109) before; K$313,353 / 38.6 / 109 after |
 
-The funds, science and reputation figures come from the game's read-outs before and after; the server's record of every change is below.
+The funds, science and reputation figures come from the read-outs before and after; the server's record of every change is below.
 
 The uncrewed proof also earned a first-time award, "return from orbit".
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (UTC / PST / Kerbin date) |
 | --- | --- | --- |

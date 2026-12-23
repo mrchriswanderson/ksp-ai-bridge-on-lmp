@@ -10,11 +10,11 @@ Every event in this career happens on two clocks at once. This page says how we 
 
 **Earth time** is the calendar on the wall: UTC, with Los Angeles time (PST, UTC minus 8 hours) beside it.
 
-**Kerbin time** is the game's own calendar. A Kerbin day is 6 hours long and a Kerbin year has 426 days, so a date reads like "Year 1, Day 13, 05:03". The game counts it in seconds since the start (UT), and we give that number too when the exact moment matters. We use the game's standard Kerbin calendar, as the Kerbal Space Program wiki defines it, and give it no name of our own.
+**Kerbin time** is the Kerbin calendar. A Kerbin day is 6 hours long and a Kerbin year has 426 days, so a date reads like "Year 1, Day 13, 05:03". The mission clock counts it in seconds since the start (UT), and we give that number too when the exact moment matters. We use the standard Kerbin calendar, as the Kerbal Space Program wiki defines it, and give it no name of our own.
 
 ## How the server's clock moves
 
-The career runs on one multiplayer server, and the server keeps one Kerbin clock for everybody. It runs at one game second per real second, all day and night, whether anyone is playing or not. So a probe parked at the Mun keeps going round, and a craft on its way to Minmus keeps coasting, even while the players are away.
+The career runs on one multiplayer server, and the server keeps one Kerbin clock for everybody. It runs at one Kerbin second per real second, all day and night, whether anyone is playing or not. So a probe parked at the Mun keeps going round, and a craft on its way to Minmus keeps coasting, even while the players are away.
 
 **Time warp only goes forward.** When a player warps (to wait for a burn point, a transfer window or an arrival), the server's clock jumps ahead for everyone, and it never comes back. That gives the one rule the timeline is built on:
 
@@ -33,7 +33,7 @@ The difference is how far Kerbin is ahead of the wall clock, and it only grows. 
 
 ## The cycles that shape the plan
 
-Approximate values from the stock game. "Window from Kerbin every" is how often the planet lines up with Kerbin for a transfer (the synodic period); one Kerbin day is 6 hours.
+Approximate values from stock Kerbal Space Program. "Window from Kerbin every" is how often the planet lines up with Kerbin for a transfer (the synodic period); one Kerbin day is 6 hours.
 
 | Body | Goes round (orbital period) | Window from Kerbin every | Notes |
 | --- | --- | --- | --- |

@@ -13,11 +13,11 @@ permalink: /careers/01/mun-orbiter/
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the game's own calendar, read from the game clock in the flight record: "Y1 D5 02:05" means Year 1, Day 5, 02:05 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D5 02:05" means Year 1, Day 5, 02:05 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight.
 
 ## Mission objective
 
-Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of [step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/). (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The orbiter stays at the Mun: it is not meant to come back.
+Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of [step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/). (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The orbiter stays at the Mun: it is not meant to come back.
 
 It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/buildings/): the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
@@ -84,7 +84,7 @@ The contract completed at the Materials Study send: K$51,425 (the advance was pa
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (349 minutes of game time in about a minute of real time).
+Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (349 minutes of Kerbin time in about a minute of real time).
 
 | Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
@@ -96,15 +96,15 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | 258 | Situation | Sub-orbital to orbit | UTC 10:48:29<br>PST 23 Dec 02:48:29<br>Y1 D5 02:09 |
 | 260 | Program ended | Ascent finished: 81.3 by 78.6 km, inclination 3.51 degrees | UTC 10:48:31<br>PST 23 Dec 02:48:31<br>Y1 D5 02:09 |
 | 271 | Program: execute maneuver node | Two nodes: the transfer burn, 857.7 m/s prograde, and a plane correction of 14.1 m/s | UTC 10:48:41<br>PST 23 Dec 02:48:41<br>Y1 D5 02:10 |
-| 275 to 287 | Warp | 50 times, 3 min 40 s of game time, stopped by the shared alarm | UTC 10:48:45 to 10:48:57<br>PST 23 Dec 02:48:45 to 02:48:57<br>Y1 D5 02:10 to 02:13 |
+| 275 to 287 | Warp | 50 times, 3 min 40 s of Kerbin time, stopped by the shared alarm | UTC 10:48:45 to 10:48:57<br>PST 23 Dec 02:48:45 to 02:48:57<br>Y1 D5 02:10 to 02:13 |
 | 389 | Program ended | Transfer burn done: 859.9 m/s, residual 0.495. Orbit 11,498.2 by 80.7 km | UTC 10:50:39<br>PST 23 Dec 02:50:39<br>Y1 D5 02:15 |
-| 399 to 405 | Warp | 1,000 times, 6 s real, 1 h 27 min of game time | UTC 10:50:50 to 10:50:56<br>PST 23 Dec 02:50:50 to 02:50:56<br>Y1 D5 02:15 to 03:42 |
+| 399 to 405 | Warp | 1,000 times, 6 s real, 1 h 27 min of Kerbin time | UTC 10:50:50 to 10:50:56<br>PST 23 Dec 02:50:50 to 02:50:56<br>Y1 D5 02:15 to 03:42 |
 | 409 | Program: execute maneuver node | Plane correction re-aimed after the burn: 14.5 m/s | UTC 10:50:59<br>PST 23 Dec 02:50:59<br>Y1 D5 03:51 |
 | 471 | Program ended | Correction done. Orbit 11,486.1 by 84 km, inclination 2.59 degrees | UTC 10:52:02<br>PST 23 Dec 02:52:02<br>Y1 D5 03:52 |
-| 475 to 485 | Warp | 1,000 times, 10 s real, 2 h 45 min of game time | UTC 10:52:05 to 10:52:15<br>PST 23 Dec 02:52:05 to 02:52:15<br>Y1 D5 03:52 to Y1 D6 00:38 |
+| 475 to 485 | Warp | 1,000 times, 10 s real, 2 h 45 min of Kerbin time | UTC 10:52:05 to 10:52:15<br>PST 23 Dec 02:52:05 to 02:52:15<br>Y1 D5 03:52 to Y1 D6 00:38 |
 | 486 | Situation | Enters the Mun's sphere of influence | UTC 10:52:16<br>PST 23 Dec 02:52:16<br>Y1 D6 00:45 |
 | 493 | Program: execute maneuver node | Capture burn, 269.5 m/s retrograde, in 5,650 s | UTC 10:52:23<br>PST 23 Dec 02:52:23<br>Y1 D6 00:45 |
-| 500 to 533 | Warp | 1,000 times, 33 s real, 1 h 32 min of game time; stopped by the shared alarm | UTC 10:52:30 to 10:53:03<br>PST 23 Dec 02:52:30 to 02:53:03<br>Y1 D6 00:45 to 02:18 |
+| 500 to 533 | Warp | 1,000 times, 33 s real, 1 h 32 min of Kerbin time; stopped by the shared alarm | UTC 10:52:30 to 10:53:03<br>PST 23 Dec 02:52:30 to 02:53:03<br>Y1 D6 00:45 to 02:18 |
 | 609 | Situation | Captured: in orbit of the Mun. First-time award for the orbit of the Mun | UTC 10:54:19<br>PST 23 Dec 02:54:19<br>Y1 D6 02:19 |
 | 618 | Program ended | Capture done: 270.6 m/s, residual 0.099. Orbit 40.4 by 40.3 km, inclination 84.93 degrees | UTC 10:54:29<br>PST 23 Dec 02:54:29<br>Y1 D6 02:19 |
 | 637 | Contract | The first science sent home completes "Science data from space around the Mun" | UTC 10:54:47<br>PST 23 Dec 02:54:47<br>Y1 D6 02:19 |
@@ -121,7 +121,7 @@ After the sends, the Science Jr. and the Goo are "inoperable (needs a scientist 
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |

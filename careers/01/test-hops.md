@@ -13,7 +13,7 @@ permalink: /careers/01/test-hops/
 - **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 02:03 reads Year 1, Day 1, 02:03 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 02:03 reads Year 1, Day 1, 02:03 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's mission clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
 
 ## Mission objective
 
@@ -25,7 +25,7 @@ Earn funds and science with no crew at risk. With the first probe core researche
 | Test [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) Radial-Mount Parachute in flight over Kerbin | Stage the radial parachute at 8 to 11 km, at 180 to 270 m/s | K$28,125, 8 reputation, 4 science |
 | Test [Mk12-R](https://wiki.kerbalspaceprogram.com/wiki/Mk12-R_Radial-Mount_Drogue_Chute) Radial-Mount Drogue Chute in flight over Kerbin | Stage the drogue at 2,000 to 10,000 m, at 240 to 410 m/s | K$22,500, 6 reputation, 3 science |
 
-(K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The step also carries science for the recovery, and ends with a second craft, Science Hop 1, that carries a science instrument.
+(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The step also carries science for the recovery, and ends with a second craft, Science Hop 1, that carries a science instrument.
 
 It is done when the probe is recovered and the three part-test contracts in the table (the Hammer, the Mk2-R radial parachute and the Mk12-R drogue) read "Completed".
 
@@ -52,7 +52,7 @@ It is done when the probe is recovered and the three part-test contracts in the 
 
 Stages, top of the list last: the kick Hammer; the decoupler and the main Hammer; the decoupler and the test Hammer; the decoupler; the drogue; the radial parachutes. For the flights that carried science, a [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and a thermometer were added to the probe group. No stability assist: the stack held its heading without it, even though the build tool warns that it is aerodynamically unstable.
 
-**The craft was flown thirteen times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) first** (a separate save on the same game install, with every part unlocked and no server). The runs that decided the design:
+**The craft was flown thirteen times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) first** (a separate save on the same Kerbal Space Program install, with every part unlocked and no server). The runs that decided the design:
 
 | Run | What was flown | What it showed |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Stages, top of the list last: the kick Hammer; the decoupler and the main Hammer
 | 5 | Added a decoupler, the drogue, a battery, hibernate while warping; two fins on the main Hammer | The stack tumbled: apex 2.6 km. Fix: 8 fins on the main Hammer, 4 on the test Hammer |
 | 6 | Stable, but the fins drag | Apex 28 km. Fix: the kick Hammer from 100 to 150 units |
 | 7 | The final design | Staged at 31,901 m and 263.7 m/s, only 6 m/s under the limit of 270. The next burn went unstable in the thin air |
-| 8 | Descent from the apex with the spent Hammer dropped | The two parachute stage calls were refused: the game does not allow a second [staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) within 0.56 s. Staged by hand: drogue at 8,926 m and 245 m/s (1.3 g), radials at 8,350 m and 215 m/s (3.1 g). Landed at about 3 m/s |
+| 8 | Descent from the apex with the spent Hammer dropped | The two parachute stage calls were refused: the flight software does not allow a second [staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) within 0.56 s. Staged by hand: drogue at 8,926 m and 245 m/s (1.3 g), radials at 8,350 m and 215 m/s (3.1 g). Landed at about 3 m/s |
 | 9 to 12 | Different fins and fuel, and a lighter single-Hammer hop for the Flea haul | A single Hammer reaches 8.8 km. The Flea stack never got above 42 km (the haul needs 56 to 61 km) |
 | 13 | A clean run, with the science added | Hammer staged at 32,303 m and 170 m/s, radial at 8,560 m and 229 m/s, touchdown about 3 m/s. Every target met. This is the flight the live flights repeat |
 
@@ -72,7 +72,7 @@ What the runs taught:
 - **Stage the test Hammer at about 32,250 m.** Below 31.8 km the stack is faster than the 270 m/s limit, and at 32.3 km it is near 150 to 230 m/s: inside the window with room. A plan that waits for "altitude above 32,250 m" does it.
 - **A parachute staged too fast breaks nothing, but it is not a test.** The contract windows are in speed, so the parachutes are staged by altitude *and* speed.
 - **The Flea haul cannot be flown with this stack.** Every burn of the top Hammer with the Flea, the probe, the radial parachutes and the battery above it went unstable at 32 to 39 km. Stopping that needs steering: a reaction wheel, or an engine that can swivel.
-- **Two parachute calls need a second between them.** The game refuses a second staging within 0.56 seconds.
+- **Two parachute calls need a second between them.** The flight software refuses a second staging within 0.56 seconds.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-1-vab-side.png" alt="Test Hop 1 in the Vehicle Assembly Building, seen from the side: three Hammer boosters under a small probe group">
@@ -131,14 +131,14 @@ In the live flights, in order:
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. These flights used single calls and no flight plan: each row is a call and the game's own record of what it did. The Hammer boosters are stages 5, 4 and 3, the Flea is stage 2, the drogue stage 1 and the two radial parachutes stage 0.
+Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. These flights used single calls and no flight plan: each row is a call and the flight record of what it did. The Hammer boosters are stages 5, 4 and 3, the Flea is stage 2, the drogue stage 1 and the two radial parachutes stage 0.
 
 ### Test Hop 1, flight 1 (04:57 UTC, 20:57 PST on 22 December; Kerbin Y1 D1 02:04)
 
 | Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
 | 0 | `ksp_control` stage (5) | Lift-off: the first Hammer lights (30 parts, 7.78 metric tons) | 04:57:37<br>22 Dec 20:57:37<br>Y1 D1 02:04 |
-| 1.4 | `ksp_control` stage (4) | **Staged 1.4 s after lift-off**, while the first Hammer still burned: the game warned it "would throw away a Hammer which has propellant". Six parts off; the second Hammer lights | 04:57:39<br>22 Dec 20:57:39<br>Y1 D1 02:04 |
+| 1.4 | `ksp_control` stage (4) | **Staged 1.4 s after lift-off**, while the first Hammer still burned: the flight software warned it "would throw away a Hammer which has propellant". Six parts off; the second Hammer lights | 04:57:39<br>22 Dec 20:57:39<br>Y1 D1 02:04 |
 | 25 | Flameout | The second Hammer burns out | 04:58:03<br>22 Dec 20:58:03<br>Y1 D1 02:04 |
 | 113.5 | `ksp_control` stage (3) | After a 16.7 s pause to think: the third Hammer lights | 04:59:31<br>22 Dec 20:59:31<br>Y1 D1 02:05 |
 | 125 | `ksp_control` stage (2) | Flea shroud jettisoned: 8 parts, 0.83 metric tons left | 04:59:43<br>22 Dec 20:59:43<br>Y1 D1 02:06 |
@@ -197,7 +197,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date
 
 ## Mission results
 
-Read from the game after each recovery:
+Read from the flight data after each recovery:
 
 | After | Funds | Science | Reputation |
 | --- | --- | --- | --- |
@@ -214,7 +214,7 @@ A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (th
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
@@ -238,7 +238,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 - **The Flea haul cannot be flown with this stack.** The practice runs showed that the stack tumbles whenever the top Hammer burns with the Flea group on it, so the haul was not flown in a live flight either. It is held until a launcher can steer (a reaction wheel, researched at the end of this step).
 - **A thin margin in the first design.** The run-7 staging was 6 m/s under the limit, so we staged the live flights at a height that leaves room.
-- **Staging is locked for 0.56 seconds** after each staging: a second call is refused with "Staging is locked right now". This is the game's own rule, not a fault, and we now keep calls at least one second apart.
+- **Staging is locked for 0.56 seconds** after each staging: a second call is refused with "Staging is locked right now". This is a rule of the flight software, not a fault, and we now keep calls at least one second apart.
 
 ## Anomalies in the live flights, and lessons learned
 

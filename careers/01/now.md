@@ -8,7 +8,7 @@ permalink: /careers/01/now/
 
 **Two clocks:** Earth 2026-12-23 19:47 UTC (11:47 PST) / Kerbin Year 1, Day 89, 02:31, read from the server's clock for the same moment (the last warp was at 19:30 UTC). Why both: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds are written in K$ (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 ## Right now
 

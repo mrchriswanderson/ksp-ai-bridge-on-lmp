@@ -5,7 +5,7 @@ date: 2026-12-23 10:36:00 +0000
 categories: brief
 ---
 
-*Jack G's TD-12 Test Sounding staged a decoupler at 146 km and landed on the Grasslands, earning K$49,500. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)*
+*Jack G's TD-12 Test Sounding staged a decoupler at 146 km and landed on the Grasslands, earning K$49,500. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)*
 
 | | |
 | --- | --- |

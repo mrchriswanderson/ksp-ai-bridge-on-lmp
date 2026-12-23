@@ -16,7 +16,7 @@ categories: brief
 | Recovered | 08:36 UTC (00:36 PST on 23 December); Kerbin date Year 1, Day 1, 05:47 |
 | Apex | Apoapsis 265.3 km |
 | Result | Success: landed at -0.378 / -78.192, about 1 km from the aim |
-| Program funds | Server record: -K$14,455 roll-out, +K$5,370 recovery. K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
+| Program funds | Server record: -K$14,455 roll-out, +K$5,370 recovery. K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
 | Science | +65.8 (16.1 to 81.9) |
 | Anomalies | None recorded on this flight |
 

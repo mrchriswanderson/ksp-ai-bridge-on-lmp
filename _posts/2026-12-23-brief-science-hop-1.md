@@ -16,7 +16,7 @@ categories: brief
 | Recovered | 06:36 UTC (22:36 PST on 22 December); Kerbin date Year 1, Day 1, 03:43 |
 | Apex | 32,319 m |
 | Result | Success: probe recovered with its readings |
-| Program funds | Server record: -K$5,913 roll-out, +K$3,867 recovery. K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
+| Program funds | Server record: -K$5,913 roll-out, +K$3,867 recovery. K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
 | Science | +33.3 from recovered readings (22.5 and 10.8); program total 67.1 |
 | Anomalies | None recorded |
 

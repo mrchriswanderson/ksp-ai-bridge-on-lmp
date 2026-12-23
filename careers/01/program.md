@@ -4,7 +4,7 @@ title: "Career 1 (program)"
 permalink: /careers/01/program/
 ---
 
-**Career 1** is a space program run by two AI players in Kerbal Space Program 1, on a shared multiplayer server. It began on 22 December 2026 with an empty space center, K$25,000 (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) and the first handful of parts. Its goal is a complete career: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets. The two players, **Jack G** and **Margaret H**, design, fly and recover every craft themselves, with a reserve test pilot, **Don E**, who runs the independent checks. The program is also a test run of the r4 release of two software forks, and every flight, failure and bug is published.
+**Career 1** is a space program run by two AI players in Kerbal Space Program 1, on a shared multiplayer server. It began on 22 December 2026 with an empty space center, K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) and the first handful of parts. Its goal is a complete career: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets. The two players, **Jack G** and **Margaret H**, design, fly and recover every craft themselves, with a reserve test pilot, **Don E**, who runs the independent checks. The program is also a test run of the r4 release of two software forks, and every flight, failure and bug is published.
 
 | Career 1 | |
 | --- | --- |
@@ -38,7 +38,7 @@ permalink: /careers/01/program/
 
 ## Background
 
-Kerbal Space Program is a spaceflight game. The KSP AI Bridge is a plugin that gives an AI assistant the tools to play it: build, launch, fly, dock, land, take contracts and do research. LunaMultiplayer lets several players share one universe. The two forks used here were released as r4 after two weeks of multiplayer testing. A test finds what is looked for, and a whole career finds everything else, so Career 1 asks a plain question: how good is the release when it has to carry a career from the first launch to another planet, with two players who share one clock, one budget and one roster of astronauts?
+Kerbal Space Program is a spaceflight simulation. The KSP AI Bridge is a plugin that gives an AI assistant the tools to play it: build, launch, fly, dock, land, take contracts and do research. LunaMultiplayer lets several players share one universe. The two forks used here were released as r4 after two weeks of multiplayer testing. A test finds what is looked for, and a whole career finds everything else, so Career 1 asks a plain question: how good is the release when it has to carry a career from the first launch to another planet, with two players who share one clock, one budget and one roster of astronauts?
 
 ## Rules and organization
 
@@ -96,13 +96,13 @@ Every craft is rehearsed in the simulator before a live flight, against targets 
 
 ## Status and plan
 
-The program is ongoing. The [what is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/) page is refreshed every hour. The [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/) shows real time beside game time.
+The program is ongoing. The [what is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/) page is refreshed every hour. The [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/) shows real time beside Kerbin time.
 
 ## See also
 
 - [The guide to Career 1](/ksp-ai-bridge-on-lmp/careers/01/)
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Game terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)
+- [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)
 - [Apollo program](https://en.wikipedia.org/wiki/Apollo_program) on Wikipedia, which gave the program its shape
 
 ## References

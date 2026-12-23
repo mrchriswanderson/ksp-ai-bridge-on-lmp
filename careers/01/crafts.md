@@ -4,7 +4,7 @@ title: "The craft list"
 permalink: /careers/01/crafts/
 ---
 
-Every craft flown in Career 1, with the version that flew, its craft file, and the step that flew it. A craft file can be loaded in the game's [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building): save it in your save's `Ships/VAB` folder under the name shown in the last column.
+Every craft flown in Career 1, with the version that flew, its craft file, and the step that flew it. A craft file can be loaded in the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building): save it in your save's `Ships/VAB` folder under the name shown in the last column.
 
 **Versions.** Each craft file carries a version. The first design that flew is **v1** and stays exactly as flown. If a design is changed, the changed craft is saved as **v2** with its own file and its own flight, and the step page names the version that flew. Nothing is overwritten, so a page always points to the craft as it was on that flight.
 
@@ -44,4 +44,4 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | Minmus Orbiter M3 | In orbit around Minmus |
 | Science Sounding 2 | Recovered |
 
-Two craft kept their first names in the game's files and in their file names (TD12 Lob and Science Lob 2), from before we called these flights soundings.
+Two craft kept their first names in the program's files and in their file names (TD12 Lob and Science Lob 2), from before we called these flights soundings.

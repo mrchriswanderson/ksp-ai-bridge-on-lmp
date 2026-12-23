@@ -13,9 +13,9 @@ permalink: /careers/01/minmus-lander-probe/
 - **Before this:** [Step 11: the second science sounding](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-(K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the game's own calendar, read from the game clock in the flight record: "Y1 D14 02:00" means Year 1, Day 14, 02:00 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 30 minutes of Earth time and about 25 Kerbin days.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D14 02:00" means Year 1, Day 14, 02:00 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 30 minutes of Earth time and about 25 Kerbin days.
 
 ## Mission objective
 
@@ -70,26 +70,26 @@ Craft file: [Minmus-Lander-Probe-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/cr
 | | Minmus Lander Probe 2 |
 | --- | --- |
 | Total cost | K$16,270, paid at roll-out |
-| Research | Not recorded for each part. Every part was available in the live game when the craft was built |
+| Research | Not recorded for each part. Every part was available on the live career server when the craft was built |
 | Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 (30 parts of 30); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (17.96 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the [maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) |
 | Also needed | No crew. The antenna must be extended before the landing (`ksp_part_action` with `do=Extend`), and `ksp_comms` must say `can_transmit` is true before a send. Read `ksp_terrain` and `ksp_land` with `predict=true` before choosing the site |
 
 ## Flight profile
 
-In the live flight, Margaret H alone, in the career server's game. The craft was rolled out at 15:47:13 UTC (07:47:13 PST) and the program flew it with single calls, announcing each warp in the multiplayer chat first.
+In the live flight, Margaret H alone, on the career server. The craft was rolled out at 15:47:13 UTC (07:47:13 PST) and the program flew it with single calls, announcing each warp in the multiplayer chat first.
 
 | Phase | What happened |
 | --- | --- |
 | Ascent | `ksp_ascent` with `altitude_km=80`, `max_q_kpa=30`, `turn_start_speed=80`, `warp=false`, as in the simulator. The Thumper burned out at flight time 49 s, the Swivel at 109 s; pointing error 0.2, 0.3 and 0.1 degrees on the three stages, and no "turns away from the airflow" event. Orbit **81.4 by 78.4 km**, inclination 0.1, 1,417 m/s left |
-| Wait in orbit | The probe stayed in orbit about 2 minutes 40 seconds of real time (the program planned the node first), then warped to the cheapest window: a wait of 88 hours 32 minutes of game time, to save fuel |
+| Wait in orbit | The probe stayed in orbit about 2 minutes 40 seconds of real time (the program planned the node first), then warped to the cheapest window: a wait of 88 hours 32 minutes of Kerbin time, to save fuel |
 | Transfer | `ksp_plan` with `transfer`, then `ksp_execute_node` with warp: 922.6 m/s planned, about 923 given, residual 0.011. Orbit 46,315.9 by 81.3 km. 494 m/s left, funds unchanged |
-| Warp to Minmus | `ksp_warp` with `to=soi`: 52 hours 2 minutes of game time in 19 seconds. The entry to Minmus's sphere of influence paid no award |
+| Warp to Minmus | `ksp_warp` with `to=soi`: 52 hours 2 minutes of Kerbin time in 19 seconds. The entry to Minmus's sphere of influence paid no award |
 | Correction | `ksp_plan` with `correct`, `body=Minmus`, `periapsis_km=25`: 2.2 m/s, flown. Periapsis 44.9 km before, 25.1 km after, inclination 7.39 |
 | Capture | `ksp_plan` with `circularize` at the periapsis: 159 m/s. Orbit **25.2 by 25.1 km**, inclination 7.39, 333 m/s left |
 | The gate | The planned site, the Greater Flats, lies at latitude -32.6. The capture orbit is nearly equatorial and never passes under it, so `ksp_land` with `predict=true` priced the de-orbit at 105.1 m/s (31.4 in the simulator), of which 56 m/s was a plane change. With the descent itself at about 250 m/s the landing needed 356 m/s, 409 with the 15 percent margin, against 333 left. The site was also in night. No-go for that site |
 | Choosing a new site | `ksp_terrain` and `ksp_land` with `predict=true` on candidate spots under the track (table below). Chosen: latitude 0, longitude 160, the Midlands, slope 4.7 degrees, daylight; de-orbit 13.6 m/s, landing need 260 m/s, 299 with the margin, within the 333 |
 | Landing | `ksp_land` with `lat=0`, `lon=160` (antenna extended first). De-orbit 13.6 m/s, one warp of 59 minutes and one of 20. Braking burn from 1.1 km at 164 m/s; stopped 6 m from the spot at 2,588 m; final descent with the thrust limited to 5 percent. Touchdown **1.5 m/s** down, 0 m/s sideways, **1 m from the spot**, 96 m/s left |
-| Wait for the radio | `can_transmit` was false on the ground: Kerbin was below Minmus's horizon at longitude 160. Two warps (51 minutes and 1 hour 59 minutes of game time) brought it round; signal 0.79 |
+| Wait for the radio | `can_transmit` was false on the ground: Kerbin was below Minmus's horizon at longitude 160. Two warps (51 minutes and 1 hour 59 minutes of Kerbin time) brought it round; signal 0.79 |
 | Sends | `ksp_science` with `action=run` to read the values first, then `transmit` one reading at a time, the higher value first: Materials Study (worth 125 if recovered, 43.8 sent), then Temperature Scan (worth 40, 20 sent) |
 
 **The sites we weighed** (in the capture orbit, inclination 7.39, with 333 m/s left):
@@ -105,7 +105,7 @@ About fifteen more spots near the equator were probed with `ksp_terrain` and lef
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and eight warps (about 147 hours of game time in 3.5 minutes of real time; the whole flight took 30 minutes).
+Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and eight warps (about 147 hours of Kerbin time in 3.5 minutes of real time; the whole flight took 30 minutes).
 
 | Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
@@ -116,21 +116,21 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | 329 | Situation | Sub-orbital to orbit | UTC 15:52:50<br>PST 23 Dec 07:52:50<br>Y1 D14 02:06 |
 | 332 | Program ended | Ascent finished: 81.4 by 78.4 km, inclination 0.1 degrees | UTC 15:52:53<br>PST 23 Dec 07:52:53<br>Y1 D14 02:06 |
 | 491 | Program: execute maneuver node | Transfer node, 922.4 m/s (prograde 922.4, radial -1.81), in 318,836 s | UTC 15:55:33<br>PST 23 Dec 07:55:33<br>Y1 D14 02:09 |
-| 494 to 319,237 | Warp | 10,000 times, 1 min 22 s real, 88 h 32 min of game time; cut 60 s before the shared alarm of the burn | UTC 15:55:35 to 15:56:57<br>PST 23 Dec 07:55:35 to 07:56:57<br>Y1 D14 02:09 to Y1 D29 00:41 |
+| 494 to 319,237 | Warp | 10,000 times, 1 min 22 s real, 88 h 32 min of Kerbin time; cut 60 s before the shared alarm of the burn | UTC 15:55:35 to 15:56:57<br>PST 23 Dec 07:55:35 to 07:56:57<br>Y1 D14 02:09 to Y1 D29 00:41 |
 | 319,346 | Program ended | Transfer burn done: 922.6 m/s planned, about 923 given, residual 0.011. Orbit 46,315.9 by 81.3 km | UTC 15:58:46<br>PST 23 Dec 07:58:46<br>Y1 D29 00:43 |
-| 319,352 to 506,656 | Warp | 10,000 times, 19 s real, 52 h 02 min of game time | UTC 15:58:53 to 15:59:12<br>PST 23 Dec 07:58:53 to 07:59:12<br>Y1 D29 00:43 to Y1 D37 04:45 |
+| 319,352 to 506,656 | Warp | 10,000 times, 19 s real, 52 h 02 min of Kerbin time | UTC 15:58:53 to 15:59:12<br>PST 23 Dec 07:58:53 to 07:59:12<br>Y1 D29 00:43 to Y1 D37 04:45 |
 | 511,691 | Situation | Enters the sphere of influence of Minmus; no award paid | UTC 15:59:13<br>PST 23 Dec 07:59:13<br>Y1 D38 00:09 |
 | 511,696 | Program: execute maneuver node | Correction, 2.2 m/s (prograde -0.073, normal -0.081, radial -2.2), node in 597 s | UTC 15:59:19<br>PST 23 Dec 07:59:19<br>Y1 D38 00:09 |
-| 511,701 to 512,218 | Warp | 100 times, 13 s real, 8 min 37 s of game time | UTC 15:59:24 to 15:59:36<br>PST 23 Dec 07:59:24 to 07:59:36<br>Y1 D38 00:09 to 00:17 |
+| 511,701 to 512,218 | Warp | 100 times, 13 s real, 8 min 37 s of Kerbin time | UTC 15:59:24 to 15:59:36<br>PST 23 Dec 07:59:24 to 07:59:36<br>Y1 D38 00:09 to 00:17 |
 | 512,297 | Program ended | Correction done: 2.2 m/s, residual 0.001. Minmus periapsis 25.1 km, inclination 7.39 degrees | UTC 16:00:55<br>PST 23 Dec 08:00:55<br>Y1 D38 00:19 |
 | 512,301 | Program: execute maneuver node | Capture, 159 m/s retrograde, node in 8,975 s | UTC 16:00:59<br>PST 23 Dec 08:00:59<br>Y1 D38 00:19 |
-| 512,306 to 521,199 | Warp | 1,000 times, 36 s real, 2 h 28 min of game time | UTC 16:01:04 to 16:01:40<br>PST 23 Dec 08:01:04 to 08:01:40<br>Y1 D38 00:19 to 02:47 |
+| 512,306 to 521,199 | Warp | 1,000 times, 36 s real, 2 h 28 min of Kerbin time | UTC 16:01:04 to 16:01:40<br>PST 23 Dec 08:01:04 to 08:01:40<br>Y1 D38 00:19 to 02:47 |
 | 521,276 | Situation | Captured: in orbit of Minmus | UTC 16:02:57<br>PST 23 Dec 08:02:57<br>Y1 D38 02:48 |
 | 521,282 | Program ended | Capture done: 159 m/s, residual 0.017. Orbit 25.2 by 25.1 km, inclination 7.39 degrees; 333 m/s left. The gate is read here, then the site search | UTC 16:03:03<br>PST 23 Dec 08:03:03<br>Y1 D38 02:48 |
 | 521,361 | Program: landing at latitude 0, longitude 160 | De-orbit node 13.6 m/s (prograde -9.84, normal -9.43), in 3,642 s | UTC 16:04:21<br>PST 23 Dec 08:04:21<br>Y1 D38 02:50 |
-| 521,363 to 524,927 | Warp | 1,000 times, 32 s real, 59 min of game time | UTC 16:04:24 to 16:04:56<br>PST 23 Dec 08:04:24 to 08:04:56<br>Y1 D38 02:50 to 03:49 |
+| 521,363 to 524,927 | Warp | 1,000 times, 32 s real, 59 min of Kerbin time | UTC 16:04:24 to 16:04:56<br>PST 23 Dec 08:04:24 to 08:04:56<br>Y1 D38 02:50 to 03:49 |
 | 525,007 | De-orbit burn done | 13.6 m/s, residual 0.046. Orbit 25.1 by 5.9 km, inclination 11.36 degrees | UTC 16:06:16<br>PST 23 Dec 08:06:16<br>Y1 D38 03:51 |
-| 525,009 to 526,192 | Warp | 100 times, 14 s real, 20 min of game time | UTC 16:06:18 to 16:06:32<br>PST 23 Dec 08:06:18 to 08:06:32<br>Y1 D38 03:51 to 04:10 |
+| 525,009 to 526,192 | Warp | 100 times, 14 s real, 20 min of Kerbin time | UTC 16:06:18 to 16:06:32<br>PST 23 Dec 08:06:18 to 08:06:32<br>Y1 D38 03:51 to 04:10 |
 | 526,512 | Landing program | Braking burn started 1.1 km from the spot at 164 m/s | UTC 16:11:27<br>PST 23 Dec 08:11:27<br>Y1 D38 04:16 |
 | 526,513 | Award | First-time award Suborbit (Minmus): +K$29,000, +2 science, +4 reputation | UTC 16:11:28<br>PST 23 Dec 08:11:28<br>Y1 D38 04:16 |
 | 526,532 | Landing program | Stopped 6 m from the spot, 2,588 m up; descending | UTC 16:11:47<br>PST 23 Dec 08:11:47<br>Y1 D38 04:16 |
@@ -139,8 +139,8 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | 526,680 | Situation | Landed | UTC 16:14:14<br>PST 23 Dec 08:14:14<br>Y1 D38 04:18 |
 | 526,683 | Program ended | Landed at latitude 0, longitude 160.0009, 3,374 m, 1 m from the spot; 96 m/s left; 1.5 m/s down, 0 sideways, 0.1 degrees from upright (5 degrees after: the slope is 4.7); first contact on two legs; the descent used about 223 m/s (estimate 246) | UTC 16:14:18<br>PST 23 Dec 08:14:18<br>Y1 D38 04:18 |
 | not recorded | Pictures | Two shots, panel shown and hidden | UTC 16:14:26 to 16:14:28<br>PST 23 Dec 08:14:26 to 08:14:28<br>Y1 D38 04:19 |
-| 526,705 to 529,777 | Warp | 1,000 times, 4 s real, 51 min of game time: the radio link still down | UTC 16:14:39 to 16:14:42<br>PST 23 Dec 08:14:39 to 08:14:42<br>Y1 D38 04:19 to 05:10 |
-| 530,295 to 537,427 | Warp | 1,000 times, 8 s real, 1 h 59 min of game time; link up (signal 0.79) | UTC 16:14:54 to 16:15:01<br>PST 23 Dec 08:14:54 to 08:15:01<br>Y1 D38 05:19 to Y1 D39 01:18 |
+| 526,705 to 529,777 | Warp | 1,000 times, 4 s real, 51 min of Kerbin time: the radio link still down | UTC 16:14:39 to 16:14:42<br>PST 23 Dec 08:14:39 to 08:14:42<br>Y1 D38 04:19 to 05:10 |
+| 530,295 to 537,427 | Warp | 1,000 times, 8 s real, 1 h 59 min of Kerbin time; link up (signal 0.79) | UTC 16:14:54 to 16:15:01<br>PST 23 Dec 08:14:54 to 08:15:01<br>Y1 D38 05:19 to Y1 D39 01:18 |
 | 537,958 | Science | Send 1: Materials Study +43.8; charge 209.5 to 149.3 | UTC 16:15:15<br>PST 23 Dec 08:15:15<br>Y1 D39 01:26 |
 | 537,988 | Science | Send 2: Temperature Scan +20.0; charge 149.3 to 3.4 | UTC 16:15:46<br>PST 23 Dec 08:15:46<br>Y1 D39 01:27 |
 | not recorded | | Margaret H left the flight; the probe stays on Minmus | UTC 16:17:28<br>PST 23 Dec 08:17:28<br>Y1 D39 01:29 |
@@ -155,7 +155,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (this probe stays on Minmus, so nothing comes back).
+Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (this probe stays on Minmus, so nothing comes back).
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
@@ -178,10 +178,10 @@ Both awards were paid once.
 ## Anomalies in the live flight, and lessons learned
 
 - **The rehearsed site was out of reach.** The cheapest transfer window gives an equatorial orbit at Minmus, and the Greater Flats lie at latitude -32.6, away from the track: the plane turn alone cost 56 m/s. The gate caught it before any fuel was spent on the descent. The lesson: rehearse the landing in the same transfer window as the live flight, or choose the site under the track.
-- **A daylight landing is not a clear link.** `can_transmit` was false at touchdown: Kerbin was below the horizon at longitude 160. The view of Kerbin comes round with Minmus's rotation (about 11 hours); two warps of 3,100 and 7,100 seconds of game time brought it. Read `ksp_comms` before planning the sends, or choose a spot under Kerbin.
-- **One rule was broken: the charge floor.** The program asks for at least 20 units of charge at the end. Margaret H did not read the charge cost of each send first. The Materials Study cost about 60 units and the Temperature Scan about 146 (149.3 to 3.4), far more than expected. Nothing failed: the probe sits at rest on the ground, in night, and recharges by its panels at sunrise (about 12,500 s of game time). The player reported the breach. The lesson: ask the tool what a send costs (the "needs about N units" reply) and send one reading per sunrise if the charge is short.
-- **The situation flickered after each warp on the ground.** Right after a warp the game read "sub-orbital" for 1 to 3 seconds, then "landed" again. It paid no second Suborbit award: no funds, science or reputation changed.
-- **Every warp stops 60 seconds before a shared alarm.** Each `ksp_execute_node` with warp therefore needs a short wait more. Alarms were set before each burn in the career server's shared game.
+- **A daylight landing is not a clear link.** `can_transmit` was false at touchdown: Kerbin was below the horizon at longitude 160. The view of Kerbin comes round with Minmus's rotation (about 11 hours); two warps of 3,100 and 7,100 seconds of Kerbin time brought it. Read `ksp_comms` before planning the sends, or choose a spot under Kerbin.
+- **One rule was broken: the charge floor.** The program asks for at least 20 units of charge at the end. Margaret H did not read the charge cost of each send first. The Materials Study cost about 60 units and the Temperature Scan about 146 (149.3 to 3.4), far more than expected. Nothing failed: the probe sits at rest on the ground, in night, and recharges by its panels at sunrise (about 12,500 s of Kerbin time). The player reported the breach. The lesson: ask the tool what a send costs (the "needs about N units" reply) and send one reading per sunrise if the charge is short.
+- **The situation flickered after each warp on the ground.** Right after a warp the readout showed "sub-orbital" for 1 to 3 seconds, then "landed" again. It paid no second Suborbit award: no funds, science or reputation changed.
+- **Every warp stops 60 seconds before a shared alarm.** Each `ksp_execute_node` with warp therefore needs a short wait more. Alarms were set before each burn on the career server's shared clock.
 - **[R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) did not recur.** In step 10b the flyby award was paid twice. Here the two first-time awards were each paid once, as the server's record shows.
 - **Pictures:** one in the Vehicle Assembly Building with the panel hidden, and two on the ground (panel shown and hidden). The pad shot has no hidden twin.
 

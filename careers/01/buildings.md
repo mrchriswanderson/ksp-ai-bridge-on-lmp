@@ -6,11 +6,11 @@ permalink: /careers/01/buildings/
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-Every building of the Kerbal Space Center, its level now, and a dated row for each upgrade, from the first day of Career 1 to now. It is updated at the end of every day of the run from the game's own read-out of the space center, never from memory. The daily posts say what changed each day; this page keeps the whole path.
+Every building of the Kerbal Space Center, its level now, and a dated row for each upgrade, from the first day of Career 1 to now. It is updated at the end of every day of the run from the program's own read-out of the space center, never from memory. The daily posts say what changed each day; this page keeps the whole path.
 
-Two clocks are used, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the game date and the real date (UTC). Game time is the server's clock in seconds since the start (UT); a Kerbin day is 21,600 s.
+Two clocks are used, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the Kerbin date and the real date (UTC). Kerbin time is the server's clock in seconds since the start (UT); a Kerbin day is 21,600 s.
 
-**Last read:** 2026-12-23 16:31 UTC (08:31 PST). Four buildings have been upgraded. Funds at that moment: K$529,558 (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.), after the two newest upgrades. The levels of the other buildings were last read at 10:56 UTC (02:56 PST), game date Year 1, Day 6, 02:21 (UT 116,507).
+**Last read:** 2026-12-23 16:31 UTC (08:31 PST). Four buildings have been upgraded. Funds at that moment: K$529,558 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), after the two newest upgrades. The levels of the other buildings were last read at 10:56 UTC (02:56 PST), Kerbin date Year 1, Day 6, 02:21 (UT 116,507).
 
 ## Levels now
 
@@ -30,7 +30,7 @@ Two clocks are used, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timel
 
 ## Every upgrade, in order
 
-| Game date | Real date (UTC) | Los Angeles (PST) | Building | From level | To level | Cost (K$) | What it unlocked | Why it was bought then |
+| Kerbin date | Real date (UTC) | Los Angeles (PST) | Building | From level | To level | Cost (K$) | What it unlocked | Why it was bought then |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Y1 D01, UT 0 | 2026-12-23 02:53 (server start) | 2026-12-22 18:53 | (all nine buildings) | | 1 | K$0 | The starting levels, read at the start of day 1 | Start of the career |
 | Y1 D01, UT about 4,500 | 2026-12-23 04:08 | 2026-12-22 20:08 | Mission Control | 1 | 2 | K$75,000 | Seven active contracts instead of two; flight planning with Tracking Station 2 | At level 1 only two contracts could be active, and both slots held the first flight's contracts. Step 2 needed room for the contract to leave the atmosphere and the parachute test |
