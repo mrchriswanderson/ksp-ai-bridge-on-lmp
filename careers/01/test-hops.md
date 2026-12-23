@@ -114,7 +114,7 @@ A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (th
 
 ### The server's funds record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights.
+Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | UTC | What | Funds |
 | --- | --- | --- |

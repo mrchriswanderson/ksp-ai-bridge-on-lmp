@@ -105,7 +105,7 @@ Where the funds came from, from the server's record of every change (86,832 at t
 
 | What | Funds |
 | --- | --- |
-| Rolling the craft out to the pad | -3,432 |
+| Rolling the craft out to the pad: its price is paid (a minus is funds spent, a plus is funds earned) | -3,432 |
 | Contract rewards (32,000 + 20,800 for the flight above the atmosphere, 21,094 for the parachute test) | +73,894 |
 | First-time milestones ("progression"): five records of 9,600 on the way up and at the top, and 16,000 for reaching space | +64,000 |
 | Recovering the craft | +2,690 |

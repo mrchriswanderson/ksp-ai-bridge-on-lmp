@@ -96,11 +96,11 @@ Read from the game, after the recovery:
 | Funds, science, reputation | before the flight 28,360 / 0 / 0; after recovery 109,644 / 29.5 / 19 |
 | New contracts | "Escape the atmosphere!" (advance 11,200; completed pays 64,000 funds in all, 8 science, 16 reputation) and "Orbit Kerbin!" (advance 16,800; 96,000 funds, 12 science, 20 reputation), accepted at the end of the step (2 of the 2 active slots) |
 
-The funds rose by 81,284 between the join and the recovery (the two new contracts' advances, 11,200 and 16,800, came later: 109,644 to 137,644). The server's record keeps a line for every change, with its reason:
+The funds rose by 81,284 between the join and the recovery (the two new contracts' advances, 11,200 and 16,800, came later: 109,644 to 137,644). The server's record keeps a line for every change, with its reason: A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds |
 | --- | --- |
-| Rollout: the craft goes to the pad | -3,657 |
+| Rollout: the craft goes to the pad, and its price (3,657 funds) is paid | -3,657 |
 | Contract rewards: "Launch our first vessel!" (2,080 + 3,200 for its objective) and "Gather scientific data from Kerbin." (4,160 + 6,400) | +15,840 |
 | First-time milestones, called "progression" (first launch 1,600; six altitude, speed and distance record steps in the first 30 seconds, 9,600 each; first landing 1,600; two more firsts at the recovery, 1,600 and 3,200) | +65,600 |
 | Recovery of the craft | +3,500.57 |
