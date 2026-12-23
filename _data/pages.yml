@@ -1,0 +1,27 @@
+# The site's page index (rendered by site-index.md). One entry per page; a page missing here still shows under "Other pages".
+- section: Start here
+  pages:
+    - {url: /about/, title: "About", what: "What this site is, the two software forks, and how the run works"}
+    - {url: /setup/, title: "Buy and set up", what: "What to buy, what to download and the install order, to play the same way"}
+    - {url: /setup/ai-assistant/, title: "Set up the AI assistant", what: "How to connect an AI assistant to the game's tools"}
+- section: "Career 1: the guide and its rules"
+  pages:
+    - {url: /careers/01/, title: "Career 1: the guide", what: "Every step in order, with how each came out"}
+    - {url: /careers/01/settings/, title: "Settings", what: "Every server and game setting of the run, and whose setting it is"}
+    - {url: /careers/01/offline-practice/, title: "How we test: the offline practice game", what: "The six stages of a step, the real time spent rehearsing, and what a rehearsal cannot test"}
+- section: "Career 1: the steps"
+  pages:
+    - {url: /careers/01/flea-hop/, title: "Step 1: the Flea hop", what: "The first flight: one solid booster and a parachute"}
+    - {url: /careers/01/hammer-hop/, title: "Steps 2 and 3: the Hammer hop to space", what: "A crewed flight to 80 km and back"}
+    - {url: /careers/01/test-hops/, title: "Step 4: the uncrewed test hops", what: "Three part-test contracts and a science hop"}
+    - {url: /careers/01/td12-lob/, title: "Step 4b: the TD-12 test lob", what: "A lob to 265 km that tests a decoupler on the way down"}
+    - {url: /careers/01/first-orbit/, title: "Step 5: the first orbit", what: "The first uncrewed orbit, a probe lost at touchdown, and a science lob"}
+    - {url: /careers/01/first-crewed-orbit/, title: "Step 6: the first crewed orbit", what: "An uncrewed proof first, then a kerbal in orbit and home"}
+    - {url: /careers/01/mun-probe/, title: "Step 9: the first Mun flyby", what: "An uncrewed free return past the Mun, recovered"}
+    - {url: /careers/01/mun-orbiter/, title: "Step 10: the first Mun orbiter", what: "An uncrewed probe in a polar orbit of the Mun"}
+- section: "Career 1: the record"
+  pages:
+    - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}
+    - {url: /careers/01/astronauts/, title: "Astronauts", what: "Every kerbal's whole career"}
+    - {url: /careers/01/buildings/, title: "Buildings", what: "Every level and every upgrade, with why it was bought"}
+    - {url: /careers/01/strategies/, title: "Strategies", what: "Every strategy, when it started and ended"}

@@ -22,6 +22,8 @@ Each step is marked **Flown**, with its date and how it came out. A step is mark
 | 9 | [The first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/): an uncrewed free return past the Mun, recovered, three first-time awards | Flown 2026-12-23, Player B. **Success:** flyby recovered, landed 28 km off the aim |
 | 10 | [The first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/): an uncrewed probe in a polar orbit of the Mun, 40 km high | Flown 2026-12-23, Player B. **Success:** in orbit of the Mun, contract completed |
 
+Every page of the site, these included, is listed on [All pages](/ksp-ai-bridge-on-lmp/site-index/).
+
 ## The career record
 
 Four standing pages, updated every day with the game's own numbers:

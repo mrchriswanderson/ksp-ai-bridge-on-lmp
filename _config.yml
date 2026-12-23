@@ -6,6 +6,7 @@ theme: minima
 permalink: /:year/:month/:day/:title/
 header_pages:
   - careers/01/index.md
+  - site-index.md
   - setup.md
   - about.md
 exclude:
