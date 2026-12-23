@@ -35,7 +35,7 @@ No contract asked for this. A matching one ("Science data from space around the 
 | [2HOT thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer) | The Temperature Scan |
 | 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) and a [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler | The entry end of the probe |
 | A symmetric pair of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes | On the Science Jr. |
-| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Margaret H at 08:37 UTC, 00:37 PST on 23 December). The vacuum stage is what makes a Mun trip cheap |
+| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Margaret H at 08:37 UTC, 00:37 PST on 23 December; Year 1, Day 1, 05:48). The vacuum stage is what makes a Mun trip cheap |
 | 4 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries | On the Terrier tank: 410 units of charge in all, dropped with the tank before entry. Electrics (90 science) is not yet researched, so there are no solar panels |
 | 2 x FL-T400 and the LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
 | BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster), thrust limited to 85 % | The first stage |
@@ -153,7 +153,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
-| Contract advance (a contract accepted before the launch) | +K$18,000 | UTC 09:50:18<br>PST 23 Dec 01:50:18<br>not recorded |
+| Contract advance (a contract accepted before the launch) | +K$18,000 | UTC 09:50:18<br>PST 23 Dec 01:50:18<br>Y1 D2 01:01 |
 | Rolling the craft out to the pad | -K$14,560 | UTC 09:51:13<br>PST 23 Dec 01:51:13<br>Y1 D2 01:02 |
 | First-time award | +K$9,600 | UTC 09:57:51<br>PST 23 Dec 01:57:51<br>Y1 D2 01:35 |
 | First-time award | +K$26,000 | UTC 10:00:13<br>PST 23 Dec 02:00:13<br>Y1 D3 03:25 |

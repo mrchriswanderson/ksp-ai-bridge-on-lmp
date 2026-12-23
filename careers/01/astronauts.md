@@ -38,8 +38,8 @@ Two other kerbals were lost in the simulator while the Hammer hop was being desi
 
 | Flight | Kerbin date and real time | Craft (step page) | Where to | What they did | Experience gained | Level after |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Y1 D01; launched 2026-12-23 03:54 UTC (19:54 PST on 22 December) | Flea Hop 1 ([step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)) | straight up to 9.8 km, and back | Flew the hop; crew report and three goo samples; landed at 6.6 to 7 m/s; 7.3 % of his G budget used | 1 | 0 |
-| 2 | Y1 D01; recovered Y1 D02, 2026-12-23 09:18 UTC (01:18 PST) | Crew Orbiter 1 ([step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)) | orbit, 82.2 by 77.8 km, and back | **The first crewed orbit.** De-orbited, landed at 0.2 m/s; 6.9 % of his G budget used | 1 | 1 |
+| 1 | Y1 D01 01:00; launched 2026-12-23 03:54 UTC (19:54 PST on 22 December) | Flea Hop 1 ([step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)) | straight up to 9.8 km, and back | Flew the hop; crew report and three goo samples; landed at 6.6 to 7 m/s; 7.3 % of his G budget used | 1 | 0 |
+| 2 | Y1 D01; recovered Y1 D02 00:29, 2026-12-23 09:18 UTC (01:18 PST) | Crew Orbiter 1 ([step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)) | orbit, 82.2 by 77.8 km, and back | **The first crewed orbit.** De-orbited, landed at 0.2 m/s; 6.9 % of his G budget used | 1 | 1 |
 
 ### Valentina Kerman
 
@@ -52,7 +52,7 @@ Two other kerbals were lost in the simulator while the Hammer hop was being desi
 
 | Flight | Kerbin date and real time | Craft (step page) | Where to | What they did | Experience gained | Level after |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Y1 D01; launched 2026-12-23 04:34 UTC (20:34 PST on 22 December) | Hammer Hop 1 ([step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)) | straight up to 80.1 km (space), and back | The first kerbal in space of the career. Crew report, thermometer scan and goo taken at 77.7 km; landed at 5.6 m/s; 0.9 % of her G budget used | 1 | 0 |
+| 1 | Y1 D01 01:40; launched 2026-12-23 04:34 UTC (20:34 PST on 22 December) | Hammer Hop 1 ([step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)) | straight up to 80.1 km (space), and back | The first kerbal in space of the career. Crew report, thermometer scan and goo taken at 77.7 km; landed at 5.6 m/s; 0.9 % of her G budget used | 1 | 0 |
 
 ### Bob Kerman
 

@@ -10,7 +10,7 @@ Every building of the Kerbal Space Center, its level now, and a dated row for ea
 
 Two clocks are used, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the Kerbin date and the real date (UTC). Kerbin time is the server's clock in seconds since the start (UT); a Kerbin day is 21,600 s.
 
-**Last read:** 2026-12-23 16:31 UTC (08:31 PST). Four buildings have been upgraded. Funds at that moment: K$529,558 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), after the two newest upgrades. The levels of the other buildings were last read at 10:56 UTC (02:56 PST), Kerbin date Year 1, Day 6, 02:21 (UT 116,507).
+**Last read:** 2026-12-23 16:31 UTC (08:31 PST; Year 1, Day 39, 01:42). Four buildings have been upgraded. Funds at that moment: K$529,558 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), after the two newest upgrades. The levels of the other buildings were last read at 10:56 UTC (02:56 PST), Kerbin date Year 1, Day 6, 02:21 (UT 116,507).
 
 ## Levels now
 
@@ -35,5 +35,5 @@ Two clocks are used, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timel
 | Y1 D01, UT 0 | 2026-12-23 02:53 (server start) | 2026-12-22 18:53 | (all nine buildings) | | 1 | K$0 | The starting levels, read at the start of day 1 | Start of the career |
 | Y1 D01, UT about 4,500 | 2026-12-23 04:08 | 2026-12-22 20:08 | Mission Control | 1 | 2 | K$75,000 | Seven active contracts instead of two; flight planning with Tracking Station 2 | At level 1 only two contracts could be active, and both slots held the first flight's contracts. Step 2 needed room for the contract to leave the atmosphere and the parachute test |
 | Y1 D01, UT about 6,600 | 2026-12-23 04:43 | 2026-12-22 20:43 | Tracking Station | 1 | 2 | K$150,000 | Patched conics, eight tracked objects, maneuver nodes | Bought once funds passed 170,000 (the price plus a reserve of 20,000), straight after the second flight paid out. Maneuver nodes are needed for every transfer and every precise de-orbit |
-| Y1 D39 01:40, UT 826,783 | 2026-12-23 16:28:05 | 2026-12-23 08:28:05 | Launch Pad | 1 | 2 | K$50,000 | Rockets up to 140 metric tons | The Mun lander and its launch escape system outgrew the 18 metric tons of level 1; bought with the Vehicle Assembly Building just before the uncrewed lander's live flight |
-| Y1 D39 01:40, UT 826,783 | 2026-12-23 16:28:05 | 2026-12-23 08:28:05 | Vehicle Assembly Building | 1 | 2 | K$225,000 | 255 parts, stock action groups, fuel transfer | The lander stack passed the 30 parts of level 1 |
+| Y1 D39 01:39, UT 826,783 | 2026-12-23 16:28:05 | 2026-12-23 08:28:05 | Launch Pad | 1 | 2 | K$50,000 | Rockets up to 140 metric tons | The Mun lander and its launch escape system outgrew the 18 metric tons of level 1; bought with the Vehicle Assembly Building just before the uncrewed lander's live flight |
+| Y1 D39 01:39, UT 826,783 | 2026-12-23 16:28:05 | 2026-12-23 08:28:05 | Vehicle Assembly Building | 1 | 2 | K$225,000 | 255 parts, stock action groups, fuel transfer | The lander stack passed the 30 parts of level 1 |

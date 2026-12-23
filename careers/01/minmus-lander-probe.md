@@ -76,7 +76,7 @@ Craft file: [Minmus-Lander-Probe-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/cr
 
 ## Flight profile
 
-In the live flight, Margaret H alone, on the career server. The craft was rolled out at 15:47:13 UTC (07:47:13 PST) and the program flew it with single calls, announcing each warp in the multiplayer chat first.
+In the live flight, Margaret H alone, on the career server. The craft was rolled out at 15:47:13 UTC (07:47:13 PST; Year 1, Day 14, 02:00) and the program flew it with single calls, announcing each warp in the multiplayer chat first.
 
 | Phase | What happened |
 | --- | --- |

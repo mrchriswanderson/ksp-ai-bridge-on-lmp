@@ -135,7 +135,7 @@ Every change of funds the server recorded for this flight, in order. The two pla
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
-| Rolling the craft out to the pad | -K$15,520 | UTC 12:03:43<br>PST 23 Dec 04:03:43<br>not recorded |
+| Rolling the craft out to the pad | -K$15,520 | UTC 12:03:43<br>PST 23 Dec 04:03:43<br>Y1 D6 03:28 |
 | First-time award (flyby of Minmus), from Margaret H's client | +K$29,000 | UTC 12:10:55<br>PST 23 Dec 04:10:55<br>Y1 D13 01:39 |
 | The same award a second time, from the server's own session (R4-391: paid twice) | +K$29,000 | UTC 12:10:55<br>PST 23 Dec 04:10:55<br>Y1 D13 01:39 |
 | First-time award (science at Minmus) | +K$13,920 | UTC 12:12:52<br>PST 23 Dec 04:12:52<br>Y1 D13 01:49 |

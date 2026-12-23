@@ -9,7 +9,7 @@ permalink: /careers/01/first-orbit/
 - **Flown:** 2026-12-23, partly: the first orbit reached and a science sounding flight recovered; Orbiter 2 was lost at touchdown
 - **Craft flown:** [Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-1-v1.craft); [Orbiter 2, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-2-v1.craft); [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Orbiter-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 05:20 to 08:36 UTC (21:20 PST on 22 December to 00:36 PST on 23 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 05:20 to 08:36 UTC (21:20 PST on 22 December to 00:36 PST on 23 December; Year 1, Day 1, 02:26 to 05:47 on the Kerbin clock)
 - **Before this:** [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -29,7 +29,7 @@ Three craft were flown, each for a different reason:
 
 ## Orbiter 1: the first orbit
 
-**What the mission needs.** About 4,200 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) to a low orbit, a control unit that needs no crew (the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik) probe core), and as few parts as possible, because the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 allows 30. The newest research was spent on the part that allows the design: **General Rocketry** (20 science, bought at about 05:34 UTC, 21:34 PST on 22 December, science 32.7 to 12.7), which gives the BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) booster, the Reliant engine and the [FL-T200](https://wiki.kerbalspaceprogram.com/wiki/FL-T200_Fuel_Tank) tank.
+**What the mission needs.** About 4,200 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) to a low orbit, a control unit that needs no crew (the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik) probe core), and as few parts as possible, because the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 allows 30. The newest research was spent on the part that allows the design: **General Rocketry** (20 science, bought at about 05:34 UTC, 21:34 PST on 22 December; Year 1, Day 1, 02:40; science 32.7 to 12.7), which gives the BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) booster, the Reliant engine and the [FL-T200](https://wiki.kerbalspaceprogram.com/wiki/FL-T200_Fuel_Tank) tank.
 
 **Options weighed.** The same 28 to 30 science could buy only one node:
 
@@ -59,7 +59,7 @@ Flown in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/), th
 
 ## Orbiter 2: a round trip, and a loss
 
-**Why.** Before a crew rides a launcher, the whole trip down must be proven uncrewed. That needs a reaction wheel to point the de-orbit burn, which is the Small Inline Reaction Wheel of **Flight Control** (45 science, bought by Jack G at about 06:36 UTC, 22:36 PST on 22 December; science 67.1 to 22.1). Orbiter 2 is Orbiter 1 with the Goo replaced by the wheel (30 parts, 15.52 metric tons, K$7,110, lift-off thrust-to-weight 1.31) and with the Thumper's thrust limited to 80 %.
+**Why.** Before a crew rides a launcher, the whole trip down must be proven uncrewed. That needs a reaction wheel to point the de-orbit burn, which is the Small Inline Reaction Wheel of **Flight Control** (45 science, bought by Jack G at about 06:36 UTC, 22:36 PST on 22 December; Year 1, Day 1, 03:42; science 67.1 to 22.1). Orbiter 2 is Orbiter 1 with the Goo replaced by the wheel (30 parts, 15.52 metric tons, K$7,110, lift-off thrust-to-weight 1.31) and with the Thumper's thrust limited to 80 %.
 
 **The simulator showed why the limit.** With the Thumper at full thrust, three runs tumbled at Mach 1.0 to 1.2, at 9 to 10 km, right after the Thumper was dropped, even with the wheel working. The 80 % limit is a patch; the real cure is the winglets of **Stability**. In two limited runs the craft reached orbit (80.0 by 78.5 km), de-orbited (42.7 m/s, the wheel pointing within 1 degree, [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 30 km), opened its parachute (fully open about 997 m above ground), and landed at 1.1 to 1.2 m/s. The only target missed was [heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature): a battery reached 95 % of its limit on the way up. Moving the battery, the thermometer and the antenna onto the wheel, clipped into the probe and the shield, passed every target (hottest kept part 68 %), and that is the design that flew.
 

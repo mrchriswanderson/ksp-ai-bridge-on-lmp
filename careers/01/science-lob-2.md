@@ -130,8 +130,8 @@ Every change of funds the server recorded for this flight, in order. The two pla
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
-| Contract advance (accepted before the launch) | +K$1,800 | UTC 12:52:15<br>PST 23 Dec 04:52:15<br>not recorded |
-| Rolling the craft out to the pad | -K$16,485 | UTC 12:52:39<br>PST 23 Dec 04:52:39<br>not recorded |
+| Contract advance (accepted before the launch) | +K$1,800 | UTC 12:52:15<br>PST 23 Dec 04:52:15<br>Y1 D13 04:45 |
+| Rolling the craft out to the pad | -K$16,485 | UTC 12:52:39<br>PST 23 Dec 04:52:39<br>Y1 D13 04:45 |
 | Contract reward (heat shield test at the launch site) | +K$4,725 | UTC 12:52:48<br>PST 23 Dec 04:52:48<br>Y1 D13 04:46 |
 | Contract reward (TD-12 landed at Kerbin) | +K$4,725 | UTC 13:02:28<br>PST 23 Dec 05:02:28<br>Y1 D13 05:03 |
 | Recovering Science Sounding 2 | +K$6,926 | UTC 13:02:46<br>PST 23 Dec 05:02:46<br>Y1 D13 05:03 |

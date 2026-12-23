@@ -88,7 +88,7 @@ Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-O
 
 ### The crewed flight, 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December; Year 1, Day 1, 05:48 to Day 2, 00:29)
 
-The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at 08:18 (00:18 PST on 23 December) and recovered from the pad at 08:20 (00:20 PST): the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Margaret H needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at 08:37 (00:37 PST).
+The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at 08:18 (00:18 PST on 23 December; Year 1, Day 1, 05:24) and recovered from the pad at 08:20 (00:20 PST; Year 1, Day 1, 05:26): the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Margaret H needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at 08:37 (00:37 PST; Year 1, Day 1, 05:48).
 
 The go rested on three points: the simulator landings of the same probe stage had not broken in five tries; the uncrewed proof landed upright at 0.3 m/s; and the craft has no clipped parts and carries two parachutes (see the loss of Orbiter 2 in step 5).
 
@@ -105,7 +105,7 @@ The go rested on three points: the simulator landings of the same probe stage ha
 
 Flight time is in seconds after lift-off; UTC is the clock time. The uncrewed proof used single calls and programs. The crewed flight also ran a flight plan, `crew-abort-watch`, beside the ascent.
 
-### The uncrewed proof, 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December)
+### The uncrewed proof, 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December; Year 1, Day 1, 04:41 to 05:22)
 
 | Flight time (s) | Command | What happened | When (UTC / PST / Kerbin date) |
 | --- | --- | --- | --- |
@@ -124,11 +124,11 @@ Flight time is in seconds after lift-off; UTC is the clock time. The uncrewed pr
 | 2,458 | Parachutes | Cut at 807 m. First-time award for the return from orbit (K$24,000) | 08:16:10<br>23 Dec 00:16:10<br>Y1 D1 05:22 |
 | 2,468 | Recovery | Recovered: +K$2,568 | 08:16:30<br>23 Dec 00:16:30<br>Y1 D1 05:22 |
 
-### A short pad session, 08:18 to 08:20 UTC (00:18 to 00:20 PST on 23 December)
+### A short pad session, 08:18 to 08:20 UTC (00:18 to 00:20 PST on 23 December; Year 1, Day 1, 05:24 to 05:26)
 
 At 08:17:56 (00:17:56 PST on 23 December; Year 1, Day 1, 05:24) the craft was rolled out with Jebediah Kerman aboard (K$6,740), and at 08:18:42 (00:18:42 PST; Year 1, Day 1, 05:25) it was recovered from the pad with a full refund. It never lifted off (see the text above for why).
 
-### The crewed flight, 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
+### The crewed flight, 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December; Year 1, Day 1, 05:49 to Day 2, 00:29)
 
 | Flight time (s) | Command | What happened | When (UTC / PST / Kerbin date) |
 | --- | --- | --- | --- |

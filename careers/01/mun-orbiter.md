@@ -125,7 +125,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
-| Rolling the craft out to the pad | -K$14,360 | UTC 10:44:03<br>PST 23 Dec 02:44:03<br>not recorded |
+| Rolling the craft out to the pad | -K$14,360 | UTC 10:44:03<br>PST 23 Dec 02:44:03<br>Y1 D5 02:05 |
 | First-time award (orbit of the Mun) | +K$24,960 | UTC 10:54:19<br>PST 23 Dec 02:54:19<br>Y1 D6 02:19 |
 | Contract reward (Science data from space around the Mun; its advance of K$19,125 was paid at 10:20:44, 02:20:44 PST, when the contract was accepted; Kerbin date not recorded) | +K$51,425 | UTC 10:54:47<br>PST 23 Dec 02:54:47<br>Y1 D6 02:19 |
 | **Net for the step** | **+K$62,025** | |

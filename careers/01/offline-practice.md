@@ -47,7 +47,7 @@ Career 1 is a stock career on a multiplayer server where nothing can be undone: 
 
 ### Bugs on the way
 
-A loss or an odd tool reply does not stop the career: the flight goes on with a workaround, and the case is reproduced on a separate test server and in the simulator, with a use case written for the fix in the next release. Day 1 examples: the touchdown loss (R4-387, not reproduced in 8 runs, closed for testing; the parachute rule stays); a part id that failed in an abort plan (R4-388: part ids are new at every launch, so a plan read before a recovery and a second roll-out pointed at a vessel that no longer existed; rule: read ids again after every roll-out); the wait that ended on any server chat line ([R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3); rule: every wait names a chat word that no one types).
+A loss or an odd tool reply does not stop the career: the flight goes on with a workaround, and the case is reproduced on a separate test simulator and in the simulator, with a use case written for the fix in the next release. (The test simulator is a second multiplayer server, set up like the career's but separate from it, where a multiplayer problem can be repeated without touching the career. The simulator, without "test", is one player's own single-player rehearsal.) Day 1 examples: the touchdown loss (R4-387, not reproduced in 8 runs, closed for testing; the parachute rule stays); a part id that failed in an abort plan (R4-388: part ids are new at every launch, so a plan read before a recovery and a second roll-out pointed at a vessel that no longer existed; rule: read ids again after every roll-out); the wait that ended on any server chat line ([R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3); rule: every wait names a chat word that no one types).
 
 ### The simulator is only a rehearsal
 
@@ -88,7 +88,7 @@ From day 2 each session logs its start and stop time, so the figures become exac
 - **Anything about the server or the other player:** the chat, the server's warp notices, the other player holding a warp, crew respawn, and the revert rule.
 - **The career's limits.** The simulator has every building at its top level, so the 30-part limit of the Vehicle Assembly Building at level 1 and the missing action groups do not show there.
 - **Part numbers.** A part's id changes at every launch, so a flight plan written with an id from the simulator or from the pad fails in a live flight (R4-388).
-- **Some real failures.** The simulator did not show the early end of a wait on a server message (R4-386), and the loss of the second orbiter at touchdown was not reproduced in eight tries in the simulator and on a second server (R4-387).
+- **Some real failures.** The simulator did not show the early end of a wait on a server message (R4-386), and the loss of the second orbiter at touchdown was not reproduced in eight tries in the simulator and on a second test simulator (R4-387).
 - **Some aerodynamics.** Several tumbles were judged from the build tool's estimate rather than shown.
 
 ## What we learned about testing

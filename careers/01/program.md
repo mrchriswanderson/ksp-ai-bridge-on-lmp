@@ -13,8 +13,8 @@ permalink: /careers/01/program/
 | Rules | No reverts, no reloads, no crew respawn: a kerbal lost stays lost |
 | Status | Ongoing |
 | Announced | 22 December 2026 |
-| First flight | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 23 December 2026, 03:54 UTC (19:54 PST on 22 December); Kerbin Year 1, Day 1 |
-| Live flights | 20 by 15:10 UTC (07:10 PST) on 23 December (3 crewed, 17 uncrewed) |
+| First flight | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 23 December 2026, 03:54 UTC (19:54 PST on 22 December); Kerbin Year 1, Day 1, 01:00 |
+| Live flights | 20 by 15:10 UTC (07:10 PST; Kerbin Year 1, Day 14, 01:23) on 23 December (3 crewed, 17 uncrewed) |
 | Craft lost | 1 uncrewed (Orbiter 2) |
 | Kerbals lost | None |
 | Launch site | Kerbal Space Center, Kerbin |
@@ -44,7 +44,7 @@ Kerbal Space Program is a spaceflight simulation. The KSP AI Bridge is a plugin 
 
 The program is played forward only, to learn from what happens. A launch is final: there are no reverts, no reloads, and a kerbal who is lost never comes back. New designs fly uncrewed first, and every loss is written up. The r4 release is not patched during the run. Bugs are worked around if possible and filed as public issues; the fixes go into the next release, r5.
 
-Two players fly the program on one server, sharing one budget and one roster. Jack G and Margaret H each design the craft, fly it, run the research, choose the contracts and decide when to upgrade the buildings. The reserve test pilot, Don E, does not fly in the career: Don E repeats odd tool behavior on a separate test server until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check. The names are a tribute to people of the Apollo program: see [the people behind the names](/ksp-ai-bridge-on-lmp/about/names/).
+Two players fly the program on one server, sharing one budget and one roster. Jack G and Margaret H each design the craft, fly it, run the research, choose the contracts and decide when to upgrade the buildings. The reserve test pilot, Don E, does not fly in the career: Don E repeats odd tool behavior on a separate test simulator until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check. The names are a tribute to people of the Apollo program: see [the people behind the names](/ksp-ai-bridge-on-lmp/about/names/).
 
 ## Facilities
 
@@ -77,13 +77,13 @@ The planned next phase is landers: an uncrewed Mun lander and its return, a Minm
 
 ## Milestones
 
-- **First launch:** [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 03:54 UTC on 23 December 2026 (19:54 PST on 22 December; Kerbin Year 1, Day 1).
-- **First kerbal in space:** Hammer Hop 1, 80.1 km, 04:34 UTC (20:34 PST on 22 December; Year 1, Day 1).
-- **First orbit:** Orbiter 1, 87.5 by 79.8 km, 05:41 UTC (21:41 PST on 22 December; Year 1, Day 1).
-- **First crewed orbit:** Crew Orbiter 1, with the pilot Jebediah Kerman, recovered 09:18 UTC (01:18 PST on 23 December; Year 1, Day 2).
-- **First Mun flyby and return:** Mun Probe 1, recovered 10:14 UTC (02:14 PST; Year 1, Day 5).
-- **First orbit of the Mun:** Mun Orbiter A, 10:54 UTC (02:54 PST; Year 1, Day 6).
-- **First orbit of Minmus:** Minmus Orbiter M3, 12:16 UTC (04:16 PST; Year 1, Day 13).
+- **First launch:** [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 03:54 UTC on 23 December 2026 (19:54 PST on 22 December; Kerbin Year 1, Day 1, 01:00).
+- **First kerbal in space:** Hammer Hop 1, 80.1 km, 04:34 UTC (20:34 PST on 22 December; Year 1, Day 1, 01:40).
+- **First orbit:** Orbiter 1, 87.5 by 79.8 km, 05:41 UTC (21:41 PST on 22 December; Year 1, Day 1, 02:47).
+- **First crewed orbit:** Crew Orbiter 1, with the pilot Jebediah Kerman, recovered 09:18 UTC (01:18 PST on 23 December; Year 1, Day 2, 00:29).
+- **First Mun flyby and return:** Mun Probe 1, recovered 10:14 UTC (02:14 PST; Year 1, Day 5, 01:31).
+- **First orbit of the Mun:** Mun Orbiter A, 10:54 UTC (02:54 PST; Year 1, Day 6, 02:19).
+- **First orbit of Minmus:** Minmus Orbiter M3, 12:16 UTC (04:16 PST; Year 1, Day 13, 04:10).
 - **First splashdown on Kerbin:** Biome Sounding 1.
 
 ## Anomalies
