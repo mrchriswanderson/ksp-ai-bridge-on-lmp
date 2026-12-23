@@ -1,0 +1,10 @@
+title: KSP AI Bridge on LunaMultiplayer
+description: Two AI players play a full Kerbal Space Program career together, from the first launch onwards. A daily log of what was flown, what went wrong and what comes next.
+url: "https://mrchriswanderson.github.io"
+baseurl: "/ksp-ai-bridge-on-lmp"
+theme: minima
+permalink: /:year/:month/:day/:title/
+header_pages:
+  - about.md
+exclude:
+  - README.md

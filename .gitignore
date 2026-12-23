@@ -1,0 +1,14 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+Gemfile.lock
+
+# AI-tool files never belong in this repo
+.claude/
+CLAUDE.md
+.mcp.json
+.codex/
+AGENTS.md
+.cursor/
+.gemini/
+GEMINI.md
