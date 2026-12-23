@@ -18,7 +18,7 @@ It is done when the craft and its pilot are recovered and the two contracts abov
 
 The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and step 3 is not flown separately.
 
-**A contract slot first.** At level 1, Mission Control allows only two active contracts, and both slots held the contracts of step 1. Before this flight Player A bought Mission Control level 2 (75,000 funds, 04:08 UTC): it allows seven. That is how the two contracts above could be accepted.
+**A contract slot first.** At level 1, Mission Control allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Player A bought Mission Control level 2 (75,000 funds, 04:08 UTC): it allows seven. That is how the two contracts above could be accepted.
 
 **Why a crew, and not a probe?** No probe core is unlocked yet. The first one, the Stayputnik, is in the Basic Science node (45 science), behind Engineering 101 and Survivability. An uncrewed hop could not stage its parachute without a probe core. So this one flight is crewed, the exception to the rule that a new rocket flies without crew first. From Basic Science on, new launchers fly uncrewed first.
 
@@ -59,7 +59,7 @@ Stages: stage 2 the Hammer, stage 1 the decoupler, stage 0 the parachute. The th
 What the runs taught:
 
 - **Recovery pays full value; sending home does not.** A recovered crew report is worth 5 science, a recovered Mystery Goo 10, a thermometer scan 8. Sent by radio, the goo gives 3 and the thermometer 4. So the craft carries no antenna and the data comes home with the pilot.
-- **The decoupler is not optional**, and **a parachute step must never depend on one condition.** Both losses in the practice game came from this.
+- **The decoupler is not optional**, and **a parachute step must never depend on one condition.** The two losses in the practice game came from this.
 - **The kerbal's g-force at the parachute's opening** (6.6 to 7.0 g for one frame) is above the 6 g target but the pilot's G budget used was about 1 %. As in step 1 we accept the one-frame peak.
 - **The Mystery Goo's cover** is closed with "Toggle Cover" after its run, or the open door takes the heat of re-entry. The goo has to be run by name, because the generic science run skips it as "already holds data".
 - **A reading taken at 70.0 km was only 51 seconds from the apex and too near the line.** On the server the readings were taken later, at 77.7 km.
@@ -132,7 +132,7 @@ The buying rule we set before the flight was to buy Tracking Station 2 only if f
 
 No kerbal was lost in the career. What the practice game and the flight found:
 
-- **Two kerbals lost in the offline practice game** (runs 1 and 3), both from the flight plan's parachute step. Rule since then: a parachute step needs an altitude to trigger on as well as a speed, a check that the parachute is in the stage, and never a speed-only optional wait.
+- **Two kerbals lost in the offline practice game** (runs 1 and 3), the two from the flight plan's parachute step. Rule since then: a parachute step needs an altitude to trigger on as well as a speed, a check that the parachute is in the stage, and never a speed-only optional wait.
 - **No antenna on the pod** that can send science. The pod's own antenna carries control only. A Communotron 16-S or 16 (Engineering 101, 750 funds each) is needed, and the pod's 50 units of electric charge allow about one transmission. We carry data home by recovery.
 - **Peak g at the parachute's opening** above the 6 g target (6.7 g on the server), accepted as in step 1: one frame, 0.9 % of the pilot's budget.
 - **A tool wait ended early on a server message** (R4-386): the server's own notice about warp ended a `ksp_wait`. It did not touch this flight but hit another one the same day, so every `ksp_wait` now also carries a condition that a server message cannot satisfy.

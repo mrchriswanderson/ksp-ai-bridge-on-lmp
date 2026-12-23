@@ -47,7 +47,7 @@ Flown in the offline practice game, the Hammer stack tumbled at Mach 1 and used 
 
 **The check.** Orbit **87.5 by 79.8 km**, inclination 6.06 degrees, 180 m/s left; peak g 7.22 (the Swivel starting after the tumble); the contract completed 264 seconds after launch (UTC 05:41). The probe has no reaction wheel to point a de-orbit burn, so it **stays in orbit**.
 
-**A science lesson.** At 83 km the thermometer reading had a recovered value of 0 and a sent value of 0, yet it was sent, spending 48 units of charge for nothing; the Goo reading was worth 2.3 if recovered and nothing if sent, and the probe cannot come home. Both subjects, "in space near Kerbin", had already been taken by earlier flights. From then on the value of a reading is read before it is taken or sent, and only new subjects are taken.
+**A science lesson.** At 83 km the thermometer reading had a recovered value of 0 and a sent value of 0, yet it was sent, spending 48 units of charge for nothing; the Goo reading was worth 2.3 if recovered and nothing if sent, and the probe cannot come home. The two subjects, "in space near Kerbin", had already been taken by earlier flights. From then on the value of a reading is read before it is taken or sent, and only new subjects are taken.
 
 ## Orbiter 2: a round trip, and a loss
 

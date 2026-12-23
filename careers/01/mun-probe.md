@@ -95,7 +95,7 @@ The readings, all recovered:
 
 **Science rose by 79.0** (47.6 to 126.6) at the recovery: the two readings, 66 together, and the first-time awards. The first-time awards were three: the Mun flyby, an escape from Kerbin, and the return from a flyby. Nothing was sent home; everything came back with the probe. The server's record of every change of funds is below. Funds before the launch included what Player A had earned in the same hours.
 
-**What was not met.** The entry periapsis, 41.9 km, was outside the 32 to 40 km corridor planned: a tight corridor and a tight aim could not both be had, so the corridor was widened to 44 km. The landing was outside the planned window (see the table). Both were accepted because every target that protects the craft held: heat, charge at the parachutes, symmetric parachutes, touchdown speed.
+**What was not met.** The entry periapsis, 41.9 km, was outside the 32 to 40 km corridor planned: a tight corridor and a tight aim could not both be had, so the corridor was widened to 44 km. The landing was outside the planned window (see the table). The two were accepted because every target that protects the craft held: heat, charge at the parachutes, symmetric parachutes, touchdown speed.
 
 ### The server's funds record
 
