@@ -154,14 +154,17 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Pictures
 
-Test Hop 1 in the editor.
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-editor.png" alt="Test Hop 1 in the Vehicle Assembly Building: three Hammer boosters under a small probe group">
+  <figcaption>Test Hop 1 in the editor.</figcaption>
+</figure>
 
-![Test Hop 1 in the Vehicle Assembly Building: three Hammer boosters under a small probe group](/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-editor.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-drogue.png" alt="The probe group under its drogue and radial parachutes at 3.7 km, at night">
+  <figcaption>Flight 2: the probe under its parachutes at 3.7 km. It was night at the space centre.</figcaption>
+</figure>
 
-Flight 2: the probe under its parachutes at 3.7 km. It was night at the space centre.
-
-![The probe group under its drogue and radial parachutes at 3.7 km, at night](/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-drogue.png)
-
-Science Hop 1 in the editor.
-
-![Science Hop 1 in the Vehicle Assembly Building, with the Science Jr. under the probe core](/ksp-ai-bridge-on-lmp/assets/images/career-04-science-hop-editor.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-science-hop-editor.png" alt="Science Hop 1 in the Vehicle Assembly Building, with the Science Jr. under the probe core">
+  <figcaption>Science Hop 1 in the editor.</figcaption>
+</figure>

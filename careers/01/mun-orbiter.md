@@ -102,10 +102,12 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Pictures
 
-Mun Orbiter A on the pad, at night.
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-pad.png" alt="Mun Orbiter A on the launch pad at night">
+  <figcaption>Mun Orbiter A on the pad, at night.</figcaption>
+</figure>
 
-![Mun Orbiter A on the launch pad at night](/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-pad.png)
-
-In orbit of the Mun at 40 km, on the night side.
-
-![Mun Orbiter A in orbit of the Mun, on the dark side](/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-orbit.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-orbit.png" alt="Mun Orbiter A in orbit of the Mun, on the dark side">
+  <figcaption>In orbit of the Mun at 40 km, on the night side.</figcaption>
+</figure>

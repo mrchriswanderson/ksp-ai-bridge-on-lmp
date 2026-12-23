@@ -130,6 +130,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Pictures
 
-Mun Probe 1 on the pad.
-
-![Mun Probe 1 on the launch pad at dawn, winglets on three levels](/ksp-ai-bridge-on-lmp/assets/images/career-09-mun-probe-pad.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-09-mun-probe-pad.png" alt="Mun Probe 1 on the launch pad at dawn, winglets on three levels">
+  <figcaption>Mun Probe 1 on the pad.</figcaption>
+</figure>

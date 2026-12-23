@@ -60,9 +60,10 @@ What the runs showed:
 - **A rocket with less fuel would not fall as fast**, but a smaller hop earns the same contracts. A second variant, with 45 units of fuel, was built and launched once, then dropped.
 - **The decision:** accept the one-frame spike. The target was restated to what matters for the pilot: sampled G at most 6, the pilot's G budget at most 25 %, touchdown at most 8 m/s, parachute fully open at least 500 m above ground, and a landing on land. The server flight used run 3's settings.
 
-![Flea Hop 1 in the Vehicle Assembly Building: a Mk1 pod with three Goo units on a Flea booster](/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-editor.png)
-
-*Flea Hop 1 in the Vehicle Assembly Building: the Mk1 pod with three Mystery Goo units, on the Flea booster.*
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-editor.png" alt="Flea Hop 1 in the Vehicle Assembly Building: a Mk1 pod with three Goo units on a Flea booster">
+  <figcaption>Flea Hop 1 in the Vehicle Assembly Building: the Mk1 pod with three Mystery Goo units, on the Flea booster.</figcaption>
+</figure>
 
 The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.
 
@@ -140,10 +141,12 @@ No rule was broken and no bug turned up in this step. What the practice flights 
 
 ## Pictures
 
-![Flea Hop 1 on the launch pad, with the pilot in the portrait](/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-pad.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-pad.png" alt="Flea Hop 1 on the launch pad, with the pilot in the portrait">
+  <figcaption>On the launch pad, before lift-off, with the pilot in the portrait.</figcaption>
+</figure>
 
-*On the launch pad, before lift-off, with the pilot in the portrait.*
-
-![Flea Hop 1 landed upright by the launch pad](/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-landed.png)
-
-*Landed upright beside the pad, about ten minutes after lift-off.*
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-landed.png" alt="Flea Hop 1 landed upright by the launch pad">
+  <figcaption>Landed upright beside the pad, about ten minutes after lift-off.</figcaption>
+</figure>

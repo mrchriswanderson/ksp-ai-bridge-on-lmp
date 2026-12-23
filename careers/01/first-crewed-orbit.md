@@ -127,22 +127,27 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Pictures
 
-Crew Orbiter 1 in the editor.
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-editor.png" alt="Crew Orbiter 1 in the Vehicle Assembly Building">
+  <figcaption>Crew Orbiter 1 in the editor.</figcaption>
+</figure>
 
-![Crew Orbiter 1 in the Vehicle Assembly Building](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-editor.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-pad.png" alt="Crew Orbiter 1 on the launch pad in daylight, Jebediah Kerman aboard">
+  <figcaption>On the pad with Jebediah Kerman aboard.</figcaption>
+</figure>
 
-On the pad with Jebediah Kerman aboard.
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-orbit.png" alt="Crew Orbiter 1 in orbit, Kerbin&#x27;s horizon beside it">
+  <figcaption>In orbit, 82 by 78 km.</figcaption>
+</figure>
 
-![Crew Orbiter 1 on the launch pad in daylight, Jebediah Kerman aboard](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-pad.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-chutes.png" alt="The pod under its pair of parachutes above green hills">
+  <figcaption>Under the pair of parachutes, 600 m above the ground.</figcaption>
+</figure>
 
-In orbit, 82 by 78 km.
-
-![Crew Orbiter 1 in orbit, Kerbin's horizon beside it](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-orbit.png)
-
-Under the pair of parachutes, 600 m above the ground.
-
-![The pod under its pair of parachutes above green hills](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-chutes.png)
-
-Down on the grasslands at 0.2 m/s.
-
-![The pod landed on the grass](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-landed.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-landed.png" alt="The pod landed on the grass">
+  <figcaption>Down on the grasslands at 0.2 m/s.</figcaption>
+</figure>

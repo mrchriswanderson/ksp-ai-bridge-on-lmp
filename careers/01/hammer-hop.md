@@ -147,14 +147,17 @@ No kerbal was lost in the career. What the practice game and the flight found:
 
 ## Pictures
 
-![Hammer Hop 1 on the launch pad at night, Valentina Kerman aboard](/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-pad.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-pad.png" alt="Hammer Hop 1 on the launch pad at night, Valentina Kerman aboard">
+  <figcaption>On the pad at night, with Valentina Kerman aboard. The game's own screen is shown, with the AI Bridge panel put away.</figcaption>
+</figure>
 
-*On the pad at night, with Valentina Kerman aboard. The game's own screen is shown, with the AI Bridge panel put away.*
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-apex.png" alt="The pod in space at 78.5 km, the science just taken">
+  <figcaption>Above the atmosphere at 78.5 km, two minutes and forty-one seconds after lift-off. The three lines on the left are the crew report, the temperature scan and the Goo observation, all taken "in space near Kerbin".</figcaption>
+</figure>
 
-![The pod in space at 78.5 km, the science just taken](/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-apex.png)
-
-*Above the atmosphere at 78.5 km, two minutes and forty-one seconds after lift-off. The three lines on the left are the crew report, the temperature scan and the Goo observation, all taken "in space near Kerbin".*
-
-![The pod under its parachute, 54 metres above the ground](/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-landed.png)
-
-*Seconds before touchdown, under the parachute at 5.6 m/s.*
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-landed.png" alt="The pod under its parachute, 54 metres above the ground">
+  <figcaption>Seconds before touchdown, under the parachute at 5.6 m/s.</figcaption>
+</figure>

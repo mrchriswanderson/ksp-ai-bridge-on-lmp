@@ -3,6 +3,8 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fdfdfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)">
   <script>
     // Colour theme: "light", "dark" or "device" (follow the browser). Set before the page is drawn.
     (function () {
@@ -12,7 +14,7 @@
     })();
   </script>
   {%- seo -%}
-  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}?v={{ site.time | date: "%Y%m%d%H%M%S" }}">
   {%- feed_meta -%}
   <script>
     document.addEventListener("DOMContentLoaded", function () {

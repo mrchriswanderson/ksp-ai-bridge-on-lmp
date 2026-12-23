@@ -75,6 +75,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Pictures
 
-TD12 Lob on the pad, at night.
-
-![TD12 Lob on the launch pad at night](/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-pad.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-pad.png" alt="TD12 Lob on the launch pad at night">
+  <figcaption>TD12 Lob on the pad, at night.</figcaption>
+</figure>

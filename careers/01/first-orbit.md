@@ -146,14 +146,17 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Pictures
 
-Orbiter 1 on the pad, at night.
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-05-orbiter-1-pad.png" alt="Orbiter 1 on the launch pad at night">
+  <figcaption>Orbiter 1 on the pad, at night.</figcaption>
+</figure>
 
-![Orbiter 1 on the launch pad at night](/ksp-ai-bridge-on-lmp/assets/images/career-05-orbiter-1-pad.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-05-orbiter-2-pad.png" alt="Orbiter 2 on the launch pad before dawn">
+  <figcaption>Orbiter 2 on the pad, before its only flight.</figcaption>
+</figure>
 
-Orbiter 2 on the pad, before its only flight.
-
-![Orbiter 2 on the launch pad before dawn](/ksp-ai-bridge-on-lmp/assets/images/career-05-orbiter-2-pad.png)
-
-Science Orbiter 1 coming home under its symmetric pair of parachutes, at 11 km.
-
-![Science Orbiter 1 under its pair of parachutes at 11 km, the coast below](/ksp-ai-bridge-on-lmp/assets/images/career-05-science-orbiter-chutes.png)
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-05-science-orbiter-chutes.png" alt="Science Orbiter 1 under its pair of parachutes at 11 km, the coast below">
+  <figcaption>Science Orbiter 1 coming home under its symmetric pair of parachutes, at 11 km.</figcaption>
+</figure>

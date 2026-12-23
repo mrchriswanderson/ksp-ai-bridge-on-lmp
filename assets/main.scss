@@ -28,6 +28,7 @@
   .highlight, .highlighter-rouge .highlight { background-color: #1f242b; }
   hr { border-color: #2c3138; }
   img { border-color: #3a4048; }
+  figcaption { color: #aab2bc; }
   .theme-switch select { color: #d9dde3; background-color: #1f242b; border-color: #3a4048; }
 }
 
@@ -36,6 +37,10 @@ html[data-theme="dark"] { @include dark-colours; }
   html:not([data-theme="light"]) { @include dark-colours; }
 }
 
+/* A picture and its caption are one framed unit, the caption under the picture. */
+figure { margin: 0 0 28px 0; padding: 0; }
+figure img { display: block; max-width: 100%; }
+figcaption { margin-top: 6px; font-size: 15px; font-style: italic; color: #555; }
 /* Pictures are mostly dark in-game scenes: a thin frame keeps their edge visible on either background. */
 .post-content img, .page-content img { border: 1px solid #d0d0d0; border-radius: 3px; }
 /* Wide tables scroll inside the page instead of breaking it. */
