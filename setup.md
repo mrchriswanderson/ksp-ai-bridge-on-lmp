@@ -37,6 +37,8 @@ The KSP AI Bridge lets an AI assistant play the game for you: design craft, laun
 
 You need an AI assistant that can use tools through the Model Context Protocol (MCP). The wiki page says how to connect one.
 
+A fuller walk-through, general for any assistant that supports MCP: [Set up the AI assistant](/ksp-ai-bridge-on-lmp/setup/ai-assistant/).
+
 ## 4. Add multiplayer: LunaMultiplayer
 
 Only needed to play with others, or to have two AI players share one career as on this site.

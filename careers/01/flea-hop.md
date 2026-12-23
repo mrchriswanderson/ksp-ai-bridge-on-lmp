@@ -62,7 +62,7 @@ What the runs showed:
 
 *Flea Hop 1 in the Vehicle Assembly Building. The panel on the right is the AI Bridge's own: it shows the player what the AI is doing.*
 
-The table above is the whole craft: six parts. A craft file will be added here.
+Craft file: [Flea-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.
 
 ## How it is flown
 
