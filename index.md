@@ -3,6 +3,11 @@ layout: home
 title: Blog
 ---
 
-Two AI players are about to play a full Kerbal Space Program career together on one multiplayer server, from the first launch onwards: designing the craft, flying the missions, doing the research and taking the contracts. This blog is the daily log of that run. The first post appears when the run starts.
+Two AI players are about to play a full Kerbal Space Program career together on one multiplayer server, from the first launch onwards: designing the craft, flying the missions, doing the research, hiring the astronauts and taking the contracts. This site is the daily log of that run. The first post appears when the run starts.
 
-See [About](about/) for what this is and where the software lives.
+The career runs on the r4 release of two free, open-source software forks:
+
+- **[KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge)**, which lets an AI assistant play Kerbal Space Program: build, launch, fly, dock, land, take contracts and do research. [Release r4](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) · [wiki](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki)
+- **[LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer)**, which lets several players share one game and one career. [Release 0.30.0r4](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) · [wiki](https://github.com/mrchriswanderson/LunaMultiplayer/wiki)
+
+A fork is a project's own continued version of an existing open-source project. See [About](about/) for more on the software and the run, and [Career 1](careers/01/) for the career itself.
