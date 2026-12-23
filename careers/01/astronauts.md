@@ -12,7 +12,7 @@ Career 1 runs with no crew respawn: a kerbal who is lost stays lost. Each loss g
 
 Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the Kerbin date and the real date (UTC).
 
-**Last read:** 2026-12-23 10:56 UTC (02:56 PST on 23 December), Kerbin date Year 1, Day 6, 02:21 (UT 116,507), the end of day 1. The Astronaut Complex is at level 1: 5 active kerbals at most, 4 on the roster. The next hire would cost K$62,113 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), and no applicant was waiting at the start.
+**Last read:** 2026-12-23 23:37 UTC (15:37 PST), Kerbin date Year 1, Day 112, 03:49 (UT 2,411,376), the end of day 1, from the career save as last synced at 23:36 UTC. Nothing changed since the read at 10:56 UTC (02:56 PST; Year 1, Day 6, 02:21): four kerbals on the roster, no hire, no crewed flight since the first crewed orbit, and no change in anyone's traits or status. The Astronaut Complex is at level 1: 5 active kerbals at most, 4 on the roster. The next hire would cost K$62,113 at the 10:56 UTC read (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), and no applicant was waiting at the start. Levels and experience follow from each kerbal's flight log, as read at 10:56 UTC.
 
 ## The roster now
 
