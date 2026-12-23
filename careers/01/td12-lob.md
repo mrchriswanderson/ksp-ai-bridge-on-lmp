@@ -7,9 +7,6 @@ permalink: /careers/01/td12-lob/
 # Step 4b: the TD-12 test lob (TD12 Lob)
 
 **Flown:** 2026-12-23, success: contract completed, recovered   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player A, on the Career 1 server, 2026-12-23, 10:20 to 10:36 UTC   **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) (the same lob profile)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
-
-Not yet repeated by a player from this page alone.
-
 ## Goal
 
 Complete the contract **Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin**: stage a TD-12 decoupler between 140 and 150 km, on a sub-orbital path. It had been held since 04:10 UTC because no craft type could do it. The reward: 49,500 funds, 10.9 reputation and 6 science.
