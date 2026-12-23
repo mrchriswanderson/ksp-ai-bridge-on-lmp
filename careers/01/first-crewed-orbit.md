@@ -52,6 +52,16 @@ The research behind it: **Flight Control** for the wheel (45 science) and **Stab
 
 What the runs taught: stage the parachutes near 8 km, not 15; the retrograde attitude hold must be set again after each warp (20 to 30 degrees of error right after one); the pod separates about 100 seconds before the air.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-1-vab-side.png" alt="Crew Orbiter 1 in the Vehicle Assembly Building, seen from the side">
+  <figcaption>Crew Orbiter 1 in the Vehicle Assembly Building, side view.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-1-vab-3q.png" alt="Crew Orbiter 1 in the Vehicle Assembly Building, seen from the side and slightly above">
+  <figcaption>The same craft, three-quarter view.</figcaption>
+</figure>
+
 Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Orbiter-1.craft) (save it as `Crew Orbiter 1.craft` in your save's `Ships/VAB` folder).
 
 ## What it takes to build it
@@ -88,6 +98,55 @@ The go rested on three points: the offline landings of the same probe stage had 
 5. Entry: heat max **57.4 %**; g sampled at most **2.72**; per-frame peak 9.28 at the parachute's opening. Parachutes staged at 8,205 m and 259 m/s, fully open 995 m above ground. The pod hung straight under the pair.
 6. Touchdown **0.2 m/s** on land at -0.053 / -78.217. Electric charge 98.5 of 160, ablator 170.8 of 200, no part lost. Recovered at 09:18.
 
+## The flights, command by command
+
+Flight time is in seconds after lift-off; UTC is the clock time. The uncrewed proof used single calls and programs. The crewed flight also ran a flight plan, `crew-abort-watch`, beside the ascent.
+
+### The uncrewed proof (07:35 to 08:16 UTC)
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 07:35:12 | `ksp_ascent` | Ascent to 80 km started; the Thumper lights (auto-staged). Lift-off |
+| 43 | 07:35:55 | Staging | The Thumper burns out; the next stage lights (auto-staged) |
+| 89 | 07:36:41 | Coast | The craft turns 24 degrees off the airflow with the engine off (Mach 3.6); steered with the engine gimbal at 20 % |
+| 149 | 07:37:41 | Situation | Flying to sub-orbital |
+| 226 | 07:38:58 | Situation | In orbit |
+| 229 | 07:39:01 | Program ended | Ascent finished: 84.2 by 80 km, inclination 0.64 degrees. The stability assist cannot hold this craft and is left off |
+| 1,537 | 08:00:49 | `ksp_execute_node` | De-orbit burn, 89.4 m/s, in 26 s |
+| 1,569 | 08:01:21 | Program ended | Burn done: residual 0.014 m/s. Orbit 110 by 56.2 km |
+| 1,579 | 08:01:32 | `ksp_control` stage (1) | The pod separates: 11 parts off (decoupler, five tanks, four fins, the Swivel), 7 parts and 1.35 tonnes left |
+| 1,679 | 08:03:11 | Situation | Enters the atmosphere |
+| 2,233 | 08:12:25 | `ksp_control` stage (0) | The two parachutes at 253 m/s and 8,105 m |
+| 2,275 | 08:13:08 | Parachutes | Deployed at 111 m/s and 1,804 m |
+| 2,458 | 08:16:10 | Parachutes | Cut at 807 m. First-time award for the return from orbit (24,000 funds) |
+| 2,468 | 08:16:30 | Recovery | Recovered: +2,568 funds |
+
+### A short pad session (08:18 to 08:20 UTC)
+
+At 08:17:56 the craft was rolled out with Jebediah Kerman aboard (6,740 funds), and at 08:18:42 it was recovered from the pad with a full refund. It never lifted off (see the text above for why).
+
+### The crewed flight (08:38 to 09:18 UTC)
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 08:37:58 | Plan `crew-abort-watch`, step 1 of 5 | A wait for any of the danger signs: the nose more than 15 degrees off the airflow, dynamic pressure above 3 kPa, altitude below 30,000 m |
+| 0 | 08:38:02 | `ksp_ascent` | Ascent to 80 km; the Thumper lights. Lift-off |
+| 43 | 08:38:45 | Staging | The Thumper burns out; the next stage lights |
+| 82.3 | 08:39:25 | Plan steps 1 to 3 | **The watch fires:** 16 degrees off the airflow at 4.12 kPa, inside this craft's normal swing. Step 2 stops the ascent (throttle 0, stability assist on). Step 3, the decoupling of the pod by a part id read on the pad, fails: "No part matches" |
+| 101 | 08:39:43 | `ksp_ascent` | The ascent is restarted at once from 43 km; the watch is dropped |
+| 154 | 08:40:36 | Situation | Flying to sub-orbital |
+| 226 | 08:41:48 | Situation | In orbit |
+| 228 | 08:41:50 | Program ended | Ascent finished: 82.2 by 77.8 km, inclination 0.59 degrees |
+| 1,506 | 09:03:08 | `ksp_execute_node` | De-orbit burn, 78.8 m/s, in 28 s |
+| 1,539 | 09:03:42 | Program ended | Burn done: residual 0.011 m/s. Orbit 104.5 by 57 km |
+| 1,542 | 09:03:44 | `ksp_control` stage (1) | The pod separates: 11 parts off, 7 parts and 1.44 tonnes left |
+| 1,636 | 09:05:18 | Situation | Enters the atmosphere |
+| 2,219 | 09:15:01 | `ksp_control` stage (0) | The two parachutes at 259 m/s and 8,205 m (1 g) |
+| 2,259 | 09:15:41 | Parachutes | Deployed at 119 m/s and 1,811 m |
+| 2,432 | 09:18:34 | Parachutes | Cut at 817 m (2.2 g) |
+| 2,434 | 09:18:36 | Situation | Landed |
+| 2,437 | 09:18:49 | Recovery | Recovered: +2,599 funds, and Jebediah Kerman is promoted to level 1 |
+
 ## The check
 
 | Item | Result |
@@ -117,20 +176,18 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 09:18:49 | Recovering the pod and Jebediah | +2,599 |
 | | **Net for the step** | **+15,722** |
 
-## What went wrong, and what we changed
+## What we learned in the offline practice game
+
+- **The abort tests were run offline only**, at 20 km and 45 km for the high ones, and not from the pad itself, because the abort needs the engine to lift the stack first.
+
+## What went wrong on the server, and what we learned
 
 - **The abort watcher fired falsely.** Its limits (15 degrees off the airflow, 3 kPa) were copied from the tool's own example instead of from this craft's own swing in practice. No harm: the ascent was restarted. The decouple step also failed: it named the pod's decoupler by the **part id read on the pad at the first roll-out**, and part ids are new at every launch. Offline it was tested by name. **R4-388**: part ids are new at every launch, not a fault in the tool. Read them again after each roll-out, or choose the part by name. (The tool's message about this will be clearer in r5.)
 - **A no-go until the Orbiter 2 loss was understood** (**R4-387**, see step 5): the crewed launch was held from 07:37 to 08:37, then released on the three points above.
-- **The abort tests were run offline only**, at 20 km and 45 km for the high ones, and not from the pad itself, because the abort needs the engine to lift the stack first.
 - **`ksp_crew list` does not show the g-force setting** for a kerbal on the pad. It shows the budget only for a kerbal in flight.
 - **R4-389:** `ksp_land` with `predict=true` before the burn ignores the planned, unburned node and answers "does not come down into any air". After the burn it works. Read the prediction from the planner that made the node, then check it with `ksp_land` once the burn is done.
 
 ## Pictures
-
-<figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-editor.png" alt="Crew Orbiter 1 in the Vehicle Assembly Building">
-  <figcaption>Crew Orbiter 1 in the editor.</figcaption>
-</figure>
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-pad.png" alt="Crew Orbiter 1 on the launch pad in daylight, Jebediah Kerman aboard">

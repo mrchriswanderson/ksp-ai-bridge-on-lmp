@@ -69,6 +69,16 @@ What the runs taught:
 - **The Mystery Goo's cover** is closed with "Toggle Cover" after its run, or the open door takes the heat of re-entry. The goo has to be run by name, because the generic science run skips it as "already holds data".
 - **A reading taken at 70.0 km was only 51 seconds from the apex and too near the line.** On the server the readings were taken later, at 77.7 km.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-1-vab-side.png" alt="Hammer Hop 1 in the Vehicle Assembly Building, seen from the side">
+  <figcaption>Hammer Hop 1 in the Vehicle Assembly Building, side view.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-1-vab-3q.png" alt="Hammer Hop 1 in the Vehicle Assembly Building, seen from the side and slightly above">
+  <figcaption>The same craft, three-quarter view.</figcaption>
+</figure>
+
 Craft file: [Hammer-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-Hop-1.craft). Save it as `Hammer Hop 1.craft` in your save's `Ships/VAB` folder.
 
 ## What it takes to build it
@@ -95,6 +105,26 @@ On the Career 1 server, in order:
 9. Research (see below).
 
 The whole flight took about 9 minutes in real time, with no warps.
+
+## The flight, command by command
+
+Flight time is in seconds after lift-off; UTC is the clock time. The flight plan was named `hammer-hop-server` and had seven steps. The game's flight record keeps each step and its result; the plan text itself was not saved.
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 04:35:22 | Plan step 1 of 7, control | Stability assist on; stage 2 fired and lit the RT-10 Hammer. Lift-off |
+| 2 | 04:35:24 | Situation | On the pad to flying |
+| 12 to 36 | 04:35:34 to 04:35:58 | Contract objectives | The speed windows of the part-test and haul contracts are met in turn |
+| 59 | 04:36:21 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 tonne left |
+| 59 | 04:36:21 | Plan step 4 of 7, wait | Wait until the altitude is below 9,000 m and the vertical speed below -20 m/s |
+| 130 | 04:37:32 | Situation | Flying to sub-orbital: space is reached. "Escape the atmosphere!" completes |
+| 233 | 04:39:15 | Situation | Sub-orbital to flying, on the way down |
+| 329 | 04:40:52 | Plan step 5 of 7 | Step 4 done. "Haul Mk16 Parachute into flight above Kerbin." completes |
+| 341 | 04:41:03 | Plan steps 6 and 7 | Step 5 done (altitude below 6,000 m). Step 6 (control): stage 0 fired; the Mk16 went from stowed to semi-deployed at 254 m/s and 5,990 m (1.2 g). Step 7: wait until landed |
+| 367 | 04:41:29 | Parachute | Fully deployed at 141 m/s and 1,205 m; fully open at 6.9 m/s |
+| 449 | 04:42:52 | Plan done | Step 7 done: landed. The parachute is cut at 210 m altitude |
+| 451 | 04:42:54 | Situation | Flying to landed |
+| after | 04:43:07 | Recovery | Recovered: +2,690 funds, and the science aboard is credited |
 
 ## The check
 
@@ -133,17 +163,20 @@ After these: 73,984 funds, 7.5 science, 53 reputation. The first milestone of th
 
 The buying rule we set before the flight was to buy Tracking Station 2 only if funds were at least 170,000 (150,000 plus a 20,000 reserve). Funds were 223,984.
 
-## What went wrong, and what we changed
+## What we learned in the offline practice game
 
-No kerbal was lost in the career. What the practice game and the flight found:
+No kerbal was lost in the career. What the practice game taught:
 
-- **Two kerbals lost in the offline practice game** (runs 1 and 3), the two from the flight plan's parachute step. Rule since then: a parachute step needs an altitude to trigger on as well as a speed, a check that the parachute is in the stage, and never a speed-only optional wait.
-- **No antenna on the pod** that can send science. The pod's own antenna carries control only. A Communotron 16-S or 16 (Engineering 101, 750 funds each) is needed, and the pod's 50 units of electric charge allow about one transmission. We carry data home by recovery.
-- **Peak g at the parachute's opening** above the 6 g target (6.7 g on the server), accepted as in step 1: one frame, 0.9 % of the pilot's budget.
+- **Two kerbals were lost in the offline practice game** (runs 1 and 3), and both losses taught us about the flight plan's parachute step. Rule since then: a parachute step needs an altitude to trigger on as well as a speed, a check that the parachute is in the stage, and never a speed-only optional wait.
+- **The pod has no antenna that can send science.** The pod's own antenna carries control only. A Communotron 16-S or 16 (Engineering 101, 750 funds each) is needed, and the pod's 50 units of electric charge allow about one transmission. We carry data home by recovery.
+- **The peak g at the parachute's opening** was above the 6 g target in the practice runs and again on the server (6.7 g). We accepted it, as in step 1: one frame, 0.9 % of the pilot's budget.
+- **Tool text:** `ksp_wait`'s `watch` rejects the name `speed` (use `surface_speed`); the goo's "Close" button is "Toggle Cover".
+
+## What went wrong on the server, and what we learned
+
 - **A tool wait ended early on a server message** (R4-386): the server's own notice about warp ended a `ksp_wait`. It did not touch this flight but hit another one the same day, so every `ksp_wait` now also carries a condition that a server message cannot satisfy.
 - **No tool opens the Research and Development or Astronaut Complex screens** for a picture (R4-384, low).
 - **`ksp_multiplayer status` shows no line on whether reverting is allowed** (R4-385).
-- **Tool text:** `ksp_wait`'s `watch` rejects the name `speed` (use `surface_speed`); the goo's "Close" button is "Toggle Cover".
 
 ## Pictures
 

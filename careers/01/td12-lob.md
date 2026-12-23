@@ -24,6 +24,16 @@ Complete the contract **Test TD-12 Decoupler on a sub-orbital trajectory over Ke
 
 **A clip, avoided.** A Mystery Goo at height 0.1 clipped into the battery (73 % inside); it sits lower, with no clipping warning.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-vab-side.png" alt="TD12 Lob in the Vehicle Assembly Building, seen from the side">
+  <figcaption>TD12 Lob in the Vehicle Assembly Building, side view.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-vab-3q.png" alt="TD12 Lob in the Vehicle Assembly Building, seen from the side and slightly above">
+  <figcaption>The same craft, three-quarter view.</figcaption>
+</figure>
+
 Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.craft) (save it as `TD12 Lob.craft` in your save's `Ships/VAB` folder).
 
 ## What it takes to build it
@@ -44,6 +54,30 @@ Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.cra
 5. Landing at 3.2 m/s on the grasslands at 0.181 / -77.747. Recovered at 10:36:08.
 
 The same flight plan was first flown in the offline practice game (a separate save): TD-12 staged at 146 km, landing at 3.3 m/s.
+
+## The flight, command by command
+
+Flight time is in seconds after lift-off; UTC is the clock time. Two flight plans flew this lob. `lob-ascent-server` had eight steps: stage the Thumper; pitch 90, heading 270; wait for an altitude above 400 m; pitch 89, heading 270; wait for the Thumper to burn out; throttle 70 % and stage the Swivel; wait for an apoapsis above 265,000 m; throttle 0. `td12-stage-and-land` had three: wait for an altitude below 146,000 m and a vertical speed below -1 m/s; stage the TD-12; land. The game's flight record keeps each step and its result; the plan text itself was not saved.
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 10:21:44 | Ascent plan, steps 1 and 2 | Stage 3: the Thumper lights (30 parts, 16.1 tonnes); pitch 90, heading 270. Lift-off |
+| 12.6 | 10:21:57 | Steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 |
+| 49.5 | 10:22:34 | Steps 5 and 6 | The Thumper has burnt out; throttle 70 % and stage 2: six parts come off (decoupler, Thumper, four winglets) and the Swivel lights (24 parts, 8.26 tonnes) |
+| 136.8 | 10:24:01 | Steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to sub-orbital |
+| 141 to 357 | 10:24:06 to 10:24:11 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time |
+| 388 to 394 | 10:24:17 to 10:24:22 | `ksp_node` | The aiming node is set (twice) |
+| 406 | 10:24:34 | `ksp_execute_node` | 85 m/s prograde |
+| 422 | 10:24:50 | Program ended | Burn done: 85 m/s, residual 0.016. Orbit 265.3 km by minus 596.4 km (a lob that falls into the atmosphere) |
+| 425 | 10:24:53 | Second plan, step 1 | Waits for an altitude below 146,000 m and a vertical speed below -1 m/s |
+| 633 | 10:28:21 | Step 1 done, step 2 | The altitude condition is met, falling at 146 km: the TD-12 is staged and 15 parts come off. "Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin." completes (49,500 funds) |
+| 633 | 10:28:21 | Step 3 | Atmospheric landing program started |
+| 690 | 10:29:18 | Situation | Enters the atmosphere at 1,536 m/s; 3 times physics warp for 22 s of game time |
+| 731 | 10:29:44 | Parachutes | Out at 12,282 m and 405 m/s (7.9 g) |
+| 812 | 10:31:06 | Parachutes | Fully deployed at 82 m/s and 1,733 m |
+| 1,085 | 10:35:38 | Parachutes | Cut at 736 m |
+| 1,088 | 10:35:41 | Landing | Landed at 0.181 / -77.747, 3.2 m/s, peak 12.2 g. Plan done |
+| after | 10:36:05 | Recovery | Recovered: +5,382 funds |
 
 ## The check
 
@@ -66,12 +100,18 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 10:36:05 | Recovering the craft | +5,382 |
 | | **Net for the step** | **+40,427** |
 
-## What went wrong, and what we changed
+## What we learned in the offline practice game
 
-- **R4-389: the prediction tool (`ksp_land` with `predict=true`) ignores a planned but unburned node**, though its text says that maneuver nodes are included. Reproduced offline in 3 of 3 tries. Workaround: read the prediction from the planner that made the node, and use the prediction tool after the burn.
-- **R4-388** (part ids are new at every launch): the decoupler is staged by a flight plan's `stage` step, not by a part id read on the pad.
-- **Goo heat:** the Goo on the Science Jr. reached 77.8 %. Move it behind the instrument, or accept it.
-- **Held contracts** (no craft that has flown can do them): a rendezvous of two vessels, five crew-report surveys off the flown tracks, atmospheric surveys at far waypoints, and the Mun surface science.
+- **The Thumper contract needs its own craft.** The offline run that carried the empty Thumper under the Swivel tumbled and hit the ground at 137 seconds, so we dropped that contract from this flight.
+- **A Goo unit placed at height 0.1 clipped into the battery** (73 % inside). We moved it lower, with no clipping warning.
+- **The same two-plan flight passed offline** (the TD-12 staged at 146 km, landing at 3.3 m/s), and the server flight repeated it.
+
+## What went wrong on the server, and what we learned
+
+- **R4-389: the prediction tool (`ksp_land` with `predict=true`) ignores a planned but unburned node**, though its text says that maneuver nodes are included. We reproduced it offline in 3 of 3 tries after it showed on the server. Our workaround: read the prediction from the planner that made the node, and use the prediction tool after the burn.
+- **R4-388** (part ids are new at every launch): we now stage the decoupler by a flight plan's `stage` step, not by a part id read on the pad.
+- **Goo heat:** the Goo on the Science Jr. reached 77.8 %. Next time we move it behind the instrument, or accept it.
+- **Held contracts** (no craft that has flown can do them): a rendezvous of two vessels, five crew-report surveys off the flown tracks, atmospheric surveys at far waypoints, and the Mun surface science. We hold them until a craft can do them.
 
 ## Pictures
 

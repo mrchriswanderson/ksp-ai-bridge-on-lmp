@@ -42,6 +42,16 @@ It needs no new research and no new building: the Launch Pad at level 1 is enoug
 
 **The offline practice run** (the same craft, in a separate save with every part unlocked): orbit 81.3 by 78.6 km, a transfer burn of 861 m/s, a Mun orbit of 46.7 by 46.6 km after a 271 m/s capture, and the three experiments sent one at a time: Materials Study 157.4 units of charge, Goo 61.2, Temperature Scan 48.9, leaving 118 of 410. The margin on charge was thin (410 against 330 needed). The practice game shows no science values, so those had to be read on the server.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-a-vab-side.png" alt="Mun Orbiter A in the Vehicle Assembly Building, seen from the side">
+  <figcaption>Mun Orbiter A in the Vehicle Assembly Building, side view.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-a-vab-3q.png" alt="Mun Orbiter A in the Vehicle Assembly Building, seen from the side and slightly above">
+  <figcaption>The same craft, three-quarter view.</figcaption>
+</figure>
+
 Craft file: [Mun-Orbiter-A.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orbiter-A.craft) (save it as `Mun Orbiter A.craft` in your save's `Ships/VAB` folder).
 
 ## What it takes to build it
@@ -69,6 +79,34 @@ On the Career 1 server, Player B alone, after Player A's flight of the same hour
 
 The contract completed at the Materials Study send: 51,425 funds (the advance was paid earlier), 5.5 reputation, 3 science.
 
+## The flight, command by command
+
+Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (349 minutes of game time in about a minute of real time).
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 10:44:09 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
+| 50 | 10:45:00 | Staging | The Thumper flamed out; stage 1 auto-staged |
+| 112 | 10:46:03 | Coast | The craft turned 33 degrees off the airflow with the engine off, and was steered back with the Swivel at 20 % |
+| 165 | 10:46:56 | Situation | Flying to sub-orbital |
+| 198 | 10:47:28 | Staging | The Swivel flamed out; stage 0 auto-staged |
+| 258 | 10:48:29 | Situation | Sub-orbital to orbit |
+| 260 | 10:48:31 | Program ended | Ascent finished: 81.3 by 78.6 km, inclination 3.51 degrees |
+| 271 | 10:48:41 | Program: execute manoeuvre node | Two nodes: the transfer burn, 857.7 m/s prograde, and a plane correction of 14.1 m/s |
+| 275 to 287 | 10:48:45 to 10:48:57 | Warp | 50 times, 3 min 40 s of game time, stopped by the shared alarm |
+| 389 | 10:50:39 | Program ended | Transfer burn done: 859.9 m/s, residual 0.495. Orbit 11,498.2 by 80.7 km |
+| 399 to 405 | 10:50:50 to 10:50:56 | Warp | 1,000 times, 6 s real, 1 h 27 min of game time |
+| 409 | 10:50:59 | Program: execute manoeuvre node | Plane correction re-aimed after the burn: 14.5 m/s |
+| 471 | 10:52:02 | Program ended | Correction done. Orbit 11,486.1 by 84 km, inclination 2.59 degrees |
+| 475 to 485 | 10:52:05 to 10:52:15 | Warp | 1,000 times, 10 s real, 2 h 45 min of game time |
+| 486 | 10:52:16 | Situation | Enters the Mun's sphere of influence |
+| 493 | 10:52:23 | Program: execute manoeuvre node | Capture burn, 269.5 m/s retrograde, in 5,650 s |
+| 500 to 533 | 10:52:30 to 10:53:03 | Warp | 1,000 times, 33 s real, 1 h 32 min of game time; stopped by the shared alarm |
+| 609 | 10:54:19 | Situation | Captured: in orbit of the Mun. First-time award for the orbit of the Mun |
+| 618 | 10:54:29 | Program ended | Capture done: 270.6 m/s, residual 0.099. Orbit 40.4 by 40.3 km, inclination 84.93 degrees |
+| 637 | 10:54:47 | Contract | The first science sent home completes "Science data from space around the Mun" |
+| 679 to 716 | 10:55:29 to 10:56:07 | Science | Two more transmissions (the Goo and the thermometer scan) |
+
 ## The check
 
 - **The orbit:** 40.4 by 40.3 km around the Mun, both ends under 60 km, with 812 m/s of delta-v left.
@@ -89,10 +127,14 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 10:54:47 | Contract reward (Science data from space around the Mun; its advance of 19,125 was paid at 10:20:44, when the contract was accepted) | +51,425 |
 | | **Net for the step** | **+62,025** |
 
-## What went wrong, and what we changed
+## What we learned in the offline practice game
+
+The offline practice run and the battery test are described above. They showed that the charge margin was thin (410 against 330 needed) and that two batteries on the probe core are standard for every returning probe. The practice game shows no science values, so those were read on the server (below).
+
+## What went wrong on the server, and what we learned
 
 - **Sending pays little.** A sent reading is worth 35 % (Materials Study), 50 % (Temperature Scan) or 30 % (Goo) of its recovered value. A probe that comes home pays two to three times more. The orbiter is meant to be a one-way, cheap contract.
-- **Two warp end times were announced from estimates** (700 seconds off). Use the tool's own end time.
+- **Two warp end times were announced from estimates** (700 seconds off). We now use the tool's own end time.
 - **The transfer made two nodes**, and the plane correction was fixed with `ksp_plan` `correct` after the burn.
 - **2.0 science unexplained** in the totals.
 - **Pictures:** only the pad and the orbiter, no map view and no set with the panel hidden.

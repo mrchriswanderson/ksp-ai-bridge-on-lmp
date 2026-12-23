@@ -43,7 +43,7 @@ So new designs fly without crew first, and every loss is written up.
 - **A step-by-step career guide**: each step with pictures of the craft, the reasons for the design, the tools used, and the check that proves the step was done. A step is marked "proven" only when a player has completed it from the page alone.
 - **The career record**: every building upgrade, every strategy and every astronaut's whole career, kept from day one.
 - **A timeline in real time**: the server's clock runs in real time, one second of game time for each real second, and jumps ahead whenever the players warp. The [timeline]({{ '/careers/01/timeline/' | relative_url }}) shows both side by side from today: the real date, the game date, and how much of the game's time was lived and how much was warped.
-- **How to do it yourself**: what to buy and how to set it up is on the [Buy and setup]({{ '/setup/' | relative_url }}) page.
+- **How to do it yourself**: what to buy and how to set it up is on the [Setup]({{ '/setup/' | relative_url }}) page.
 
 ### Start
 

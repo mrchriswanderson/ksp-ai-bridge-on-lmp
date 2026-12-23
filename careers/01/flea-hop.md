@@ -61,8 +61,13 @@ What the runs showed:
 - **The decision:** accept the one-frame spike. The target was restated to what matters for the pilot: sampled G at most 6, the pilot's G budget at most 25 %, touchdown at most 8 m/s, parachute fully open at least 500 m above ground, and a landing on land. The server flight used run 3's settings.
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-editor.png" alt="Flea Hop 1 in the Vehicle Assembly Building: a Mk1 pod with three Goo units on a Flea booster">
-  <figcaption>Flea Hop 1 in the Vehicle Assembly Building: the Mk1 pod with three Mystery Goo units, on the Flea booster.</figcaption>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-1-vab-side.png" alt="Flea Hop 1 in the Vehicle Assembly Building, seen from the side: a Mk1 pod with three Goo units on a Flea booster">
+  <figcaption>Flea Hop 1 in the Vehicle Assembly Building, side view: the Mk1 pod with three Mystery Goo units, on the Flea booster.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-1-vab-3q.png" alt="Flea Hop 1 in the Vehicle Assembly Building, seen from the side and slightly above">
+  <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
 
 The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.
@@ -92,6 +97,26 @@ On the Career 1 server, in order:
 10. Land (about 6.6 to 7 m/s) on land by the launch pad. Run the last Goo sample "landed" (Kerbin's Shores). The descent takes 10 minutes of real time, because a server does not allow warping to be used to skip it, so the other player stays still meanwhile.
 11. `ksp_flight_save` with the recover action. The pilot is back at the Space Centre, and the second contract completes.
 12. Research: spend the science, see "The check" below.
+
+## The flight, command by command
+
+Flight time is in seconds after lift-off; UTC is the clock time. This flight used single calls and no flight plan.
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 03:54:30 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here |
+| 0 | 03:54:31 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 tonnes) |
+| 1.1 | 03:54:32 | Contract | "Launch our first vessel!" completes (2,080 funds); first-time award for the first launch |
+| 1.5 to 30.1 | 03:54:32 to 03:55:01 | First-time awards | Six awards of 9,600 funds each for the first records of altitude, speed and distance |
+| 2 | 03:54:33 | Situation | On the pad to flying |
+| 22.1 | 03:54:53 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it |
+| 57.3 | 03:55:28 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s |
+| 89.5 | 03:56:00 | Parachute | Fully deployed at 208 m/s and 5,057 m |
+| 97.6 | 03:56:08 | Parachute | Open, 12 m/s |
+| 634.5 | 04:05:05 | Landing | First-time award for the landing (1,600 funds); the parachute is cut at 67 m |
+| 637 | 04:05:08 | Situation | Flying to landed |
+| 642 | 04:05:19 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +3,501 funds |
+| after | 04:05:30 to 04:05:41 | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought |
 
 ## The check
 
@@ -130,14 +155,19 @@ Each first-time milestone also gave 2 reputation. Nothing is unexplained. The le
 
 4.5 science is left. The first probe core, the Stayputnik, is in **Basic Science** (45 science), behind Engineering 101 and Survivability: 40.5 science more is needed. Researching a node unlocks its parts with no unlock fee. In a stock career every part also has a one-time "entry cost" in funds after its node is researched; the server setting BypassEntryPurchaseAfterResearch is on, so that fee is skipped (see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)). It is only the unlock fee that is skipped: every craft still pays the normal price of its parts, when it rolls out to the pad.
 
-## What went wrong, and what we changed
+## What we learned in the offline practice game
 
-No rule was broken and no bug turned up in this step. What the practice flights taught us:
+What the practice flights taught us:
 
-- **Parachute deploy altitude:** the default (1,000 m) is too low for a hop that falls at about 205 m/s. We set 5,000 m, the maximum.
-- **Parachute shock:** the Mk16's opening shock (8 to 9 g for one frame) cannot be softened by the deploy altitude. A slower, heavier fall, or the Mk12-R drogue now unlocked by Survivability, would soften it on the next hop.
-- **Tool text:** `ksp_part_action` "Deploy Chute" on a half-open Mk16 answers "NOT DONE". The Goo's "Close" button is "Toggle Cover" (the covers were left open: the data stays, and a hop has no entry heat).
-- **Real time:** the descent took 10 minutes, because the server does not let a player skip it. Plan hops of this size around that.
+- **Parachute deploy altitude:** the practice runs showed that the default (1,000 m) is too low for a hop that falls at about 205 m/s. We set 5,000 m, the maximum.
+- **Parachute shock:** we learned that the Mk16's opening shock (8 to 9 g for one frame) cannot be softened by the deploy altitude, and the server flight showed the same spike (9.01 g). A slower, heavier fall, or the Mk12-R drogue now unlocked by Survivability, would soften it on the next hop.
+- **Tool text:** we found that `ksp_part_action` "Deploy Chute" on a half-open Mk16 answers "NOT DONE". The Goo's "Close" button is "Toggle Cover" (the covers were left open: the data stays, and a hop has no entry heat).
+
+## What went wrong on the server, and what we learned
+
+No rule was broken and no bug turned up in this step. One thing cost time:
+
+- **Real time:** the descent took 10 minutes, because the server does not let a player skip it. We now plan hops of this size around that.
 
 ## Pictures
 

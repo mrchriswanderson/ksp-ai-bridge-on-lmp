@@ -71,6 +71,26 @@ What the runs taught:
 - **The Flea haul cannot be flown with this stack.** Every burn of the top Hammer with the Flea, the probe, the radial parachutes and the battery above it went unstable at 32 to 39 km. Stopping that needs steering: a reaction wheel, or an engine that can swivel.
 - **Two parachute calls need a second between them.** The game refuses a second staging within 0.56 seconds.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-1-vab-side.png" alt="Test Hop 1 in the Vehicle Assembly Building, seen from the side: three Hammer boosters under a small probe group">
+  <figcaption>Test Hop 1 in the Vehicle Assembly Building, side view. The craft is tall and thin.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-1-vab-3q.png" alt="Test Hop 1 in the Vehicle Assembly Building, seen from the side and slightly above">
+  <figcaption>Test Hop 1, three-quarter view.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-science-hop-1-vab-side.png" alt="Science Hop 1 in the Vehicle Assembly Building, seen from the side, with the Science Jr. under the probe core">
+  <figcaption>Science Hop 1 in the Vehicle Assembly Building, side view.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-science-hop-1-vab-3q.png" alt="Science Hop 1 in the Vehicle Assembly Building, seen from the side and slightly above">
+  <figcaption>Science Hop 1, three-quarter view.</figcaption>
+</figure>
+
 Craft files: [Test-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-1.craft) (save it as `Test Hop 1.craft` in your save's `Ships/VAB` folder); [Science-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Hop-1.craft) (save it as `Science Hop 1.craft` in your save's `Ships/VAB` folder).
 
 ## What it takes to build them
@@ -105,6 +125,72 @@ On the Career 1 server, in order:
 | Science Hop 1 | 06:13 | The same stack with a Science Jr. instrument and a barometer on the probe and no Flea. See below | 06:36 |
 
 **Science Hop 1** (30 parts, 7.49 tonnes, 5,913 funds) is Test Hop 1 without the Flea, the Goo and the thermometer, with an SC-9001 Science Jr. under the probe core and a PresMat Barometer on the side. The main Hammer has 9 fins: with the fins lower on the stack, the decoupler destroyed three of eight in the practice run. It flew once on the server: apex 32,319 m; at the apex the Science Jr. and the barometer ran in the upper atmosphere ("Materials Study" 22.5 science if recovered, 7.9 if sent; "Atmospheric Pressure Scan" 10.8 if recovered, 5.4 if sent), and the Science Jr.'s door was closed before the fall. The drogue staged at 10,482 m and 205 m/s, the radials 2.4 seconds later at 10,000 m and 180 m/s, and the probe landed at 0.6 m/s.
+
+## The flights, command by command
+
+Flight time is in seconds after lift-off; UTC is the clock time. These flights used single calls and no flight plan: each row is a call and the game's own record of what it did. The Hammer boosters are stages 5, 4 and 3, the Flea is stage 2, the drogue stage 1 and the two radial parachutes stage 0.
+
+### Test Hop 1, flight 1 (04:57 UTC)
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 04:57:37 | `ksp_control` stage (5) | Lift-off: the first Hammer lights (30 parts, 7.78 tonnes) |
+| 1.4 | 04:57:39 | `ksp_control` stage (4) | **Staged 1.4 s after lift-off**, while the first Hammer still burned: the game warned it "would throw away a Hammer which has propellant". Six parts off; the second Hammer lights |
+| 25 | 04:58:03 | Flameout | The second Hammer burns out |
+| 113.5 | 04:59:31 | `ksp_control` stage (3) | After a 16.7 s pause to think: the third Hammer lights |
+| 125 | 04:59:43 | `ksp_control` stage (2) | Flea shroud jettisoned: 8 parts, 0.83 tonnes left |
+| 127 | 04:59:44 | `ksp_control` stage (1) | The drogue is staged at 287 m/s and 4,250 m (8.5 g) |
+| 128.6 | 04:59:46 | `ksp_control` stage (0) | The two radial parachutes semi-deploy at 225 m/s and 3,868 m (5.7 g): outside the contract's altitude window |
+| 167 | 05:00:24 | Parachute | Open at 3.2 m/s |
+| 958 | 05:13:36 | Parachutes | Cut at 64 m |
+| 962 | 05:13:46 | Recovery | Recovered: +3,074 funds. No contract completed |
+
+### Test Hop 1, flight 2 (05:14 UTC)
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 05:14:33 | `ksp_control` stage (5) | Lift-off |
+| 9.4 | 05:14:42 | Flameout | The first Hammer burns out |
+| 11.5 | 05:14:44 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
+| 35 | 05:15:08 | Flameout | The second Hammer burns out |
+| 80 | 05:15:53 | Contract | The altitude window of the Hammer test (30,000 to 36,000 m) is met |
+| 104.4 | 05:16:17 | `ksp_control` stage (3) | The test Hammer is staged at 32,250 m and 147.9 m/s: "Test RT-10 Hammer in flight over Kerbin" completes (22,500 funds) |
+| 115.5 | 05:16:28 | `ksp_control` stage (2) | Flea shroud jettisoned |
+| 185.4 | 05:17:38 | `ksp_control` stage (1) | The drogue at 242 m/s and 8,591 m (1.4 g) |
+| 187.4 | 05:17:40 | `ksp_control` stage (0) | The two radial parachutes at 220 m/s and 8,124 m (2.9 g): "Test Mk2-R Radial-Mount Parachute" completes (28,125 funds) |
+| 214 | 05:18:07 | Parachute | The drogue fully deployed at 80 m/s and 5,315 m |
+| 282 | 05:19:15 | Parachute | The Mk2-R pair deployed at 33 m/s and 2,814 m |
+| 1,070 | 05:32:23 | Parachutes | Cut at 318 m |
+| 1,077 | 05:32:38 | Recovery | Recovered: +3,055 funds |
+
+### Test Hop 1, flight 3 (05:41 UTC)
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 05:41:45 | `ksp_control` stage (5) | Lift-off |
+| 11.8 | 05:41:57 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
+| 130.7 | 05:43:56 | `ksp_control` stage (3) | The third Hammer is lit near the top of the climb |
+| 136 | 05:44:01 | `ksp_science` | The science experiments run |
+| 145.9 | 05:44:11 | `ksp_control` stage (2) | Flea shroud jettisoned |
+| 172.6 | 05:44:38 | `ksp_control` stage (1) | The drogue at 253 m/s and 9,427 m (1.3 g): "Test Mk12-R Radial-Mount Drogue Chute" completes (22,500 funds) |
+| 175.4 | 05:44:40 | `ksp_control` stage (0) | The two radial parachutes at 219 m/s and 8,766 m (2.7 g) |
+| 1,068 | 05:59:33 | Parachutes | Cut at 292 m |
+| 1,072 | 05:59:44 | Recovery | Recovered: +3,062 funds |
+
+### Science Hop 1 (06:13 UTC)
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 06:13:36 | `ksp_control` stage (5) | Lift-off (30 parts, 7.49 tonnes) |
+| 12.7 | 06:13:49 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
+| 102 | 06:15:18 | `ksp_control` stage (3) | The third Hammer lights (24 to 13 parts) |
+| 114 | 06:15:30 | `ksp_control` stage (2) | Six parts off (13 to 7 parts, 0.54 tonnes) |
+| 191.7 | 06:16:48 | `ksp_control` stage (1) | The drogue at 205 m/s and 10,482 m (1.3 g) |
+| 194.2 | 06:16:50 | `ksp_control` stage (0) | The two radial parachutes at 180 m/s and 10,000 m (2.5 g) |
+| 248 | 06:17:44 | Parachute | The drogue fully deployed at 65 m/s and 5,703 m |
+| 332 | 06:19:08 | Parachute | The Mk2-R pair deployed at 27 m/s and 3,205 m |
+| 1,378 | 06:36:34 | Parachutes | Cut at 707 m |
+| 1,381 | 06:36:45 | Recovery | Recovered: +3,867 funds and the science aboard |
 
 ## The check
 
@@ -145,26 +231,19 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 06:36:45 | Recovering the craft | +3,867 |
 | | **Net for the step** | **+113,502** |
 
-## What went wrong, and what we changed
+## What we learned in the offline practice game
+
+- **The Flea haul cannot be flown with this stack.** The practice runs showed that the stack tumbles whenever the top Hammer burns with the Flea group on it, so the haul was not flown on the server either. It is held until a launcher can steer (a reaction wheel, researched at the end of this step).
+- **A thin margin in the first design.** The run-7 staging was 6 m/s under the limit, so we staged the server flights at a height that leaves room.
+- **Staging is locked for 0.56 seconds** after each staging: a second call is refused with "Staging is locked right now". This is the game's own rule, not a fault, and we now keep calls at least one second apart.
+
+## What went wrong on the server, and what we learned
 
 - **A tool wait ended early on a server message (R4-386).** The server's own notice "Player-A's flight holds the warp" ended a `ksp_wait` 1.2 seconds after lift-off, and the next call staged the main Hammer while the kick Hammer still burned. The wait's reply gave no sign that its condition was not met, and the calls had been sent in one block, so they ran in order regardless. Flight 1 missed its two part tests; the probe was recovered, and the flight cost about 5,000 funds. **What we changed:** every wait now also carries a chat condition that no server message can satisfy, a stage call is sent only after the wait says its condition is met, and one call per step. The fix, in release r5, is that a server notice never ends a wait, and that an early end says so.
-- **The Flea haul was not flown.** The stack tumbles whenever the top Hammer burns with the Flea group on it. It is held until a launcher can steer (a reaction wheel, researched at the end of this step).
-- **A thin margin in the first design.** The run-7 staging was 6 m/s under the limit; the server flights staged at a height that leaves room.
-- **Staging is locked for 0.56 seconds** after each staging: a second call is refused with "Staging is locked right now". The game's own rule, not a fault: calls are kept at least one second apart.
 
 ## Pictures
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-editor.png" alt="Test Hop 1 in the Vehicle Assembly Building: three Hammer boosters under a small probe group">
-  <figcaption>Test Hop 1 in the editor.</figcaption>
-</figure>
-
-<figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-drogue.png" alt="The probe group under its drogue and radial parachutes at 3.7 km, at night">
   <figcaption>Flight 2: the probe under its parachutes at 3.7 km. It was night at the space centre.</figcaption>
-</figure>
-
-<figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-science-hop-editor.png" alt="Science Hop 1 in the Vehicle Assembly Building, with the Science Jr. under the probe core">
-  <figcaption>Science Hop 1 in the editor.</figcaption>
 </figure>

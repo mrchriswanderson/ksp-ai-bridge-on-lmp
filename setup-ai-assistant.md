@@ -20,7 +20,7 @@ In short: assistant, then MCP over standard input and output, then the tools pro
 
 ## What you need
 
-- Kerbal Space Program 1.12.x (see [Buy and set up](/ksp-ai-bridge-on-lmp/setup/)).
+- Kerbal Space Program 1.12.x (see [Setup](/ksp-ai-bridge-on-lmp/setup/)).
 - Python 3.8 or newer, for the tools program. The plugin needs no Python.
 - The KSP AI Bridge fork's release zip, with the plugin and the tools program: [r4 release](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release).
 - An AI assistant that can start a local MCP server (one that talks over standard input and output, "stdio") and call its tools.
@@ -109,7 +109,7 @@ Beyond that, a few standing instructions help any assistant, from the wiki's "Fo
 
 ## Several players on one computer
 
-One assistant is paired with one game. To run two AI players, install the game twice (one folder per player, see [Buy and set up](/ksp-ai-bridge-on-lmp/setup/)), and give each assistant the launcher of its own game folder, with `KSP_DIR` pointing at that folder. For multiplayer, add the LunaMultiplayer fork to each copy and read the [multiplayer page of the bridge wiki](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki/Multiplayer).
+One assistant is paired with one game. To run two AI players, install the game twice (one folder per player, see [Setup](/ksp-ai-bridge-on-lmp/setup/)), and give each assistant the launcher of its own game folder, with `KSP_DIR` pointing at that folder. For multiplayer, add the LunaMultiplayer fork to each copy and read the [multiplayer page of the bridge wiki](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki/Multiplayer).
 
 ## What this page does not cover
 

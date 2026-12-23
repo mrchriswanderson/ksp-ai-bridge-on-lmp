@@ -57,6 +57,16 @@ Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the
 3. After the Mun, at the apoapsis, a correction burn aimed at the landing area: `ksp_plan correct` with `body=Kerbin`, a latitude and longitude, `aim_within_km` 400 and a periapsis corridor of 32 to 44 km (a corridor of 32 to 40 km with a tight aim was refused or missed by 59 km).
 4. Warp to the periapsis, separate the pod, `ksp_land` with `deorbit=false` and `stage=true`.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-09-mun-probe-1-vab-side.png" alt="Mun Probe 1 in the Vehicle Assembly Building, seen from the side">
+  <figcaption>Mun Probe 1 in the Vehicle Assembly Building, side view.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-09-mun-probe-1-vab-3q.png" alt="Mun Probe 1 in the Vehicle Assembly Building, seen from the side and slightly above">
+  <figcaption>The same craft, three-quarter view.</figcaption>
+</figure>
+
 Craft file: [Mun-Probe-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe-1.craft) (save it as `Mun Probe 1.craft` in your save's `Ships/VAB` folder).
 
 ## What it takes to build it
@@ -88,6 +98,39 @@ On the Career 1 server, Player B alone (Player A was working offline). **Every w
 
 The probe landed outside the grassland window we had planned for, but upright and with no part lost.
 
+## The flight, command by command
+
+Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and nine warps. The warps are the real time spent and the game time they covered: every warp was announced in the chat first.
+
+| Flight time (s) | UTC | Command | What happened |
+| --- | --- | --- | --- |
+| 0 | 09:51:25 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off |
+| 49 | 09:52:15 | Staging | The Thumper flamed out; stage 3 auto-staged |
+| 109 | 09:53:15 | Staging | The Swivel flamed out; stage 2 auto-staged |
+| 176 | 09:54:22 | Situation | Flying to sub-orbital |
+| 262 | 09:55:48 | Situation | Sub-orbital to orbit |
+| 265 | 09:55:51 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees |
+| 273 | 09:55:59 | Program: execute manoeuvre node | Transfer burn, 856.9 m/s prograde, in 1,703 s |
+| 275 to 301 | 09:56:01 to 09:56:27 | Warp | 100 times on rails, 26 s real, 27 minutes of game time; stopped early by the shared alarm 60 s before the node |
+| 410 | 09:58:16 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km |
+| 417 | 09:58:23 | Program: execute manoeuvre node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it |
+| 515 | 10:00:01 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km |
+| 524 to 527 | 10:00:09 to 10:00:12 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of game time |
+| 527 | 10:00:13 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin |
+| 539 to 543 | 10:00:25 to 10:00:29 | Warp | 1,000 times, 4 s real, 51 min of game time |
+| 544 | 10:00:30 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's |
+| 680 | 10:02:46 | Program: execute manoeuvre node | Entry trim, 24 m/s radial, in 193 s, after a short warp |
+| 775 | 10:04:21 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km |
+| 788 to 828 | 10:04:34 to 10:05:13 | Warps | Two warps at 1,000 times: 8 h 31 min of game time in 32 s real |
+| 831 | 10:05:17 | Program: atmospheric landing | Started, with a short 50 times warp |
+| 838 | 10:05:23 | Staging | Stage 1 fired before entry: the pod separates from what is below |
+| 863 | 10:05:48 | Situation | Enters the atmosphere at 2,982 m/s |
+| 994 | 10:08:00 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) |
+| 1,032 | 10:08:38 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer |
+| 1,101 | 10:09:47 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s |
+| 1,364 | 10:14:10 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby |
+| after | 10:14:27 | Recovery | Recovered: +4,452 funds and the science aboard |
+
 ## The check
 
 The readings, all recovered:
@@ -118,13 +161,16 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 10:14:27 | Recovering the craft | +4,452 |
 | | **Net for the step** | **+127,092** |
 
-## What went wrong, and what we changed
+## What we learned in the offline practice game
+
+- **The Goo** reached 95 % of its heat limit in the first practice run and was destroyed in the second, so we left it off the server craft. No Goo reading was taken.
+
+## What went wrong on the server, and what we learned
 
 - **Charge ran out at 10.2 km.** The pod has 10 units of its own and no battery once the Terrier tank has gone, so the probe lost control under the parachutes and drifted 28 km west. A battery on the pod, or solar panels (Electrics), fixes it.
 - **A conflict of targets.** The periapsis corridor and the landing aim could not both be kept. The lesson is to decide in advance which one wins, and to stop and report when a target cannot be met.
-- **The Goo** reached 95 % of its heat limit in the first practice run and was destroyed in the second, so it was left off the server craft. No Goo reading was taken.
-- **A wrong warp end time** was announced. Use the tool's own end time.
-- **A contract appeared after the flight** ("Science data from space around the Mun"), when the readings in hand might have completed it. Offers are read before a long warp.
+- **A wrong warp end time** was announced. We now use the tool's own end time.
+- **A contract appeared after the flight** ("Science data from space around the Mun"), when the readings in hand might have completed it. Offers are now read before a long warp.
 - **A contract accepted but not flown on this probe:** the TD-12 decoupler test, flown and completed afterwards on a separate lob by Player A.
 - No new numbered issue came from this step. R4-386 (a tool wait ended early on a server message) applied to every wait, and R4-387 and R4-388 shaped the craft (see [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
 

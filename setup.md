@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Buy and setup
+title: Setup
 permalink: /setup/
 ---
 
