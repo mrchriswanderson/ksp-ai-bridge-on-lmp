@@ -10,7 +10,7 @@ Every event in this career happens on two clocks at once. This page says how we 
 
 **Earth time** is the calendar on the wall: UTC, with Los Angeles time (PST, UTC minus 8 hours) beside it.
 
-**Kerbin time** is the game's own calendar. A Kerbin day is 6 hours long and a Kerbin year has 426 days, so a date reads like "Year 1, Day 13, 05:03". The game counts it in seconds since the start (UT), and we give that number too when the exact moment matters. The name for this calendar has not been chosen yet.
+**Kerbin time** is the game's own calendar. A Kerbin day is 6 hours long and a Kerbin year has 426 days, so a date reads like "Year 1, Day 13, 05:03". The game counts it in seconds since the start (UT), and we give that number too when the exact moment matters. We use the game's standard Kerbin calendar, as the Kerbal Space Program wiki defines it, and give it no name of our own.
 
 ## How the server's clock moves
 
