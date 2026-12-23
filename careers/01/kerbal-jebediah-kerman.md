@@ -1,0 +1,76 @@
+---
+layout: page
+title: "Jebediah Kerman"
+permalink: /careers/01/kerbals/jebediah-kerman/
+---
+
+**Jebediah Kerman** is a pilot, one of the four kerbals on the roster when Career 1 began, and the first kerbal to fly in the career. Jebediah Kerman flew [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) to 9,841 meters on 23 December 2026, and later the same day flew [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) on the first crewed orbit of the career. Both flights were flown by Jack G, and both ended with a safe landing and a recovered craft.
+
+| Jebediah Kerman | |
+| --- | --- |
+| Role | Pilot |
+| Traits (read on 2026-12-23) | Courage 0.5, stupidity 0.5; "badass" flag set; veteran |
+| Experience (read on 2026-12-23) | Level 1, 2 experience (next level at 8) |
+| Flights | 2 |
+| On the roster | At the start of Career 1 (not hired) |
+| Status | Available at the Space Center, as of 2026-12-23 |
+
+## Contents
+
+1. [Before the program](#before-the-program)
+2. [Selection](#selection)
+3. [Flight experience](#flight-experience)
+4. [Career](#career)
+5. [Backstory (fiction)](#backstory-fiction)
+6. [Inspiration](#inspiration)
+7. [See also](#see-also)
+8. [References](#references)
+
+## Before the program
+
+In Kerbal Space Program, Jebediah Kerman is the best-known kerbal of all, and one of the four that a career starts with. Among the default male kerbals, Jebediah Kerman is the only one with the "badass" flag, which stands for a calm face in places where others look afraid. Courage and stupidity both read 0.5 for this career, in the middle of the scale. The program lists the kerbal first on the roster, so a new flight often starts with this pilot by default. In the program's fiction, Jebediah Kerman also owns a parts maker. In the stock program a lost kerbal of the original four returns after a time; in Career 1 no crew respawn is allowed, so a loss would be final.
+
+## Selection
+
+Jebediah Kerman was on the roster when Career 1 began, so there was no hire, no hire date and no cost. The [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) held four kerbals at the start, and Jebediah Kerman was the first of them to fly.
+
+## Flight experience
+
+| Flight and craft | Result | When (UTC / PST / Kerbin) |
+| --- | --- | --- |
+| 1: [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), [step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | Apex 9,841 m, back by parachute at 6.6 to 7 m/s; 7.3 % of the pilot's g budget used; recovered at 04:05 UTC | Launched 2026-12-23 03:54 UTC<br>19:54 PST on 22 December<br>Y1 D1 01:00 |
+| 2: [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | The first crewed orbit of the career, 82.2 by 77.8 km; de-orbited and landed at 0.2 m/s; 6.9 % of the g budget used | 2026-12-23 08:38 to 09:18 UTC<br>00:38 to 01:18 PST on 23 December<br>Y1 D1 05:48 to Y1 D2 00:29 |
+
+The career log holds one more entry between the two: a roll-out to the pad aboard Crew Orbiter 1 at about 08:18 UTC (00:18 PST; Year 1, Day 1, 05:24) that was recovered from the pad at 08:20 UTC (00:20 PST; Year 1, Day 1, 05:26) without launching, during the wait for the go. It is not counted as a flight in the table. Flight 1 gave 1 experience point and flight 2 another, which took Jebediah Kerman from level 0 to level 1. Before flight 2, Crew Orbiter 1 had made the same trip uncrewed, as the career's rule requires.
+
+## Career
+
+The career asked Jebediah Kerman for the first two things any program needs: a first launch, and the first orbit with a crew. Flight 1 completed the contracts "Launch our first vessel!" and "Gather scientific data from Kerbin". Flight 2 asked nothing from a contract; it was the step toward bigger crews and the first time a kerbal's life was at stake. As of 2026-12-23 Jebediah Kerman is level 1 and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table. The other pilot on the roster is [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
+
+## Backstory (fiction)
+
+This section is fiction written for this career. It is not part of Kerbal Space Program and not a record of anything real. Jebediah Kerman grew up beside a test range, where the farm dog was named Booster and the neighbors learned to ignore the noise. A job as a mail pilot ended after a flight of one bag and one very short runway, and the Space Center took the pilot on soon after. The first words on the radio at the pad are said to have been a request to go higher. The story is inspired by Alan Shepard, below, but nothing in it claims that Alan Shepard did any of it.
+
+## Inspiration
+
+This page pairs the career's first pilot, as an editorial choice, with the American astronaut [Alan Shepard](https://en.wikipedia.org/wiki/Alan_Shepard), who inspired the backstory above. Facts about Alan Shepard from Wikipedia:
+
+- Alan Shepard was a US Navy aviator who became a test pilot, and was born in 1923 and died in 1998.
+- On 5 May 1961 Alan Shepard flew Freedom 7 (Mercury-Redstone 3), the first American flight into space, a suborbital flight of about 15 minutes to an altitude of about 187 km.
+- Alan Shepard commanded Apollo 14, which flew from 31 January to 9 February 1971, and walked on the Moon.
+- On the Moon, Alan Shepard hit two golf balls, by the analysis of the film.
+
+The link between this kerbal and the real person is a choice of this site only.
+
+## See also
+
+- [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/), the other pilot
+- [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/), the scientist
+- [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/), the engineer
+- [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)
+- [The people behind the names](/ksp-ai-bridge-on-lmp/about/names/)
+
+## References
+
+1. [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) and [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/), the mission articles with the flight logs.
+2. [Alan Shepard](https://en.wikipedia.org/wiki/Alan_Shepard), Wikipedia.

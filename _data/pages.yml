@@ -26,6 +26,7 @@
     - {url: /careers/01/mun-orbiter/, title: "Step 10: the first Mun orbiter", what: "An uncrewed probe in a polar orbit of the Mun"}
     - {url: /careers/01/minmus-orbiter/, title: "Step 10b: the first Minmus orbiter", what: "An uncrewed probe in orbit of Minmus"}
     - {url: /careers/01/science-lob-2/, title: "Step 11: Science Sounding 2", what: "A sounding flight that takes four new readings"}
+    - {url: /careers/01/mun-lander-proof/, title: "Step 12: the uncrewed Mun lander proof", what: "Uncrewed Mun lander proof: full landing and return, partly successful"}
     - {url: /careers/01/minmus-lander-probe/, title: "Step 17: the first Minmus landing", what: "An uncrewed probe lands on Minmus one meter from its chosen spot"}
 - section: "Career 1: the record"
   pages:
@@ -49,3 +50,9 @@
     - {url: /careers/01/crafts/mun-orbiter-a/, title: "Mun Orbiter A", what: "First craft of Career 1 to orbit the Mun"}
     - {url: /careers/01/crafts/minmus-orbiter-m3/, title: "Minmus Orbiter M3", what: "First craft of Career 1 to orbit Minmus"}
     - {url: /careers/01/crafts/science-sounding-2/, title: "Science Sounding 2", what: "Sounding flight that earned four untouched science subjects"}
+- section: "Career 1: the kerbals"
+  pages:
+    - {url: /careers/01/kerbals/jebediah-kerman/, title: "Jebediah Kerman", what: "Pilot who flew the first hop and the first crewed orbit"}
+    - {url: /careers/01/kerbals/valentina-kerman/, title: "Valentina Kerman", what: "Pilot who was first in space in Career 1"}
+    - {url: /careers/01/kerbals/bob-kerman/, title: "Bob Kerman", what: "Scientist awaiting a first flight"}
+    - {url: /careers/01/kerbals/bill-kerman/, title: "Bill Kerman", what: "Engineer awaiting a first flight"}
