@@ -6,9 +6,9 @@ permalink: /careers/01/test-hops/
 
 # Step 4: the uncrewed test hops (Test Hop 1, three flights, and Science Hop 1)
 
-**Status:** draft   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player A, on the Career 1 server, 2026-12-23, 04:57 to 06:37 UTC   **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+**Flown:** 2026-12-23, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player A, on the Career 1 server, 2026-12-23, 04:57 to 06:37 UTC   **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-The page stays "draft" until a player repeats the step from this page alone.
+Not yet repeated by a player from this page alone.
 
 ## Goal
 

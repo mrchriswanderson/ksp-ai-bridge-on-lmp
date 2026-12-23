@@ -6,9 +6,9 @@ permalink: /careers/01/first-crewed-orbit/
 
 # Step 6: the first crewed orbit (Crew Orbiter 1)
 
-**Status:** draft   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player A, on the Career 1 server, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC, the crewed flight 08:38 to 09:18 UTC   **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+**Flown:** 2026-12-23, success: Jebediah Kerman in orbit and home safely   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player A, on the Career 1 server, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC, the crewed flight 08:38 to 09:18 UTC   **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-The page stays "draft" until a player repeats the step from this page alone.
+Not yet repeated by a player from this page alone.
 
 ## Goal
 

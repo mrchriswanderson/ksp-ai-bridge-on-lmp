@@ -6,9 +6,9 @@ permalink: /careers/01/mun-orbiter/
 
 # Step 10: the first Mun orbiter (Mun Orbiter A)
 
-**Status:** draft   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 10:43 to 10:57 UTC   **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+**Flown:** 2026-12-23, success: in orbit of the Mun, contract completed   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 10:43 to 10:57 UTC   **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-The page stays "draft" until a player repeats the step from this page alone.
+Not yet repeated by a player from this page alone.
 
 ## Goal
 

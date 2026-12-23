@@ -6,9 +6,9 @@ permalink: /careers/01/flea-hop/
 
 # Step 1: the Flea hop
 
-**Status:** draft   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)   **Flown by:** Player A, on the Career 1 server, 2026-12-23   **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+**Flown:** 2026-12-23, success: recovered, both contracts completed   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)   **Flown by:** Player A, on the Career 1 server, 2026-12-23   **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-The page stays "draft" until a player repeats the step from this page alone.
+Not yet repeated by a player from this page alone.
 
 ## Goal
 

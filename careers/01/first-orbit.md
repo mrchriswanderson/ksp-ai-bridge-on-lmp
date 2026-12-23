@@ -6,9 +6,9 @@ permalink: /careers/01/first-orbit/
 
 # Step 5: the first orbit (Orbiter 1), the lost Orbiter 2, and Science Orbiter 1
 
-**Status:** draft   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 05:20 to 08:36 UTC   **Before this:** [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+**Flown:** 2026-12-23, partly: the first orbit reached and a science lob recovered; Orbiter 2 was lost at touchdown   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 05:20 to 08:36 UTC   **Before this:** [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-The page stays "draft" until a player repeats the step from this page alone.
+Not yet repeated by a player from this page alone.
 
 ## Goal
 
