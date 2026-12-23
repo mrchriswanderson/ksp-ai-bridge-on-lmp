@@ -23,7 +23,7 @@ Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/caree
 | Bob Kerman | scientist | 0 | 0 | available | Space Center |
 | Bill Kerman | engineer | 0 | 0 | available | Space Center |
 
-Two other kerbals were lost in the offline practice game while the Hammer hop was being designed. They were never on this roster: the practice game is a separate save.
+Two other kerbals were lost in the simulator while the Hammer hop was being designed. They were never on this roster: the simulator is a separate save.
 
 ## One section per kerbal
 

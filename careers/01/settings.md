@@ -4,7 +4,7 @@ title: "Career 1: settings"
 permalink: /careers/01/settings/
 ---
 
-**Status: draft.** The settings Career 1 is planned to run with, on the r4 release of the two software forks: the LunaMultiplayer (LMP) fork and the KSP AI Bridge fork. The first daily post confirms the final values.
+The settings Career 1 runs with since its server started on 23 December 2026, on the r4 release of the two software forks: the LunaMultiplayer (LMP) fork and the KSP AI Bridge fork.
 
 Three programs have settings, and the "Whose" column says which one each belongs to:
 

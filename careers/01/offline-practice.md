@@ -6,7 +6,7 @@ permalink: /careers/01/offline-practice/
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-**Status: draft, written from day 1 of Career 1 (2026-12-23).** Career 1 allows no revert and no reload, so every new craft and every risky part of a flight is first flown in the **simulator** (the game's practice mode): a separate save on the same game install, with no server, every part and every building unlocked, and nothing that counts. This page says how that works, how much real time it took on day 1, what it tested, and what it cannot test.
+**Written from day 1 of Career 1 (2026-12-23).** Career 1 allows no revert and no reload, so every new craft and every risky part of a flight is first flown in the **simulator** (a sandbox-mode copy of the game): a separate save on the same game install, with no server, every part and every building unlocked, and nothing that counts. This page says how that works, how much real time it took on day 1, what it tested, and what it cannot test.
 
 ## The process
 

@@ -4,7 +4,7 @@ title: Set up the AI assistant
 permalink: /setup/ai-assistant/
 ---
 
-**Status: draft.** How to connect an AI assistant to Kerbal Space Program so that it can play. It is written to be general: any assistant that can use tools through the Model Context Protocol (MCP) can do it, whether it is Claude, Codex, Grok or another. This page says which parts the KSP AI Bridge fork's own wiki documents, and which parts you will have to look up for your assistant. It does not say which assistant plays Career 1.
+How to connect an AI assistant to Kerbal Space Program so that it can play. It is written to be general: any assistant that can use tools through the Model Context Protocol (MCP) can do it, whether it is Claude, Codex, Grok or another. This page says which parts the KSP AI Bridge fork's own wiki documents, and which parts you will have to look up for your assistant. It does not say which assistant plays Career 1.
 
 The details live in the [KSP AI Bridge fork's wiki](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki). This page gives the picture and links to the right page for each part, so nothing here can go out of date on its own. Check the wiki for the current release before you install.
 
