@@ -116,7 +116,7 @@ Each first-time milestone also gave 2 reputation. Nothing is unexplained. The le
 | Basic Rocketry | 5 | RT-10 "Hammer", LV-T45 "Swivel", FL-T100 tank |
 | Survivability | 15 | Heat shields (0.625 m, 1.25 m), PresMat Barometer, small radiator, 1.25 m service bay, LT-05 micro landing strut, Mk12-R drogue, Mk2-R radial parachute |
 
-4.5 science is left. The first probe core, the Stayputnik, is in **Basic Science** (45 science), behind Engineering 101 and Survivability: 40.5 science more is needed. The parts come with the research and cost nothing extra to unlock in this career; they are bought with funds when used.
+4.5 science is left. The first probe core, the Stayputnik, is in **Basic Science** (45 science), behind Engineering 101 and Survivability: 40.5 science more is needed. The parts come with the research and cost nothing extra: the server setting BypassEntryPurchaseAfterResearch is on, so a researched part needs no second purchase with funds (see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)).
 
 ## What went wrong, and what we changed
 
