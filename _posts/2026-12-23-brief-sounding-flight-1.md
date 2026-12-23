@@ -9,10 +9,10 @@ categories: brief
 
 | | |
 | --- | --- |
-| Mission | Haul an RT-5 Flea above Kerbin; test the 1.25 m heat shield landed |
+| Mission | Haul an RT-5 Flea above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds); test the 1.25 m heat shield landed |
 | Craft | Sounding Flight 1 (30 parts, 17.59 metric tons) |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 13:28 UTC (05:28 PST on 23 December); Kerbin date Year 1, Day 13, 05:29 |
+| Launched | 13:28 UTC (05:28 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 13, 05:29 |
 | Recovered | 13:39 UTC (05:39 PST on 23 December); Kerbin date Year 1, Day 13, 05:41 |
 | Apex | 60.03 km |
 | Result | Success: landed at -0.096 / -77.868, 3.2 m/s |
@@ -29,7 +29,7 @@ categories: brief
 
 **What we learned**
 
-- The recipe flown in the simulator carried over to the live flight almost exactly (apoapsis 60,834 m against 60,826 m).
+- The recipe flown in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) carried over to the live flight almost exactly (apoapsis 60,834 m against 60,826 m).
 - The shield's Run Test completes a contract on the ground as it did on the pad.
 
 **Next**: Biome Sounding 1, a splashdown flight, followed.

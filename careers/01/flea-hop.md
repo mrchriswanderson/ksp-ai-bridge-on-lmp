@@ -13,7 +13,7 @@ permalink: /careers/01/flea-hop/
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the Kerbin date beside them. A Kerbin date such as Y1 D1 01:00 reads Year 1, Day 1, 01:00 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 01:00 reads Year 1, Day 1, 01:00 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
 
 ## Mission objective
 
@@ -24,13 +24,13 @@ The first flight of the career, with the cheapest rocket the start parts allow: 
 
 It is done when the craft is recovered, the two contracts above read "Completed", and science has been spent on the first tech nodes.
 
-The career starts with K$25,000, no science and no reputation, a 30-part, 18-metric-ton craft limit (level 1 buildings) and ten parts. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in the simulator, a separate save on the same game install that never touches the server.
+The career starts with K$25,000, no science and no reputation, a 30-part, 18-metric-ton craft limit (level 1 [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/)) and ten parts. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/), a separate save on the same game install that never touches the server.
 
 ## The vehicle, and why
 
 **What the mission needs.** Contracts that ask only for a first launch and some science data from Kerbin need no orbit and no real altitude. They need a crewed pod that leaves the pad, something to measure with, and a safe landing, for as little money as possible. Ten start parts are available ([Mk1 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1_Command_Pod), KV-1 reentry module, [RT-5 Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) booster, [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute), [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), a [basic fin](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin), a girder segment, a jetpack, a personal parachute and the AI Bridge's own onboard computer). There is no decoupler, no thermometer and no probe core yet, so the choice is small.
 
-**The craft: Flea Hop 1** (6 parts, 2.59 metric tons with crew, K$3,622):
+**The craft: [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/)** (6 parts, 2.59 metric tons with crew, K$3,622):
 
 | Part | Where | Why |
 | --- | --- | --- |
@@ -164,7 +164,7 @@ What the practice flights taught us:
 
 - **Parachute deploy altitude:** the practice runs showed that the default (1,000 m) is too low for a hop that falls at about 205 m/s. We set 5,000 m, the maximum.
 - **Parachute shock:** we learned that the Mk16's opening shock (8 to 9 g for one frame) cannot be softened by the deploy altitude, and the live flight showed the same spike (9.01 g). A slower, heavier fall, or the Mk12-R drogue now unlocked by Survivability, would soften it on the next hop.
-- **Tool text:** we found that `ksp_part_action` "Deploy Chute" on a half-open Mk16 answers "NOT DONE". The Goo's "Close" button is "Toggle Cover" (the covers were left open: the data stays, and a hop has no entry heat).
+- **Tool text:** we found that `ksp_part_action` "Deploy Chute" on a half-open Mk16 answers "NOT DONE". The Goo's "Close" button is "Toggle Cover" (the covers were left open: the data stays, and a hop has no entry [heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature)).
 
 ## Anomalies in the live flight, and lessons learned
 

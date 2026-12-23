@@ -13,7 +13,7 @@ permalink: /careers/01/mun-probe/
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside them, and the Kerbin date where the flight record gives it. In the tables a Kerbin date reads "Y1 D2 01:02": Year 1, Day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours, a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead in 23 minutes of Earth time.
+Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside them, and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) where the flight record gives it. In the tables a Kerbin date reads "Y1 D2 01:02": Year 1, Day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours, a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead in 23 minutes of Earth time.
 
 Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) first.
 
@@ -45,7 +45,7 @@ Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the
 
 **Built from the lessons of the day:** parachutes in a symmetric pair, never one off-center; shield first at entry; the reaction wheel to point every burn; a limit on the Thumper's thrust, after a full-power Thumper tumbled at Mach 1 in earlier designs.
 
-**Three simulator runs came first** (a separate save with every part unlocked and no server; it does not track science, so the values were read in the live flight):
+**Three [simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) runs came first** (a separate save with every part unlocked and no server; it does not track science, so the values were read in the live flight):
 
 | Run | Craft | What it showed |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ In the live flight, Margaret H alone (Jack G was working in the simulator). **Ev
 
 | Phase | What happened (game time UT in seconds; the Kerbin date is the same moment on the Kerbin clock) |
 | --- | --- |
-| Ascent | Launch at UT 25,337 (Year 1, Day 2, 01:02). Orbit 79.7 by 78.5 km, inclination 0.24, 1,139 m/s left, heat peak 128 °C (262 °F, 401 K), 33.4 % of the part's limit (limit 927 °C / 1,700 °F), on the Science Jr. |
+| Ascent | Launch at UT 25,337 (Year 1, Day 2, 01:02). Orbit 79.7 by 78.5 km, inclination 0.24, 1,139 m/s left, [heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) peak 128 °C (262 °F, 401 K), 33.4 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the Science Jr. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest. The Goo's 1,141 K in the simulator run is a direct reading.) |
 | Transfer | 856.9 m/s at UT 27,322.9 (Year 1, Day 2, 01:35), executed with warp, 282 m/s left |
 | Free return | A node at +580 s, prograde 22 m/s; Mun pass 2,148 to 2,151 km, exit periapsis 66 km, 260 m/s left |
 | Warp 1 | To the Mun's sphere of influence, UT 27,934 to 55,562 (Year 1, Day 2, 01:45 to Day 3, 03:26; 2,228.6 km from the Mun) |
@@ -95,7 +95,7 @@ In the live flight, Margaret H alone (Jack G was working in the simulator). **Ev
 | Warp 2 | To the exit, UT 55,562 to 59,018 (Year 1, Day 3, 03:26 to 04:23). The end had been announced as about UT 57,980 (Year 1, Day 3, 04:06): the exit took longer than in practice. The rule since: announce the tool's own end time |
 | Entry trim | A 24 m/s radial correction at UT 59,347.8 (Year 1, Day 3, 04:29): periapsis 41.9 km, predicted landing -0.086 / -77.73, 236 m/s left |
 | Warps 3 and 4 | 17,000 seconds, then to 180 seconds before the air, UT 91,047 (Year 1, Day 5, 01:17). The prediction did not change |
-| Entry | Separate the pod, 2,982 m/s, heat peak 1,697 °C (3,086 °F, 1,970 K), 59.7 % of the part's limit (limit 3,027 °C / 5,480 °F), on the heat shield, 2.63 g sampled, parachutes out at 17,583 m and 357 m/s (2.4 g), fully open 998 m above ground at 84 m/s |
+| Entry | Separate the pod, 2,982 m/s, heat peak 1,697 °C (3,086 °F, 1,970 K), 59.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage, on the heat shield, 2.63 g sampled, parachutes out at 17,583 m and 357 m/s (2.4 g), fully open 998 m above ground at 84 m/s |
 | Landing | 3.3 m/s, -0.094 / -80.341, 1,566 m, on land in the highlands west of the Grasslands, upright. **28 km west of the prediction**, because the probe's own 10 units of charge ran out at 10.2 km and it could not hold the aimed attitude to the ground |
 | Recovery | UT 91,898 (Year 1, Day 5, 01:31; about 66,500 s, 18.5 hours, of game time after launch) |
 

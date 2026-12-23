@@ -9,11 +9,11 @@ permalink: /careers/01/test-hops/
 - **Flown:** 2026-12-23, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown
 - **Craft flown:** [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-1-v1.craft); [Science Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight, 2026-12-23, 04:57 to 06:37 UTC (20:57 to 22:37 PST on 22 December; Kerbin Y1 D1 02:03 to 03:43)
+- **Flown by:** Jack G, in a live flight, 2026-12-23, 04:57 to 06:37 UTC (20:57 to 22:37 PST on 22 December; Kerbin Y1 D1 02:04 to 03:43)
 - **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the Kerbin date beside them. A Kerbin date such as Y1 D1 02:03 reads Year 1, Day 1, 02:03 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 02:03 reads Year 1, Day 1, 02:03 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
 
 ## Mission objective
 
@@ -52,7 +52,7 @@ It is done when the probe is recovered and the three part-test contracts in the 
 
 Stages, top of the list last: the kick Hammer; the decoupler and the main Hammer; the decoupler and the test Hammer; the decoupler; the drogue; the radial parachutes. For the flights that carried science, a [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and a thermometer were added to the probe group. No stability assist: the stack held its heading without it, even though the build tool warns that it is aerodynamically unstable.
 
-**The craft was flown thirteen times in the simulator first** (a separate save on the same game install, with every part unlocked and no server). The runs that decided the design:
+**The craft was flown thirteen times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) first** (a separate save on the same game install, with every part unlocked and no server). The runs that decided the design:
 
 | Run | What was flown | What it showed |
 | --- | --- | --- |
@@ -122,10 +122,10 @@ In the live flights, in order:
 
 | Flight | Launch (UTC) | Launch, Los Angeles (PST) | Launch, Kerbin | What happened | Recovered | Recovered, Los Angeles (PST) | Recovered, Kerbin |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Test Hop 1, flight 1 | 04:57 | 22 Dec 20:57 | Y1 D1 02:03 | A wait ended 1.2 seconds after lift-off on a server message, and the next call staged the main Hammer too early. The apex was 18.9 km, no contract window was reached. The probe was brought down on its parachutes anyway (drogue at 4,250 m and 287 m/s, 8.5 g) and landed at 3.2 m/s | 05:13 | 22 Dec 21:13 | Y1 D1 02:20 |
+| Test Hop 1, flight 1 | 04:57 | 22 Dec 20:57 | Y1 D1 02:04 | A wait ended 1.2 seconds after lift-off on a server message, and the next call staged the main Hammer too early. The apex was 18.9 km, no contract window was reached. The probe was brought down on its parachutes anyway (drogue at 4,250 m and 287 m/s, 8.5 g) and landed at 3.2 m/s | 05:13 | 22 Dec 21:13 | Y1 D1 02:20 |
 | Test Hop 1, flight 2 | 05:14 | 22 Dec 21:14 | Y1 D1 02:20 | Hammer test completed at 05:16:17 UTC, 21:16:17 PST on 22 December (Kerbin Y1 D1 02:22; staged at 32,250 m, 147.9 m/s). Radial-parachute test completed at 05:17:40 UTC, 21:17:40 PST (Kerbin Y1 D1 02:24). Landed at 0.3 m/s | 05:32 | 22 Dec 21:32 | Y1 D1 02:39 |
-| Test Hop 1, flight 3 | 05:41 | 22 Dec 21:41 | Y1 D1 02:47 | The drogue contract, accepted before this flight. Drogue staged at 9,427 m and 253 m/s, radials at 8,766 m and 219 m/s. Apex 32,018 m. Landed at 0.4 m/s. Completed | 05:59 | 22 Dec 21:59 | Y1 D1 03:06 |
-| Science Hop 1 | 06:13 | 22 Dec 22:13 | Y1 D1 03:19 | The same stack with a Science Jr. instrument and a barometer on the probe and no Flea. See below | 06:36 | 22 Dec 22:36 | Y1 D1 03:43 |
+| Test Hop 1, flight 3 | 05:41 | 22 Dec 21:41 | Y1 D1 02:48 | The drogue contract, accepted before this flight. Drogue staged at 9,427 m and 253 m/s, radials at 8,766 m and 219 m/s. Apex 32,018 m. Landed at 0.4 m/s. Completed | 05:59 | 22 Dec 21:59 | Y1 D1 03:06 |
+| Science Hop 1 | 06:13 | 22 Dec 22:13 | Y1 D1 03:20 | The same stack with a Science Jr. instrument and a barometer on the probe and no Flea. See below | 06:36 | 22 Dec 22:36 | Y1 D1 03:43 |
 
 **Science Hop 1** (30 parts, 7.49 metric tons, K$5,913) is Test Hop 1 without the Flea, the Goo and the thermometer, with an SC-9001 Science Jr. under the probe core and a PresMat Barometer on the side. The main Hammer has 9 fins: with the fins lower on the stack, the decoupler destroyed three of eight in the practice run. It flew once in a live flight: apex 32,319 m; at the apex the Science Jr. and the barometer ran in the upper atmosphere ("Materials Study" 22.5 science if recovered, 7.9 if sent; "Atmospheric Pressure Scan" 10.8 if recovered, 5.4 if sent), and the Science Jr.'s door was closed before the fall. The drogue staged at 10,482 m and 205 m/s, the radials 2.4 seconds later at 10,000 m and 180 m/s, and the probe landed at 0.6 m/s.
 
@@ -133,7 +133,7 @@ In the live flights, in order:
 
 Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. These flights used single calls and no flight plan: each row is a call and the game's own record of what it did. The Hammer boosters are stages 5, 4 and 3, the Flea is stage 2, the drogue stage 1 and the two radial parachutes stage 0.
 
-### Test Hop 1, flight 1 (04:57 UTC, 20:57 PST on 22 December; Kerbin Y1 D1 02:03)
+### Test Hop 1, flight 1 (04:57 UTC, 20:57 PST on 22 December; Kerbin Y1 D1 02:04)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
 | --- | --- | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date
 | 1,070 | 05:32:23 | 22 Dec 21:32:23 | Y1 D1 02:38 | Parachutes | Cut at 318 m |
 | 1,077 | 05:32:38 | 22 Dec 21:32:38 | Y1 D1 02:39 | Recovery | Recovered: +K$3,055 |
 
-### Test Hop 1, flight 3 (05:41 UTC, 21:41 PST on 22 December; Kerbin Y1 D1 02:47)
+### Test Hop 1, flight 3 (05:41 UTC, 21:41 PST on 22 December; Kerbin Y1 D1 02:48)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
 | --- | --- | --- | --- | --- | --- |
@@ -180,7 +180,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date
 | 1,068 | 05:59:33 | 22 Dec 21:59:33 | Y1 D1 03:05 | Parachutes | Cut at 292 m |
 | 1,072 | 05:59:44 | 22 Dec 21:59:44 | Y1 D1 03:06 | Recovery | Recovered: +K$3,062 |
 
-### Science Hop 1 (06:13 UTC, 22:13 PST on 22 December; Kerbin Y1 D1 03:19)
+### Science Hop 1 (06:13 UTC, 22:13 PST on 22 December; Kerbin Y1 D1 03:20)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
 | --- | --- | --- | --- | --- | --- |

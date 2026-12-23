@@ -13,13 +13,13 @@ permalink: /careers/01/mun-orbiter/
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Kerbin dates are the game's own calendar, read from the game clock in the flight record: "Y1 D5 02:05" means Year 1, Day 5, 02:05 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the game's own calendar, read from the game clock in the flight record: "Y1 D5 02:05" means Year 1, Day 5, 02:05 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight.
 
 ## Mission objective
 
-Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of step 9. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The orbiter stays at the Mun: it is not meant to come back.
+Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of [step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/). (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The orbiter stays at the Mun: it is not meant to come back.
 
-It needs no new research and no new building: the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
+It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/buildings/): the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
 ## The vehicle, and why
 
@@ -41,7 +41,7 @@ It needs no new research and no new building: the [Launch Pad](https://wiki.kerb
 
 **What an orbiter cannot do.** Science Jr., thermometer and Goo each read one subject for the whole low orbit ("in space near the Mun"), not one per region. A region-by-region survey needs a different instrument (the GRAVMAX, from the Advanced Science Tech node, not yet researched).
 
-**A fix for every returning probe.** The first Mun probe ran out of electric charge 10 km above the ground. A test in the simulator put two Z-100 batteries on the probe core: at entry, peak g 3.6, charge 193 of 210 at 157 m above the ground. The hottest part was the 1.25 m heat shield, at about 1,849 °C (3,360 °F, 2,122 K), 64.3 % of the part's limit (limit 3,027 °C / 5,480 °F). Two batteries on the core are now standard for every returning probe.
+**A fix for every returning probe.** The first Mun probe ran out of electric charge 10 km above the ground. A test in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) put two Z-100 batteries on the probe core: at entry, peak g 3.6, charge 193 of 210 at 157 m above the ground. The hottest part was the 1.25 m heat shield, at about 1,849 °C (3,360 °F, 2,122 K), 64.3 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest.) Two batteries on the core are now standard for every returning probe.
 
 **The simulator run** (the same craft, in a separate save with every part unlocked): orbit 81.3 by 78.6 km, a transfer burn of 861 m/s, a Mun orbit of 46.7 by 46.6 km after a 271 m/s capture, and the three experiments sent one at a time: Materials Study 157.4 units of charge, Goo 61.2, Temperature Scan 48.9, leaving 118 of 410. The margin on charge was thin (410 against 330 needed). The simulator shows no science values, so those had to be read in the live flight.
 
@@ -72,7 +72,7 @@ In the live flight, Margaret H alone, after Jack G's flight of the same hour was
 
 | Phase | What happened |
 | --- | --- |
-| Ascent | `ksp_ascent` to 80 km. Orbit 81.3 by 78.6 km, inclination 3.51, 1,957 m/s left. Heat peak: the hottest part, Science Jr., about 130 °C (266 °F, 403 K), 33.6 % of the part's limit (limit 927 °C / 1,700 °F) |
+| Ascent | `ksp_ascent` to 80 km. Orbit 81.3 by 78.6 km, inclination 3.51, 1,957 m/s left. [Heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) peak: the hottest part, Science Jr., about 130 °C (266 °F, 403 K), 33.6 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage |
 | Transfer | `ksp_vessels` target the Mun, `ksp_plan` with `transfer` and a [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) of 40 km: a node of 857.7 m/s (burned with warp), and a 14.1 m/s plane correction |
 | Correction | After the burn, `ksp_plan` with `correct`, `body=Mun`, `periapsis_km=40` re-aimed it: 14.5 m/s. Mun periapsis 40.2 km, a polar pass. 1,083 m/s left |
 | Warps | To 60 seconds before the node, then to the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) (2,228.8 km from the Mun), with the probe core set to hibernate while warping. The announced end of the second warp was 700 seconds off |

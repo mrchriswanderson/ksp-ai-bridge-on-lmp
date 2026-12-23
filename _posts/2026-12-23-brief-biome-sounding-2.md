@@ -12,7 +12,7 @@ categories: brief
 | Mission | Land on the Highlands for new readings |
 | Craft | Biome Sounding 2 (30 parts, 16.095 metric tons) |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 14:38 UTC (06:38 PST on 23 December); Kerbin date Year 1, Day 14, 00:42 |
+| Launched | 14:38 UTC (06:38 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 14, 00:42 |
 | Recovered | 14:49 UTC (06:49 PST on 23 December); Kerbin date Year 1, Day 14, 01:00 |
 | Apex | Not recorded; the plan cut off above 265,000 m |
 | Result | Success: landed at 0.146 / -78.681 (Highlands) at 3.3 m/s |

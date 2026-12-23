@@ -5,11 +5,11 @@ date: 2026-12-23 07:34:00 +0000
 categories: news
 ---
 
-**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Orbiter 2, an uncrewed probe flown by Margaret H, was destroyed at 07:34:27 UTC (23:34:27 PST on 22 December; Year 1, Day 1, 04:40 on Kerbin), at 346 m above sea level and 4.3 m/s under a fully open parachute. No kerbal was aboard.
+**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Orbiter 2, an uncrewed probe flown by Margaret H, was destroyed at 07:34:27 UTC (23:34:27 PST on 22 December; [Year 1, Day 1, 04:40](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin), at 346 m above sea level and 4.3 m/s under a fully open parachute. No kerbal was aboard.
 
 The probe had done everything else right. It reached orbit at 79.9 by 78.5 km, burned 42.7 m/s to de-orbit, entered shield first and opened its parachute at 8,996 m. Then the bridge reported a structural failure at the Small Inline Reaction Wheel, and the game reported that the vessel had crashed through terrain.
 
-The cause was not found. The flight recorder shows the probe hanging about 32 degrees off vertical under a single parachute mounted off the center line. Eight tries to repeat the loss, in the simulator and on a second server, all landed intact. It is filed as R4-387 and stays open for the r5 release.
+The cause was not found. The flight recorder shows the probe hanging about 32 degrees off vertical under a single parachute mounted off the center line. Eight tries to repeat the loss, in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) and on a second server, all landed intact. It is filed as R4-387 and stays open for the r5 release.
 
 The new rule: returning craft carry parachutes in symmetric pairs, or one on the center line, with no part clipped into another. The roll-out cost K$7,055 and nothing was recovered. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
 

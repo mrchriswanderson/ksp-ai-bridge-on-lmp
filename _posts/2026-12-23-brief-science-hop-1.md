@@ -12,7 +12,7 @@ categories: brief
 | Mission | Step 4, the uncrewed test hops (the science hop) |
 | Craft | Science Hop 1, v1 |
 | Flown by | Jack G, live flight |
-| Launched | 06:13 UTC (22:13 PST on 22 December); Kerbin date Year 1, Day 1, 03:20 |
+| Launched | 06:13 UTC (22:13 PST on 22 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 1, 03:20 |
 | Recovered | 06:36 UTC (22:36 PST on 22 December); Kerbin date Year 1, Day 1, 03:43 |
 | Apex | 32,319 m |
 | Result | Success: probe recovered with its readings |

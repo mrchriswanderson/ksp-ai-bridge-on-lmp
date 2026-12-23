@@ -13,11 +13,11 @@ permalink: /careers/01/first-crewed-orbit/
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside them, and the Kerbin date where the flight record gives it. In the tables a Kerbin date reads "Y1 D1 05:48": Year 1, Day 1, 05:48 on the Kerbin clock (a Kerbin day has 6 hours, a year 426 days).
+Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside them, and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) where the flight record gives it. In the tables a Kerbin date reads "Y1 D1 05:48": Year 1, Day 1, 05:48 on the Kerbin clock (a Kerbin day has 6 hours, a year 426 days).
 
 ## Mission objective
 
-Put a kerbal in [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and bring the kerbal back alive: orbit above 70 km, a de-orbit burn, a landing on the target land with no part lost, and a recovered pod, with the pilot's g-forces and the heat under the limits we set. No contract of its own asked for it: the "Orbit [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)!" contract had already been completed by the uncrewed probe of step 5. The reasons are the career's: it is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1.
+Put a kerbal in [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and bring the kerbal back alive: orbit above 70 km, a de-orbit burn, a landing on the target land with no part lost, and a recovered pod, with the pilot's g-forces and the [heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) under the limits we set. No contract of its own asked for it: the "Orbit [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)!" contract had already been completed by the uncrewed probe of [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/). The reasons are the career's: it is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1.
 
 So the rule is: **the same craft flies uncrewed first, and a crew rides only a launcher that has already made the whole trip.**
 
@@ -40,7 +40,7 @@ The [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Compl
 
 The research behind it: **Flight Control** for the wheel (45 science) and **Stability** for the [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) (18 science, science 22.1 to 4.1). The launcher is the Thumper-and-Swivel line first flown by Orbiter 1. Orbiter 2's practice runs had shown that a full-power Thumper tumbled at Mach 1.0 to 1.2, so the tumble had to be designed out before a crew rode it. The fins on the lowest tank did it: without them the second stage was "unstable" by 0.47 m; with them, "stable" in every stage (0.7 m margin at Mach 1 with the Thumper full, 0.76 to 0.84 m with the Swivel stage).
 
-**Aborts.** The [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 has no action groups, and no launch escape part is researched. An abort is therefore one flight plan of two steps run 0.1 seconds apart: decouple the pod, then open all parachutes (the ascent program is stopped first). Six aborts were flown in the simulator: at 170 m (31 m/s, 1.4 g), 2,100 m, 7,000 m (the last point with the Thumper still burning), 10,100 m (coasting), 20 km (with the Swivel burning, 3.44 g) and 45 km (after the Swivel burn). All six passed: parachutes fully open at least 500 m above ground, touchdown at 4.2 m/s or less, no part destroyed. There is **no abort from orbit**: the pod has no engine, so the Swivel stage must do the de-orbit burn before the pod leaves.
+**Aborts.** The [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 has no action groups, and no launch escape part is researched. An abort is therefore one flight plan of two steps run 0.1 seconds apart: decouple the pod, then open all parachutes (the ascent program is stopped first). Six aborts were flown in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/): at 170 m (31 m/s, 1.4 g), 2,100 m, 7,000 m (the last point with the Thumper still burning), 10,100 m (coasting), 20 km (with the Swivel burning, 3.44 g) and 45 km (after the Swivel burn). All six passed: parachutes fully open at least 500 m above ground, touchdown at 4.2 m/s or less, no part destroyed. There is **no abort from orbit**: the pod has no engine, so the Swivel stage must do the de-orbit burn before the pod leaves.
 
 **Two practice round trips** (a simulator run, 06:40 to 07:25 UTC, 22:40 to 23:25 PST on 22 December; the simulator keeps its own Kerbin clock, so there is no Kerbin date):
 
@@ -84,7 +84,7 @@ Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-O
 2. Orbit **84.2 by 80.0 km**, inclination 0.64, 275 m/s left, 229 seconds after launch.
 3. `ksp_plan` with `correct` (aim: latitude -0.1, longitude -77, in 1,300 seconds, periapsis 20 to 60 km): a burn of **89.4 m/s**, periapsis 56.2 km, predicted landing -0.098 / -77.19 on land. `ksp_execute_node` with no warp, residual 0.014 m/s. (`ksp_land predict` before the burn answers "does not come down into any air"; it works after.)
 4. Separate the pod at 08:02 (00:02 PST on 23 December; Year 1, Day 1, 05:08), about 100 seconds before the air, then `ksp_attitude` retrograde.
-5. Entry: heat peak 445 °C (833 °F, 718 K), 59.8 % of the part's limit (limit 927 °C / 1,700 °F), on the battery; g 2.71 sampled. Parachutes staged at 8,105 m and 253 m/s; fully open 998 m above ground; touchdown **0.3 m/s**, 9 km west of the prediction. Recovered 08:16 (00:16 PST; Year 1, Day 1, 05:22).
+5. Entry: heat peak 445 °C (833 °F, 718 K), 59.8 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the battery (temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest); g 2.71 sampled. Parachutes staged at 8,105 m and 253 m/s; fully open 998 m above ground; touchdown **0.3 m/s**, 9 km west of the prediction. Recovered 08:16 (00:16 PST; Year 1, Day 1, 05:22).
 
 ### The crewed flight, 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December; Year 1, Day 1, 05:48 to Day 2, 00:29)
 
@@ -98,7 +98,7 @@ The go rested on three points: the simulator landings of the same probe stage ha
 2. Coast in real time, no warp, with the stability assist on. The electric charge went from 160 to 131 in 17 minutes.
 3. De-orbit: the same `ksp_plan` correction gave **78.8 m/s**, periapsis 57.0 km, predicted landing -0.099 / -77.206 (checked with `ksp_land predict` after the burn). Executed with no warp, residual 0.011 m/s.
 4. Separate the pod about 100 seconds before the air, hold retrograde.
-5. Entry: heat peak 416 °C (781 °F, 689 K), **57.4 %** of the part's limit (limit 927 °C / 1,700 °F), on the battery; g sampled at most **2.72**; per-frame peak 9.28 at the parachute's opening. Parachutes staged at 8,205 m and 259 m/s, fully open 995 m above ground. The pod hung straight under the pair.
+5. Entry: heat peak 416 °C (781 °F, 689 K), **57.4 %** of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the battery; g sampled at most **2.72**; per-frame peak 9.28 at the parachute's opening. Parachutes staged at 8,205 m and 259 m/s, fully open 995 m above ground. The pod hung straight under the pair.
 6. Touchdown **0.2 m/s** on land at -0.053 / -78.217. Electric charge 98.5 of 160, ablator 170.8 of 200, no part lost. Recovered at 09:18 (01:18 PST on 23 December; Year 1, Day 2, 00:29).
 
 ## Flight log, command by command
@@ -156,7 +156,7 @@ At 08:17:56 (00:17:56 PST on 23 December; Year 1, Day 1, 05:24) the craft was ro
 | --- | --- |
 | Orbit | 82.2 by 77.8 km, above the 70 km line |
 | Landing | on land, 0.2 m/s, no part lost, pod hanging straight |
-| Heat and g | heat peak 416 °C (781 °F, 689 K), 57.4 % of the part's limit (limit 927 °C / 1,700 °F); 2.72 g sampled; the pilot's G budget used 6.9 % (limit we set 25 %) |
+| Heat and g | heat peak 416 °C (781 °F, 689 K), 57.4 % of the part's limit (from the percentage; limit 927 °C / 1,700 °F); 2.72 g sampled; the pilot's G budget used 6.9 % (limit we set 25 %) |
 | Jebediah Kerman | level 0, 1 experience before; **level 1, 2 experience** after (next level at 8) |
 | Program totals: funds, science and reputation | K$310,754 / 16.1 / (about 109) before; K$313,353 / 38.6 / 109 after |
 

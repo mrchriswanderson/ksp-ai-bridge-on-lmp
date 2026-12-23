@@ -13,7 +13,7 @@ permalink: /careers/01/hammer-hop/
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the Kerbin date beside them. A Kerbin date such as Y1 D1 01:40 reads Year 1, Day 1, 01:40 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 01:40 reads Year 1, Day 1, 01:40 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
 ## Mission objective
 
 Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where the game counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)):
@@ -51,7 +51,7 @@ Stages: stage 2 the Hammer, stage 1 the decoupler, stage 0 the parachute. The [t
 
 **What it cost to unlock.** Engineering 101 (the decoupler and the thermometer) and Basic Rocketry (the Hammer): 10 science, and no funds. On this server a researched part needs no second purchase (the game setting "No entry purchase required on research", see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)), so the parts' one-time unlock fees (K$1,600, K$2,500 and K$1,200) were not charged: the server's funds record shows no such charge. Only the unlock fee is skipped: the craft still paid the normal price of its parts when it rolled out (K$3,432 in the server's record).
 
-**The craft was flown seven times in the simulator first.** The simulator is a separate save on the same game install, with no server and no consequences. Its runs, in order:
+**The craft was flown seven times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) first.** The simulator is a separate save on the same game install, with no server and no consequences. Its runs, in order:
 
 | Run | Result | What it showed |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ What the runs taught:
 
 - **Recovery pays full value; sending home does not.** A recovered crew report is worth 5 science, a recovered Mystery Goo 10, a thermometer scan 8. Sent by radio, the goo gives 3 and the thermometer 4. So the craft carries no antenna and the data comes home with the pilot.
 - **The decoupler is not optional**, and **a parachute step must never depend on one condition.** The two losses in the simulator came from this.
-- **The kerbal's g-force at the parachute's opening** (6.6 to 7.0 g for one frame) is above the 6 g target but the pilot's G budget used was about 1 %. As in step 1 we accept the one-frame peak.
+- **The kerbal's g-force at the parachute's opening** (6.6 to 7.0 g for one frame) is above the 6 g target but the pilot's G budget used was about 1 %. As in [step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) we accept the one-frame peak.
 - **The Mystery Goo's cover** is closed with "Toggle Cover" after its run, or the open door takes the heat of re-entry. The goo has to be run by name, because the generic science run skips it as "already holds data".
 - **A reading taken at 70.0 km was only 51 seconds from the apex and too near the line.** In the live flight the readings were taken later, at 77.7 km.
 
@@ -137,7 +137,7 @@ Read from the game:
 | Apex | 80.1 km (target: at least 78 km) |
 | Space reached | 130 s after lift-off |
 | G | entry sampled about 4 to 5 g; one-frame peak 6.70 g at the parachute's full opening (141 m/s, 996 m above ground); the pilot's G budget used 0.9 % |
-| Heat | the hottest instrument was the 2HOT thermometer's skin: 225 °C (437 °F, 498 K), 41.5 % of the part's limit (limit 927 °C / 1,700 °F), 63 s after lift-off, just after the decoupler dropped the fins. On the way down it peaked at 189 °C (372 °F, 462 K), 38.5 % of its limit, at 871 m/s and 23 km. The three fins, dropped at 59 s, were hotter before that, at 58.4 % of their own limit. The pod's own skin peaked at 15.5 % of its limit |
+| [Heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) | the hottest instrument was the 2HOT thermometer's skin. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest.) Peak 225 °C (437 °F, 498 K), 41.5 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, 63 s after lift-off, just after the decoupler dropped the fins. On the way down it peaked at 189 °C (372 °F, 462 K), 38.5 % of its limit, from the percentage, at 871 m/s and 23 km. The three fins, dropped at 59 s, were hotter before that, at 58.4 % of their own limit. The pod's own skin peaked at 15.5 % of its limit |
 | Touchdown | about 5.6 m/s, on land (target: 8) |
 | Electric charge | 47 of 50 at touchdown |
 | Science recovered | Crew Report 5, Temperature Scan 8, Mystery Goo 10: 23 science from space low |
@@ -154,7 +154,7 @@ Where the funds came from, from the server's record of every change (K$86,832 at
 | Recovering the craft | +K$2,690 |
 | **Total** | **+K$137,152** |
 
-**Research and buildings bought afterwards, 04:43 to 04:44 UTC (20:43 to 20:44 PST on 22 December; Kerbin Y1 D1 01:49 to 01:50):**
+**Research and [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) bought afterwards, 04:43 to 04:44 UTC (20:43 to 20:44 PST on 22 December; Kerbin Y1 D1 01:49 to 01:50):**
 
 | What | Cost | What it gives |
 | --- | --- | --- |

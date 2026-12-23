@@ -9,10 +9,10 @@ categories: brief
 
 | | |
 | --- | --- |
-| Mission | Test a 1.875 m heat shield splashed down at Kerbin |
+| Mission | Test a 1.875 m heat shield splashed down at [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) |
 | Craft | Shield Sounding 1 (27 parts, 17.165 metric tons) |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 15:01 UTC (07:01 PST on 23 December); Kerbin date Year 1, Day 14, 01:12 |
+| Launched | 15:01 UTC (07:01 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 14, 01:12 |
 | Recovered | 15:10 UTC (07:10 PST on 23 December), from the water; Kerbin date Year 1, Day 14, 01:23 |
 | Apex | Cut-off apoapsis 60.8 km |
 | Result | Success: splashed down at -0.097 / -72.278 at 4.0 m/s |

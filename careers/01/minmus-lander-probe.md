@@ -15,21 +15,21 @@ permalink: /careers/01/minmus-lander-probe/
 
 (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Kerbin dates are the game's own calendar, read from the game clock in the flight record: "Y1 D14 02:00" means Year 1, Day 14, 02:00 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 30 minutes of Earth time and about 25 Kerbin days.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the game's own calendar, read from the game clock in the flight record: "Y1 D14 02:00" means Year 1, Day 14, 02:00 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 30 minutes of Earth time and about 25 Kerbin days.
 
 ## Mission objective
 
 Land an uncrewed [space probe](https://en.wikipedia.org/wiki/Space_probe) on [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), as a [lander](https://en.wikipedia.org/wiki/Lander_%28spacecraft%29) that touches down gently on a flat spot, and send two science readings home from the ground. The probe stays on Minmus: it is not meant to come back.
 
-Two first-time awards were in reach: Suborbit (Minmus), paid when the descent begins, and Landing (Minmus), paid at touchdown. Step 10b had already given the flyby and the orbit of Minmus, so the entry to Minmus's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) paid nothing this time.
+Two first-time awards were in reach: Suborbit (Minmus), paid when the descent begins, and Landing (Minmus), paid at touchdown. [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) had already given the flyby and the orbit of Minmus, so the entry to Minmus's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) paid nothing this time.
 
-The planned site was the Greater Flats of Minmus (latitude -32.58, longitude 19.10), a flat plain that had been rehearsed in the simulator. A go/no-go gate stood before the landing: land only with a 15 percent fuel margin over the landing burn that the planner predicted. The gate ruled that site out in the live flight (see the flight profile), and the probe landed on the Midlands at latitude 0, longitude 160 instead.
+The planned site was the Greater Flats of Minmus (latitude -32.58, longitude 19.10), a flat plain that had been rehearsed in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/). A go/no-go gate stood before the landing: land only with a 15 percent fuel margin over the landing burn that the planner predicted. The gate ruled that site out in the live flight (see the flight profile), and the probe landed on the Midlands at latitude 0, longitude 160 instead.
 
 No contract was offered for a landing, so none was accepted for this flight.
 
 ## The vehicle, and why
 
-**Minmus Lander Probe 2** (30 parts, 17.96 metric tons, K$16,270; 5,323 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in a vacuum by the build tool's count, 1,417 m/s left in the 80 km orbit of Kerbin), from the top:
+**Minmus Lander Probe 2** (30 parts, 17.96 metric tons, K$16,270; 5,323 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in a vacuum by the build tool's count, 1,417 m/s left in the 80 km orbit of [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -159,7 +159,7 @@ Every change of funds the server recorded for this flight, in order. The two pla
 
 | UTC | Los Angeles (PST) | Kerbin date | What | Funds |
 | --- | --- | --- | --- | --- |
-| 15:47:13 | 23 Dec 07:47:13 | not recorded | Rolling the craft out to the pad | -K$16,270 |
+| 15:47:13 | 23 Dec 07:47:13 | Y1 D14 02:00 | Rolling the craft out to the pad | -K$16,270 |
 | 16:11:28 | 23 Dec 08:11:28 | Y1 D38 04:16 | First-time award (Suborbit of Minmus) | +K$29,000 |
 | 16:14:12 | 23 Dec 08:14:12 | Y1 D38 04:18 | First-time award (Landing on Minmus) | +K$34,800 |
 |  |  |  | **Net for the step** | **+K$47,530** |

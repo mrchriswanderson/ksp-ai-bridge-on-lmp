@@ -12,7 +12,7 @@ categories: brief
 | Mission | Step 4, the uncrewed test hops (flight 2 of 3) |
 | Craft | Test Hop 1, v1 |
 | Flown by | Jack G, live flight |
-| Launched | 05:14 UTC (21:14 PST on 22 December); Kerbin date Year 1, Day 1, 02:20 |
+| Launched | 05:14 UTC (21:14 PST on 22 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 1, 02:20 |
 | Recovered | 05:32 UTC (21:32 PST on 22 December); Kerbin date Year 1, Day 1, 02:39 |
 | Apex | About 32.3 km |
 | Result | Success: the Hammer test and the radial parachute test completed |

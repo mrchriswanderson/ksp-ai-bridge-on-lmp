@@ -13,7 +13,7 @@ permalink: /careers/01/science-lob-2/
 - **Before this:** [Step 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Kerbin dates are the game's own calendar, read from the game clock in the flight record: "Y1 D13 04:46" means Year 1, Day 13, 04:46 (a Kerbin day has 6 hours and a year 426 days). This flight had almost no warp, so the two clocks ran side by side.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the game's own calendar, read from the game clock in the flight record: "Y1 D13 04:46" means Year 1, Day 13, 04:46 (a Kerbin day has 6 hours and a year 426 days). This flight had almost no warp, so the two clocks ran side by side.
 
 ## Mission objective
 
@@ -43,7 +43,7 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
 
 **What changed from Science Orbiter 1 and TD-12 Test Sounding.** The [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and two [basic fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) came out. A second Science Jr., the barometer and the spare TD-12 went in, which is 30 parts again. The extra instruments cost delta-v: after the ascent cut-off 574 m/s were left, against 698 m/s on Science Orbiter 1.
 
-**Options tried in the simulator.**
+**Options tried in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).**
 
 - **Spare decoupler above both instruments (run 1).** Staged after touchdown, it threw off 9 parts, both Science Jr. units and all their data. A recovery would have lost the science. In run 2 the spare sits below Science Jr. B and above the shield: staged on the ground, only the decoupler and the shield came off (11 to 9 parts, 1.05 to 0.72 metric tons), and every instrument kept its data.
 - **Cut-off by a wait and a separate throttle call (run 1).** The apoapsis overshot to 303 km and the landing fell on mountains. In run 2 the whole ascent is a flight plan, with the cut-off at 265.23 km and 575 m/s left.
@@ -110,7 +110,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. One flight plan
 - **Ascent:** apoapsis 265.26 km, 574 m/s left (the plan was to stay between 255 and 275 km with at least 520 m/s).
 - **Aim:** one burn of 175 m/s, then the prediction read after it. The landing was on the Grasslands, at -0.089 / -77.217, where the prediction (-0.092 / -77.22) had put it.
 - **Touchdown:** 3.6 m/s (the limit we set was 5 m/s). Max q 47.2 kPa; peak g 13.0, a probe's profile.
-- **Heat:** the hottest part in the flight record was the 1.25 m heat shield during the entry, at 12:57:19 UTC (04:57:19 PST, Y1 D13 04:57): about 1,499 °C (2,730 °F, 1,772 K), 53.7 % of the part's limit (limit 3,027 °C / 5,480 °F). The airstream lines show Science Jr. at 25 °C (77 °F, 298 K), against its limit of 927 °C (1,700 °F, 1,200 K). No part was lost.
+- **[Heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature):** the hottest part in the flight record was the 1.25 m heat shield during the entry, at 12:57:19 UTC (04:57:19 PST, Y1 D13 04:57): about 1,499 °C (2,730 °F, 1,772 K), 53.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest.) The airstream lines show Science Jr. at 25 °C (77 °F, 298 K), against its limit of 927 °C (1,700 °F, 1,200 K). No part was lost.
 - **Science per experiment**, all recovered:
 
 | Experiment and subject | Recovered |

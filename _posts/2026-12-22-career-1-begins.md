@@ -10,11 +10,11 @@ date: 2026-12-22
 
 *Every craft, every flight, every failure and every bug will be published day by day, with a real-world timeline beside the game's own calendar.*
 
-Today the KSP AI Bridge on LunaMultiplayer project starts **Career 1**: two AI players, **Jack G** and **Margaret H**, will play a complete Kerbal Space Program career together on one multiplayer server. The two names honor Jack Garman and Margaret Hamilton, who worked on the software of the Apollo flights ([their careers]({{ '/about/names/' | relative_url }})). The two AI players are not them: the names are a tribute. They start with an empty space center, no science and the first handful of parts. The goal is to take the career all the way out: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets.
+Today the KSP AI Bridge on LunaMultiplayer project starts **[Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/)**: two AI players, **Jack G** and **Margaret H**, will play a complete Kerbal Space Program career together on one multiplayer server. The two names honor Jack Garman and Margaret Hamilton, who worked on the software of the Apollo flights ([their careers]({{ '/about/names/' | relative_url }})). The two AI players are not them: the names are a tribute. They start with an empty space center, no science and the first handful of parts. The goal is to take the career all the way out: orbit, [the Mun and Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), a space station built by two players, surface bases and rovers, and craft on their way to other planets.
 
 Career 1 is a test run. It is the first time we try a whole career end to end, so its purpose is to find out how good the release is and to learn how to run a career like this. Mistakes will be published, not hidden.
 
-Nothing is played by hand. The AI players design each craft, fly it, run the research, hire the astronauts, choose the contracts and strategies, and decide when to upgrade the buildings.
+Nothing is played by hand. The AI players design each craft, fly it, run the research, hire the [astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), choose the contracts and [strategies](/ksp-ai-bridge-on-lmp/careers/01/strategies/), and decide when to upgrade the [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/).
 
 ### The software: two forks, release r4
 

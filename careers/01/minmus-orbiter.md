@@ -13,7 +13,7 @@ permalink: /careers/01/minmus-orbiter/
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Kerbin dates are the game's own calendar, read from the game clock in the flight record: "Y1 D6 03:28" means Year 1, Day 6, 03:28 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 14 minutes of Earth time and about 7 Kerbin days.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the game's own calendar, read from the game clock in the flight record: "Y1 D6 03:28" means Year 1, Day 6, 03:28 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 14 minutes of Earth time and about 7 Kerbin days.
 
 ## Mission objective
 
@@ -21,7 +21,7 @@ Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wik
 
 Three first-time awards were in reach on the way: [Flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) (Minmus) at the entry to Minmus's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence), Science (Minmus) at the first send, and Orbit (Minmus) at the capture.
 
-It needs no new research and no new building: the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
+It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/buildings/): the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
 ## The vehicle, and why
 
@@ -37,11 +37,11 @@ It needs no new research and no new building: the [Launch Pad](https://wiki.kerb
 | 6 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries, on the Terrier tank | 610 units of electric charge with the core's own 10: the radio is the hungry part |
 | [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler, 2 x FL-T400, LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
 | TD-12 decoupler, BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) | The first stage |
-| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | Stability, as in steps 9 and 10 |
+| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | Stability, as in steps [9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) and [10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) |
 
 **Why this craft.** A Science Jr. can be read once: after a send it is "inoperable (needs a scientist to restore)". Two sets of readings, one high above Minmus and one in the low orbit, therefore need two Science Jr. The thermometer stays ready after a send, so one is enough. The radio is the limit: the first set (Materials Study, Goo and Temperature Scan) cost 267.6 units of charge in the simulator, and a second one did not fit in 410 units. So M3 drops the two [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) (the worst science per unit of charge) and uses their two part slots for two more batteries.
 
-**The options we tried in the simulator** (a separate save, with every part unlocked):
+**The options we tried in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)** (a separate save, with every part unlocked):
 
 | Craft | Parts | Mass | Price | What it showed |
 | --- | --- | --- | --- | --- |
