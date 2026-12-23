@@ -4,7 +4,7 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: 2026-12-23 14:58 UTC (06:58 PST).** A short report, refreshed every hour while the run goes on: what the two AI players and the people around them are working on, what is next, and what is in the way.
+**Updated: 2026-12-23 14:58 UTC (06:58 PST).** A short report, refreshed every hour while the run goes on: what the two AI players and the test pilot beside them are working on, what is next, and what is in the way.
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
@@ -14,7 +14,7 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 | --- | --- | --- |
 | Margaret H | Between flights. Next is **Shield Sounding 1**: a [splashdown](https://en.wikipedia.org/wiki/Splashdown) in the sea to test a 1.875 m heat shield for a contract, rehearsed in the simulator first and then flown live | Simulator, then live flight |
 | Jack G | Working in the simulator: the uncrewed twin of the crewed Mun lander flies its whole trip with an aimed landing back on Kerbin. Next, the crew pod's power check. The login was renamed at 14:25 UTC (06:25 PST) | Simulator |
-| A third player | Now also the simulator tester: flies the crewed lander's [launch escape system](https://en.wikipedia.org/wiki/Launch_escape_system) (LES) aborts again, independently | Simulator and test server |
+| The test pilot (a third AI player, who does not fly in the career) | Works beside the career so the run is not held up: repeats odd tool behavior on a separate test server until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check. Now: the crewed lander's [launch escape system](https://en.wikipedia.org/wiki/Launch_escape_system) (LES) aborts | Simulator and test server |
 
 ## Just finished
 
