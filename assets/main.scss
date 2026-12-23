@@ -1,9 +1,9 @@
 ---
-# The site's stylesheet: the minima theme, then the colour themes (Light, Dark, Device).
+# The site's stylesheet: the minima theme, then the color themes (Light, Dark, Device).
 ---
 @import "minima";
 
-@mixin dark-colours {
+@mixin dark-colors {
   color: #d9dde3;
   background-color: #15181c;
   body { color: #d9dde3; background-color: #15181c; }
@@ -34,9 +34,9 @@
   .theme-gear-menu button:hover, .theme-gear-menu button:focus { background-color: #2c3138; }
 }
 
-html[data-theme="dark"] { @include dark-colours; }
+html[data-theme="dark"] { @include dark-colors; }
 @media (prefers-color-scheme: dark) {
-  html:not([data-theme="light"]) { @include dark-colours; }
+  html:not([data-theme="light"]) { @include dark-colors; }
 }
 
 /* A picture and its caption are one framed unit, the caption under the picture. */
