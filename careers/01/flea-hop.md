@@ -79,7 +79,7 @@ The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/k
 
 | | Flea Hop 1 |
 | --- | --- |
-| Total cost | K$3,622 by the build tool; K$3,657 paid at roll-out with Jebediah Kerman aboard (K$35 more than uncrewed); K$3,500.57 comes back at recovery |
+| Total cost | K$3,622 by the build tool; K$3,657 paid at roll-out with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard (K$35 more than uncrewed); K$3,500.57 comes back at recovery |
 | Research | None: every part is in the starting set (Mk1 Command Pod, Mk16 Parachute, RT-5 Flea, Mystery Goo) |
 | Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (30 parts, 18 metric tons; the craft is 6 parts, 2.59 metric tons) |
 | Also needed | A pilot, for the stability assist. In the editor: Flea thrust 40 %, parachute deploy altitude 5,000 m |

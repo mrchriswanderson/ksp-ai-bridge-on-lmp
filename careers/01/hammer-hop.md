@@ -87,7 +87,7 @@ Craft file: [Hammer-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-H
 
 | | Hammer Hop 1 |
 | --- | --- |
-| Total cost | K$3,397 by the build tool; K$3,432 paid at roll-out with Valentina Kerman aboard; K$2,690.08 comes back at recovery |
+| Total cost | K$3,397 by the build tool; K$3,432 paid at roll-out with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard; K$2,690.08 comes back at recovery |
 | Research | 10 science: Engineering 101 (5; the TD-12 decoupler and the 2HOT thermometer) and Basic Rocketry (5; the RT-10 Hammer). No funds: see "What it cost to unlock" above |
 | Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (the craft is 9 parts, 4.63 metric tons). Mission Control level 2 (K$75,000) to hold the two contracts it completes ("Escape the atmosphere!" and the Mk16 parachute haul) |
 | Also needed | A pilot. In the editor: Hammer thrust 40 %. Before launch: accept "Escape the atmosphere!" and the Mk16 parachute contract |

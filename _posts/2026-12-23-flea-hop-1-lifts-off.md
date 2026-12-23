@@ -5,7 +5,7 @@ date: 2026-12-23 03:54:00 +0000
 categories: news
 ---
 
-**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) lifted off at 03:54 UTC (19:54 PST on 22 December; [Year 1, Day 1, 01:00](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin) with Jebediah Kerman aboard, flown by Jack G, and climbed to an apex of 9,841 m before coming home under a parachute. It is the first rocket of [Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/), and it was a live flight with no revert allowed.
+**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) lifted off at 03:54 UTC (19:54 PST on 22 December; [Year 1, Day 1, 01:00](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin) with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard, flown by Jack G, and climbed to an apex of 9,841 m before coming home under a parachute. It is the first rocket of [Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/), and it was a live flight with no revert allowed.
 
 The pod landed upright on land beside the launch pad at about 6.6 to 7 m/s and was recovered at 04:05 UTC (20:05 PST; Year 1, Day 1, 01:11). Two contracts were completed: "Launch our first vessel!" and "Gather scientific data from Kerbin."
 

@@ -6,7 +6,7 @@ permalink: /careers/01/first-crewed-orbit/
 
 # Step 6: the first crewed orbit (Crew Orbiter 1)
 
-- **Flown:** 2026-12-23, success: Jebediah Kerman in orbit and home safely
+- **Flown:** 2026-12-23, success: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in orbit and home safely
 - **Craft flown:** [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Orbiter-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Jack G, in a live flight, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December; Year 1, Day 1, 04:41 to 05:22 on the Kerbin clock), the crewed flight 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December; Year 1, Day 1, 05:48 to Day 2, 00:29)

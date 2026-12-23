@@ -4,7 +4,7 @@ title: "Crew Orbiter 1"
 permalink: /careers/01/crafts/crew-orbiter-1/
 ---
 
-**Crew Orbiter 1** was the one-seat capsule launcher that took the first kerbal into orbit in Career 1 and brought the kerbal home alive. A 24-part vehicle with a Thumper booster and a Swivel second stage, it flew uncrewed first, to prove the whole trip, and then crewed with the pilot Jebediah Kerman. Both flights were flown by Jack G on 23 December 2026. The crewed flight reached an orbit of 82.2 by 77.8 km and landed on land at 0.2 m/s with no part lost.
+**Crew Orbiter 1** was the one-seat capsule launcher that took the first kerbal into orbit in Career 1 and brought the kerbal home alive. A 24-part vehicle with a Thumper booster and a Swivel second stage, it flew uncrewed first, to prove the whole trip, and then crewed with the pilot [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/). Both flights were flown by Jack G on 23 December 2026. The crewed flight reached an orbit of 82.2 by 77.8 km and landed on land at 0.2 m/s with no part lost.
 
 | Crew Orbiter 1 | |
 | --- | --- |

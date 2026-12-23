@@ -18,10 +18,10 @@ Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/caree
 
 | Name | Role | Level | Flights | Status now | Where |
 | --- | --- | --- | --- | --- | --- |
-| Jebediah Kerman | pilot | 1 (2 experience; next level at 8) | 2 | available | Space Center |
-| Valentina Kerman | pilot | 0 (1 experience; next level at 2) | 1 | available | Space Center |
-| Bob Kerman | scientist | 0 | 0 | available | Space Center |
-| Bill Kerman | engineer | 0 | 0 | available | Space Center |
+| [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) | pilot | 1 (2 experience; next level at 8) | 2 | available | Space Center |
+| [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) | pilot | 0 (1 experience; next level at 2) | 1 | available | Space Center |
+| [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 0 | 0 | available | Space Center |
+| [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) | engineer | 0 | 0 | available | Space Center |
 
 Two other kerbals were lost in the simulator while the Hammer hop was being designed. They were never on this roster: the simulator is a separate save.
 

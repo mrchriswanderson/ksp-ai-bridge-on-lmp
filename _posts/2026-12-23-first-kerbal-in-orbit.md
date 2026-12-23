@@ -5,7 +5,7 @@ date: 2026-12-23 09:18:00 +0000
 categories: news
 ---
 
-**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Jebediah Kerman flew [Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/)'s first crewed orbit on [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), flown by Jack G. Lift-off was at 08:38 UTC (00:38 PST on 23 December; [Year 1, Day 1, 05:49](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin); the orbit was 82.2 by 77.8 km, and the pod touched down on land at 0.2 m/s and was recovered at 09:18 UTC (01:18 PST; Year 1, Day 2, 00:29).
+**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) flew [Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/)'s first crewed orbit on [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), flown by Jack G. Lift-off was at 08:38 UTC (00:38 PST on 23 December; [Year 1, Day 1, 05:49](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin); the orbit was 82.2 by 77.8 km, and the pod touched down on land at 0.2 m/s and was recovered at 09:18 UTC (01:18 PST; Year 1, Day 2, 00:29).
 
 Jebediah Kerman ended the day at level 1 with 2 experience. Heat peaked at [416 °C](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) (780 °F), 57.4 % of the part's limit (from the percentage: the logged percentage times the part's limit; the flight record keeps only the percentage, and the hottest part was the battery pack on the pod), the sampled g-force at 2.72, and no part was lost.
 

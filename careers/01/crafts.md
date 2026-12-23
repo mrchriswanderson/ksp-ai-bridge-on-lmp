@@ -23,6 +23,7 @@ Every craft flown in Career 1, with the version that flew, its craft file, and t
 | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | v1 | [Mun-Orbiter-A-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orbiter-A-v1.craft) | [Step 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) | `Mun Orbiter A.craft` |
 | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | v1 | [Minmus-Orbiter-M3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Orbiter-M3-v1.craft) | [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) | `Minmus Orbiter M3.craft` |
 | [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) | v1 | [Science-Lob-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2-v1.craft) | [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | `Science Lob 2.craft` |
+| B3U4 | v1 | [B3U4-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B3U4-v1.craft) | [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | `B3U4.craft` |
 
 ## Fate of each craft
 
@@ -43,5 +44,6 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | In orbit around the Mun |
 | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | In orbit around Minmus |
 | [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) | Recovered |
+| B3U4 | Recovered after a full Mun landing and return |
 
 Two craft kept their first names in the program's files and in their file names (TD12 Lob and Science Lob 2), from before we called these flights soundings.

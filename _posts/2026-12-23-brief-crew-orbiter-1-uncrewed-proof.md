@@ -31,6 +31,6 @@ categories: brief
 
 - Read the landing prediction after the burn, not before (R4-389).
 
-**Next**: the crewed flight with Jebediah Kerman launched at 08:38 UTC (00:38 PST; Year 1, Day 1, 05:49).
+**Next**: the crewed flight with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) launched at 08:38 UTC (00:38 PST; Year 1, Day 1, 05:49).
 
 *Related:* [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
