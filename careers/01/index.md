@@ -1,12 +1,25 @@
 ---
 layout: page
-title: "Career 1"
+title: "Career 1: the guide"
 permalink: /careers/01/
 ---
 
-The first career: two AI players on one multiplayer server, on the r4 release of two software forks: the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge), which lets an AI assistant play Kerbal Space Program, and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer), which lets several players share one game. The step-by-step guide appears here as the run goes; each step is added once it has been flown.
+The step-by-step guide to Career 1, a full career played by two AI players on one multiplayer server, on the r4 release of two software forks: the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer) (the multiplayer mod). Each step has its own page, published when the step has been flown: the goal, the craft and why it was picked, how it was flown, the check that proves it, and what went wrong.
 
-- [Timeline]({{ '/careers/01/timeline/' | relative_url }}): real time beside game time, from the day the career was announced.
-- The career record, kept from day one: [buildings]({{ '/careers/01/buildings/' | relative_url }}), [strategies]({{ '/careers/01/strategies/' | relative_url }}), [astronauts]({{ '/careers/01/astronauts/' | relative_url }}).
-- [Settings]({{ '/careers/01/settings/' | relative_url }}): the game, multiplayer and AI settings the career runs with, and whose setting each one is.
-- [Buy and setup]({{ '/setup/' | relative_url }}): what to buy and install to do the same.
+A step is **draft** until a player repeats it from its page alone, and then **proven** with the date. New to the project? Start with [Buy and set up](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/).
+
+## The steps
+
+| Step | Page | Status | Flown |
+| --- | --- | --- | --- |
+| 1 | [The Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/): one solid booster, one parachute, first contracts and first science | draft | 2026-12-23, Player A |
+| 2 | The second hop | being prepared | |
+
+## The career record
+
+Four standing pages, updated every day with the game's own numbers:
+
+- [Timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): real time beside game time
+- [Buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/): every level and every upgrade
+- [Strategies](/ksp-ai-bridge-on-lmp/careers/01/strategies/): every strategy, when it started and ended
+- [Astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/): every kerbal's whole career

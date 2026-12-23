@@ -4,31 +4,67 @@ title: "Career 1: astronauts"
 permalink: /careers/01/astronauts/
 ---
 
-**Status: skeleton, no values yet.** Every kerbal who is ever on the roster in Career 1, one section each, from the day they are hired or rescued to now. It is updated at the end of every day of the run from the game's own crew list and from the flight records, never from memory.
+Every kerbal who is ever on the roster in Career 1, one section each, from the day they are hired or rescued to now. It is updated at the end of every day of the run from the game's own crew list and from the flight records, never from memory.
 
 Career 1 runs with no crew respawn: a kerbal who is lost stays lost. Each loss gets a certificate page, linked from the kerbal's section and from that day's post.
 
 Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the game date and the real date (UTC).
 
+**Last read:** 2026-12-23, after step 1. The Astronaut Complex is at level 1: 5 active kerbals at most, 4 on the roster. No applicant is waiting; the next hire would cost 62,113 funds.
+
 ## The roster now
 
 | Name | Role | Level | Flights | Status now | Where |
 | --- | --- | --- | --- | --- | --- |
-| | | | | | |
+| Jebediah Kerman | pilot | 0 (1 of 2 experience for level 1) | 1 | available | Space Centre |
+| Valentina Kerman | pilot | 0 | 0 | available | Space Centre |
+| Bob Kerman | scientist | 0 | 0 | available | Space Centre |
+| Bill Kerman | engineer | 0 | 0 | available | Space Centre |
 
 ## One section per kerbal
 
-Each kerbal gets a section like this, added the day they join the roster.
-
-### Name Kerman
+### Jebediah Kerman
 
 | | |
 | --- | --- |
-| Role | |
-| Hired or rescued | game date, real date; cost, or the rescue contract |
-| Level and experience now | |
-| Status now | at the centre, on a mission (which), or lost (certificate link) |
+| Role | pilot (courage 0.5, stupidity 0.5; "badass", veteran) |
+| Hired or rescued | on the roster at the start of the career |
+| Level and experience now | level 0, 1 of the 2 experience needed for level 1 |
+| Status now | available, at the Space Centre |
 
 | Flight | Game date | Craft (step page) | Where to | What they did | Experience gained | Level after |
 | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | |
+| 1 | Y1 D01 | Flea Hop 1 ([step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)) | straight up to 9.8 km, and back | Flew the hop; crew report and three goo samples; landed at 6.6 to 7 m/s; 7.3 % of his G budget used | 1 | 0 |
+
+### Valentina Kerman
+
+| | |
+| --- | --- |
+| Role | pilot (courage 0.55, stupidity 0.4; "badass", veteran) |
+| Hired or rescued | on the roster at the start of the career |
+| Level and experience now | level 0, no experience |
+| Status now | available, at the Space Centre |
+
+No flights yet.
+
+### Bob Kerman
+
+| | |
+| --- | --- |
+| Role | scientist (courage 0.3, stupidity 0.1; veteran) |
+| Hired or rescued | on the roster at the start of the career |
+| Level and experience now | level 0, no experience |
+| Status now | available, at the Space Centre |
+
+No flights yet.
+
+### Bill Kerman
+
+| | |
+| --- | --- |
+| Role | engineer (courage 0.5, stupidity 0.8; veteran) |
+| Hired or rescued | on the roster at the start of the career |
+| Level and experience now | level 0, no experience |
+| Status now | available, at the Space Centre |
+
+No flights yet.
