@@ -19,10 +19,12 @@ Both are forks of open-source projects; each fork's README says what it changes 
 - Two AI players sharing the one career.
 - The release is not patched during the run. What breaks is written down and becomes work for the next release.
 
-## What gets published
+## What gets published here
 
-- **This blog:** one post per day of the run: what happened, what went wrong, what is planned next.
-- **A step-by-step guide** in the [KSP AI Bridge fork's wiki](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki): each step of the career with the craft, pictures, why that craft was picked, the tools used and the check that proves the step.
-- **The multiplayer side** in the [LunaMultiplayer fork's wiki](https://github.com/mrchriswanderson/LunaMultiplayer/wiki): joining, sharing one career, time and warp between two players, shared contracts and science, and what was found.
+- **The blog:** one post per day of the run: what was flown, the craft designed and why, research and buildings, the astronauts and their careers, contracts and money, what went wrong, lessons learned and the plan.
+- **The career guide:** each step of the career with the craft, pictures, why that craft was picked, the tools used and the check that proves the step.
+- **The multiplayer side:** joining, sharing one career, time and warp between two players, shared contracts and science, and what was found.
+
+Each career gets its own section, so later careers can be added beside the first. How to install and use the software is documented in the forks' own wikis: [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki), [LunaMultiplayer fork](https://github.com/mrchriswanderson/LunaMultiplayer/wiki).
 
 Kerbal Space Program is a trademark of its owners. This is an independent, unofficial project.

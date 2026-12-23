@@ -5,6 +5,7 @@ baseurl: "/ksp-ai-bridge-on-lmp"
 theme: minima
 permalink: /:year/:month/:day/:title/
 header_pages:
+  - careers/01/index.md
   - about.md
 exclude:
   - README.md
