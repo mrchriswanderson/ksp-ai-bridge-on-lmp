@@ -46,12 +46,13 @@ Program totals at 14:58 UTC: science 87.1, funds about 708,000.
 
 | Issue | What | Severity |
 | --- | --- | --- |
-| R4-386 | A tool wait ends early on a server message | medium |
+| [R4-385](https://github.com/mrchriswanderson/LunaMultiplayer/issues/9) | The server's no-revert setting has no effect in this warp mode, so the run relies on a rule the players keep themselves | medium |
+| [R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3) | A tool wait ends early on a server message | medium |
 | R4-387 | An uncrewed probe destroyed at a 4.3 m/s parachute touchdown; not reproduced in eight tries | medium |
 | R4-388 | Part ids are new at every launch; the tool's message will be clearer | low |
-| R4-389 | The landing prediction ignores a planned, unburned node | medium |
-| R4-390 | A flight-plan `science` step only reads the status; `science_run` runs the experiment | low |
-| R4-391 | An award paid twice when the server and a player both see a probe enter a moon's sphere of influence | medium |
+| [R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4) | The landing prediction ignores a planned, unburned node | medium |
+| [R4-390](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/5) | A flight-plan `science` step only reads the status; `science_run` runs the experiment | low |
+| [R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) | An award paid twice when the server and a player both see a probe enter a moon's sphere of influence | medium |
 
 ## The numbers
 

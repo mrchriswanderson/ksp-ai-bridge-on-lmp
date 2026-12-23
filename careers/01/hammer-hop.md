@@ -176,9 +176,9 @@ No kerbal was lost in the career. What the simulator taught:
 
 ## Anomalies in the live flight, and lessons learned
 
-- **A tool wait ended early on a server message** (R4-386): the server's own notice about warp ended a `ksp_wait`. It did not touch this flight but hit another one the same day, so every `ksp_wait` now also carries a condition that a server message cannot satisfy.
+- **A tool wait ended early on a server message** ([R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3)): the server's own notice about warp ended a `ksp_wait`. It did not touch this flight but hit another one the same day, so every `ksp_wait` now also carries a condition that a server message cannot satisfy.
 - **No tool opens the [Research and Development](https://wiki.kerbalspaceprogram.com/wiki/Research_and_Development) or [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) screens** for a picture (R4-384, low).
-- **`ksp_multiplayer status` shows no line on whether reverting is allowed** (R4-385).
+- **`ksp_multiplayer status` shows no line on whether reverting is allowed** ([R4-385](https://github.com/mrchriswanderson/LunaMultiplayer/issues/9)).
 
 ## Pictures
 

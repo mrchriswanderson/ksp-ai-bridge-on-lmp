@@ -120,7 +120,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 
 - **The orbit:** 25.04 by 24.99 km around Minmus, inclination 83.17, both ends inside the 10 to 30 km bar, with 716 m/s of delta-v left (the bar was 400).
 - **Charge:** 174 of 610 units left at the end (the bar was 100).
-- **Science:** 185 before, 274.9 after: +89.9. The four sends gave 82.9 (21.9, 10, 35 and 16). The rest, 7.0, came with the three first-time awards (the flyby award's 2 science was paid twice: see R4-391 below).
+- **Science:** 185 before, 274.9 after: +89.9. The four sends gave 82.9 (21.9, 10, 35 and 16). The rest, 7.0, came with the three first-time awards (the flyby award's 2 science was paid twice: see [R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) below).
 - **Funds and reputation:** 562,023 to 646,263 (+84,240 after the 15,520 for the craft); reputation 149.3 to 163.3 (+14).
 - **World firsts:** Flyby (Minmus), Science (Minmus) and Orbit (Minmus).
 

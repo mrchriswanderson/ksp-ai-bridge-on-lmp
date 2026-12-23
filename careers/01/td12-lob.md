@@ -110,7 +110,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Anomalies in the live flight, and lessons learned
 
-- **R4-389: the prediction tool (`ksp_land` with `predict=true`) ignores a planned but unburned node**, though its text says that maneuver nodes are included. We reproduced it in the simulator in 3 of 3 tries after it showed in the live flight. Our workaround: read the prediction from the planner that made the node, and use the prediction tool after the burn.
+- **[R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4): the prediction tool (`ksp_land` with `predict=true`) ignores a planned but unburned node**, though its text says that maneuver nodes are included. We reproduced it in the simulator in 3 of 3 tries after it showed in the live flight. Our workaround: read the prediction from the planner that made the node, and use the prediction tool after the burn.
 - **R4-388** (part ids are new at every launch): we now stage the decoupler by a flight plan's `stage` step, not by a part id read on the pad.
 - **Goo heat:** the Goo on the Science Jr. reached 77.8 %. Next time we move it behind the instrument, or accept it.
 - **Held contracts** (no craft that has flown can do them): a rendezvous of two vessels, five crew-report surveys off the flown tracks, atmospheric surveys at far waypoints, and the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) surface science. We hold them until a craft can do them.

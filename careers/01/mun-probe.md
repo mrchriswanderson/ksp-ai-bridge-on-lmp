@@ -174,7 +174,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 - **A wrong warp end time** was announced. We now use the tool's own end time.
 - **A contract appeared after the flight** ("Science data from space around the Mun"), when the readings in hand might have completed it. Offers are now read before a long warp.
 - **A contract accepted but not flown on this probe:** the TD-12 decoupler test, flown and completed afterwards on a separate [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) by Jack G.
-- No new numbered issue came from this step. R4-386 (a tool wait ended early on a server message) applied to every wait, and R4-387 and R4-388 shaped the craft (see [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
+- No new numbered issue came from this step. [R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3) (a tool wait ended early on a server message) applied to every wait, and R4-387 and R4-388 shaped the craft (see [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
 
 ## Pictures
 

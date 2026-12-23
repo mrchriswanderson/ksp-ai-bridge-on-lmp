@@ -221,7 +221,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 - **The thermometer reading was sent for nothing**, and a reading was carried by a probe that cannot come home. New rule: read the recovered and sent values before taking or sending a reading.
 - **R4-387, Orbiter 2 lost at touchdown**, cause not found (above). We now fly returning craft with parachutes in symmetric pairs or one on the center line.
 - **The landing aim was wrong**: a rule of thumb was used in place of the planner's prediction. We now use the prediction.
-- **R4-386, a tool wait ended early on a server message**, and **R4-388** (part ids are new at every launch, not a fault: read them again after each roll-out), both found on other flights of the day.
+- **[R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3), a tool wait ended early on a server message**, and **R4-388** (part ids are new at every launch, not a fault: read them again after each roll-out), both found on other flights of the day.
 
 ## Pictures
 
