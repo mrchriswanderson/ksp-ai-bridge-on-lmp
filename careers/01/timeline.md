@@ -10,6 +10,8 @@ Two clocks run through this career. **Real time** is the calendar on the wall. *
 
 **game time since the start = real time since the server started + all the time warped**
 
+Why we track both clocks, and the cycles that shape the plan, are on the page [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
+
 Each row is one day of the run, read from the server at the end of the day (real times in UTC). Real dates are UTC; in Los Angeles (PST) day 1 began on the evening of 22 December (18:53) and ended in the early morning of 23 December.
 
 | Real date | Day of the run | Game date at the end of the day | Game time since the start | of it lived in real time | of it warped | Warped today | Biggest event |

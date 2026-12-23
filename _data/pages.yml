@@ -31,6 +31,7 @@
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}
+    - {url: /careers/01/two-clocks/, title: "Keeping time on two clocks", what: "How we track Earth and Kerbin time, and why warps matter"}
     - {url: /careers/01/astronauts/, title: "Astronauts", what: "Every kerbal's whole career"}
     - {url: /careers/01/buildings/, title: "Buildings", what: "Every level and every upgrade, with why it was bought"}
     - {url: /careers/01/strategies/, title: "Strategies", what: "Every strategy, when it started and ended"}
