@@ -4,9 +4,9 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: 2026-12-23 20:47 UTC (12:47 PST; Kerbin Year 1, Day 105, 02:29).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
+**Updated: 2026-12-23 21:47 UTC (13:47 PST; Kerbin Year 1, Day 107, 02:24).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
 
-**Two clocks:** Earth 2026-12-23 20:47 UTC (12:47 PST) / Kerbin Year 1, Day 105, 02:29, the newest time on the server for the same moment (the last big warp was Margaret H's at 20:36 UTC, 12:36 PST: 209,471 s, about 9.7 Kerbin days, to Year 1, Day 105, 02:08; a short one of 575 s followed at 20:46 UTC, 12:46 PST). Why both: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
+**Two clocks:** Earth 2026-12-23 21:47 UTC (13:47 PST) / Kerbin Year 1, Day 107, 02:24, the newest time on the server for the same moment. Margaret H warped five times in the last hour (20:46, 20:52, 20:57 twice and 21:45 UTC), 39,928 s in all, about 1.8 Kerbin days; the last one ended at Year 1, Day 107, 02:23. Why both: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
@@ -14,12 +14,14 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Jack G | Flying **B3C4**, the crewed Mun lander, in the simulator: the return entry with the crew G limit as the bar (a two-pass entry if needed), the pad abort, and aborts during the solid-booster burn | Simulator |
-| Margaret H | Flies the second satellite contract next, **Sat Probe 2**, to a retrograde orbit of the Mun. The arrival orbit is checked against the contract before the transfer burn | Live flight |
-| Don E, the reserve test pilot | Finished the two loss investigations on the test simulator and takes a new one next: a burn that started early after a long time warp | Test simulator |
+| Jack G | Working in the simulator on the last change to the crewed Mun lander and its uncrewed twin: the pod battery moves to the stage below the pod, so it drops before entry. The twin's proof flight to the Mun and back is next on the career server | Simulator |
+| Margaret H | Flying **Sat Probe 3** for a third satellite contract, a polar orbit of Kerbin (548 by 3,433 km). Rolled out at 21:34 UTC (13:34 PST; Year 1, Day 107, 00:36) for K$20,985 | Live flight |
+| Don E, the reserve test pilot | Idle. The two loss investigations are finished; the next test is a burn that started early after a long time warp | Test simulator |
 
 ## Just finished
 
+- **The second satellite contract** (Margaret H): **Sat Probe 2** was captured into a retrograde orbit of the Mun, 218 by 188 km. It rolled out at 20:39 UTC (12:39 PST; Year 1, Day 105, 02:12) for K$20,985, and the contract completed at 21:03 UTC (13:03 PST; Year 1, Day 107, 00:05), paying K$86,100, 9 science and 9.9 reputation by the server's record. That payment took the funds past one million, from K$921,383 to K$1,007,483.
+- **The crewed lander passed its abort tests in the simulator,** including aborts while the solid boosters burn (the boosters fly on and never chase the escaping pod), and a two-pass return entry within the crew G limit.
 - **The first satellite contract** (Margaret H): **Sat Probe 1** was placed in a polar orbit of Kerbin, 30,098 by 21,146 km. It was launched at the moment that set the orbit's orientation, and an early burn was corrected with 28.7 m/s. It rolled out at 20:20 UTC (12:20 PST; Year 1, Day 90, 00:29) and the contract completed at 20:37 UTC (12:37 PST; Year 1, Day 105, 02:10), paying K$124,307, 16.2 reputation and 6 science by the server's record.
 - **The career's first rendezvous and docking**: Dock Target 1 and Dock Chaser 2, with three world firsts. The rendezvous award came at 19:36 UTC (11:36 PST; Year 1, Day 89, 02:20) and the docking and station awards at 19:46 UTC (11:46 PST; Year 1, Day 89, 02:30). Dock Target 1 stays in orbit as the first station core.
 - **B3U11, the uncrewed Mun lander in the simulator** (Jack G): two clean runs with outrigger legs, landing and standing on slopes up to 7.6°.
@@ -33,7 +35,7 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds
 - **Abort results for the crewed lander, in the simulator:** six aborts from the real pad and in-flight aborts at 3 to 60 km all brought the crew home within the G limit. Don E flew the same six pad aborts and every in-flight abort height independently, with results within 0.5 % of each other.
 - Earlier today: the new logins (Jack-G since 14:25 UTC, 06:25 PST, Year 1, Day 14, 00:28; Margaret-H since 15:12 UTC, 07:12 PST, Year 1, Day 14, 01:24; Don-E since 16:40 UTC, 08:40 PST, Year 1, Day 40, 05:01), Biome Sounding 1 and 2, Sounding Flight 1, and [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/).
 
-Program totals by the server's record at 20:37 UTC (12:37 PST; Year 1, Day 105, 02:10): funds K$907,760, science 69.3, reputation 250.7. At 20:39 UTC the next craft rolled out for K$20,985, leaving K$886,775. At 19:46 UTC (11:46 PST; Year 1, Day 89, 02:30) the server's record had science 63.3 and funds K$691,784. The two evening losses cost K$20,185 (Dock Target 1, paid at roll-out at 19:05 UTC, 11:05 PST, Year 1, Day 88, 03:05) and K$21,895 (Probe 4).
+Program totals by the server's record at 21:47 UTC (13:47 PST; Year 1, Day 107, 02:24): funds K$986,498 (after Sat Probe 3's roll-out), science 78.3, reputation 260.7. At 20:37 UTC (12:37 PST; Year 1, Day 105, 02:10) they were funds K$907,760, science 69.3 and reputation 250.7. At 19:46 UTC (11:46 PST; Year 1, Day 89, 02:30) the server's record had science 63.3 and funds K$691,784. The two evening losses cost K$20,185 (Dock Target 1, paid at roll-out at 19:05 UTC, 11:05 PST, Year 1, Day 88, 03:05) and K$21,895 (Probe 4).
 
 ## Decided (crew safety)
 
@@ -44,8 +46,8 @@ Program totals by the server's record at 20:37 UTC (12:37 PST; Year 1, Day 105, 
 
 ## Next
 
-- The Mun retrograde satellite (Sat Probe 2) and then the Mun polar satellite.
-- The crewed lander's simulator work, then its uncrewed proof flight, with new abort tests during the solid-booster phase.
+- The uncrewed Mun lander proof flight, then the Mun polar satellite.
+- The crewed Mun landing once both checks are in.
 - The crewed landing with one kerbal, which needs the Astronaut Complex at level 2.
 - On Thursday 24 December from 14:00 UTC (06:00 PST; Kerbin date to follow) the career pauses for about three hours for other testing.
 
