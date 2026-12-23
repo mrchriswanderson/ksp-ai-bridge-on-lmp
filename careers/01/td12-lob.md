@@ -62,26 +62,26 @@ The same flight plan was first flown in [the simulator](/ksp-ai-bridge-on-lmp/ca
 
 Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 5 (Y1 D5) and the hour and minute on Kerbin's clock. Two flight plans flew this sounding flight. `lob-ascent-server` had eight steps: stage the Thumper; pitch 90, heading 270; wait for an altitude above 400 m; pitch 89, heading 270; wait for the Thumper to burn out; throttle 70 % and stage the Swivel; wait for an apoapsis above 265,000 m; throttle 0. `td12-stage-and-land` had three: wait for an altitude below 146,000 m and a vertical speed below -1 m/s; stage the TD-12; land. The game's flight record keeps each step and its result; the plan text itself was not saved.
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 10:21:44 | 23 Dec 02:21:44 | Y1 D5 01:38 | Ascent plan, steps 1 and 2 | Stage 3: the Thumper lights (30 parts, 16.1 metric tons); pitch 90, heading 270. Lift-off |
-| 12.6 | 10:21:57 | 23 Dec 02:21:57 | Y1 D5 01:39 | Steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 |
-| 49.5 | 10:22:34 | 23 Dec 02:22:34 | Y1 D5 01:39 | Steps 5 and 6 | The Thumper has burned out; throttle 70 % and stage 2: six parts come off (decoupler, Thumper, four winglets) and the Swivel lights (24 parts, 8.26 metric tons) |
-| 136.8 | 10:24:01 | 23 Dec 02:24:01 | Y1 D5 01:41 | Steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to sub-orbital |
-| 141 to 357 | 10:24:06 to 10:24:11 | 23 Dec 02:24:06 to 02:24:11 | Y1 D5 01:41 to 01:44 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time |
-| 388 to 394 | 10:24:17 to 10:24:22 | 23 Dec 02:24:17 to 02:24:22 | Y1 D5 01:45 | `ksp_node` | The aiming node is set (twice) |
-| 406 | 10:24:34 | 23 Dec 02:24:34 | Y1 D5 01:45 | `ksp_execute_node` | 85 m/s prograde |
-| 422 | 10:24:50 | 23 Dec 02:24:50 | Y1 D5 01:45 | Program ended | Burn done: 85 m/s, residual 0.016. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 265.3 km by minus 596.4 km (a sounding flight that falls into the atmosphere) |
-| 425 | 10:24:53 | 23 Dec 02:24:53 | Y1 D5 01:45 | Second plan, step 1 | Waits for an altitude below 146,000 m and a vertical speed below -1 m/s |
-| 633 | 10:28:21 | 23 Dec 02:28:21 | Y1 D5 01:49 | Step 1 done, step 2 | The altitude condition is met, falling at 146 km: the TD-12 is staged and 15 parts come off. "Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin." completes (K$49,500) |
-| 633 | 10:28:21 | 23 Dec 02:28:21 | Y1 D5 01:49 | Step 3 | Atmospheric landing program started |
-| 690 | 10:29:18 | 23 Dec 02:29:18 | Y1 D5 01:50 | Situation | Enters the atmosphere at 1,536 m/s; 3 times physics warp for 22 s of game time |
-| 718.5 | 10:29:32 | 23 Dec 02:29:32 | Y1 D5 01:50 | [Heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) peak | The Mystery Goo's skin is the hottest part of the flight, at 23.7 km: 660 °C (1,221 °F, 934 K), 77.8 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest.) |
-| 731 | 10:29:44 | 23 Dec 02:29:44 | Y1 D5 01:51 | Parachutes | Out at 12,282 m and 405 m/s (7.9 g) |
-| 812 | 10:31:06 | 23 Dec 02:31:06 | Y1 D5 01:52 | Parachutes | Fully deployed at 82 m/s and 1,733 m |
-| 1,085 | 10:35:38 | 23 Dec 02:35:38 | Y1 D5 01:56 | Parachutes | Cut at 736 m |
-| 1,088 | 10:35:41 | 23 Dec 02:35:41 | Y1 D5 01:57 | Landing | Landed at 0.181 / -77.747, 3.2 m/s, peak 12.2 g. Plan done |
-| after | 10:36:05 | 23 Dec 02:36:05 | Y1 D5 01:57 | Recovery | Recovered: +K$5,382 |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| --- | --- | --- | --- |
+| 0 | Ascent plan, steps 1 and 2 | Stage 3: the Thumper lights (30 parts, 16.1 metric tons); pitch 90, heading 270. Lift-off | 10:21:44<br>23 Dec 02:21:44<br>Y1 D5 01:38 |
+| 12.6 | Steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 | 10:21:57<br>23 Dec 02:21:57<br>Y1 D5 01:39 |
+| 49.5 | Steps 5 and 6 | The Thumper has burned out; throttle 70 % and stage 2: six parts come off (decoupler, Thumper, four winglets) and the Swivel lights (24 parts, 8.26 metric tons) | 10:22:34<br>23 Dec 02:22:34<br>Y1 D5 01:39 |
+| 136.8 | Steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to sub-orbital | 10:24:01<br>23 Dec 02:24:01<br>Y1 D5 01:41 |
+| 141 to 357 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time | 10:24:06 to 10:24:11<br>23 Dec 02:24:06 to 02:24:11<br>Y1 D5 01:41 to 01:44 |
+| 388 to 394 | `ksp_node` | The aiming node is set (twice) | 10:24:17 to 10:24:22<br>23 Dec 02:24:17 to 02:24:22<br>Y1 D5 01:45 |
+| 406 | `ksp_execute_node` | 85 m/s prograde | 10:24:34<br>23 Dec 02:24:34<br>Y1 D5 01:45 |
+| 422 | Program ended | Burn done: 85 m/s, residual 0.016. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 265.3 km by minus 596.4 km (a sounding flight that falls into the atmosphere) | 10:24:50<br>23 Dec 02:24:50<br>Y1 D5 01:45 |
+| 425 | Second plan, step 1 | Waits for an altitude below 146,000 m and a vertical speed below -1 m/s | 10:24:53<br>23 Dec 02:24:53<br>Y1 D5 01:45 |
+| 633 | Step 1 done, step 2 | The altitude condition is met, falling at 146 km: the TD-12 is staged and 15 parts come off. "Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin." completes (K$49,500) | 10:28:21<br>23 Dec 02:28:21<br>Y1 D5 01:49 |
+| 633 | Step 3 | Atmospheric landing program started | 10:28:21<br>23 Dec 02:28:21<br>Y1 D5 01:49 |
+| 690 | Situation | Enters the atmosphere at 1,536 m/s; 3 times physics warp for 22 s of game time | 10:29:18<br>23 Dec 02:29:18<br>Y1 D5 01:50 |
+| 718.5 | [Heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) peak | The Mystery Goo's skin is the hottest part of the flight, at 23.7 km: 660 °C (1,221 °F, 934 K), 77.8 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest.) | 10:29:32<br>23 Dec 02:29:32<br>Y1 D5 01:50 |
+| 731 | Parachutes | Out at 12,282 m and 405 m/s (7.9 g) | 10:29:44<br>23 Dec 02:29:44<br>Y1 D5 01:51 |
+| 812 | Parachutes | Fully deployed at 82 m/s and 1,733 m | 10:31:06<br>23 Dec 02:31:06<br>Y1 D5 01:52 |
+| 1,085 | Parachutes | Cut at 736 m | 10:35:38<br>23 Dec 02:35:38<br>Y1 D5 01:56 |
+| 1,088 | Landing | Landed at 0.181 / -77.747, 3.2 m/s, peak 12.2 g. Plan done | 10:35:41<br>23 Dec 02:35:41<br>Y1 D5 01:57 |
+| after | Recovery | Recovered: +K$5,382 | 10:36:05<br>23 Dec 02:36:05<br>Y1 D5 01:57 |
 
 ## Mission results
 
@@ -97,12 +97,12 @@ Only this live flight was under way: a flying player holds the other player's wa
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | Los Angeles (PST) | Kerbin | What | Funds |
-| --- | --- | --- | --- | --- |
-| 10:21:26 | 23 Dec 02:21:26 | Y1 D5 01:38 | Rolling the craft out to the pad | -K$14,455 |
-| 10:28:21 | 23 Dec 02:28:21 | Y1 D5 01:49 | Contract reward (the TD-12 test) | +K$49,500 |
-| 10:36:05 | 23 Dec 02:36:05 | Y1 D5 01:57 | Recovering the craft | +K$5,382 |
-| | | | **Net for the step** | **+K$40,427** |
+| What | Funds | When (UTC / PST / Kerbin) |
+| --- | --- | --- |
+| Rolling the craft out to the pad | -K$14,455 | 10:21:26<br>23 Dec 02:21:26<br>Y1 D5 01:38 |
+| Contract reward (the TD-12 test) | +K$49,500 | 10:28:21<br>23 Dec 02:28:21<br>Y1 D5 01:49 |
+| Recovering the craft | +K$5,382 | 10:36:05<br>23 Dec 02:36:05<br>Y1 D5 01:57 |
+| **Net for the step** | **+K$40,427** | |
 
 ## What we learned in the simulator
 

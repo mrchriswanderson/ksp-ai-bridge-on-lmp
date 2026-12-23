@@ -107,43 +107,43 @@ About fifteen more spots near the equator were probed with `ksp_terrain` and lef
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and eight warps (about 147 hours of game time in 3.5 minutes of real time; the whole flight took 30 minutes).
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 15:47:21 | 23 Dec 07:47:21 | Y1 D14 02:00 | Program: ascent to 80 km | Settled 1 s on the pad; stage 2 auto-staged; lift-off |
-| 49 | 15:48:11 | 23 Dec 07:48:11 | Y1 D14 02:01 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
-| 109 | 15:49:10 | 23 Dec 07:49:10 | Y1 D14 02:02 | Staging | The Swivel flamed out; stage 0 auto-staged |
-| 232 | 15:51:13 | 23 Dec 07:51:13 | Y1 D14 02:04 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
-| 329 | 15:52:50 | 23 Dec 07:52:50 | Y1 D14 02:06 | Situation | Sub-orbital to orbit |
-| 332 | 15:52:53 | 23 Dec 07:52:53 | Y1 D14 02:06 | Program ended | Ascent finished: 81.4 by 78.4 km, inclination 0.1 degrees |
-| 491 | 15:55:33 | 23 Dec 07:55:33 | Y1 D14 02:09 | Program: execute maneuver node | Transfer node, 922.4 m/s (prograde 922.4, radial -1.81), in 318,836 s |
-| 494 to 319,237 | 15:55:35 to 15:56:57 | 23 Dec 07:55:35 to 07:56:57 | Y1 D14 02:09 to Y1 D29 00:41 | Warp | 10,000 times, 1 min 22 s real, 88 h 32 min of game time; cut 60 s before the shared alarm of the burn |
-| 319,346 | 15:58:46 | 23 Dec 07:58:46 | Y1 D29 00:43 | Program ended | Transfer burn done: 922.6 m/s planned, about 923 given, residual 0.011. Orbit 46,315.9 by 81.3 km |
-| 319,352 to 506,656 | 15:58:53 to 15:59:12 | 23 Dec 07:58:53 to 07:59:12 | Y1 D29 00:43 to Y1 D37 04:45 | Warp | 10,000 times, 19 s real, 52 h 02 min of game time |
-| 511,691 | 15:59:13 | 23 Dec 07:59:13 | Y1 D38 00:09 | Situation | Enters the sphere of influence of Minmus; no award paid |
-| 511,696 | 15:59:19 | 23 Dec 07:59:19 | Y1 D38 00:09 | Program: execute maneuver node | Correction, 2.2 m/s (prograde -0.073, normal -0.081, radial -2.2), node in 597 s |
-| 511,701 to 512,218 | 15:59:24 to 15:59:36 | 23 Dec 07:59:24 to 07:59:36 | Y1 D38 00:09 to 00:17 | Warp | 100 times, 13 s real, 8 min 37 s of game time |
-| 512,297 | 16:00:55 | 23 Dec 08:00:55 | Y1 D38 00:19 | Program ended | Correction done: 2.2 m/s, residual 0.001. Minmus periapsis 25.1 km, inclination 7.39 degrees |
-| 512,301 | 16:00:59 | 23 Dec 08:00:59 | Y1 D38 00:19 | Program: execute maneuver node | Capture, 159 m/s retrograde, node in 8,975 s |
-| 512,306 to 521,199 | 16:01:04 to 16:01:40 | 23 Dec 08:01:04 to 08:01:40 | Y1 D38 00:19 to 02:47 | Warp | 1,000 times, 36 s real, 2 h 28 min of game time |
-| 521,276 | 16:02:57 | 23 Dec 08:02:57 | Y1 D38 02:48 | Situation | Captured: in orbit of Minmus |
-| 521,282 | 16:03:03 | 23 Dec 08:03:03 | Y1 D38 02:48 | Program ended | Capture done: 159 m/s, residual 0.017. Orbit 25.2 by 25.1 km, inclination 7.39 degrees; 333 m/s left. The gate is read here, then the site search |
-| 521,361 | 16:04:21 | 23 Dec 08:04:21 | Y1 D38 02:50 | Program: landing at latitude 0, longitude 160 | De-orbit node 13.6 m/s (prograde -9.84, normal -9.43), in 3,642 s |
-| 521,363 to 524,927 | 16:04:24 to 16:04:56 | 23 Dec 08:04:24 to 08:04:56 | Y1 D38 02:50 to 03:49 | Warp | 1,000 times, 32 s real, 59 min of game time |
-| 525,007 | 16:06:16 | 23 Dec 08:06:16 | Y1 D38 03:51 | De-orbit burn done | 13.6 m/s, residual 0.046. Orbit 25.1 by 5.9 km, inclination 11.36 degrees |
-| 525,009 to 526,192 | 16:06:18 to 16:06:32 | 23 Dec 08:06:18 to 08:06:32 | Y1 D38 03:51 to 04:10 | Warp | 100 times, 14 s real, 20 min of game time |
-| 526,512 | 16:11:27 | 23 Dec 08:11:27 | Y1 D38 04:16 | Landing program | Braking burn started 1.1 km from the spot at 164 m/s |
-| 526,513 | 16:11:28 | 23 Dec 08:11:28 | Y1 D38 04:16 | Award | First-time award Suborbit (Minmus): +K$29,000, +2 science, +4 reputation |
-| 526,532 | 16:11:47 | 23 Dec 08:11:47 | Y1 D38 04:16 | Landing program | Stopped 6 m from the spot, 2,588 m up; descending |
-| 526,630 | 16:13:25 | 23 Dec 08:13:25 | Y1 D38 04:18 | Landing program | Thrust limited to 5 percent for the final descent (thrust-to-weight 4 instead of 87.7) |
-| 526,678 | 16:14:12 | 23 Dec 08:14:12 | Y1 D38 04:18 | Award | First-time award Landing (Minmus): +K$34,800, +2 science, +5 reputation |
-| 526,680 | 16:14:14 | 23 Dec 08:14:14 | Y1 D38 04:18 | Situation | Landed |
-| 526,683 | 16:14:18 | 23 Dec 08:14:18 | Y1 D38 04:18 | Program ended | Landed at latitude 0, longitude 160.0009, 3,374 m, 1 m from the spot; 96 m/s left; 1.5 m/s down, 0 sideways, 0.1 degrees from upright (5 degrees after: the slope is 4.7); first contact on two legs; the descent used about 223 m/s (estimate 246) |
-| not recorded | 16:14:26 to 16:14:28 | 23 Dec 08:14:26 to 08:14:28 | Y1 D38 04:19 | Pictures | Two shots, panel shown and hidden |
-| 526,705 to 529,777 | 16:14:39 to 16:14:42 | 23 Dec 08:14:39 to 08:14:42 | Y1 D38 04:19 to 05:10 | Warp | 1,000 times, 4 s real, 51 min of game time: the radio link still down |
-| 530,295 to 537,427 | 16:14:54 to 16:15:01 | 23 Dec 08:14:54 to 08:15:01 | Y1 D38 05:19 to Y1 D39 01:18 | Warp | 1,000 times, 8 s real, 1 h 59 min of game time; link up (signal 0.79) |
-| 537,958 | 16:15:15 | 23 Dec 08:15:15 | Y1 D39 01:26 | Science | Send 1: Materials Study +43.8; charge 209.5 to 149.3 |
-| 537,988 | 16:15:46 | 23 Dec 08:15:46 | Y1 D39 01:27 | Science | Send 2: Temperature Scan +20.0; charge 149.3 to 3.4 |
-| not recorded | 16:17:28 | 23 Dec 08:17:28 | Y1 D39 01:29 | | Margaret H left the flight; the probe stays on Minmus |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| --- | --- | --- | --- |
+| 0 | Program: ascent to 80 km | Settled 1 s on the pad; stage 2 auto-staged; lift-off | UTC 15:47:21<br>PST 23 Dec 07:47:21<br>Y1 D14 02:00 |
+| 49 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged | UTC 15:48:11<br>PST 23 Dec 07:48:11<br>Y1 D14 02:01 |
+| 109 | Staging | The Swivel flamed out; stage 0 auto-staged | UTC 15:49:10<br>PST 23 Dec 07:49:10<br>Y1 D14 02:02 |
+| 232 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | UTC 15:51:13<br>PST 23 Dec 07:51:13<br>Y1 D14 02:04 |
+| 329 | Situation | Sub-orbital to orbit | UTC 15:52:50<br>PST 23 Dec 07:52:50<br>Y1 D14 02:06 |
+| 332 | Program ended | Ascent finished: 81.4 by 78.4 km, inclination 0.1 degrees | UTC 15:52:53<br>PST 23 Dec 07:52:53<br>Y1 D14 02:06 |
+| 491 | Program: execute maneuver node | Transfer node, 922.4 m/s (prograde 922.4, radial -1.81), in 318,836 s | UTC 15:55:33<br>PST 23 Dec 07:55:33<br>Y1 D14 02:09 |
+| 494 to 319,237 | Warp | 10,000 times, 1 min 22 s real, 88 h 32 min of game time; cut 60 s before the shared alarm of the burn | UTC 15:55:35 to 15:56:57<br>PST 23 Dec 07:55:35 to 07:56:57<br>Y1 D14 02:09 to Y1 D29 00:41 |
+| 319,346 | Program ended | Transfer burn done: 922.6 m/s planned, about 923 given, residual 0.011. Orbit 46,315.9 by 81.3 km | UTC 15:58:46<br>PST 23 Dec 07:58:46<br>Y1 D29 00:43 |
+| 319,352 to 506,656 | Warp | 10,000 times, 19 s real, 52 h 02 min of game time | UTC 15:58:53 to 15:59:12<br>PST 23 Dec 07:58:53 to 07:59:12<br>Y1 D29 00:43 to Y1 D37 04:45 |
+| 511,691 | Situation | Enters the sphere of influence of Minmus; no award paid | UTC 15:59:13<br>PST 23 Dec 07:59:13<br>Y1 D38 00:09 |
+| 511,696 | Program: execute maneuver node | Correction, 2.2 m/s (prograde -0.073, normal -0.081, radial -2.2), node in 597 s | UTC 15:59:19<br>PST 23 Dec 07:59:19<br>Y1 D38 00:09 |
+| 511,701 to 512,218 | Warp | 100 times, 13 s real, 8 min 37 s of game time | UTC 15:59:24 to 15:59:36<br>PST 23 Dec 07:59:24 to 07:59:36<br>Y1 D38 00:09 to 00:17 |
+| 512,297 | Program ended | Correction done: 2.2 m/s, residual 0.001. Minmus periapsis 25.1 km, inclination 7.39 degrees | UTC 16:00:55<br>PST 23 Dec 08:00:55<br>Y1 D38 00:19 |
+| 512,301 | Program: execute maneuver node | Capture, 159 m/s retrograde, node in 8,975 s | UTC 16:00:59<br>PST 23 Dec 08:00:59<br>Y1 D38 00:19 |
+| 512,306 to 521,199 | Warp | 1,000 times, 36 s real, 2 h 28 min of game time | UTC 16:01:04 to 16:01:40<br>PST 23 Dec 08:01:04 to 08:01:40<br>Y1 D38 00:19 to 02:47 |
+| 521,276 | Situation | Captured: in orbit of Minmus | UTC 16:02:57<br>PST 23 Dec 08:02:57<br>Y1 D38 02:48 |
+| 521,282 | Program ended | Capture done: 159 m/s, residual 0.017. Orbit 25.2 by 25.1 km, inclination 7.39 degrees; 333 m/s left. The gate is read here, then the site search | UTC 16:03:03<br>PST 23 Dec 08:03:03<br>Y1 D38 02:48 |
+| 521,361 | Program: landing at latitude 0, longitude 160 | De-orbit node 13.6 m/s (prograde -9.84, normal -9.43), in 3,642 s | UTC 16:04:21<br>PST 23 Dec 08:04:21<br>Y1 D38 02:50 |
+| 521,363 to 524,927 | Warp | 1,000 times, 32 s real, 59 min of game time | UTC 16:04:24 to 16:04:56<br>PST 23 Dec 08:04:24 to 08:04:56<br>Y1 D38 02:50 to 03:49 |
+| 525,007 | De-orbit burn done | 13.6 m/s, residual 0.046. Orbit 25.1 by 5.9 km, inclination 11.36 degrees | UTC 16:06:16<br>PST 23 Dec 08:06:16<br>Y1 D38 03:51 |
+| 525,009 to 526,192 | Warp | 100 times, 14 s real, 20 min of game time | UTC 16:06:18 to 16:06:32<br>PST 23 Dec 08:06:18 to 08:06:32<br>Y1 D38 03:51 to 04:10 |
+| 526,512 | Landing program | Braking burn started 1.1 km from the spot at 164 m/s | UTC 16:11:27<br>PST 23 Dec 08:11:27<br>Y1 D38 04:16 |
+| 526,513 | Award | First-time award Suborbit (Minmus): +K$29,000, +2 science, +4 reputation | UTC 16:11:28<br>PST 23 Dec 08:11:28<br>Y1 D38 04:16 |
+| 526,532 | Landing program | Stopped 6 m from the spot, 2,588 m up; descending | UTC 16:11:47<br>PST 23 Dec 08:11:47<br>Y1 D38 04:16 |
+| 526,630 | Landing program | Thrust limited to 5 percent for the final descent (thrust-to-weight 4 instead of 87.7) | UTC 16:13:25<br>PST 23 Dec 08:13:25<br>Y1 D38 04:18 |
+| 526,678 | Award | First-time award Landing (Minmus): +K$34,800, +2 science, +5 reputation | UTC 16:14:12<br>PST 23 Dec 08:14:12<br>Y1 D38 04:18 |
+| 526,680 | Situation | Landed | UTC 16:14:14<br>PST 23 Dec 08:14:14<br>Y1 D38 04:18 |
+| 526,683 | Program ended | Landed at latitude 0, longitude 160.0009, 3,374 m, 1 m from the spot; 96 m/s left; 1.5 m/s down, 0 sideways, 0.1 degrees from upright (5 degrees after: the slope is 4.7); first contact on two legs; the descent used about 223 m/s (estimate 246) | UTC 16:14:18<br>PST 23 Dec 08:14:18<br>Y1 D38 04:18 |
+| not recorded | Pictures | Two shots, panel shown and hidden | UTC 16:14:26 to 16:14:28<br>PST 23 Dec 08:14:26 to 08:14:28<br>Y1 D38 04:19 |
+| 526,705 to 529,777 | Warp | 1,000 times, 4 s real, 51 min of game time: the radio link still down | UTC 16:14:39 to 16:14:42<br>PST 23 Dec 08:14:39 to 08:14:42<br>Y1 D38 04:19 to 05:10 |
+| 530,295 to 537,427 | Warp | 1,000 times, 8 s real, 1 h 59 min of game time; link up (signal 0.79) | UTC 16:14:54 to 16:15:01<br>PST 23 Dec 08:14:54 to 08:15:01<br>Y1 D38 05:19 to Y1 D39 01:18 |
+| 537,958 | Science | Send 1: Materials Study +43.8; charge 209.5 to 149.3 | UTC 16:15:15<br>PST 23 Dec 08:15:15<br>Y1 D39 01:26 |
+| 537,988 | Science | Send 2: Temperature Scan +20.0; charge 149.3 to 3.4 | UTC 16:15:46<br>PST 23 Dec 08:15:46<br>Y1 D39 01:27 |
+| not recorded | | Margaret H left the flight; the probe stays on Minmus | UTC 16:17:28<br>PST 23 Dec 08:17:28<br>Y1 D39 01:29 |
 
 ## Mission results
 
@@ -157,12 +157,12 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 
 Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (this probe stays on Minmus, so nothing comes back).
 
-| UTC | Los Angeles (PST) | Kerbin date | What | Funds |
-| --- | --- | --- | --- | --- |
-| 15:47:13 | 23 Dec 07:47:13 | Y1 D14 02:00 | Rolling the craft out to the pad | -K$16,270 |
-| 16:11:28 | 23 Dec 08:11:28 | Y1 D38 04:16 | First-time award (Suborbit of Minmus) | +K$29,000 |
-| 16:14:12 | 23 Dec 08:14:12 | Y1 D38 04:18 | First-time award (Landing on Minmus) | +K$34,800 |
-|  |  |  | **Net for the step** | **+K$47,530** |
+| What | Funds | When (UTC / PST / Kerbin) |
+| --- | --- | --- |
+| Rolling the craft out to the pad | -K$16,270 | UTC 15:47:13<br>PST 23 Dec 07:47:13<br>Y1 D14 02:00 |
+| First-time award (Suborbit of Minmus) | +K$29,000 | UTC 16:11:28<br>PST 23 Dec 08:11:28<br>Y1 D38 04:16 |
+| First-time award (Landing on Minmus) | +K$34,800 | UTC 16:14:12<br>PST 23 Dec 08:14:12<br>Y1 D38 04:18 |
+| **Net for the step** | **+K$47,530** | |
 
 Both awards were paid once.
 

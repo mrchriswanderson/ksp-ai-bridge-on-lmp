@@ -134,18 +134,18 @@ Craft files: [Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-1.
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | Los Angeles (PST) | Kerbin date | What | Funds |
-| --- | --- | --- | --- | --- |
-| 05:36:18 | 22 Dec 21:36:18 | Y1 D1 02:42 | Rolling Orbiter 1 out to the pad | -K$7,365 |
-| 05:38:20 | 22 Dec 21:38:20 | Y1 D1 02:44 | First-time award | +K$9,600 |
-| 05:39:19 | 22 Dec 21:39:19 | Y1 D1 02:45 | First-time award | +K$9,600 |
-| 05:40:54 | 22 Dec 21:40:54 | Y1 D1 02:47 | Contract reward | +K$48,000 |
-| 05:40:54 | 22 Dec 21:40:54 | Y1 D1 02:47 | Contract reward | +K$31,200 |
-| 05:40:54 | 22 Dec 21:40:54 | Y1 D1 02:47 | First-time award | +K$24,000 |
-| 06:59:00 | 22 Dec 22:59:00 | Y1 D1 04:05 | Rolling Orbiter 2 out to the pad (lost at touchdown: nothing recovered) | -K$7,055 |
-| 08:22:11 | 23 Dec 00:22:11 | Y1 D1 05:28 | Rolling Science Orbiter 1 out to the pad | -K$14,455 |
-| 08:36:22 | 23 Dec 00:36:22 | Y1 D1 05:47 | Recovering Science Orbiter 1 | +K$5,370 |
-| | | | **Net for the step** | **+K$98,895** |
+| What | Funds | When (UTC / PST / Kerbin date) |
+| --- | --- | --- |
+| Rolling Orbiter 1 out to the pad | -K$7,365 | 05:36:18<br>22 Dec 21:36:18<br>Y1 D1 02:42 |
+| First-time award | +K$9,600 | 05:38:20<br>22 Dec 21:38:20<br>Y1 D1 02:44 |
+| First-time award | +K$9,600 | 05:39:19<br>22 Dec 21:39:19<br>Y1 D1 02:45 |
+| Contract reward | +K$48,000 | 05:40:54<br>22 Dec 21:40:54<br>Y1 D1 02:47 |
+| Contract reward | +K$31,200 | 05:40:54<br>22 Dec 21:40:54<br>Y1 D1 02:47 |
+| First-time award | +K$24,000 | 05:40:54<br>22 Dec 21:40:54<br>Y1 D1 02:47 |
+| Rolling Orbiter 2 out to the pad (lost at touchdown: nothing recovered) | -K$7,055 | 06:59:00<br>22 Dec 22:59:00<br>Y1 D1 04:05 |
+| Rolling Science Orbiter 1 out to the pad | -K$14,455 | 08:22:11<br>23 Dec 00:22:11<br>Y1 D1 05:28 |
+| Recovering Science Orbiter 1 | +K$5,370 | 08:36:22<br>23 Dec 00:36:22<br>Y1 D1 05:47 |
+| **Net for the step** | **+K$98,895** | |
 
 ## Flight log, command by command
 
@@ -153,56 +153,56 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 
 ### Orbiter 1
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 05:36:29 | 22 Dec 21:36:29 | Y1 D1 02:42 | Program: ascent to 80 km | Stage 3 auto-staged; lift-off |
-| 42 | 05:37:12 | 22 Dec 21:37:12 | Y1 D1 02:43 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 2 auto-staged |
-| 47 | 05:37:18 | 22 Dec 21:37:18 | Y1 D1 02:43 | Warning | Aerodynamically unstable at Mach 1.28; the ascent held below Mach 1.21 until the pressure dropped to 8.2 kPa |
-| 108 | 05:38:18 | 22 Dec 21:38:18 | Y1 D1 02:44 | Coast | 25 degrees off the airflow at Mach 4.3; steered back with the engine gimbal |
-| 130 | 05:38:40 | 22 Dec 21:38:40 | Y1 D1 02:45 | Coast | 59 degrees off the airflow for 3 s at 52 km; steered back |
-| 169 | 05:39:19 | 22 Dec 21:39:19 | Y1 D1 02:45 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
-| 243 | 05:40:33 | 22 Dec 21:40:33 | Y1 D1 02:46 | Circularization | The craft was 134 degrees off for 5 s, steering with the gimbal at a small throttle |
-| 264 | 05:40:54 | 22 Dec 21:40:54 | Y1 D1 02:47 | Situation | In orbit. "Orbit Kerbin!" completes (K$31,200); first-time award for the orbit of Kerbin |
-| 267 | 05:40:57 | 22 Dec 21:40:57 | Y1 D1 02:47 | Program ended | Ascent finished: 87.5 by 79.8 km, inclination 6.06 degrees. The stability assist cannot hold this craft |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin date) |
+| --- | --- | --- | --- |
+| 0 | Program: ascent to 80 km | Stage 3 auto-staged; lift-off | 05:36:29<br>22 Dec 21:36:29<br>Y1 D1 02:42 |
+| 42 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 2 auto-staged | 05:37:12<br>22 Dec 21:37:12<br>Y1 D1 02:43 |
+| 47 | Warning | Aerodynamically unstable at Mach 1.28; the ascent held below Mach 1.21 until the pressure dropped to 8.2 kPa | 05:37:18<br>22 Dec 21:37:18<br>Y1 D1 02:43 |
+| 108 | Coast | 25 degrees off the airflow at Mach 4.3; steered back with the engine gimbal | 05:38:18<br>22 Dec 21:38:18<br>Y1 D1 02:44 |
+| 130 | Coast | 59 degrees off the airflow for 3 s at 52 km; steered back | 05:38:40<br>22 Dec 21:38:40<br>Y1 D1 02:45 |
+| 169 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | 05:39:19<br>22 Dec 21:39:19<br>Y1 D1 02:45 |
+| 243 | Circularization | The craft was 134 degrees off for 5 s, steering with the gimbal at a small throttle | 05:40:33<br>22 Dec 21:40:33<br>Y1 D1 02:46 |
+| 264 | Situation | In orbit. "Orbit Kerbin!" completes (K$31,200); first-time award for the orbit of Kerbin | 05:40:54<br>22 Dec 21:40:54<br>Y1 D1 02:47 |
+| 267 | Program ended | Ascent finished: 87.5 by 79.8 km, inclination 6.06 degrees. The stability assist cannot hold this craft | 05:40:57<br>22 Dec 21:40:57<br>Y1 D1 02:47 |
 
 ### Orbiter 2
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 06:59:09 | 22 Dec 22:59:09 | Y1 D1 04:05 | Program: ascent to 80 km | Stage 3 auto-staged; lift-off |
-| 53 | 07:00:02 | 22 Dec 23:00:02 | Y1 D1 04:06 | Staging | The Thumper flamed out; stage 2 auto-staged |
-| 58 | 07:00:07 | 22 Dec 23:00:07 | Y1 D1 04:06 | Warning | Unstable at Mach 1.12, 11 degrees off the airflow; held below Mach 1.05 until the pressure eased to 6.7 kPa |
-| 124 | 07:01:14 | 22 Dec 23:01:14 | Y1 D1 04:07 | Heat | A Basic Fin reached 475 °C (887 °F, 748 K), 80 % of the part's limit (limit 661 °C / 1,222 °F) |
-| 292 | 07:04:01 | 22 Dec 23:04:01 | Y1 D1 04:10 | Situation | In orbit |
-| 294 | 07:04:03 | 22 Dec 23:04:03 | Y1 D1 04:10 | Program ended | Ascent finished: 79.9 by 78.5 km, inclination 0.73 degrees |
-| 371 | 07:05:20 | 22 Dec 23:05:20 | Y1 D1 04:11 | Program: execute [maneuver node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) | De-orbit burn, 42.7 m/s retrograde, in 855 s |
-| 1,231 | 07:19:41 | 22 Dec 23:19:41 | Y1 D1 04:26 | Program ended | Burn done: 42.7 m/s, residual 0.018. Orbit 78.6 by 31.1 km |
-| 1,240 | 07:19:49 | 22 Dec 23:19:49 | Y1 D1 04:26 | Staging | Stage 1 fired: 17 parts came off (decoupler, five tanks, the Swivel, ten fins); 7 parts, 0.52 metric tons left |
-| 1,242 | 07:19:51 | 22 Dec 23:19:51 | Y1 D1 04:26 | Flight plan started | Step 1 (attitude retrograde) done; step 2 waits for an altitude below 60,000 m |
-| 1,473 | 07:23:42 | 22 Dec 23:23:42 | Y1 D1 04:30 | Situation | Entry: sub-orbital to flying |
-| 1,602 | 07:25:51 | 22 Dec 23:25:51 | Y1 D1 04:32 | Plan steps 2 to 4 | Altitude below 60,000 m reached; surface retrograde set; step 4 waits for an altitude below 9,000 m and a vertical speed below -20 m/s |
-| 1,882 | 07:30:31 | 22 Dec 23:30:31 | Y1 D1 04:36 | Plan steps 4 to 7 | Altitude below 9,000 m; stage 0 fired: the Mk2-R parachute semi-deployed at 167 m/s and 8,996 m (1.3 g). Step 7 waits for landing |
-| 1,985 | 07:32:14 | 22 Dec 23:32:14 | Y1 D1 04:38 | Parachute | Fully deployed at 58 m/s and 998 m height; open at 4.3 m/s |
-| 2,118 | 07:34:27 | 22 Dec 23:34:27 | Y1 D1 04:40 | Plan failed | At 346 m, 4 m/s, the probe core hit Kerbin and the reaction wheel came off. The plan's "stop if a part is lost" rule fired. The mission is lost |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin date) |
+| --- | --- | --- | --- |
+| 0 | Program: ascent to 80 km | Stage 3 auto-staged; lift-off | 06:59:09<br>22 Dec 22:59:09<br>Y1 D1 04:05 |
+| 53 | Staging | The Thumper flamed out; stage 2 auto-staged | 07:00:02<br>22 Dec 23:00:02<br>Y1 D1 04:06 |
+| 58 | Warning | Unstable at Mach 1.12, 11 degrees off the airflow; held below Mach 1.05 until the pressure eased to 6.7 kPa | 07:00:07<br>22 Dec 23:00:07<br>Y1 D1 04:06 |
+| 124 | Heat | A Basic Fin reached 475 °C (887 °F, 748 K), 80 % of the part's limit (limit 661 °C / 1,222 °F) | 07:01:14<br>22 Dec 23:01:14<br>Y1 D1 04:07 |
+| 292 | Situation | In orbit | 07:04:01<br>22 Dec 23:04:01<br>Y1 D1 04:10 |
+| 294 | Program ended | Ascent finished: 79.9 by 78.5 km, inclination 0.73 degrees | 07:04:03<br>22 Dec 23:04:03<br>Y1 D1 04:10 |
+| 371 | Program: execute [maneuver node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) | De-orbit burn, 42.7 m/s retrograde, in 855 s | 07:05:20<br>22 Dec 23:05:20<br>Y1 D1 04:11 |
+| 1,231 | Program ended | Burn done: 42.7 m/s, residual 0.018. Orbit 78.6 by 31.1 km | 07:19:41<br>22 Dec 23:19:41<br>Y1 D1 04:26 |
+| 1,240 | Staging | Stage 1 fired: 17 parts came off (decoupler, five tanks, the Swivel, ten fins); 7 parts, 0.52 metric tons left | 07:19:49<br>22 Dec 23:19:49<br>Y1 D1 04:26 |
+| 1,242 | Flight plan started | Step 1 (attitude retrograde) done; step 2 waits for an altitude below 60,000 m | 07:19:51<br>22 Dec 23:19:51<br>Y1 D1 04:26 |
+| 1,473 | Situation | Entry: sub-orbital to flying | 07:23:42<br>22 Dec 23:23:42<br>Y1 D1 04:30 |
+| 1,602 | Plan steps 2 to 4 | Altitude below 60,000 m reached; surface retrograde set; step 4 waits for an altitude below 9,000 m and a vertical speed below -20 m/s | 07:25:51<br>22 Dec 23:25:51<br>Y1 D1 04:32 |
+| 1,882 | Plan steps 4 to 7 | Altitude below 9,000 m; stage 0 fired: the Mk2-R parachute semi-deployed at 167 m/s and 8,996 m (1.3 g). Step 7 waits for landing | 07:30:31<br>22 Dec 23:30:31<br>Y1 D1 04:36 |
+| 1,985 | Parachute | Fully deployed at 58 m/s and 998 m height; open at 4.3 m/s | 07:32:14<br>22 Dec 23:32:14<br>Y1 D1 04:38 |
+| 2,118 | Plan failed | At 346 m, 4 m/s, the probe core hit Kerbin and the reaction wheel came off. The plan's "stop if a part is lost" rule fired. The mission is lost | 07:34:27<br>22 Dec 23:34:27<br>Y1 D1 04:40 |
 
 ### Science Orbiter 1
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 08:22:19 | 23 Dec 00:22:19 | Y1 D1 05:28 | Plan steps 1 and 2 | Step 1 (control): stage 3 fired and the Thumper lit. Step 2 (attitude): pitch 90, heading 270. Lift-off |
-| 13 | 08:22:32 | 23 Dec 00:22:32 | Y1 D1 05:28 | Plan steps 3 and 4 | Step 3 (wait for an altitude above 400 m) done. Step 4 (attitude): pitch 89, heading 270 |
-| 50 | 08:23:09 | 23 Dec 00:23:09 | Y1 D1 05:29 | Plan steps 5 and 6 | Step 5 (wait for flameout) done. Step 6 (control): throttle 70 % and stage 2 fired; six parts came off (decoupler, the Thumper, four winglets) and the Swivel lit |
-| 137 | 08:24:36 | 23 Dec 00:24:36 | Y1 D1 05:31 | Plan done | Step 7 (wait for an apoapsis above 265,000 m) done; step 8 (throttle 0) done |
-| 137 | 08:24:37 | 23 Dec 00:24:37 | Y1 D1 05:31 | Situation | Flying to sub-orbital |
-| 383 | 08:28:43 | 23 Dec 00:28:43 | Y1 D1 05:35 | Program: execute maneuver node | The aiming burn, 85 m/s prograde, in 16 s |
-| 405 | 08:29:04 | 23 Dec 00:29:04 | Y1 D1 05:35 | Program ended | Burn done: 85 m/s, residual 0.016. Orbit 266.3 km by minus 597 km (a sounding flight that falls into the atmosphere) |
-| 411 to 416 | 08:29:11 to 08:29:15 | 23 Dec 00:29:11 to 00:29:15 | Y1 D1 05:35 to 05:39 | Program: landing, with a warp | The landing program started; 100 times on rails, 3 s real, 3 min 33 s of game time |
-| 678 | 08:29:16 | 23 Dec 00:29:16 | Y1 D1 05:40 | Staging | Stage 1 fired before entry: the probe separates from what is below |
-| 703 | 08:29:41 | 23 Dec 00:29:41 | Y1 D1 05:40 | Situation | Enters the atmosphere at 1,539 m/s |
-| 744 | 08:30:07 | 23 Dec 00:30:07 | Y1 D1 05:41 | Parachutes | Two Mk2-R parachutes out at 12,280 m and 404 m/s (7.9 g) |
-| 826 | 08:31:30 | 23 Dec 00:31:30 | Y1 D1 05:42 | Parachutes | Fully deployed at 83 m/s and 1,661 m; open at 3.3 m/s |
-| 1,101 | 08:36:04 | 23 Dec 00:36:04 | Y1 D1 05:47 | Situation | Landed at -0.378 / -78.192, 3.2 m/s, peak 12.3 g |
-| after | 08:36:22 | 23 Dec 00:36:22 | Y1 D1 05:47 | Recovery | Recovered: +K$5,370 and the science aboard |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin date) |
+| --- | --- | --- | --- |
+| 0 | Plan steps 1 and 2 | Step 1 (control): stage 3 fired and the Thumper lit. Step 2 (attitude): pitch 90, heading 270. Lift-off | 08:22:19<br>23 Dec 00:22:19<br>Y1 D1 05:28 |
+| 13 | Plan steps 3 and 4 | Step 3 (wait for an altitude above 400 m) done. Step 4 (attitude): pitch 89, heading 270 | 08:22:32<br>23 Dec 00:22:32<br>Y1 D1 05:28 |
+| 50 | Plan steps 5 and 6 | Step 5 (wait for flameout) done. Step 6 (control): throttle 70 % and stage 2 fired; six parts came off (decoupler, the Thumper, four winglets) and the Swivel lit | 08:23:09<br>23 Dec 00:23:09<br>Y1 D1 05:29 |
+| 137 | Plan done | Step 7 (wait for an apoapsis above 265,000 m) done; step 8 (throttle 0) done | 08:24:36<br>23 Dec 00:24:36<br>Y1 D1 05:31 |
+| 137 | Situation | Flying to sub-orbital | 08:24:37<br>23 Dec 00:24:37<br>Y1 D1 05:31 |
+| 383 | Program: execute maneuver node | The aiming burn, 85 m/s prograde, in 16 s | 08:28:43<br>23 Dec 00:28:43<br>Y1 D1 05:35 |
+| 405 | Program ended | Burn done: 85 m/s, residual 0.016. Orbit 266.3 km by minus 597 km (a sounding flight that falls into the atmosphere) | 08:29:04<br>23 Dec 00:29:04<br>Y1 D1 05:35 |
+| 411 to 416 | Program: landing, with a warp | The landing program started; 100 times on rails, 3 s real, 3 min 33 s of game time | 08:29:11 to 08:29:15<br>23 Dec 00:29:11 to 00:29:15<br>Y1 D1 05:35 to 05:39 |
+| 678 | Staging | Stage 1 fired before entry: the probe separates from what is below | 08:29:16<br>23 Dec 00:29:16<br>Y1 D1 05:40 |
+| 703 | Situation | Enters the atmosphere at 1,539 m/s | 08:29:41<br>23 Dec 00:29:41<br>Y1 D1 05:40 |
+| 744 | Parachutes | Two Mk2-R parachutes out at 12,280 m and 404 m/s (7.9 g) | 08:30:07<br>23 Dec 00:30:07<br>Y1 D1 05:41 |
+| 826 | Parachutes | Fully deployed at 83 m/s and 1,661 m; open at 3.3 m/s | 08:31:30<br>23 Dec 00:31:30<br>Y1 D1 05:42 |
+| 1,101 | Situation | Landed at -0.378 / -78.192, 3.2 m/s, peak 12.3 g | 08:36:04<br>23 Dec 00:36:04<br>Y1 D1 05:47 |
+| after | Recovery | Recovered: +K$5,370 and the science aboard | 08:36:22<br>23 Dec 00:36:22<br>Y1 D1 05:47 |
 
 ## What it takes to build each craft
 

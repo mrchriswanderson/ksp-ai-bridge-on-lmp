@@ -107,22 +107,22 @@ Flight time is in seconds after lift-off; UTC is the clock time. The uncrewed pr
 
 ### The uncrewed proof, 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December)
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 07:35:12 | 22 Dec 23:35:12 | Y1 D1 04:41 | `ksp_ascent` | Ascent to 80 km started; the Thumper lights (auto-staged). Lift-off |
-| 43 | 07:35:55 | 22 Dec 23:35:55 | Y1 D1 04:42 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper burns out; the next stage lights (auto-staged) |
-| 89 | 07:36:41 | 22 Dec 23:36:41 | Y1 D1 04:43 | Coast | The craft turns 24 degrees off the airflow with the engine off (Mach 3.6); steered with the engine gimbal at 20 % |
-| 149 | 07:37:41 | 22 Dec 23:37:41 | Y1 D1 04:44 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
-| 226 | 07:38:58 | 22 Dec 23:38:58 | Y1 D1 04:45 | Situation | In orbit |
-| 229 | 07:39:01 | 22 Dec 23:39:01 | Y1 D1 04:45 | Program ended | Ascent finished: 84.2 by 80 km, inclination 0.64 degrees. The stability assist cannot hold this craft and is left off |
-| 1,537 | 08:00:49 | 23 Dec 00:00:49 | Y1 D1 05:07 | `ksp_execute_node` | De-orbit burn, 89.4 m/s, in 26 s |
-| 1,569 | 08:01:21 | 23 Dec 00:01:21 | Y1 D1 05:07 | Program ended | Burn done: residual 0.014 m/s. Orbit 110 by 56.2 km |
-| 1,579 | 08:01:32 | 23 Dec 00:01:32 | Y1 D1 05:07 | `ksp_control` stage (1) | The pod separates: 11 parts off (decoupler, five tanks, four fins, the Swivel), 7 parts and 1.35 metric tons left |
-| 1,679 | 08:03:11 | 23 Dec 00:03:11 | Y1 D1 05:09 | Situation | Enters the atmosphere |
-| 2,233 | 08:12:25 | 23 Dec 00:12:25 | Y1 D1 05:18 | `ksp_control` stage (0) | The two parachutes at 253 m/s and 8,105 m |
-| 2,275 | 08:13:08 | 23 Dec 00:13:08 | Y1 D1 05:19 | Parachutes | Deployed at 111 m/s and 1,804 m |
-| 2,458 | 08:16:10 | 23 Dec 00:16:10 | Y1 D1 05:22 | Parachutes | Cut at 807 m. First-time award for the return from orbit (K$24,000) |
-| 2,468 | 08:16:30 | 23 Dec 00:16:30 | Y1 D1 05:22 | Recovery | Recovered: +K$2,568 |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin date) |
+| --- | --- | --- | --- |
+| 0 | `ksp_ascent` | Ascent to 80 km started; the Thumper lights (auto-staged). Lift-off | 07:35:12<br>22 Dec 23:35:12<br>Y1 D1 04:41 |
+| 43 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper burns out; the next stage lights (auto-staged) | 07:35:55<br>22 Dec 23:35:55<br>Y1 D1 04:42 |
+| 89 | Coast | The craft turns 24 degrees off the airflow with the engine off (Mach 3.6); steered with the engine gimbal at 20 % | 07:36:41<br>22 Dec 23:36:41<br>Y1 D1 04:43 |
+| 149 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | 07:37:41<br>22 Dec 23:37:41<br>Y1 D1 04:44 |
+| 226 | Situation | In orbit | 07:38:58<br>22 Dec 23:38:58<br>Y1 D1 04:45 |
+| 229 | Program ended | Ascent finished: 84.2 by 80 km, inclination 0.64 degrees. The stability assist cannot hold this craft and is left off | 07:39:01<br>22 Dec 23:39:01<br>Y1 D1 04:45 |
+| 1,537 | `ksp_execute_node` | De-orbit burn, 89.4 m/s, in 26 s | 08:00:49<br>23 Dec 00:00:49<br>Y1 D1 05:07 |
+| 1,569 | Program ended | Burn done: residual 0.014 m/s. Orbit 110 by 56.2 km | 08:01:21<br>23 Dec 00:01:21<br>Y1 D1 05:07 |
+| 1,579 | `ksp_control` stage (1) | The pod separates: 11 parts off (decoupler, five tanks, four fins, the Swivel), 7 parts and 1.35 metric tons left | 08:01:32<br>23 Dec 00:01:32<br>Y1 D1 05:07 |
+| 1,679 | Situation | Enters the atmosphere | 08:03:11<br>23 Dec 00:03:11<br>Y1 D1 05:09 |
+| 2,233 | `ksp_control` stage (0) | The two parachutes at 253 m/s and 8,105 m | 08:12:25<br>23 Dec 00:12:25<br>Y1 D1 05:18 |
+| 2,275 | Parachutes | Deployed at 111 m/s and 1,804 m | 08:13:08<br>23 Dec 00:13:08<br>Y1 D1 05:19 |
+| 2,458 | Parachutes | Cut at 807 m. First-time award for the return from orbit (K$24,000) | 08:16:10<br>23 Dec 00:16:10<br>Y1 D1 05:22 |
+| 2,468 | Recovery | Recovered: +K$2,568 | 08:16:30<br>23 Dec 00:16:30<br>Y1 D1 05:22 |
 
 ### A short pad session, 08:18 to 08:20 UTC (00:18 to 00:20 PST on 23 December)
 
@@ -130,25 +130,25 @@ At 08:17:56 (00:17:56 PST on 23 December; Year 1, Day 1, 05:24) the craft was ro
 
 ### The crewed flight, 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 08:37:58 | 23 Dec 00:37:58 | Y1 D1 05:48 | Plan `crew-abort-watch`, step 1 of 5 | A wait for any of the danger signs: the nose more than 15 degrees off the airflow, dynamic pressure above 3 kPa, altitude below 30,000 m |
-| 0 | 08:38:02 | 23 Dec 00:38:02 | Y1 D1 05:49 | `ksp_ascent` | Ascent to 80 km; the Thumper lights. Lift-off |
-| 43 | 08:38:45 | 23 Dec 00:38:45 | Y1 D1 05:49 | Staging | The Thumper burns out; the next stage lights |
-| 82.3 | 08:39:25 | 23 Dec 00:39:25 | Y1 D1 05:50 | Plan steps 1 to 3 | **The watch fires:** 16 degrees off the airflow at 4.12 kPa, inside this craft's normal swing. Step 2 stops the ascent (throttle 0, stability assist on). Step 3, the decoupling of the pod by a part id read on the pad, fails: "No part matches" |
-| 101 | 08:39:43 | 23 Dec 00:39:43 | Y1 D1 05:50 | `ksp_ascent` | The ascent is restarted at once from 43 km; the watch is dropped |
-| 154 | 08:40:36 | 23 Dec 00:40:36 | Y1 D1 05:51 | Situation | Flying to sub-orbital |
-| 226 | 08:41:48 | 23 Dec 00:41:48 | Y1 D1 05:52 | Situation | In orbit |
-| 228 | 08:41:50 | 23 Dec 00:41:50 | Y1 D1 05:52 | Program ended | Ascent finished: 82.2 by 77.8 km, inclination 0.59 degrees |
-| 1,506 | 09:03:08 | 23 Dec 01:03:08 | Y1 D2 00:14 | `ksp_execute_node` | De-orbit burn, 78.8 m/s, in 28 s |
-| 1,539 | 09:03:42 | 23 Dec 01:03:42 | Y1 D2 00:14 | Program ended | Burn done: residual 0.011 m/s. Orbit 104.5 by 57 km |
-| 1,542 | 09:03:44 | 23 Dec 01:03:44 | Y1 D2 00:14 | `ksp_control` stage (1) | The pod separates: 11 parts off, 7 parts and 1.44 metric tons left |
-| 1,636 | 09:05:18 | 23 Dec 01:05:18 | Y1 D2 00:16 | Situation | Enters the atmosphere |
-| 2,219 | 09:15:01 | 23 Dec 01:15:01 | Y1 D2 00:26 | `ksp_control` stage (0) | The two parachutes at 259 m/s and 8,205 m (1 g) |
-| 2,259 | 09:15:41 | 23 Dec 01:15:41 | Y1 D2 00:26 | Parachutes | Deployed at 119 m/s and 1,811 m |
-| 2,432 | 09:18:34 | 23 Dec 01:18:34 | Y1 D2 00:29 | Parachutes | Cut at 817 m (2.2 g) |
-| 2,434 | 09:18:36 | 23 Dec 01:18:36 | Y1 D2 00:29 | Situation | Landed |
-| 2,437 | 09:18:49 | 23 Dec 01:18:49 | Y1 D2 00:29 | Recovery | Recovered: +K$2,599, and Jebediah Kerman is promoted to level 1 |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin date) |
+| --- | --- | --- | --- |
+| 0 | Plan `crew-abort-watch`, step 1 of 5 | A wait for any of the danger signs: the nose more than 15 degrees off the airflow, dynamic pressure above 3 kPa, altitude below 30,000 m | 08:37:58<br>23 Dec 00:37:58<br>Y1 D1 05:48 |
+| 0 | `ksp_ascent` | Ascent to 80 km; the Thumper lights. Lift-off | 08:38:02<br>23 Dec 00:38:02<br>Y1 D1 05:49 |
+| 43 | Staging | The Thumper burns out; the next stage lights | 08:38:45<br>23 Dec 00:38:45<br>Y1 D1 05:49 |
+| 82.3 | Plan steps 1 to 3 | **The watch fires:** 16 degrees off the airflow at 4.12 kPa, inside this craft's normal swing. Step 2 stops the ascent (throttle 0, stability assist on). Step 3, the decoupling of the pod by a part id read on the pad, fails: "No part matches" | 08:39:25<br>23 Dec 00:39:25<br>Y1 D1 05:50 |
+| 101 | `ksp_ascent` | The ascent is restarted at once from 43 km; the watch is dropped | 08:39:43<br>23 Dec 00:39:43<br>Y1 D1 05:50 |
+| 154 | Situation | Flying to sub-orbital | 08:40:36<br>23 Dec 00:40:36<br>Y1 D1 05:51 |
+| 226 | Situation | In orbit | 08:41:48<br>23 Dec 00:41:48<br>Y1 D1 05:52 |
+| 228 | Program ended | Ascent finished: 82.2 by 77.8 km, inclination 0.59 degrees | 08:41:50<br>23 Dec 00:41:50<br>Y1 D1 05:52 |
+| 1,506 | `ksp_execute_node` | De-orbit burn, 78.8 m/s, in 28 s | 09:03:08<br>23 Dec 01:03:08<br>Y1 D2 00:14 |
+| 1,539 | Program ended | Burn done: residual 0.011 m/s. Orbit 104.5 by 57 km | 09:03:42<br>23 Dec 01:03:42<br>Y1 D2 00:14 |
+| 1,542 | `ksp_control` stage (1) | The pod separates: 11 parts off, 7 parts and 1.44 metric tons left | 09:03:44<br>23 Dec 01:03:44<br>Y1 D2 00:14 |
+| 1,636 | Situation | Enters the atmosphere | 09:05:18<br>23 Dec 01:05:18<br>Y1 D2 00:16 |
+| 2,219 | `ksp_control` stage (0) | The two parachutes at 259 m/s and 8,205 m (1 g) | 09:15:01<br>23 Dec 01:15:01<br>Y1 D2 00:26 |
+| 2,259 | Parachutes | Deployed at 119 m/s and 1,811 m | 09:15:41<br>23 Dec 01:15:41<br>Y1 D2 00:26 |
+| 2,432 | Parachutes | Cut at 817 m (2.2 g) | 09:18:34<br>23 Dec 01:18:34<br>Y1 D2 00:29 |
+| 2,434 | Situation | Landed | 09:18:36<br>23 Dec 01:18:36<br>Y1 D2 00:29 |
+| 2,437 | Recovery | Recovered: +K$2,599, and Jebediah Kerman is promoted to level 1 | 09:18:49<br>23 Dec 01:18:49<br>Y1 D2 00:29 |
 
 ## Mission results
 
@@ -168,16 +168,16 @@ The uncrewed proof also earned a first-time award, "return from orbit".
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | Los Angeles (PST) | Kerbin date | What | Funds |
-| --- | --- | --- | --- | --- |
-| 07:34:54 | 22 Dec 23:34:54 | Y1 D1 04:41 | Rolling the craft out, uncrewed (the proof flight) | -K$6,705 |
-| 08:16:10 | 23 Dec 00:16:10 | Y1 D1 05:22 | First-time award (return from orbit) | +K$24,000 |
-| 08:16:30 | 23 Dec 00:16:30 | Y1 D1 05:22 | Recovering the uncrewed proof | +K$2,568 |
-| 08:17:57 | 23 Dec 00:17:57 | Y1 D1 05:24 | Rolling the craft out with Jebediah (first roll-out) | -K$6,740 |
-| 08:18:42 | 23 Dec 00:18:42 | Y1 D1 05:25 | Recovering it from the pad (full refund) | +K$6,740 |
-| 08:37:40 | 23 Dec 00:37:40 | Y1 D1 05:48 | Rolling the craft out with Jebediah (the flight) | -K$6,740 |
-| 09:18:49 | 23 Dec 01:18:49 | Y1 D2 00:29 | Recovering the pod and Jebediah | +K$2,599 |
-| | | | **Net for the step** | **+K$15,722** |
+| What | Funds | When (UTC / PST / Kerbin date) |
+| --- | --- | --- |
+| Rolling the craft out, uncrewed (the proof flight) | -K$6,705 | 07:34:54<br>22 Dec 23:34:54<br>Y1 D1 04:41 |
+| First-time award (return from orbit) | +K$24,000 | 08:16:10<br>23 Dec 00:16:10<br>Y1 D1 05:22 |
+| Recovering the uncrewed proof | +K$2,568 | 08:16:30<br>23 Dec 00:16:30<br>Y1 D1 05:22 |
+| Rolling the craft out with Jebediah (first roll-out) | -K$6,740 | 08:17:57<br>23 Dec 00:17:57<br>Y1 D1 05:24 |
+| Recovering it from the pad (full refund) | +K$6,740 | 08:18:42<br>23 Dec 00:18:42<br>Y1 D1 05:25 |
+| Rolling the craft out with Jebediah (the flight) | -K$6,740 | 08:37:40<br>23 Dec 00:37:40<br>Y1 D1 05:48 |
+| Recovering the pod and Jebediah | +K$2,599 | 09:18:49<br>23 Dec 01:18:49<br>Y1 D2 00:29 |
+| **Net for the step** | **+K$15,722** | |
 
 ## What we learned in the simulator
 

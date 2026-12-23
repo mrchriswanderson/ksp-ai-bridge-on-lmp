@@ -105,21 +105,21 @@ In the live flight, in order:
 
 Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. This flight used single calls and no flight plan.
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 03:54:30 | 22 Dec 19:54:30 | Y1 D1 01:00 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here |
-| 0 | 03:54:31 | 22 Dec 19:54:31 | Y1 D1 01:00 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 metric tons) |
-| 1.1 | 03:54:32 | 22 Dec 19:54:32 | Y1 D1 01:00 | Contract | "Launch our first vessel!" completes (K$2,080); first-time award for the first launch |
-| 1.5 to 30.1 | 03:54:32 to 03:55:01 | 22 Dec 19:54:32 to 19:55:01 | Y1 D1 01:00 to 01:01 | First-time awards | Six awards of K$9,600 each for the first records of altitude, speed and distance |
-| 2 | 03:54:33 | 22 Dec 19:54:33 | Y1 D1 01:00 | Situation | On the pad to flying |
-| 22.1 | 03:54:53 | 22 Dec 19:54:53 | Y1 D1 01:01 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it |
-| 57.3 | 03:55:28 | 22 Dec 19:55:28 | Y1 D1 01:01 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s |
-| 89.5 | 03:56:00 | 22 Dec 19:56:00 | Y1 D1 01:02 | Parachute | Fully deployed at 208 m/s and 5,057 m |
-| 97.6 | 03:56:08 | 22 Dec 19:56:08 | Y1 D1 01:02 | Parachute | Open, 12 m/s |
-| 634.5 | 04:05:05 | 22 Dec 20:05:05 | Y1 D1 01:11 | Landing | First-time award for the landing (K$1,600); the parachute is cut at 67 m |
-| 637 | 04:05:08 | 22 Dec 20:05:08 | Y1 D1 01:11 | Situation | Flying to landed |
-| 642 | 04:05:19 | 22 Dec 20:05:19 | Y1 D1 01:11 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +K$3,501 |
-| after | 04:05:30 to 04:05:41 | 22 Dec 20:05:30 to 20:05:41 | Y1 D1 01:11 to 01:12 | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| --- | --- | --- | --- |
+| 0 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here | 03:54:30<br>22 Dec 19:54:30<br>Y1 D1 01:00 |
+| 0 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 metric tons) | 03:54:31<br>22 Dec 19:54:31<br>Y1 D1 01:00 |
+| 1.1 | Contract | "Launch our first vessel!" completes (K$2,080); first-time award for the first launch | 03:54:32<br>22 Dec 19:54:32<br>Y1 D1 01:00 |
+| 1.5 to 30.1 | First-time awards | Six awards of K$9,600 each for the first records of altitude, speed and distance | 03:54:32 to 03:55:01<br>22 Dec 19:54:32 to 19:55:01<br>Y1 D1 01:00 to 01:01 |
+| 2 | Situation | On the pad to flying | 03:54:33<br>22 Dec 19:54:33<br>Y1 D1 01:00 |
+| 22.1 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it | 03:54:53<br>22 Dec 19:54:53<br>Y1 D1 01:01 |
+| 57.3 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s | 03:55:28<br>22 Dec 19:55:28<br>Y1 D1 01:01 |
+| 89.5 | Parachute | Fully deployed at 208 m/s and 5,057 m | 03:56:00<br>22 Dec 19:56:00<br>Y1 D1 01:02 |
+| 97.6 | Parachute | Open, 12 m/s | 03:56:08<br>22 Dec 19:56:08<br>Y1 D1 01:02 |
+| 634.5 | Landing | First-time award for the landing (K$1,600); the parachute is cut at 67 m | 04:05:05<br>22 Dec 20:05:05<br>Y1 D1 01:11 |
+| 637 | Situation | Flying to landed | 04:05:08<br>22 Dec 20:05:08<br>Y1 D1 01:11 |
+| 642 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +K$3,501 | 04:05:19<br>22 Dec 20:05:19<br>Y1 D1 01:11 |
+| after | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought | 04:05:30 to 04:05:41<br>22 Dec 20:05:30 to 20:05:41<br>Y1 D1 01:11 to 01:12 |
 
 ## Mission results
 

@@ -105,34 +105,34 @@ The probe landed outside the grassland window we had planned for, but upright an
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and nine warps. The warps are the real time spent and the game time they covered: every warp was announced in the chat first.
 
-| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 09:51:25 | 23 Dec 01:51:25 | Y1 D2 01:02 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off |
-| 49 | 09:52:15 | 23 Dec 01:52:15 | Y1 D2 01:03 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged |
-| 109 | 09:53:15 | 23 Dec 01:53:15 | Y1 D2 01:04 | Staging | The Swivel flamed out; stage 2 auto-staged |
-| 176 | 09:54:22 | 23 Dec 01:54:22 | Y1 D2 01:05 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
-| 262 | 09:55:48 | 23 Dec 01:55:48 | Y1 D2 01:06 | Situation | Sub-orbital to orbit |
-| 265 | 09:55:51 | 23 Dec 01:55:51 | Y1 D2 01:06 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees |
-| 273 | 09:55:59 | 23 Dec 01:55:59 | Y1 D2 01:06 | Program: execute maneuver node | Transfer burn, 856.9 m/s prograde, in 1,703 s |
-| 275 to 301 | 09:56:01 to 09:56:27 | 23 Dec 01:56:01 to 01:56:27 | Y1 D2 01:07 to 01:33 | Warp | 100 times on rails, 26 s real, 27 minutes of game time; stopped early by the shared alarm 60 s before the node |
-| 410 | 09:58:16 | 23 Dec 01:58:16 | Y1 D2 01:35 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km |
-| 417 | 09:58:23 | 23 Dec 01:58:23 | Y1 D2 01:35 | Program: execute maneuver node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it |
-| 515 | 10:00:01 | 23 Dec 02:00:01 | Y1 D2 01:45 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km |
-| 524 to 527 | 10:00:09 to 10:00:12 | 23 Dec 02:00:09 to 02:00:12 | Y1 D2 01:45 to Y1 D3 03:25 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of game time |
-| 527 | 10:00:13 | 23 Dec 02:00:13 | Y1 D3 03:25 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin |
-| 539 to 543 | 10:00:25 to 10:00:29 | 23 Dec 02:00:25 to 02:00:29 | Y1 D3 03:26 to 04:16 | Warp | 1,000 times, 4 s real, 51 min of game time |
-| 544 | 10:00:30 | 23 Dec 02:00:30 | Y1 D3 04:23 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's |
-| 680 | 10:02:46 | 23 Dec 02:02:46 | Y1 D3 04:25 | Program: execute maneuver node | Entry trim, 24 m/s radial, in 193 s, after a short warp |
-| 775 | 10:04:21 | 23 Dec 02:04:21 | Y1 D3 04:29 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km |
-| 788 to 828 | 10:04:34 to 10:05:13 | 23 Dec 02:04:34 to 02:05:13 | Y1 D3 04:29 to Y1 D5 01:08 | Warps | Two warps at 1,000 times: 8 h 31 min of game time in 32 s real |
-| 831 | 10:05:17 | 23 Dec 02:05:17 | Y1 D5 01:17 | Program: atmospheric landing | Started, with a short 50 times warp |
-| 838 | 10:05:23 | 23 Dec 02:05:23 | Y1 D5 01:20 | Staging | Stage 1 fired before entry: the pod separates from what is below |
-| 863 | 10:05:48 | 23 Dec 02:05:48 | Y1 D5 01:20 | Situation | Enters the atmosphere at 2,982 m/s |
-| 994 | 10:08:00 | 23 Dec 02:08:00 | Y1 D5 01:25 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) |
-| 1,032 | 10:08:38 | 23 Dec 02:08:38 | Y1 D5 01:25 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer |
-| 1,101 | 10:09:47 | 23 Dec 02:09:47 | Y1 D5 01:26 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s |
-| 1,364 | 10:14:10 | 23 Dec 02:14:10 | Y1 D5 01:31 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby |
-| after | 10:14:27 | 23 Dec 02:14:27 | Y1 D5 01:31 | Recovery | Recovered: +K$4,452 and the science aboard |
+| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| --- | --- | --- | --- |
+| 0 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off | UTC 09:51:25<br>PST 23 Dec 01:51:25<br>Y1 D2 01:02 |
+| 49 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged | UTC 09:52:15<br>PST 23 Dec 01:52:15<br>Y1 D2 01:03 |
+| 109 | Staging | The Swivel flamed out; stage 2 auto-staged | UTC 09:53:15<br>PST 23 Dec 01:53:15<br>Y1 D2 01:04 |
+| 176 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | UTC 09:54:22<br>PST 23 Dec 01:54:22<br>Y1 D2 01:05 |
+| 262 | Situation | Sub-orbital to orbit | UTC 09:55:48<br>PST 23 Dec 01:55:48<br>Y1 D2 01:06 |
+| 265 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees | UTC 09:55:51<br>PST 23 Dec 01:55:51<br>Y1 D2 01:06 |
+| 273 | Program: execute maneuver node | Transfer burn, 856.9 m/s prograde, in 1,703 s | UTC 09:55:59<br>PST 23 Dec 01:55:59<br>Y1 D2 01:06 |
+| 275 to 301 | Warp | 100 times on rails, 26 s real, 27 minutes of game time; stopped early by the shared alarm 60 s before the node | UTC 09:56:01 to 09:56:27<br>PST 23 Dec 01:56:01 to 01:56:27<br>Y1 D2 01:07 to 01:33 |
+| 410 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km | UTC 09:58:16<br>PST 23 Dec 01:58:16<br>Y1 D2 01:35 |
+| 417 | Program: execute maneuver node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it | UTC 09:58:23<br>PST 23 Dec 01:58:23<br>Y1 D2 01:35 |
+| 515 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km | UTC 10:00:01<br>PST 23 Dec 02:00:01<br>Y1 D2 01:45 |
+| 524 to 527 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of game time | UTC 10:00:09 to 10:00:12<br>PST 23 Dec 02:00:09 to 02:00:12<br>Y1 D2 01:45 to Y1 D3 03:25 |
+| 527 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin | UTC 10:00:13<br>PST 23 Dec 02:00:13<br>Y1 D3 03:25 |
+| 539 to 543 | Warp | 1,000 times, 4 s real, 51 min of game time | UTC 10:00:25 to 10:00:29<br>PST 23 Dec 02:00:25 to 02:00:29<br>Y1 D3 03:26 to 04:16 |
+| 544 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's | UTC 10:00:30<br>PST 23 Dec 02:00:30<br>Y1 D3 04:23 |
+| 680 | Program: execute maneuver node | Entry trim, 24 m/s radial, in 193 s, after a short warp | UTC 10:02:46<br>PST 23 Dec 02:02:46<br>Y1 D3 04:25 |
+| 775 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km | UTC 10:04:21<br>PST 23 Dec 02:04:21<br>Y1 D3 04:29 |
+| 788 to 828 | Warps | Two warps at 1,000 times: 8 h 31 min of game time in 32 s real | UTC 10:04:34 to 10:05:13<br>PST 23 Dec 02:04:34 to 02:05:13<br>Y1 D3 04:29 to Y1 D5 01:08 |
+| 831 | Program: atmospheric landing | Started, with a short 50 times warp | UTC 10:05:17<br>PST 23 Dec 02:05:17<br>Y1 D5 01:17 |
+| 838 | Staging | Stage 1 fired before entry: the pod separates from what is below | UTC 10:05:23<br>PST 23 Dec 02:05:23<br>Y1 D5 01:20 |
+| 863 | Situation | Enters the atmosphere at 2,982 m/s | UTC 10:05:48<br>PST 23 Dec 02:05:48<br>Y1 D5 01:20 |
+| 994 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) | UTC 10:08:00<br>PST 23 Dec 02:08:00<br>Y1 D5 01:25 |
+| 1,032 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer | UTC 10:08:38<br>PST 23 Dec 02:08:38<br>Y1 D5 01:25 |
+| 1,101 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s | UTC 10:09:47<br>PST 23 Dec 02:09:47<br>Y1 D5 01:26 |
+| 1,364 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby | UTC 10:14:10<br>PST 23 Dec 02:14:10<br>Y1 D5 01:31 |
+| after | Recovery | Recovered: +K$4,452 and the science aboard | UTC 10:14:27<br>PST 23 Dec 02:14:27<br>Y1 D5 01:31 |
 
 ## Mission results
 
@@ -151,18 +151,18 @@ The readings, all recovered:
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | Los Angeles (PST) | Kerbin date | What | Funds |
-| --- | --- | --- | --- | --- |
-| 09:50:18 | 23 Dec 01:50:18 | not recorded | Contract advance (a contract accepted before the launch) | +K$18,000 |
-| 09:51:13 | 23 Dec 01:51:13 | Y1 D2 01:02 | Rolling the craft out to the pad | -K$14,560 |
-| 09:57:51 | 23 Dec 01:57:51 | Y1 D2 01:35 | First-time award | +K$9,600 |
-| 10:00:13 | 23 Dec 02:00:13 | Y1 D3 03:25 | First-time award | +K$26,000 |
-| 10:00:13 | 23 Dec 02:00:13 | Y1 D3 03:25 | First-time award | +K$26,400 |
-| 10:00:30 | 23 Dec 02:00:30 | Y1 D3 04:23 | First-time award | +K$18,720 |
-| 10:14:08 | 23 Dec 02:14:08 | Y1 D5 01:31 | First-time award | +K$26,000 |
-| 10:14:27 | 23 Dec 02:14:27 | Y1 D5 01:31 | First-time award | +K$12,480 |
-| 10:14:27 | 23 Dec 02:14:27 | Y1 D5 01:31 | Recovering the craft | +K$4,452 |
-| | | | **Net for the step** | **+K$127,092** |
+| What | Funds | When (UTC / PST / Kerbin) |
+| --- | --- | --- |
+| Contract advance (a contract accepted before the launch) | +K$18,000 | UTC 09:50:18<br>PST 23 Dec 01:50:18<br>not recorded |
+| Rolling the craft out to the pad | -K$14,560 | UTC 09:51:13<br>PST 23 Dec 01:51:13<br>Y1 D2 01:02 |
+| First-time award | +K$9,600 | UTC 09:57:51<br>PST 23 Dec 01:57:51<br>Y1 D2 01:35 |
+| First-time award | +K$26,000 | UTC 10:00:13<br>PST 23 Dec 02:00:13<br>Y1 D3 03:25 |
+| First-time award | +K$26,400 | UTC 10:00:13<br>PST 23 Dec 02:00:13<br>Y1 D3 03:25 |
+| First-time award | +K$18,720 | UTC 10:00:30<br>PST 23 Dec 02:00:30<br>Y1 D3 04:23 |
+| First-time award | +K$26,000 | UTC 10:14:08<br>PST 23 Dec 02:14:08<br>Y1 D5 01:31 |
+| First-time award | +K$12,480 | UTC 10:14:27<br>PST 23 Dec 02:14:27<br>Y1 D5 01:31 |
+| Recovering the craft | +K$4,452 | UTC 10:14:27<br>PST 23 Dec 02:14:27<br>Y1 D5 01:31 |
+| **Net for the step** | **+K$127,092** | |
 
 ## What we learned in the simulator
 
