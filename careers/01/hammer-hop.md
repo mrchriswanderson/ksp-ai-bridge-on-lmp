@@ -42,7 +42,7 @@ Stages: stage 2 the Hammer, stage 1 the decoupler, stage 0 the parachute. The th
 
 **Why the Hammer is limited to 40 %.** At full thrust the Hammer gives 11 to 13 g at burnout, far over the 6 g target we set. At 40 % it gives 4.7 to 5.0 g, and the apex is still above 80 km.
 
-**What it cost to unlock.** Engineering 101 (the decoupler and the thermometer) and Basic Rocketry (the Hammer): 10 science, and no funds. On this server a researched part needs no second purchase (the game setting "No entry purchase required on research", see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)), so the parts' list prices (1,600, 2,500 and 1,200 funds) were not charged: the server's funds record shows no such charge. The craft itself cost 3,397.
+**What it cost to unlock.** Engineering 101 (the decoupler and the thermometer) and Basic Rocketry (the Hammer): 10 science, and no funds. On this server a researched part needs no second purchase (the game setting "No entry purchase required on research", see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)), so the parts' one-time unlock fees (1,600, 2,500 and 1,200 funds) were not charged: the server's funds record shows no such charge. Only the unlock fee is skipped: the craft still paid the normal price of its parts when it rolled out (3,432 funds in the server's record).
 
 **The craft was flown seven times in an offline practice game first.** An offline practice game is a separate save on the same game install, with no server and no consequences. Its runs, in order:
 

@@ -39,7 +39,7 @@ The server's settings live in its `Config` folder, one file per group; the names
 | --- | --- | --- | --- |
 | StartingFunds, StartingScience, StartingReputation | 25000, 0, 0 | KSP | stock Normal |
 | Funds, science and reputation gain and loss multipliers | all 1 | KSP | stock Normal: nothing is made easier or harder |
-| BypassEntryPurchaseAfterResearch | true | KSP | a researched part needs no second purchase: in stock career a part must also be bought with funds after its tech node is researched; with this on, researching the node is enough |
+| BypassEntryPurchaseAfterResearch | true | KSP | a researched part needs no second purchase: in stock career a part must also be bought with funds after its tech node is researched; with this on, researching the node is enough. Only that one-time unlock fee is skipped: every craft still pays the normal price of its parts each time it rolls out to the pad |
 | PartUpgrades | true | KSP | |
 | IndestructibleFacilities | false | KSP | buildings can be damaged |
 

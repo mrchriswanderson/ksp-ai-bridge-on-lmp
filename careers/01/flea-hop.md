@@ -113,7 +113,7 @@ Each first-time milestone also gave 2 reputation. Nothing is unexplained. The le
 | Basic Rocketry | 5 | RT-10 "Hammer", LV-T45 "Swivel", FL-T100 tank |
 | Survivability | 15 | Heat shields (0.625 m, 1.25 m), PresMat Barometer, small radiator, 1.25 m service bay, LT-05 micro landing strut, Mk12-R drogue, Mk2-R radial parachute |
 
-4.5 science is left. The first probe core, the Stayputnik, is in **Basic Science** (45 science), behind Engineering 101 and Survivability: 40.5 science more is needed. The parts come with the research and cost nothing extra: the server setting BypassEntryPurchaseAfterResearch is on, so a researched part needs no second purchase with funds (see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)).
+4.5 science is left. The first probe core, the Stayputnik, is in **Basic Science** (45 science), behind Engineering 101 and Survivability: 40.5 science more is needed. Researching a node unlocks its parts with no unlock fee. In a stock career every part also has a one-time "entry cost" in funds after its node is researched; the server setting BypassEntryPurchaseAfterResearch is on, so that fee is skipped (see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)). It is only the unlock fee that is skipped: every craft still pays the normal price of its parts, when it rolls out to the pad.
 
 ## What went wrong, and what we changed
 
