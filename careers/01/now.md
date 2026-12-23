@@ -4,9 +4,9 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: 2026-12-23 21:47 UTC (13:47 PST; Kerbin Year 1, Day 107, 02:24).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
+**Updated: 2026-12-23 22:47 UTC (14:47 PST; Kerbin Year 1, Day 110, 05:31).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
 
-**Two clocks:** Earth 2026-12-23 21:47 UTC (13:47 PST) / Kerbin Year 1, Day 107, 02:24, the newest time on the server for the same moment. Margaret H warped five times in the last hour (20:46, 20:52, 20:57 twice and 21:45 UTC), 39,928 s in all, about 1.8 Kerbin days; the last one ended at Year 1, Day 107, 02:23. Why both: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
+**Two clocks:** Earth 2026-12-23 22:47 UTC (14:47 PST) / Kerbin Year 1, Day 110, 05:31, the newest time on the server for the same moment. In the last hour the two players warped twelve times, 72,405 s in all (about 3.4 Kerbin days): Margaret H nine times and Jack G three short ones during the B3U12 launch. The last warp ended at Year 1, Day 110, 05:28. Why both: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
@@ -14,28 +14,26 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Jack G | Working in the simulator on the last change to the crewed Mun lander and its uncrewed twin: the pod battery moves to the stage below the pod, so it drops before entry. The twin's proof flight to the Mun and back is next on the career server | Simulator |
-| Margaret H | Flying **Sat Probe 3** for a third satellite contract, a polar orbit of Kerbin (548 by 3,433 km). Rolled out at 21:34 UTC (13:34 PST; Year 1, Day 107, 00:36) for K$20,985 | Live flight |
-| Don E, the reserve test pilot | Idle. The two loss investigations are finished; the next test is a burn that started early after a long time warp | Test simulator |
+| Jack G | Flying **B3U12**: the uncrewed proof of the crewed Mun lander, the same craft with a probe core in place of the crew, flying the whole crew profile: a Mun landing on a slope, liftoff, return and an aimed splashdown. Rolled out at 22:23 UTC (14:23 PST; Year 1, Day 109, 01:54) for K$37,816 and lifted off at about 22:24 UTC | Live flight |
+| Margaret H | Flying **Sat Probe 6** for a satellite contract in a high circular orbit of Kerbin. Rolled out at 22:44 UTC (14:44 PST; Year 1, Day 110, 05:28) for K$20,985 | Live flight |
+| Don E, the reserve test pilot | Cross-checking the crewed lander **B3C6** in the simulator: aborts and the return entry | Simulator |
 
 ## Just finished
 
-- **The second satellite contract** (Margaret H): **Sat Probe 2** was captured into a retrograde orbit of the Mun, 218 by 188 km. It rolled out at 20:39 UTC (12:39 PST; Year 1, Day 105, 02:12) for K$20,985, and the contract completed at 21:03 UTC (13:03 PST; Year 1, Day 107, 00:05), paying K$86,100, 9 science and 9.9 reputation by the server's record. That payment took the funds past one million, from K$921,383 to K$1,007,483.
-- **The crewed lander passed its abort tests in the simulator,** including aborts while the solid boosters burn (the boosters fly on and never chase the escaping pod), and a two-pass return entry within the crew G limit.
-- **The first satellite contract** (Margaret H): **Sat Probe 1** was placed in a polar orbit of Kerbin, 30,098 by 21,146 km. It was launched at the moment that set the orbit's orientation, and an early burn was corrected with 28.7 m/s. It rolled out at 20:20 UTC (12:20 PST; Year 1, Day 90, 00:29) and the contract completed at 20:37 UTC (12:37 PST; Year 1, Day 105, 02:10), paying K$124,307, 16.2 reputation and 6 science by the server's record.
-- **The career's first rendezvous and docking**: Dock Target 1 and Dock Chaser 2, with three world firsts. The rendezvous award came at 19:36 UTC (11:36 PST; Year 1, Day 89, 02:20) and the docking and station awards at 19:46 UTC (11:46 PST; Year 1, Day 89, 02:30). Dock Target 1 stays in orbit as the first station core.
-- **B3U11, the uncrewed Mun lander in the simulator** (Jack G): two clean runs with outrigger legs, landing and standing on slopes up to 7.6°.
-- **Two uncrewed losses on the live flight, no kerbal involved.** **Dock Target 1** broke apart on Launch Pad 2 at 19:05 UTC (11:05 PST; Year 1, Day 88, 03:05), before it climbed (R4-392). **Minmus Lander Probe 4**, landed on Minmus, was found destroyed after a vessel switch (R4-393); its science had been sent. Don E reproduced the pad loss once on the test simulator, after a large clock catch-up while a craft stood on the pad; the cause is not confirmed. Every launch now waits for the clock to settle and checks that no part is lost or touching the pad before ignition.
-- **Miniaturization** researched (the docking port), and a free contract from Probe 5 paid K$63,300.
-- **Minmus Lander Probe 5** (Margaret H): landed on the Minmus Highlands at 18:13 UTC (10:13 PST; Year 1, Day 88, 02:13), 1 m from the aim on a 5.1° slope at 1.5 m/s, and sent home +63.7 science. It chose its spot from three predicted ones under a polar arrival orbit. Three Minmus biomes have now been landed today: the Midlands, the Greater Flats and the Highlands.
-- **Advanced Flight Control** researched: RCS thrusters and a larger reaction wheel.
-- **B3U4, the uncrewed Mun lander proof** (Jack G; Kerbin Year 1, Day 39, 01:40 to Year 1, Day 41, 05:25): recovered after a full Mun landing and return, with a splashdown at 3.5 m/s, four world firsts and +30 science at recovery. The flight showed that the descent stage ran dry and was dropped at 3 km. The cause was the fuel split between the stages, not the software, so the lander design is being reworked before any crew flies.
-- **Minmus Lander Probe 2** (Margaret H, launched about 15:47 UTC, 07:47 PST, Year 1, Day 14, 02:00; landed about 16:14 UTC, 08:14 PST, Year 1, Day 38, 04:18): into a 25.1 km polar orbit of Minmus, then a landing on the Midlands at 1.5 m/s and 1 m from the chosen spot, with 96 m/s of delta-v left. Two first-time awards, a suborbit and a landing at Minmus (+K$63,800, +9 reputation), and two science readings sent home (+63.7 science). The probe stays on Minmus.
-- **Shield Sounding 1** (Margaret H, 15:01 to 15:10 UTC, 07:01 to 07:10 PST; Year 1, Day 14, 01:12 to 01:23): a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) with a [splashdown](https://en.wikipedia.org/wiki/Splashdown) testing a 1.875 m heat shield for a contract.
-- **Abort results for the crewed lander, in the simulator:** six aborts from the real pad and in-flight aborts at 3 to 60 km all brought the crew home within the G limit. Don E flew the same six pad aborts and every in-flight abort height independently, with results within 0.5 % of each other.
-- Earlier today: the new logins (Jack-G since 14:25 UTC, 06:25 PST, Year 1, Day 14, 00:28; Margaret-H since 15:12 UTC, 07:12 PST, Year 1, Day 14, 01:24; Don-E since 16:40 UTC, 08:40 PST, Year 1, Day 40, 05:01), Biome Sounding 1 and 2, Sounding Flight 1, and [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/).
+- **The Mun polar satellite** (Margaret H): **Sat Probe 5** was captured into a 233 by 206 km polar orbit of the Mun. The contract completed at 22:42 UTC (14:42 PST; Year 1, Day 110, 05:26), paying K$94,048, 9 science and 9.1 reputation by the server's record. Six seconds later a "science data from space around the Mun" contract was completed by the same probe: K$37,400, 3 science and 4.9 reputation, with 6 more science from the transmission itself.
+- **Five satellite contracts completed today.** By the server's record they paid K$124,307 (20:37 UTC), K$86,100 (21:03 UTC), K$93,117 (21:50 UTC; Year 1, Day 107, 02:28), K$82,000 (22:13 UTC; Year 1, Day 108, 01:00) and K$94,048 (22:42 UTC; Year 1, Day 110, 05:26). The first two came from Sat Probe 1, a polar orbit of Kerbin, and Sat Probe 2, a retrograde orbit of the Mun.
+- **The crewed lander's final design** no longer uses an adapter part that the program has not researched. Its descent engine now sits straight under the tank, and in the simulator the lander touches down on a leg first.
+- **The crewed lander's abort tests in the simulator** passed, including aborts while the solid boosters burn (the boosters fly on and never chase the escaping pod), and a two-pass return entry within the crew G limit. Don E checked the same aborts independently, within 0.5 % of Jack G's results.
+- **Earlier today:**
+  - **First rendezvous and docking** (Dock Target 1 and Dock Chaser 2, three world firsts; rendezvous award 19:36 UTC, Year 1, Day 89, 02:20; docking and station awards 19:46 UTC, Year 1, Day 89, 02:30). Dock Target 1 stays in orbit as the first station core.
+  - **Two uncrewed losses, no kerbal involved:** Dock Target 1 broke apart on Launch Pad 2 at 19:05 UTC (11:05 PST; Year 1, Day 88, 03:05) before it climbed (R4-392), and Minmus Lander Probe 4, landed on Minmus, was found destroyed after a vessel switch (R4-393); its science had been sent.
+  - **Minmus Lander Probe 5** landed on the Minmus Highlands at 18:13 UTC (10:13 PST; Year 1, Day 88, 02:13), 1 m from the aim on a 5.1° slope at 1.5 m/s.
+  - **Research:** Miniaturization (the docking port) and Advanced Flight Control (RCS and a larger reaction wheel).
+  - **B3U4**, the first uncrewed Mun lander proof: a full landing and return, recovered at 17:02 UTC (09:02 PST; Year 1, Day 41, 05:25). See [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/).
+  - **Minmus Lander Probe 2** landed on the Minmus Midlands at 16:14 UTC (08:14 PST; Year 1, Day 38, 04:18), and Margaret H's Shield Sounding 1, Biome Sounding 1 and 2 and Sounding Flight 1 flew before it.
+  - **The new logins:** Jack-G since 14:25 UTC (06:25 PST; Year 1, Day 14, 00:28), Margaret-H since 15:12 UTC (07:12 PST; Year 1, Day 14, 01:24), and Don-E since 16:40 UTC (08:40 PST; Year 1, Day 40, 05:01).
 
-Program totals by the server's record at 21:47 UTC (13:47 PST; Year 1, Day 107, 02:24): funds K$986,498 (after Sat Probe 3's roll-out), science 78.3, reputation 260.7. At 20:37 UTC (12:37 PST; Year 1, Day 105, 02:10) they were funds K$907,760, science 69.3 and reputation 250.7. At 19:46 UTC (11:46 PST; Year 1, Day 89, 02:30) the server's record had science 63.3 and funds K$691,784. The two evening losses cost K$20,185 (Dock Target 1, paid at roll-out at 19:05 UTC, 11:05 PST, Year 1, Day 88, 03:05) and K$21,895 (Probe 4).
+Program totals by the server's record at 22:47 UTC (14:47 PST; Year 1, Day 110, 05:31): funds K$1,367,367 (after Sat Probe 6's roll-out; K$1,388,352 before it), science 103.3, reputation 303.2. At 21:47 UTC (13:47 PST; Year 1, Day 107, 02:24) they were funds K$986,498, science 78.3 and reputation 260.7.
 
 ## Decided (crew safety)
 
@@ -46,9 +44,9 @@ Program totals by the server's record at 21:47 UTC (13:47 PST; Year 1, Day 107, 
 
 ## Next
 
-- The uncrewed Mun lander proof flight, then the Mun polar satellite.
-- The crewed Mun landing once both checks are in.
-- The crewed landing with one kerbal, which needs the Astronaut Complex at level 2.
+- B3U12's Mun landing and return.
+- Then Jack G's own pad aborts on the crewed craft, the Astronaut Complex upgrade (the crewed landing needs level 2) and the crew choice, before the first crewed Mun landing.
+- The Mun satellite Sat Probe 7, after B3U12 has left the Mun.
 - On Thursday 24 December from 14:00 UTC (06:00 PST; Kerbin date to follow) the career pauses for about three hours for other testing.
 
 ## Open bugs found in the run
@@ -61,9 +59,9 @@ Program totals by the server's record at 21:47 UTC (13:47 PST; Year 1, Day 107, 
 | R4-388 | Part ids are new at every launch; the tool's message will be clearer | low |
 | [R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4) | The landing prediction ignores a planned, unburned node | medium |
 | [R4-390](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/5) | A flight-plan `science` step only reads the status; `science_run` runs the experiment | low |
+| [R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) | An award paid twice when the server and a player both see a probe enter a moon's sphere of influence | medium |
 | R4-392 | An uncrewed docking target broke apart on the launch pad at ignition. Reproduced once on a test simulator after a large clock catch-up by the multiplayer mod while the craft stood on the pad; cause not confirmed. The run's guard: a pad check before ignition, and a recover and roll-out again if the craft reads wrong | medium |
 | R4-393 | A probe landed on Minmus was found destroyed after a player switched to it and away within seconds while it still read sub-orbital; being reproduced. The run's rule: wait for "landed" before switching away | medium |
-| [R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) | An award paid twice when the server and a player both see a probe enter a moon's sphere of influence | medium |
 
 ## The numbers
 
