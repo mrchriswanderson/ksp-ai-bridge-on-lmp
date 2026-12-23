@@ -17,29 +17,38 @@
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}?v={{ site.time | date: "%Y%m%d%H%M%S" }}">
   {%- feed_meta -%}
   <script>
+    // Theme settings: a gear button in the page corner opens a small menu (Device, Light, Dark).
     document.addEventListener("DOMContentLoaded", function () {
-      var nav = document.querySelector(".site-nav .trigger") || document.querySelector(".site-header .wrapper");
-      if (!nav) return;
-      var cur = "device";
-      try { cur = localStorage.getItem("theme") || "device"; } catch (e) {}
-      var box = document.createElement("span");
-      box.className = "theme-switch";
-      var sel = document.createElement("select");
-      sel.setAttribute("aria-label", "Colour theme");
-      [["device", "Theme: Device"], ["light", "Theme: Light"], ["dark", "Theme: Dark"]].forEach(function (o) {
-        var opt = document.createElement("option");
-        opt.value = o[0]; opt.textContent = o[1];
-        if (o[0] === cur) opt.selected = true;
-        sel.appendChild(opt);
+      var root = document.documentElement;
+      function current() { var t = null; try { t = localStorage.getItem("theme"); } catch (e) {} return (t === "light" || t === "dark") ? t : "device"; }
+      var box = document.createElement("div"); box.className = "theme-gear";
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "theme-gear-button";
+      btn.setAttribute("aria-label", "Theme settings"); btn.setAttribute("aria-haspopup", "true"); btn.setAttribute("aria-expanded", "false"); btn.title = "Theme settings";
+      btn.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M19.14 12.94a7.07 7.07 0 0 0 .05-.94 7.07 7.07 0 0 0-.05-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.61-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54a.5.5 0 0 0-.5-.42h-3.84a.5.5 0 0 0-.5.42l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.5.5 0 0 0-.61.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58a7.07 7.07 0 0 0 0 1.88l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.13.23.4.32.61.22l2.39-.96c.49.38 1.03.7 1.62.94l.36 2.54c.04.24.25.42.5.42h3.84c.25 0 .46-.18.5-.42l.36-2.54a7.03 7.03 0 0 0 1.62-.94l2.39.96c.22.09.48 0 .61-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58ZM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7Z"/></svg>';
+      var menu = document.createElement("div"); menu.className = "theme-gear-menu"; menu.setAttribute("role", "menu"); menu.setAttribute("aria-label", "Colour theme"); menu.hidden = true;
+      var items = [];
+      [["device", "Device"], ["light", "Light"], ["dark", "Dark"]].forEach(function (o) {
+        var it = document.createElement("button"); it.type = "button"; it.setAttribute("role", "menuitemradio"); it.dataset.theme = o[0]; it.textContent = o[1];
+        it.addEventListener("click", function () {
+          if (o[0] === "device") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", o[0]);
+          try { if (o[0] === "device") localStorage.removeItem("theme"); else localStorage.setItem("theme", o[0]); } catch (e) {}
+          mark(); close(); btn.focus();
+        });
+        items.push(it); menu.appendChild(it);
       });
-      sel.addEventListener("change", function () {
-        var v = sel.value;
-        if (v === "device") document.documentElement.removeAttribute("data-theme");
-        else document.documentElement.setAttribute("data-theme", v);
-        try { if (v === "device") localStorage.removeItem("theme"); else localStorage.setItem("theme", v); } catch (e) {}
+      function mark() { var c = current(); items.forEach(function (it) { it.setAttribute("aria-checked", it.dataset.theme === c ? "true" : "false"); }); }
+      function open() { mark(); menu.hidden = false; btn.setAttribute("aria-expanded", "true"); (items.filter(function (it) { return it.getAttribute("aria-checked") === "true"; })[0] || items[0]).focus(); }
+      function close() { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); }
+      btn.addEventListener("click", function () { if (menu.hidden) open(); else close(); });
+      document.addEventListener("keydown", function (e) {
+        if (menu.hidden) return;
+        if (e.key === "Escape") { close(); btn.focus(); }
+        var k = items.indexOf(document.activeElement);
+        if (e.key === "ArrowDown") { e.preventDefault(); items[(k + 1) % items.length].focus(); }
+        if (e.key === "ArrowUp") { e.preventDefault(); items[(k + items.length - 1) % items.length].focus(); }
       });
-      box.appendChild(sel);
-      nav.appendChild(box);
+      document.addEventListener("click", function (e) { if (!menu.hidden && !box.contains(e.target)) close(); });
+      box.appendChild(menu); box.appendChild(btn); document.body.appendChild(box);
     });
   </script>
 </head>
