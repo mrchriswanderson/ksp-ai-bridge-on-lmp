@@ -7,6 +7,7 @@
     - {url: /setup/ai-assistant/, title: "Set up the AI assistant", what: "How to connect an AI assistant to the game's tools"}
 - section: "Career 1: the guide and its rules"
   pages:
+    - {url: /careers/01/program/, title: "Career 1 (program)", what: "The Career 1 space program as an encyclopedia article: goal, rules, craft, missions"}
     - {url: /careers/01/, title: "Career 1: the guide", what: "Every step in order, with how each came out"}
     - {url: /careers/01/now/, title: "What is happening now", what: "What the team is working on now, refreshed every hour"}
     - {url: /careers/01/settings/, title: "Settings", what: "Every server and game setting of the run, and whose setting it is"}

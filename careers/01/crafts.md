@@ -24,4 +24,24 @@ Every craft flown in Career 1, with the version that flew, its craft file, and t
 | Minmus Orbiter M3 | v1 | [Minmus-Orbiter-M3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Orbiter-M3-v1.craft) | [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) | `Minmus Orbiter M3.craft` |
 | Science Sounding 2 | v1 | [Science-Lob-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2-v1.craft) | [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | `Science Lob 2.craft` |
 
+## Fate of each craft
+
+In the manner of the list of Apollo Lunar Modules, here is where each craft ended up.
+
+| Craft | Fate |
+| --- | --- |
+| Flea Hop 1 | Recovered after its only live flight |
+| Hammer Hop 1 | Recovered after its only live flight |
+| Test Hop 1 | Recovered after each of three live flights |
+| Science Hop 1 | Recovered |
+| TD-12 Test Sounding | Recovered |
+| Orbiter 1 | Still in orbit around Kerbin: it has no reaction wheel to point a de-orbit burn |
+| Orbiter 2 | Lost at touchdown at 4.3 m/s (R4-387) |
+| Science Orbiter 1 | Recovered |
+| Crew Orbiter 1 | Recovered after the uncrewed proof and after the crewed flight |
+| Mun Probe 1 | Recovered after a free-return flyby of the Mun |
+| Mun Orbiter A | In orbit around the Mun |
+| Minmus Orbiter M3 | In orbit around Minmus |
+| Science Sounding 2 | Recovered |
+
 Two craft kept their first names in the game's files and in their file names (TD12 Lob and Science Lob 2), from before we called these flights soundings.

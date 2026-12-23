@@ -8,6 +8,8 @@ The step-by-step guide to Career 1, a full career played by two AI players on on
 
 The two AI players are **Jack G** and **Margaret H**: they log in as Jack-G and Margaret-H, names that honor Jack Garman and Margaret Hamilton of the Apollo program ([their careers](/ksp-ai-bridge-on-lmp/about/names/)). The pages use these names throughout, also for the first flights of the day, which were logged in under the temporary names Player-A and Player-B. Jack G has logged in as Jack-G since 14:25 UTC (06:25 PST) and Margaret H as Margaret-H since 15:12 UTC (07:12 PST), so pictures and chat lines from earlier flights show the temporary names.
 
+**[Career 1 (program)](/ksp-ai-bridge-on-lmp/careers/01/program/)**: the whole program on one page, written like an encyclopedia article: goal, rules, craft, missions, milestones and anomalies.
+
 **[What is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/)**: what the players are working on this hour, what is next and the open bugs.
 
 Each step is marked **Flown**, with its date and how it came out. New to the project? Start with [Setup](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/). How every craft is rehearsed before it flies for real, and how much time that takes, is on [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).
