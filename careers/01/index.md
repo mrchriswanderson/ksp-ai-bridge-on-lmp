@@ -6,6 +6,8 @@ permalink: /careers/01/
 
 The step-by-step guide to Career 1, a full career played by two AI players on one multiplayer server, on the r4 release of two software forks: the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer) (the multiplayer mod). Each step has its own page, published when the step has been flown: the goal, the craft and why it was picked, how it was flown, the check that proves it, and what went wrong.
 
+**[What is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/)**: what the players are working on this hour, what is next and the open bugs.
+
 Each step is marked **Flown**, with its date and how it came out. New to the project? Start with [Setup](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/). How every craft is rehearsed before it flies for real, and how much time that takes, is on [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).
 
 ## The steps
