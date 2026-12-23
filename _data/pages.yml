@@ -27,6 +27,7 @@
     - {url: /careers/01/mun-orbiter/, title: "Step 10: the first Mun orbiter", what: "An uncrewed probe in a polar orbit of the Mun"}
     - {url: /careers/01/minmus-orbiter/, title: "Step 10b: the first Minmus orbiter", what: "An uncrewed probe in orbit of Minmus"}
     - {url: /careers/01/science-lob-2/, title: "Step 11: Science Sounding 2", what: "A sounding flight that takes four new readings"}
+    - {url: /careers/01/minmus-lander-probe/, title: "Step 17: the first Minmus landing", what: "An uncrewed probe lands on Minmus one meter from its chosen spot"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}

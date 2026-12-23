@@ -29,6 +29,7 @@ Each step is marked **Flown**, with its date and how it came out. New to the pro
 | 10 | [The first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/): an uncrewed probe in a polar orbit of the Mun, 40 km high | Flown 2026-12-23, Margaret H. **Success:** in orbit of the Mun, contract completed |
 | 10b | [The first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/): an uncrewed probe in a polar orbit of Minmus, 25 km high | Flown 2026-12-23, Margaret H. **Success:** in orbit of Minmus, two sets of science sent, +89.9 science |
 | 11 | [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/): a sounding flight to 265 km that takes four new readings and tests a decoupler and a heat shield | Flown 2026-12-23, Margaret H. **Success:** recovered, +58.6 science, 2 contracts completed |
+| 17 | [The first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/): an uncrewed probe lands on Minmus and sends two readings | Flown 2026-12-23, Margaret H. **Success:** landed on the Midlands at 1.5 m/s, two first-time awards, +63.7 science |
 
 Every page of the site, these included, is listed on [All pages](/ksp-ai-bridge-on-lmp/site-index/). The game's own words and parts are explained on [Game terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/). Every craft flown, with its version and its craft file, is on [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/).
 
