@@ -4,7 +4,7 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: 2026-12-23 20:47 UTC (12:47 PST; Kerbin Year 1, Day 105, 02:19).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
+**Updated: 2026-12-23 20:47 UTC (12:47 PST; Kerbin Year 1, Day 105, 02:29).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
 
 **Two clocks:** Earth 2026-12-23 20:47 UTC (12:47 PST) / Kerbin Year 1, Day 105, 02:29, the newest time on the server for the same moment (the last big warp was Margaret H's at 20:36 UTC, 12:36 PST: 209,471 s, about 9.7 Kerbin days, to Year 1, Day 105, 02:08; a short one of 575 s followed at 20:46 UTC, 12:46 PST). Why both: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
 
