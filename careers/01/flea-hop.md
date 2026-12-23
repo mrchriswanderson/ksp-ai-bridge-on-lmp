@@ -13,7 +13,7 @@ permalink: /careers/01/flea-hop/
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 01:00 reads Year 1, Day 1, 01:00 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's mission clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 01:00 reads Year 1, Day 1, 01:00 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's mission clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December). A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
 
 ## Mission objective
 

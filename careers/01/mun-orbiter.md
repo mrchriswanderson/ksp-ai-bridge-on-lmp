@@ -13,7 +13,7 @@ permalink: /careers/01/mun-orbiter/
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D5 02:05" means Year 1, Day 5, 02:05 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D5 02:05" means Year 1, Day 5, 02:05 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
 
 ## Mission objective
 
@@ -127,7 +127,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 | --- | --- | --- |
 | Rolling the craft out to the pad | -K$14,360 | UTC 10:44:03<br>PST 23 Dec 02:44:03<br>Y1 D5 02:05 |
 | First-time award (orbit of the Mun) | +K$24,960 | UTC 10:54:19<br>PST 23 Dec 02:54:19<br>Y1 D6 02:19 |
-| Contract reward (Science data from space around the Mun; its advance of K$19,125 was paid at 10:20:44, 02:20:44 PST, when the contract was accepted; Kerbin date not recorded) | +K$51,425 | UTC 10:54:47<br>PST 23 Dec 02:54:47<br>Y1 D6 02:19 |
+| Contract reward (Science data from space around the Mun; its advance of K$19,125 was paid at 10:20:44, 02:20:44 PST, when the contract was accepted; Y1 D5 01:37) | +K$51,425 | UTC 10:54:47<br>PST 23 Dec 02:54:47<br>Y1 D6 02:19 |
 | **Net for the step** | **+K$62,025** | |
 
 ## What we learned in the simulator

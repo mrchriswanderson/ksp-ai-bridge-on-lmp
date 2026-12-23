@@ -13,7 +13,7 @@ permalink: /careers/01/mun-probe/
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside them, and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) where the flight record gives it. In the tables a Kerbin date reads "Y1 D2 01:02": Year 1, Day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours, a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead in 23 minutes of Earth time.
+Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside them, and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) where the flight record gives it. In the tables a Kerbin date reads "Y1 D2 01:02": Year 1, Day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours, a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead in 23 minutes of Earth time. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
 
 Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) first.
 

@@ -6,7 +6,7 @@ permalink: /careers/01/timeline/
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-Two clocks run through this career. **Real time** is the calendar on the wall. **Kerbin time** is Kerbin's calendar (a Kerbin day is 6 hours, a Kerbin year 426 days). The server's clock runs in real time, one Kerbin second for each real second, whether or not anyone is playing, and it jumps ahead each time the players warp. So at any moment:
+Two clocks run through this career. **Real time** is the calendar on the wall. **Kerbin time** is Kerbin's calendar (a Kerbin day is 6 hours, a Kerbin year 426 days). The server's clock runs in real time, one Kerbin second for each real second, whether or not anyone is playing, and it jumps ahead each time a player warps, and every player is then brought forward to that newest time. So at any moment:
 
 **Kerbin time since the start = real time since the server started + all the time warped**
 

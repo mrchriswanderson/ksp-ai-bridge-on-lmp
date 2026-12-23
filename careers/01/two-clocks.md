@@ -16,7 +16,7 @@ Every event in this career happens on two clocks at once. This page says how we 
 
 The career runs on one multiplayer server, and the server keeps one Kerbin clock for everybody. It runs at one Kerbin second per real second, all day and night, whether anyone is playing or not. So a probe parked at the Mun keeps going round, and a craft on its way to Minmus keeps coasting, even while the players are away.
 
-**Time warp only goes forward.** When a player warps (to wait for a burn point, a transfer window or an arrival), the server's clock jumps ahead for everyone, and it never comes back. That gives the one rule the timeline is built on:
+**Time warp only goes forward.** When a player warps (to wait for a burn point, a transfer window or an arrival), that player's clock moves ahead first. The server then moves its own simulation to that newest time and tells every other player who is behind to move forward to it; each does so at the next safe moment, never in the middle of a burn, an ascent or a landing. So after a warp everyone ends up on the same, newest Kerbin time, and it never goes back. That gives the one rule the timeline is built on:
 
 **Kerbin time since the start = Earth time since the server started + all the time warped**
 
