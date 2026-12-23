@@ -8,9 +8,11 @@ permalink: /careers/01/minmus-orbiter/
 
 - **Flown:** 2026-12-23, success: in orbit of Minmus, two sets of science sent, three first-time awards (Flyby, Science and Orbit of Minmus), +89.9 science
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 12:02 to 12:23 UTC (the flight itself: lift-off 12:03:50, capture 12:17:01)
+- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 12:02 to 12:23 UTC (04:02 to 04:23 PST on 23 December) (the flight itself: lift-off 12:03:50 (04:03:50 PST), capture 12:17:01 (04:17:01 PST))
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
 ## Goal
 
@@ -89,30 +91,30 @@ On the Career 1 server, Player B alone. The craft was not in the server's craft 
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (about 2,465 minutes of game time in about 1.3 minutes of real time).
 
-| Flight time (s) | UTC | Command | What happened |
-| --- | --- | --- | --- |
-| 0 | 12:03:50 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
-| 43 | 12:04:34 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
-| 102 | 12:05:32 | Staging | The Swivel flamed out; stage 0 auto-staged |
-| 174 | 12:06:44 | Situation | Flying to sub-orbital |
-| 257 | 12:08:08 | Situation | Sub-orbital to orbit |
-| 260 | 12:08:11 | Program ended | Ascent finished: 80.4 by 78.5 km, inclination 0.17 degrees |
-| 267 | 12:08:17 | Program: execute manoeuvre node | Transfer burn, 921.8 m/s (prograde 921.8, radial 3.02), node in 978 s |
-| 275 to 292 | 12:08:25 to 12:08:42 | Warp | 100 times, 17 s real, 15 min of game time; cut 60 s before the shared alarm of the burn |
-| 1,264 | 12:10:32 | Program ended | Transfer burn done: 922.2 m/s given, residual 0.017. Orbit 48,604.8 by 78.9 km |
-| 1,269 to 139,573 | 12:10:37 to 12:10:51 | Warp | 10,000 times, 14 s real, 38 h 29 min of game time |
-| 144,628 | 12:10:55 | Situation | Enters the sphere of influence of Minmus. First-time award for the flyby of Minmus |
-| 144,635 | 12:11:01 | Program: execute manoeuvre node | Correction, 0.35 m/s (prograde 0.006, normal 0.075, radial 0.34), node in 597 s |
-| 144,641 to 145,158 | 12:11:07 to 12:11:20 | Warp | 100 times, 13 s real, 8 min 38 s of game time |
-| 145,235 | 12:12:36 | Program ended | Correction done: 0.35 m/s, residual 0.002. Minmus periapsis 25 km, inclination 83.17 degrees |
-| 145,251 | 12:12:52 | Science | Send 1: Materials Study +21.9. First-time award for science at Minmus |
-| 145,254 | 12:12:56 | Science | Send 1: Temperature Scan +10.0 |
-| 145,376 | 12:14:58 | Program: execute manoeuvre node | Capture burn, 169.8 m/s retrograde, node in 8,307 s |
-| 145,381 to 153,607 | 12:15:03 to 12:15:38 | Warp | 1,000 times, 35 s real, 2 h 17 min of game time |
-| 153,684 | 12:16:55 | Situation | Captured: in orbit of Minmus. First-time award for the orbit of Minmus |
-| 153,690 | 12:17:01 | Program ended | Capture done: 169.8 m/s, residual 0.02. Orbit 25 by 25 km, inclination 83.17 degrees |
-| 153,704 | 12:17:15 | Science | Send 2: Materials Study +35.0 |
-| 153,708 | 12:17:19 | Science | Send 2: Temperature Scan +16.0 |
+| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
+| --- | --- | --- | --- | --- |
+| 0 | 12:03:50 | 23 Dec 04:03:50 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
+| 43 | 12:04:34 | 23 Dec 04:04:34 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
+| 102 | 12:05:32 | 23 Dec 04:05:32 | Staging | The Swivel flamed out; stage 0 auto-staged |
+| 174 | 12:06:44 | 23 Dec 04:06:44 | Situation | Flying to sub-orbital |
+| 257 | 12:08:08 | 23 Dec 04:08:08 | Situation | Sub-orbital to orbit |
+| 260 | 12:08:11 | 23 Dec 04:08:11 | Program ended | Ascent finished: 80.4 by 78.5 km, inclination 0.17 degrees |
+| 267 | 12:08:17 | 23 Dec 04:08:17 | Program: execute manoeuvre node | Transfer burn, 921.8 m/s (prograde 921.8, radial 3.02), node in 978 s |
+| 275 to 292 | 12:08:25 to 12:08:42 | 23 Dec 04:08:25 to 04:08:42 | Warp | 100 times, 17 s real, 15 min of game time; cut 60 s before the shared alarm of the burn |
+| 1,264 | 12:10:32 | 23 Dec 04:10:32 | Program ended | Transfer burn done: 922.2 m/s given, residual 0.017. Orbit 48,604.8 by 78.9 km |
+| 1,269 to 139,573 | 12:10:37 to 12:10:51 | 23 Dec 04:10:37 to 04:10:51 | Warp | 10,000 times, 14 s real, 38 h 29 min of game time |
+| 144,628 | 12:10:55 | 23 Dec 04:10:55 | Situation | Enters the sphere of influence of Minmus. First-time award for the flyby of Minmus |
+| 144,635 | 12:11:01 | 23 Dec 04:11:01 | Program: execute manoeuvre node | Correction, 0.35 m/s (prograde 0.006, normal 0.075, radial 0.34), node in 597 s |
+| 144,641 to 145,158 | 12:11:07 to 12:11:20 | 23 Dec 04:11:07 to 04:11:20 | Warp | 100 times, 13 s real, 8 min 38 s of game time |
+| 145,235 | 12:12:36 | 23 Dec 04:12:36 | Program ended | Correction done: 0.35 m/s, residual 0.002. Minmus periapsis 25 km, inclination 83.17 degrees |
+| 145,251 | 12:12:52 | 23 Dec 04:12:52 | Science | Send 1: Materials Study +21.9. First-time award for science at Minmus |
+| 145,254 | 12:12:56 | 23 Dec 04:12:56 | Science | Send 1: Temperature Scan +10.0 |
+| 145,376 | 12:14:58 | 23 Dec 04:14:58 | Program: execute manoeuvre node | Capture burn, 169.8 m/s retrograde, node in 8,307 s |
+| 145,381 to 153,607 | 12:15:03 to 12:15:38 | 23 Dec 04:15:03 to 04:15:38 | Warp | 1,000 times, 35 s real, 2 h 17 min of game time |
+| 153,684 | 12:16:55 | 23 Dec 04:16:55 | Situation | Captured: in orbit of Minmus. First-time award for the orbit of Minmus |
+| 153,690 | 12:17:01 | 23 Dec 04:17:01 | Program ended | Capture done: 169.8 m/s, residual 0.02. Orbit 25 by 25 km, inclination 83.17 degrees |
+| 153,704 | 12:17:15 | 23 Dec 04:17:15 | Science | Send 2: Materials Study +35.0 |
+| 153,708 | 12:17:19 | 23 Dec 04:17:19 | Science | Send 2: Temperature Scan +16.0 |
 
 ## The check
 
@@ -128,16 +130,16 @@ After this flight, a re-send of the thermometer from the low orbit read a value 
 
 Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (this orbiter stays at Minmus, so nothing comes back).
 
-| UTC | What | Funds |
-| --- | --- | --- |
-| 12:03:43 | Rolling the craft out to the pad | -15,520 |
-| 12:10:55 | First-time award (flyby of Minmus), from Player B's game | +29,000 |
-| 12:10:55 | The same award a second time, from the server's own game (R4-391: paid twice) | +29,000 |
-| 12:12:52 | First-time award (science at Minmus) | +13,920 |
-| 12:16:55 | First-time award (orbit of Minmus) | +27,840 |
-|  | **Net for the step** | **+84,240** |
+| UTC | Los Angeles (PST) | What | Funds |
+| --- | --- | --- | --- |
+| 12:03:43 | 23 Dec 04:03:43 | Rolling the craft out to the pad | -15,520 |
+| 12:10:55 | 23 Dec 04:10:55 | First-time award (flyby of Minmus), from Player B's game | +29,000 |
+| 12:10:55 | 23 Dec 04:10:55 | The same award a second time, from the server's own game (R4-391: paid twice) | +29,000 |
+| 12:12:52 | 23 Dec 04:12:52 | First-time award (science at Minmus) | +13,920 |
+| 12:16:55 | 23 Dec 04:16:55 | First-time award (orbit of Minmus) | +27,840 |
+|  |  | **Net for the step** | **+84,240** |
 
-Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC, Player B accepted two new contracts (advances of 7,881 and 1,800 funds) and one contract paid 20,228 funds; they are not part of this flight.
+Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC (04:21 PST), Player B accepted two new contracts (advances of 7,881 and 1,800 funds) and one contract paid 20,228 funds; they are not part of this flight.
 
 ## What we learned in the simulator
 

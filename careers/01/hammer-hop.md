@@ -8,9 +8,11 @@ permalink: /careers/01/hammer-hop/
 
 - **Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 04:34 to 04:43 UTC
+- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December)
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
 ## Goal
 
@@ -23,7 +25,7 @@ It is done when the craft and its pilot are recovered and the two contracts abov
 
 The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and step 3 is not flown separately.
 
-**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Player A bought Mission Control level 2 (75,000 funds, 04:08 UTC): it allows seven. That is how the two contracts above could be accepted.
+**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Player A bought Mission Control level 2 (75,000 funds, 04:08 UTC (20:08 PST on 22 December)): it allows seven. That is how the two contracts above could be accepted.
 
 **Why a crew, and not a probe?** No probe core is unlocked yet. The first one, the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), is in the Basic Science node (45 science), behind Engineering 101 and Survivability. An uncrewed hop could not stage its parachute without a probe core. So this one flight is crewed, the exception to the rule that a new rocket flies without crew first. From Basic Science on, new launchers fly uncrewed first.
 
@@ -110,21 +112,21 @@ The whole flight took about 9 minutes in real time, with no warps.
 
 Flight time is in seconds after lift-off; UTC is the clock time. The flight plan was named `hammer-hop-server` and had seven steps. The game's flight record keeps each step and its result; the plan text itself was not saved.
 
-| Flight time (s) | UTC | Command | What happened |
-| --- | --- | --- | --- |
-| 0 | 04:35:22 | Plan step 1 of 7, control | Stability assist on; stage 2 fired and lit the RT-10 Hammer. Lift-off |
-| 2 | 04:35:24 | Situation | On the pad to flying |
-| 12 to 36 | 04:35:34 to 04:35:58 | Contract objectives | The speed windows of the part-test and haul contracts are met in turn |
-| 59 | 04:36:21 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 tonne left |
-| 59 | 04:36:21 | Plan step 4 of 7, wait | Wait until the altitude is below 9,000 m and the vertical speed below -20 m/s |
-| 130 | 04:37:32 | Situation | Flying to sub-orbital: space is reached. "Escape the atmosphere!" completes |
-| 233 | 04:39:15 | Situation | Sub-orbital to flying, on the way down |
-| 329 | 04:40:52 | Plan step 5 of 7 | Step 4 done. "Haul Mk16 Parachute into flight above Kerbin." completes |
-| 341 | 04:41:03 | Plan steps 6 and 7 | Step 5 done (altitude below 6,000 m). Step 6 (control): stage 0 fired; the Mk16 went from stowed to semi-deployed at 254 m/s and 5,990 m (1.2 g). Step 7: wait until landed |
-| 367 | 04:41:29 | Parachute | Fully deployed at 141 m/s and 1,205 m; fully open at 6.9 m/s |
-| 449 | 04:42:52 | Plan done | Step 7 done: landed. The parachute is cut at 210 m altitude |
-| 451 | 04:42:54 | Situation | Flying to landed |
-| after | 04:43:07 | Recovery | Recovered: +2,690 funds, and the science aboard is credited |
+| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
+| --- | --- | --- | --- | --- |
+| 0 | 04:35:22 | 22 Dec 20:35:22 | Plan step 1 of 7, control | Stability assist on; stage 2 fired and lit the RT-10 Hammer. Lift-off |
+| 2 | 04:35:24 | 22 Dec 20:35:24 | Situation | On the pad to flying |
+| 12 to 36 | 04:35:34 to 04:35:58 | 22 Dec 20:35:34 to 20:35:58 | Contract objectives | The speed windows of the part-test and haul contracts are met in turn |
+| 59 | 04:36:21 | 22 Dec 20:36:21 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 tonne left |
+| 59 | 04:36:21 | 22 Dec 20:36:21 | Plan step 4 of 7, wait | Wait until the altitude is below 9,000 m and the vertical speed below -20 m/s |
+| 130 | 04:37:32 | 22 Dec 20:37:32 | Situation | Flying to sub-orbital: space is reached. "Escape the atmosphere!" completes |
+| 233 | 04:39:15 | 22 Dec 20:39:15 | Situation | Sub-orbital to flying, on the way down |
+| 329 | 04:40:52 | 22 Dec 20:40:52 | Plan step 5 of 7 | Step 4 done. "Haul Mk16 Parachute into flight above Kerbin." completes |
+| 341 | 04:41:03 | 22 Dec 20:41:03 | Plan steps 6 and 7 | Step 5 done (altitude below 6,000 m). Step 6 (control): stage 0 fired; the Mk16 went from stowed to semi-deployed at 254 m/s and 5,990 m (1.2 g). Step 7: wait until landed |
+| 367 | 04:41:29 | 22 Dec 20:41:29 | Parachute | Fully deployed at 141 m/s and 1,205 m; fully open at 6.9 m/s |
+| 449 | 04:42:52 | 22 Dec 20:42:52 | Plan done | Step 7 done: landed. The parachute is cut at 210 m altitude |
+| 451 | 04:42:54 | 22 Dec 20:42:54 | Situation | Flying to landed |
+| after | 04:43:07 | 22 Dec 20:43:07 | Recovery | Recovered: +2,690 funds, and the science aboard is credited |
 
 ## The check
 
@@ -152,7 +154,7 @@ Where the funds came from, from the server's record of every change (86,832 at t
 | Recovering the craft | +2,690 |
 | **Total** | **+137,152** |
 
-**Research and buildings bought afterwards (04:43 to 04:44 UTC):**
+**Research and buildings bought afterwards (04:43 to 04:44 UTC (20:43 to 20:44 PST on 22 December)):**
 
 | What | Cost | What it gives |
 | --- | --- | --- |

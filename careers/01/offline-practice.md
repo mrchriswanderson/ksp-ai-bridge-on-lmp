@@ -4,6 +4,8 @@ title: "How we test: the simulator"
 permalink: /careers/01/offline-practice/
 ---
 
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+
 **Status: draft, written from day 1 of Career 1 (2026-12-23).** Career 1 allows no revert and no reload, so every new craft and every risky part of a flight is first flown in the **simulator** (the game's practice mode): a separate save on the same game install, with no server, every part and every building unlocked, and nothing that counts. This page says how that works, how much real time it took on day 1, what it tested, and what it cannot test.
 
 ## The process
@@ -31,17 +33,17 @@ Career 1 is a stock career on a multiplayer server where nothing can be undone: 
 
 ### Nine examples from day 1 (UTC, 2026-12-23)
 
-| Time | What happened | What it was |
-| --- | --- | --- |
-| 07:34 to 07:36 | An uncrewed probe broke at touchdown under a single off-centre parachute. The next launch, the uncrewed proof of the first crewed orbiter, was held until its craft showed no clipped parts and a simulator check passed. New rule: parachutes in symmetric pairs or one on the axis | A go-ahead held, a rule added |
-| 08:17 to 08:37 | The first crewed orbit waited 20 minutes after its uncrewed proof, until reproduction runs of the lost probe showed that the cause was not in the crewed design (0 of 5 simulator landings broke) | A go-ahead held |
-| 09:22 to 09:49 | Mun flyby probe. Run 1 landed, but a science instrument reached 95 % of its heat limit. Run 2 lost two side-mounted parts to heat and skipped out of the air at a 47.7 km periapsis, and the server flight was held. Run 3 dropped the instrument, moved the batteries to a stage dropped before entry, and passed (heat max 63 %) | A run repeated twice, a part dropped |
-| 09:52 | A part-test contract (stage a decoupler at 140 to 150 km on a sub-orbital path) was accepted just before the Mun probe's launch. Staging by hand in a 10-second window on the way down would have changed the rehearsed entry, so it was refused on that flight and flown later on its own lob with a profile the server had already proven (simulator 10:14, completed on the server by 10:36) | An untried sequence refused |
-| 10:05 to 10:16 | On the server, the Mun probe's entry trim could not meet both the periapsis corridor (32 to 40 km) and the landing aim. The player widened the corridor to 32 to 44 km itself and entered at 41.9 km: the probe landed intact, 28 km off. Two targets had been set without saying which wins. From then on every go-ahead states the order, and a target that cannot be met means hold | A target restated, the process changed |
-| 10:25 to 10:43 | The landing-prediction call ignored a planned, unburned manoeuvre node although its text says nodes are included (R4-389). Reproduced in the simulator 3 of 3. The pre-burn prediction now comes from the planner that made the node, and the prediction call is read only after the burn | A bug found, a rule made |
-| 10:32 | A Mun orbiter that returns its science was dropped: about 630 m/s short on the first pad, and it would need a bigger pad and a bigger hangar or new tanks for about 100 to 130 science. The cheaper orbiter that stays and transmits flew instead (10:42 to 10:57, contract completed) | A design dropped |
-| 10:54 | A crewed Mun launcher with two solid boosters (36 parts, 75 tonnes) was dropped for a 30-part version without boosters (50.7 tonnes) that fits the current hangar and needs only the second launch pad | A design dropped |
-| 12:01 | A Minmus orbiter's simulator run showed the moon periapsis drifting from 25 km to 36 km (space high) between the transfer burn and the arrival. The go-ahead now orders a second correction read after the arrival | A target restated from a simulator finding |
+| Time | Los Angeles (PST) | What happened | What it was |
+| --- | --- | --- | --- |
+| 07:34 to 07:36 | 22 Dec 23:34 to 23:36 | An uncrewed probe broke at touchdown under a single off-centre parachute. The next launch, the uncrewed proof of the first crewed orbiter, was held until its craft showed no clipped parts and a simulator check passed. New rule: parachutes in symmetric pairs or one on the axis | A go-ahead held, a rule added |
+| 08:17 to 08:37 | 23 Dec 00:17 to 00:37 | The first crewed orbit waited 20 minutes after its uncrewed proof, until reproduction runs of the lost probe showed that the cause was not in the crewed design (0 of 5 simulator landings broke) | A go-ahead held |
+| 09:22 to 09:49 | 23 Dec 01:22 to 01:49 | Mun flyby probe. Run 1 landed, but a science instrument reached 95 % of its heat limit. Run 2 lost two side-mounted parts to heat and skipped out of the air at a 47.7 km periapsis, and the server flight was held. Run 3 dropped the instrument, moved the batteries to a stage dropped before entry, and passed (heat max 63 %) | A run repeated twice, a part dropped |
+| 09:52 | 23 Dec 01:52 | A part-test contract (stage a decoupler at 140 to 150 km on a sub-orbital path) was accepted just before the Mun probe's launch. Staging by hand in a 10-second window on the way down would have changed the rehearsed entry, so it was refused on that flight and flown later on its own lob with a profile the server had already proven (simulator 10:14 (02:14 PST), completed on the server by 10:36 (02:36 PST)) | An untried sequence refused |
+| 10:05 to 10:16 | 23 Dec 02:05 to 02:16 | On the server, the Mun probe's entry trim could not meet both the periapsis corridor (32 to 40 km) and the landing aim. The player widened the corridor to 32 to 44 km itself and entered at 41.9 km: the probe landed intact, 28 km off. Two targets had been set without saying which wins. From then on every go-ahead states the order, and a target that cannot be met means hold | A target restated, the process changed |
+| 10:25 to 10:43 | 23 Dec 02:25 to 02:43 | The landing-prediction call ignored a planned, unburned manoeuvre node although its text says nodes are included (R4-389). Reproduced in the simulator 3 of 3. The pre-burn prediction now comes from the planner that made the node, and the prediction call is read only after the burn | A bug found, a rule made |
+| 10:32 | 23 Dec 02:32 | A Mun orbiter that returns its science was dropped: about 630 m/s short on the first pad, and it would need a bigger pad and a bigger hangar or new tanks for about 100 to 130 science. The cheaper orbiter that stays and transmits flew instead (10:42 to 10:57, contract completed; 02:42 to 02:57 PST) | A design dropped |
+| 10:54 | 23 Dec 02:54 | A crewed Mun launcher with two solid boosters (36 parts, 75 tonnes) was dropped for a 30-part version without boosters (50.7 tonnes) that fits the current hangar and needs only the second launch pad | A design dropped |
+| 12:01 | 23 Dec 04:01 | A Minmus orbiter's simulator run showed the moon periapsis drifting from 25 km to 36 km (space high) between the transfer burn and the arrival. The go-ahead now orders a second correction read after the arrival | A target restated from a simulator finding |
 
 ### Bugs on the way
 
@@ -59,7 +61,7 @@ Times come from the status read-outs and the step logs; where a start or end is 
 | --- | --- | --- |
 | Time in the simulator on day 1 | about 3.1 hours of logged sessions (188 min); about 4.5 hours with the waiting between flights | about 6.2 hours (372 min, part estimated) |
 | Flights in the simulator | about 29 | about 26 |
-| Time on the server | about 3.9 hours, about 9 flights | about 2.3 hours (to 10:57 UTC), about 7 flights |
+| Time on the server | about 3.9 hours, about 9 flights | about 2.3 hours (to 10:57 UTC, 02:57 PST on 23 December), about 7 flights |
 | Share of the time spent in the simulator | about 45 % | about 73 % |
 
 Together about 9 hours of real time in the simulator, against about 6 on the server. The most expensive simulator sessions were the ones for the Mun probe (72 minutes for three runs) and the second orbiter (75 minutes for eight). The study of the Mun lander took Player A about 30 minutes on its own.

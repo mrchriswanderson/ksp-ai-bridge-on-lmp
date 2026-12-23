@@ -8,13 +8,15 @@ permalink: /careers/01/td12-lob/
 
 - **Flown:** 2026-12-23, success: contract completed, recovered
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player A, on the Career 1 server, 2026-12-23, 10:20 to 10:36 UTC
+- **Flown by:** Player A, on the Career 1 server, 2026-12-23, 10:20 to 10:36 UTC (02:20 to 02:36 PST on 23 December)
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) (the same lob profile)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+
 ## Goal
 
-Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler on a sub-orbital trajectory over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler between 140 and 150 km, on a sub-orbital path. It had been held since 04:10 UTC because no craft type could do it. The reward: 49,500 funds, 10.9 reputation and 6 science.
+Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler on a sub-orbital trajectory over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler between 140 and 150 km, on a sub-orbital path. It had been held since 04:10 UTC (20:10 PST on 22 December) because no craft type could do it. The reward: 49,500 funds, 10.9 reputation and 6 science.
 
 ## The craft, and why
 
@@ -51,7 +53,7 @@ Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.cra
 2. Warp to 30 seconds before the apoapsis (242.6 seconds of game time, announced in the chat). A prograde node of 85 m/s, 22 seconds ahead, aims the fall at the grasslands. **The prediction tool did not include the unburned node** (it showed a landing on mountains), so the prediction is read again after the burn: -0.187 / -77.754, inside the planned envelope.
 3. The test plan: wait until the altitude is below 146,000 m and the vertical speed below -1 m/s, stage the decoupler, then `ksp_land` with `deorbit=false`. The TD-12 fired at 632.7 seconds, at 146 km, falling and sub-orbital. The contract completed there.
 4. Entry at 1,536 m/s; the parachutes semi-open at 12.3 km and 404 m/s (7.9 g), fully open 999 m above ground at 82 m/s.
-5. Landing at 3.2 m/s on the grasslands at 0.181 / -77.747. Recovered at 10:36:08.
+5. Landing at 3.2 m/s on the grasslands at 0.181 / -77.747. Recovered at 10:36:08 (02:36:08 PST on 23 December).
 
 The same flight plan was first flown in the simulator (a separate save): TD-12 staged at 146 km, landing at 3.3 m/s.
 
@@ -59,25 +61,25 @@ The same flight plan was first flown in the simulator (a separate save): TD-12 s
 
 Flight time is in seconds after lift-off; UTC is the clock time. Two flight plans flew this lob. `lob-ascent-server` had eight steps: stage the Thumper; pitch 90, heading 270; wait for an altitude above 400 m; pitch 89, heading 270; wait for the Thumper to burn out; throttle 70 % and stage the Swivel; wait for an apoapsis above 265,000 m; throttle 0. `td12-stage-and-land` had three: wait for an altitude below 146,000 m and a vertical speed below -1 m/s; stage the TD-12; land. The game's flight record keeps each step and its result; the plan text itself was not saved.
 
-| Flight time (s) | UTC | Command | What happened |
-| --- | --- | --- | --- |
-| 0 | 10:21:44 | Ascent plan, steps 1 and 2 | Stage 3: the Thumper lights (30 parts, 16.1 tonnes); pitch 90, heading 270. Lift-off |
-| 12.6 | 10:21:57 | Steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 |
-| 49.5 | 10:22:34 | Steps 5 and 6 | The Thumper has burnt out; throttle 70 % and stage 2: six parts come off (decoupler, Thumper, four winglets) and the Swivel lights (24 parts, 8.26 tonnes) |
-| 136.8 | 10:24:01 | Steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to sub-orbital |
-| 141 to 357 | 10:24:06 to 10:24:11 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time |
-| 388 to 394 | 10:24:17 to 10:24:22 | `ksp_node` | The aiming node is set (twice) |
-| 406 | 10:24:34 | `ksp_execute_node` | 85 m/s prograde |
-| 422 | 10:24:50 | Program ended | Burn done: 85 m/s, residual 0.016. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 265.3 km by minus 596.4 km (a lob that falls into the atmosphere) |
-| 425 | 10:24:53 | Second plan, step 1 | Waits for an altitude below 146,000 m and a vertical speed below -1 m/s |
-| 633 | 10:28:21 | Step 1 done, step 2 | The altitude condition is met, falling at 146 km: the TD-12 is staged and 15 parts come off. "Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin." completes (49,500 funds) |
-| 633 | 10:28:21 | Step 3 | Atmospheric landing program started |
-| 690 | 10:29:18 | Situation | Enters the atmosphere at 1,536 m/s; 3 times physics warp for 22 s of game time |
-| 731 | 10:29:44 | Parachutes | Out at 12,282 m and 405 m/s (7.9 g) |
-| 812 | 10:31:06 | Parachutes | Fully deployed at 82 m/s and 1,733 m |
-| 1,085 | 10:35:38 | Parachutes | Cut at 736 m |
-| 1,088 | 10:35:41 | Landing | Landed at 0.181 / -77.747, 3.2 m/s, peak 12.2 g. Plan done |
-| after | 10:36:05 | Recovery | Recovered: +5,382 funds |
+| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
+| --- | --- | --- | --- | --- |
+| 0 | 10:21:44 | 23 Dec 02:21:44 | Ascent plan, steps 1 and 2 | Stage 3: the Thumper lights (30 parts, 16.1 tonnes); pitch 90, heading 270. Lift-off |
+| 12.6 | 10:21:57 | 23 Dec 02:21:57 | Steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 |
+| 49.5 | 10:22:34 | 23 Dec 02:22:34 | Steps 5 and 6 | The Thumper has burnt out; throttle 70 % and stage 2: six parts come off (decoupler, Thumper, four winglets) and the Swivel lights (24 parts, 8.26 tonnes) |
+| 136.8 | 10:24:01 | 23 Dec 02:24:01 | Steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to sub-orbital |
+| 141 to 357 | 10:24:06 to 10:24:11 | 23 Dec 02:24:06 to 02:24:11 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time |
+| 388 to 394 | 10:24:17 to 10:24:22 | 23 Dec 02:24:17 to 02:24:22 | `ksp_node` | The aiming node is set (twice) |
+| 406 | 10:24:34 | 23 Dec 02:24:34 | `ksp_execute_node` | 85 m/s prograde |
+| 422 | 10:24:50 | 23 Dec 02:24:50 | Program ended | Burn done: 85 m/s, residual 0.016. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 265.3 km by minus 596.4 km (a lob that falls into the atmosphere) |
+| 425 | 10:24:53 | 23 Dec 02:24:53 | Second plan, step 1 | Waits for an altitude below 146,000 m and a vertical speed below -1 m/s |
+| 633 | 10:28:21 | 23 Dec 02:28:21 | Step 1 done, step 2 | The altitude condition is met, falling at 146 km: the TD-12 is staged and 15 parts come off. "Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin." completes (49,500 funds) |
+| 633 | 10:28:21 | 23 Dec 02:28:21 | Step 3 | Atmospheric landing program started |
+| 690 | 10:29:18 | 23 Dec 02:29:18 | Situation | Enters the atmosphere at 1,536 m/s; 3 times physics warp for 22 s of game time |
+| 731 | 10:29:44 | 23 Dec 02:29:44 | Parachutes | Out at 12,282 m and 405 m/s (7.9 g) |
+| 812 | 10:31:06 | 23 Dec 02:31:06 | Parachutes | Fully deployed at 82 m/s and 1,733 m |
+| 1,085 | 10:35:38 | 23 Dec 02:35:38 | Parachutes | Cut at 736 m |
+| 1,088 | 10:35:41 | 23 Dec 02:35:41 | Landing | Landed at 0.181 / -77.747, 3.2 m/s, peak 12.2 g. Plan done |
+| after | 10:36:05 | 23 Dec 02:36:05 | Recovery | Recovered: +5,382 funds |
 
 ## The check
 
@@ -93,12 +95,12 @@ The server was busy only with this flight: a flying player holds the other playe
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | What | Funds |
-| --- | --- | --- |
-| 10:21:26 | Rolling the craft out to the pad | -14,455 |
-| 10:28:21 | Contract reward (the TD-12 test) | +49,500 |
-| 10:36:05 | Recovering the craft | +5,382 |
-| | **Net for the step** | **+40,427** |
+| UTC | Los Angeles (PST) | What | Funds |
+| --- | --- | --- | --- |
+| 10:21:26 | 23 Dec 02:21:26 | Rolling the craft out to the pad | -14,455 |
+| 10:28:21 | 23 Dec 02:28:21 | Contract reward (the TD-12 test) | +49,500 |
+| 10:36:05 | 23 Dec 02:36:05 | Recovering the craft | +5,382 |
+| | | **Net for the step** | **+40,427** |
 
 ## What we learned in the simulator
 

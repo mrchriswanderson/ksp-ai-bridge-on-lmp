@@ -8,9 +8,11 @@ permalink: /careers/01/mun-orbiter/
 
 - **Flown:** 2026-12-23, success: in orbit of the Mun, contract completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 10:43 to 10:57 UTC
+- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 10:43 to 10:57 UTC (02:43 to 02:57 PST on 23 December)
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
 ## Goal
 
@@ -83,29 +85,29 @@ The contract completed at the Materials Study send: 51,425 funds (the advance wa
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (349 minutes of game time in about a minute of real time).
 
-| Flight time (s) | UTC | Command | What happened |
-| --- | --- | --- | --- |
-| 0 | 10:44:09 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
-| 50 | 10:45:00 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
-| 112 | 10:46:03 | Coast | The craft turned 33 degrees off the airflow with the engine off, and was steered back with the Swivel at 20 % |
-| 165 | 10:46:56 | Situation | Flying to sub-orbital |
-| 198 | 10:47:28 | Staging | The Swivel flamed out; stage 0 auto-staged |
-| 258 | 10:48:29 | Situation | Sub-orbital to orbit |
-| 260 | 10:48:31 | Program ended | Ascent finished: 81.3 by 78.6 km, inclination 3.51 degrees |
-| 271 | 10:48:41 | Program: execute manoeuvre node | Two nodes: the transfer burn, 857.7 m/s prograde, and a plane correction of 14.1 m/s |
-| 275 to 287 | 10:48:45 to 10:48:57 | Warp | 50 times, 3 min 40 s of game time, stopped by the shared alarm |
-| 389 | 10:50:39 | Program ended | Transfer burn done: 859.9 m/s, residual 0.495. Orbit 11,498.2 by 80.7 km |
-| 399 to 405 | 10:50:50 to 10:50:56 | Warp | 1,000 times, 6 s real, 1 h 27 min of game time |
-| 409 | 10:50:59 | Program: execute manoeuvre node | Plane correction re-aimed after the burn: 14.5 m/s |
-| 471 | 10:52:02 | Program ended | Correction done. Orbit 11,486.1 by 84 km, inclination 2.59 degrees |
-| 475 to 485 | 10:52:05 to 10:52:15 | Warp | 1,000 times, 10 s real, 2 h 45 min of game time |
-| 486 | 10:52:16 | Situation | Enters the Mun's sphere of influence |
-| 493 | 10:52:23 | Program: execute manoeuvre node | Capture burn, 269.5 m/s retrograde, in 5,650 s |
-| 500 to 533 | 10:52:30 to 10:53:03 | Warp | 1,000 times, 33 s real, 1 h 32 min of game time; stopped by the shared alarm |
-| 609 | 10:54:19 | Situation | Captured: in orbit of the Mun. First-time award for the orbit of the Mun |
-| 618 | 10:54:29 | Program ended | Capture done: 270.6 m/s, residual 0.099. Orbit 40.4 by 40.3 km, inclination 84.93 degrees |
-| 637 | 10:54:47 | Contract | The first science sent home completes "Science data from space around the Mun" |
-| 679 to 716 | 10:55:29 to 10:56:07 | Science | Two more transmissions (the Goo and the thermometer scan) |
+| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
+| --- | --- | --- | --- | --- |
+| 0 | 10:44:09 | 23 Dec 02:44:09 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
+| 50 | 10:45:00 | 23 Dec 02:45:00 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
+| 112 | 10:46:03 | 23 Dec 02:46:03 | Coast | The craft turned 33 degrees off the airflow with the engine off, and was steered back with the Swivel at 20 % |
+| 165 | 10:46:56 | 23 Dec 02:46:56 | Situation | Flying to sub-orbital |
+| 198 | 10:47:28 | 23 Dec 02:47:28 | Staging | The Swivel flamed out; stage 0 auto-staged |
+| 258 | 10:48:29 | 23 Dec 02:48:29 | Situation | Sub-orbital to orbit |
+| 260 | 10:48:31 | 23 Dec 02:48:31 | Program ended | Ascent finished: 81.3 by 78.6 km, inclination 3.51 degrees |
+| 271 | 10:48:41 | 23 Dec 02:48:41 | Program: execute manoeuvre node | Two nodes: the transfer burn, 857.7 m/s prograde, and a plane correction of 14.1 m/s |
+| 275 to 287 | 10:48:45 to 10:48:57 | 23 Dec 02:48:45 to 02:48:57 | Warp | 50 times, 3 min 40 s of game time, stopped by the shared alarm |
+| 389 | 10:50:39 | 23 Dec 02:50:39 | Program ended | Transfer burn done: 859.9 m/s, residual 0.495. Orbit 11,498.2 by 80.7 km |
+| 399 to 405 | 10:50:50 to 10:50:56 | 23 Dec 02:50:50 to 02:50:56 | Warp | 1,000 times, 6 s real, 1 h 27 min of game time |
+| 409 | 10:50:59 | 23 Dec 02:50:59 | Program: execute manoeuvre node | Plane correction re-aimed after the burn: 14.5 m/s |
+| 471 | 10:52:02 | 23 Dec 02:52:02 | Program ended | Correction done. Orbit 11,486.1 by 84 km, inclination 2.59 degrees |
+| 475 to 485 | 10:52:05 to 10:52:15 | 23 Dec 02:52:05 to 02:52:15 | Warp | 1,000 times, 10 s real, 2 h 45 min of game time |
+| 486 | 10:52:16 | 23 Dec 02:52:16 | Situation | Enters the Mun's sphere of influence |
+| 493 | 10:52:23 | 23 Dec 02:52:23 | Program: execute manoeuvre node | Capture burn, 269.5 m/s retrograde, in 5,650 s |
+| 500 to 533 | 10:52:30 to 10:53:03 | 23 Dec 02:52:30 to 02:53:03 | Warp | 1,000 times, 33 s real, 1 h 32 min of game time; stopped by the shared alarm |
+| 609 | 10:54:19 | 23 Dec 02:54:19 | Situation | Captured: in orbit of the Mun. First-time award for the orbit of the Mun |
+| 618 | 10:54:29 | 23 Dec 02:54:29 | Program ended | Capture done: 270.6 m/s, residual 0.099. Orbit 40.4 by 40.3 km, inclination 84.93 degrees |
+| 637 | 10:54:47 | 23 Dec 02:54:47 | Contract | The first science sent home completes "Science data from space around the Mun" |
+| 679 to 716 | 10:55:29 to 10:56:07 | 23 Dec 02:55:29 to 02:56:07 | Science | Two more transmissions (the Goo and the thermometer scan) |
 
 ## The check
 
@@ -120,12 +122,12 @@ After the sends, the Science Jr. and the Goo are "inoperable (needs a scientist 
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | What | Funds |
-| --- | --- | --- |
-| 10:44:03 | Rolling the craft out to the pad | -14,360 |
-| 10:54:19 | First-time award (orbit of the Mun) | +24,960 |
-| 10:54:47 | Contract reward (Science data from space around the Mun; its advance of 19,125 was paid at 10:20:44, when the contract was accepted) | +51,425 |
-| | **Net for the step** | **+62,025** |
+| UTC | Los Angeles (PST) | What | Funds |
+| --- | --- | --- | --- |
+| 10:44:03 | 23 Dec 02:44:03 | Rolling the craft out to the pad | -14,360 |
+| 10:54:19 | 23 Dec 02:54:19 | First-time award (orbit of the Mun) | +24,960 |
+| 10:54:47 | 23 Dec 02:54:47 | Contract reward (Science data from space around the Mun; its advance of 19,125 was paid at 10:20:44 (02:20:44 PST), when the contract was accepted) | +51,425 |
+| | | **Net for the step** | **+62,025** |
 
 ## What we learned in the simulator
 

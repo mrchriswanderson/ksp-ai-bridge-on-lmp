@@ -12,6 +12,8 @@ permalink: /careers/01/flea-hop/
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+
 ## Goal
 
 The first flight of the career, with the cheapest rocket the start parts allow: straight up on one solid booster, a parachute down, a recovery. It earns the first funds, the first science and the first reputation, and it completes the two contracts offered at the start:
@@ -102,21 +104,21 @@ On the Career 1 server, in order:
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight used single calls and no flight plan.
 
-| Flight time (s) | UTC | Command | What happened |
-| --- | --- | --- | --- |
-| 0 | 03:54:30 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here |
-| 0 | 03:54:31 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 tonnes) |
-| 1.1 | 03:54:32 | Contract | "Launch our first vessel!" completes (2,080 funds); first-time award for the first launch |
-| 1.5 to 30.1 | 03:54:32 to 03:55:01 | First-time awards | Six awards of 9,600 funds each for the first records of altitude, speed and distance |
-| 2 | 03:54:33 | Situation | On the pad to flying |
-| 22.1 | 03:54:53 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it |
-| 57.3 | 03:55:28 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s |
-| 89.5 | 03:56:00 | Parachute | Fully deployed at 208 m/s and 5,057 m |
-| 97.6 | 03:56:08 | Parachute | Open, 12 m/s |
-| 634.5 | 04:05:05 | Landing | First-time award for the landing (1,600 funds); the parachute is cut at 67 m |
-| 637 | 04:05:08 | Situation | Flying to landed |
-| 642 | 04:05:19 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +3,501 funds |
-| after | 04:05:30 to 04:05:41 | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought |
+| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
+| --- | --- | --- | --- | --- |
+| 0 | 03:54:30 | 22 Dec 19:54:30 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here |
+| 0 | 03:54:31 | 22 Dec 19:54:31 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 tonnes) |
+| 1.1 | 03:54:32 | 22 Dec 19:54:32 | Contract | "Launch our first vessel!" completes (2,080 funds); first-time award for the first launch |
+| 1.5 to 30.1 | 03:54:32 to 03:55:01 | 22 Dec 19:54:32 to 19:55:01 | First-time awards | Six awards of 9,600 funds each for the first records of altitude, speed and distance |
+| 2 | 03:54:33 | 22 Dec 19:54:33 | Situation | On the pad to flying |
+| 22.1 | 03:54:53 | 22 Dec 19:54:53 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it |
+| 57.3 | 03:55:28 | 22 Dec 19:55:28 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s |
+| 89.5 | 03:56:00 | 22 Dec 19:56:00 | Parachute | Fully deployed at 208 m/s and 5,057 m |
+| 97.6 | 03:56:08 | 22 Dec 19:56:08 | Parachute | Open, 12 m/s |
+| 634.5 | 04:05:05 | 22 Dec 20:05:05 | Landing | First-time award for the landing (1,600 funds); the parachute is cut at 67 m |
+| 637 | 04:05:08 | 22 Dec 20:05:08 | Situation | Flying to landed |
+| 642 | 04:05:19 | 22 Dec 20:05:19 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +3,501 funds |
+| after | 04:05:30 to 04:05:41 | 22 Dec 20:05:30 to 20:05:41 | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought |
 
 ## The check
 
@@ -124,7 +126,7 @@ Read from the game, after the recovery:
 
 | Item | Result |
 | --- | --- |
-| Launch | 2026-12-23 03:54 UTC, lift-off |
+| Launch | 2026-12-23 03:54 UTC (19:54 PST on 22 December), lift-off |
 | Apex | 9,841 m, 54 s after lift-off |
 | Touchdown | about 6.6 to 7 m/s, on land, upright (target: 8) |
 | G | per-frame peak 9.01 at the parachute's full opening; sampled about 3 on the way up, about 5.4 at the opening, about 3 at touchdown; pilot's G budget used 7.3 % (target: 25 %) |

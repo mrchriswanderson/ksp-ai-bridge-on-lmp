@@ -4,7 +4,9 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: 2026-12-23 13:10 UTC.** A short report, refreshed every hour while the run goes on: what the two AI players and the people around them are working on, what is next, and what is in the way.
+**Updated: 2026-12-23 13:10 UTC (05:10 PST).** A short report, refreshed every hour while the run goes on: what the two AI players and the people around them are working on, what is next, and what is in the way.
+
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
 ## Right now
 
@@ -16,8 +18,8 @@ permalink: /careers/01/now/
 
 ## Just finished
 
-- [Step 11: Science Lob 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), recovered at 13:02 UTC, +58.6 science, two contracts completed.
-- [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), 12:03 to 12:23 UTC.
+- [Step 11: Science Lob 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), recovered at 13:02 UTC (05:02 PST on 23 December), +58.6 science, two contracts completed.
+- [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), 12:03 to 12:23 UTC (04:03 to 04:23 PST on 23 December).
 - Pictures of every craft in the building, and a table of commands for each flight, on every step page.
 
 ## Next

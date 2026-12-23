@@ -8,9 +8,11 @@ permalink: /careers/01/mun-probe/
 
 - **Flown:** 2026-12-23, success: the Mun flyby recovered, landed 28 km off the aim
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 09:50 to 10:15 UTC
+- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 09:50 to 10:15 UTC (01:50 to 02:15 PST on 23 December)
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
 Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) first.
 
@@ -32,7 +34,7 @@ No contract asked for this. A matching one ("Science data from space around the 
 | [2HOT thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer) | The Temperature Scan |
 | 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) and a [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler | The entry end of the probe |
 | A symmetric pair of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes | On the Science Jr. |
-| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Player B at 08:37 UTC). The vacuum stage is what makes a Mun trip cheap |
+| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Player B at 08:37 UTC (00:37 PST on 23 December)). The vacuum stage is what makes a Mun trip cheap |
 | 4 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries | On the Terrier tank: 410 units of charge in all, dropped with the tank before entry. Electrics (90 science) is not yet researched, so there are no solar panels |
 | 2 x FL-T400 and the LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
 | BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster), thrust limited to 85 % | The first stage |
@@ -102,34 +104,34 @@ The probe landed outside the grassland window we had planned for, but upright an
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and nine warps. The warps are the real time spent and the game time they covered: every warp was announced in the chat first.
 
-| Flight time (s) | UTC | Command | What happened |
-| --- | --- | --- | --- |
-| 0 | 09:51:25 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off |
-| 49 | 09:52:15 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged |
-| 109 | 09:53:15 | Staging | The Swivel flamed out; stage 2 auto-staged |
-| 176 | 09:54:22 | Situation | Flying to sub-orbital |
-| 262 | 09:55:48 | Situation | Sub-orbital to orbit |
-| 265 | 09:55:51 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees |
-| 273 | 09:55:59 | Program: execute manoeuvre node | Transfer burn, 856.9 m/s prograde, in 1,703 s |
-| 275 to 301 | 09:56:01 to 09:56:27 | Warp | 100 times on rails, 26 s real, 27 minutes of game time; stopped early by the shared alarm 60 s before the node |
-| 410 | 09:58:16 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km |
-| 417 | 09:58:23 | Program: execute manoeuvre node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it |
-| 515 | 10:00:01 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km |
-| 524 to 527 | 10:00:09 to 10:00:12 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of game time |
-| 527 | 10:00:13 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin |
-| 539 to 543 | 10:00:25 to 10:00:29 | Warp | 1,000 times, 4 s real, 51 min of game time |
-| 544 | 10:00:30 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's |
-| 680 | 10:02:46 | Program: execute manoeuvre node | Entry trim, 24 m/s radial, in 193 s, after a short warp |
-| 775 | 10:04:21 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km |
-| 788 to 828 | 10:04:34 to 10:05:13 | Warps | Two warps at 1,000 times: 8 h 31 min of game time in 32 s real |
-| 831 | 10:05:17 | Program: atmospheric landing | Started, with a short 50 times warp |
-| 838 | 10:05:23 | Staging | Stage 1 fired before entry: the pod separates from what is below |
-| 863 | 10:05:48 | Situation | Enters the atmosphere at 2,982 m/s |
-| 994 | 10:08:00 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) |
-| 1,032 | 10:08:38 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer |
-| 1,101 | 10:09:47 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s |
-| 1,364 | 10:14:10 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby |
-| after | 10:14:27 | Recovery | Recovered: +4,452 funds and the science aboard |
+| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
+| --- | --- | --- | --- | --- |
+| 0 | 09:51:25 | 23 Dec 01:51:25 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off |
+| 49 | 09:52:15 | 23 Dec 01:52:15 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged |
+| 109 | 09:53:15 | 23 Dec 01:53:15 | Staging | The Swivel flamed out; stage 2 auto-staged |
+| 176 | 09:54:22 | 23 Dec 01:54:22 | Situation | Flying to sub-orbital |
+| 262 | 09:55:48 | 23 Dec 01:55:48 | Situation | Sub-orbital to orbit |
+| 265 | 09:55:51 | 23 Dec 01:55:51 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees |
+| 273 | 09:55:59 | 23 Dec 01:55:59 | Program: execute manoeuvre node | Transfer burn, 856.9 m/s prograde, in 1,703 s |
+| 275 to 301 | 09:56:01 to 09:56:27 | 23 Dec 01:56:01 to 01:56:27 | Warp | 100 times on rails, 26 s real, 27 minutes of game time; stopped early by the shared alarm 60 s before the node |
+| 410 | 09:58:16 | 23 Dec 01:58:16 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km |
+| 417 | 09:58:23 | 23 Dec 01:58:23 | Program: execute manoeuvre node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it |
+| 515 | 10:00:01 | 23 Dec 02:00:01 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km |
+| 524 to 527 | 10:00:09 to 10:00:12 | 23 Dec 02:00:09 to 02:00:12 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of game time |
+| 527 | 10:00:13 | 23 Dec 02:00:13 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin |
+| 539 to 543 | 10:00:25 to 10:00:29 | 23 Dec 02:00:25 to 02:00:29 | Warp | 1,000 times, 4 s real, 51 min of game time |
+| 544 | 10:00:30 | 23 Dec 02:00:30 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's |
+| 680 | 10:02:46 | 23 Dec 02:02:46 | Program: execute manoeuvre node | Entry trim, 24 m/s radial, in 193 s, after a short warp |
+| 775 | 10:04:21 | 23 Dec 02:04:21 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km |
+| 788 to 828 | 10:04:34 to 10:05:13 | 23 Dec 02:04:34 to 02:05:13 | Warps | Two warps at 1,000 times: 8 h 31 min of game time in 32 s real |
+| 831 | 10:05:17 | 23 Dec 02:05:17 | Program: atmospheric landing | Started, with a short 50 times warp |
+| 838 | 10:05:23 | 23 Dec 02:05:23 | Staging | Stage 1 fired before entry: the pod separates from what is below |
+| 863 | 10:05:48 | 23 Dec 02:05:48 | Situation | Enters the atmosphere at 2,982 m/s |
+| 994 | 10:08:00 | 23 Dec 02:08:00 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) |
+| 1,032 | 10:08:38 | 23 Dec 02:08:38 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer |
+| 1,101 | 10:09:47 | 23 Dec 02:09:47 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s |
+| 1,364 | 10:14:10 | 23 Dec 02:14:10 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby |
+| after | 10:14:27 | 23 Dec 02:14:27 | Recovery | Recovered: +4,452 funds and the science aboard |
 
 ## The check
 
@@ -148,18 +150,18 @@ The readings, all recovered:
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | What | Funds |
-| --- | --- | --- |
-| 09:50:18 | Contract advance (a contract accepted before the launch) | +18,000 |
-| 09:51:13 | Rolling the craft out to the pad | -14,560 |
-| 09:57:51 | First-time award | +9,600 |
-| 10:00:13 | First-time award | +26,000 |
-| 10:00:13 | First-time award | +26,400 |
-| 10:00:30 | First-time award | +18,720 |
-| 10:14:08 | First-time award | +26,000 |
-| 10:14:27 | First-time award | +12,480 |
-| 10:14:27 | Recovering the craft | +4,452 |
-| | **Net for the step** | **+127,092** |
+| UTC | Los Angeles (PST) | What | Funds |
+| --- | --- | --- | --- |
+| 09:50:18 | 23 Dec 01:50:18 | Contract advance (a contract accepted before the launch) | +18,000 |
+| 09:51:13 | 23 Dec 01:51:13 | Rolling the craft out to the pad | -14,560 |
+| 09:57:51 | 23 Dec 01:57:51 | First-time award | +9,600 |
+| 10:00:13 | 23 Dec 02:00:13 | First-time award | +26,000 |
+| 10:00:13 | 23 Dec 02:00:13 | First-time award | +26,400 |
+| 10:00:30 | 23 Dec 02:00:30 | First-time award | +18,720 |
+| 10:14:08 | 23 Dec 02:14:08 | First-time award | +26,000 |
+| 10:14:27 | 23 Dec 02:14:27 | First-time award | +12,480 |
+| 10:14:27 | 23 Dec 02:14:27 | Recovering the craft | +4,452 |
+| | | **Net for the step** | **+127,092** |
 
 ## What we learned in the simulator
 

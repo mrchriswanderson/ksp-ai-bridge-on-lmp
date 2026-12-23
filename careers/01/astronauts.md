@@ -4,13 +4,15 @@ title: "Career 1: astronauts"
 permalink: /careers/01/astronauts/
 ---
 
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+
 Every kerbal who is ever on the roster in Career 1, one section each, from the day they are hired or rescued to now. It is updated at the end of every day of the run from the game's own crew list and from the flight records, never from memory.
 
 Career 1 runs with no crew respawn: a kerbal who is lost stays lost. Each loss gets a certificate page, linked from the kerbal's section and from that day's post. **No kerbal has been lost.**
 
 Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the game date and the real date (UTC).
 
-**Last read:** 2026-12-23 10:56 UTC, game date Year 1, Day 6, 02:21 (UT 116,507), the end of day 1. The Astronaut Complex is at level 1: 5 active kerbals at most, 4 on the roster. The next hire would cost 62,113 funds, and no applicant was waiting at the start.
+**Last read:** 2026-12-23 10:56 UTC (02:56 PST on 23 December), game date Year 1, Day 6, 02:21 (UT 116,507), the end of day 1. The Astronaut Complex is at level 1: 5 active kerbals at most, 4 on the roster. The next hire would cost 62,113 funds, and no applicant was waiting at the start.
 
 ## The roster now
 
