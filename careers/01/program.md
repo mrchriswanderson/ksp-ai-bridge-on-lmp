@@ -61,7 +61,7 @@ Thirteen of the craft that have flown so far have their own article, with parts,
 | Sounding flights | [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/), [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) |
 | Orbiters | [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/), [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/), [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) |
 | Moon probes | [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) |
-| Landers | B3U4, the uncrewed Mun lander ([step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), and Minmus Lander Probe 2 ([step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)) |
+| Landers | B3U4, the uncrewed Mun lander ([step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), and Minmus Lander Probe 2 ([step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)), Minmus Lander Probes 4 and 5 ([step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)) |
 
 ## Missions
 
@@ -73,7 +73,7 @@ The first day of flights fell into four phases.
 | Orbit | [Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), [Step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | The first orbit, a probe lost at touchdown, and the first kerbal in orbit and home safely |
 | Sounding flights | [Step 4b](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/), [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) and later flights | Arcs to the edge of space with instruments, for new science and contract tests, some ending in a sea splashdown |
 | The Mun and Minmus | [Step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/), [Step 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/), [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) | A Mun flyby with return, a Mun orbiter, a Minmus orbiter |
-| Landers | [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/), [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | The first landing on Minmus, and an uncrewed Mun lander proof: a full landing and return, partly successful |
+| Landers | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/), [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/), [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | The first landing on Minmus, two more Minmus landers on the Greater Flats and the Highlands, and an uncrewed Mun lander proof: a full landing and return, partly successful |
 
 The landers phase has begun. A reworked uncrewed Mun lander proof comes next, and then a crewed Mun landing with one kerbal. The [guide](/ksp-ai-bridge-on-lmp/careers/01/) lists every step.
 
