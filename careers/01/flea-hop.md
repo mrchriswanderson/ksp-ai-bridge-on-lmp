@@ -96,7 +96,17 @@ Read from the game, after the recovery:
 | Funds, science, reputation | before the flight 28,360 / 0 / 0; after recovery 109,644 / 29.5 / 19 |
 | New contracts | "Escape the atmosphere!" (advance 11,200; completed pays 64,000 funds in all, 8 science, 16 reputation) and "Orbit Kerbin!" (advance 16,800; 96,000 funds, 12 science, 20 reputation), accepted at the end of the step (2 of the 2 active slots) |
 
-The funds rose by 81,284 in one step. Part of it is plain: 28,000 are the advances of the two new contracts (11,200 and 16,800), and 6,240 are the two completed contracts. The rest, about 47,000 after the craft's cost and its recovery value, is most likely the first-time milestone rewards of a new career (first launch, altitude records, first landing), but no tool lists the funds by event yet, so that part is not confirmed.
+The funds rose by 81,284 in this one flight, from 28,360 to 109,644. The server keeps a line for every change, so the sum can be shown exactly:
+
+| What | Funds |
+| --- | --- |
+| Rolling the craft out to the pad | -3,657 |
+| Contract rewards: the two contracts and their objectives (3,200 + 2,080 + 6,400 + 4,160) | +15,840 |
+| First-time milestones, which the game calls "progression": at lift-off 1,600, then six records of 9,600 each in the first half minute of the climb, and after landing 1,600 + 1,600 + 3,200 | +65,600 |
+| Recovering the craft | +3,501 |
+| **Total** | **+81,284** |
+
+So most of the money of a first flight comes from the game's first-time milestones, not from the contracts. The advances of the two new contracts (11,200 and 16,800) came after this and took the funds to 137,644.
 
 **Research.** The 29.5 science bought three nodes:
 
