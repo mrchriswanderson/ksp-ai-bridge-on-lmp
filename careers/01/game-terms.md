@@ -110,4 +110,33 @@ The real space-program words behind the game, with a Wikipedia page for each.
 | Moon landing | A landing of a spacecraft on the Moon | [Moon landing](https://en.wikipedia.org/wiki/Moon_landing) |
 | Apollo Lunar Module | The two-stage craft in which the Apollo astronauts landed on the Moon and flew back up to orbit | [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) |
 
+## Real-world counterparts
+
+For the backstory of each unlock, here is a real spacecraft, engine or technology that a game part resembles. This is our own comparison, "comparable to", not a statement that the game's designers copied it. Every page is on Wikipedia.
+
+| Game part | Comparable to | What the real one did |
+| --- | --- | --- |
+| Mk1 Command Pod | [Project Mercury](https://en.wikipedia.org/wiki/Project_Mercury) | A one-person capsule, with about 100 cubic feet of space, that flew crewed missions between May 1961 and May 1963 |
+| Stayputnik probe core | [Sputnik 1](https://en.wikipedia.org/wiki/Sputnik_1) | Launched on 4 October 1957 as the first artificial Earth satellite, a polished sphere about 58 cm across |
+| RT-5 "Flea" and RT-10 "Hammer" | [Castor rocket stage](https://en.wikipedia.org/wiki/Castor_%28rocket_stage%29) | A family of solid-fuel motors, first flown in 1960 on a suborbital Scout, later strap-ons on Delta rockets |
+| BACC "Thumper" | [Space Shuttle Solid Rocket Booster](https://en.wikipedia.org/wiki/Space_Shuttle_Solid_Rocket_Booster) | About 14.7 meganewtons of thrust each; recovered by parachute and reused |
+| All solid boosters | [Solid-propellant rocket](https://en.wikipedia.org/wiki/Solid-propellant_rocket) | Once lit, a solid motor cannot be shut off |
+| LV-T45 "Swivel" | [Rocketdyne H-1](https://en.wikipedia.org/wiki/Rocketdyne_H-1) | Powered the first stages of Saturn I and IB, in clusters of eight |
+| LV-909 "Terrier" | [RL10](https://en.wikipedia.org/wiki/RL10) and [AJ10](https://en.wikipedia.org/wiki/AJ10) | Vacuum upper-stage engines: the RL10 first flew in November 1963, and the AJ10 powered the Apollo service module |
+| LV-T30 "Reliant" | [Rocketdyne S-3D](https://en.wikipedia.org/wiki/Rocketdyne_S-3D) | The booster engine of the Thor and Jupiter missiles and the Juno II rocket |
+| Fuel tanks | [Propellant tank](https://en.wikipedia.org/wiki/Propellant_tank) | A pressure vessel that holds liquid propellant and limits sloshing |
+| TD-12 decoupler | [Pyrotechnic fastener](https://en.wikipedia.org/wiki/Pyrotechnic_fastener) | An explosive bolt that splits on an electric signal, often used to separate stages |
+| Parachutes | [Apollo command and service module](https://en.wikipedia.org/wiki/Apollo_command_and_service_module) and [drogue parachute](https://en.wikipedia.org/wiki/Drogue_parachute) | Two drogue parachutes, then three main parachutes, brought the Apollo capsule down to about 22 mph |
+| Heat shield | [AVCOAT](https://en.wikipedia.org/wiki/AVCOAT) and [Atmospheric entry](https://en.wikipedia.org/wiki/Atmospheric_entry) | An ablative shield that chars and boils away to carry the heat off; flew on Apollo 7 to 17 |
+| Reaction wheel | [Reaction wheel](https://en.wikipedia.org/wiki/Reaction_wheel) | A motor-driven flywheel that turns a spacecraft the other way; Hubble has four |
+| Solar panels | [Vanguard 1](https://en.wikipedia.org/wiki/Vanguard_1) and [Solar panels on spacecraft](https://en.wikipedia.org/wiki/Solar_panels_on_spacecraft) | Vanguard 1, launched on 17 March 1958, was the first satellite with solar power |
+| Communotron antennas | [Deep Space Network](https://en.wikipedia.org/wiki/Deep_Space_Network) | NASA's worldwide ground stations, founded on 1 October 1958 |
+| Science instruments | [Radiosonde](https://en.wikipedia.org/wiki/Radiosonde) and [Apollo Lunar Surface Experiments Package](https://en.wikipedia.org/wiki/Apollo_Lunar_Surface_Experiments_Package) | Radiosondes measure pressure and temperature on the way up; the Apollo experiment packages stayed on the Moon |
+| Fins and winglets | [Grid fin](https://en.wikipedia.org/wiki/Grid_fin) | A lattice control surface; the AV-T1 is a different shape, so this is a loose comparison |
+| Launch escape system | [Launch escape system](https://en.wikipedia.org/wiki/Launch_escape_system) | A solid rocket on top of a capsule that pulls the crew off a failing booster |
+| Landing legs and the Mun lander | [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) | Four folding legs with crushable absorbers; the first crewed landing was Apollo 11, on 20 July 1969 |
+| The uncrewed lander | [Surveyor 1](https://en.wikipedia.org/wiki/Surveyor_1) | The first US soft landing on another world, on 2 June 1966 |
+
+The Z-100 battery has no counterpart page that we could open and check.
+
 The software's own words (the `ksp_` tools, Realtime AI, the flight plan) are explained in the [KSP AI Bridge fork's wiki](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki).
