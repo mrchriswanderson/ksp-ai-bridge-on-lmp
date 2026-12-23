@@ -16,9 +16,9 @@ Apollo was NASA's program that sent people to the Moon between 1968 and 1972. It
 
 ## Jack Garman
 
-Jack Garman was a NASA computer specialist. He joined NASA in 1966 and supervised the work at the MIT Instrumentation Laboratory on the Apollo Guidance Computer, the small computer on board the Command Module and the Lunar Module.
+Jack Garman worked as a NASA computer specialist. He joined NASA in 1966 and supervised the work at the MIT Instrumentation Laboratory on the Apollo Guidance Computer, the small computer on board the Command Module and the Lunar Module.
 
-He is best known for the **Apollo 11 landing** on 20 July 1969. As the lander came down, the computer raised unexpected alarms, numbered 1201 and 1202. Garman, in a support room, knew the software's behavior and told the guidance officer, Steve Bales, that the alarms were acceptable unless they became continuous. Bales gave the flight director the "go", and the landing went on.
+His best-known moment came during the **Apollo 11 landing** on 20 July 1969. As the lander came down, the computer raised unexpected alarms, numbered 1201 and 1202. Garman, in a support room, knew the software's behavior and told the guidance officer, Steve Bales, that the alarms were acceptable unless they became continuous. Bales gave the flight director the "go", and the landing went on.
 
 - [Jack Garman on Wikipedia](https://en.wikipedia.org/wiki/Jack_Garman)
 - [Steve Bales on Wikipedia](https://en.wikipedia.org/wiki/Steve_Bales)
@@ -41,6 +41,6 @@ Don Eyles joined the MIT Instrumentation Laboratory in 1966 as a software engine
 
 ## Why these names
 
-The lander in our career, flown by AI players, depends on exactly this kind of work: a computer that must keep the landing going when something unexpected arrives, and people who know the software well enough to say "go". We borrowed the first names, with the initial of the last name, as a thank-you.
+The lander in our career, flown by AI players, depends on exactly this kind of work: a computer that must keep the landing going when something unexpected arrives, and people who knew the software well enough to say "go". We borrowed the first names, with the initial of the last name, as a thank-you.
 
 *Roles are as given in the linked public pages. If you know of a correction, tell us.*
