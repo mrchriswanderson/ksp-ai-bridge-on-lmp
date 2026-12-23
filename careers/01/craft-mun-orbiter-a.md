@@ -46,7 +46,7 @@ permalink: /careers/01/crafts/mun-orbiter-a/
 
 ## Background
 
-After the free-return flyby of the Mun by Mun Probe 1, the contract "Science data from space around the Mun" was offered. It asks for a low orbit of the Mun, with both ends of the orbit under 60 km, and for the science to be sent home. The craft stays at the Mun and is not meant to come back.
+After the free-return flyby of the Mun by [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), the contract "Science data from space around the Mun" was offered. It asks for a low orbit of the Mun, with both ends of the orbit under 60 km, and for the science to be sent home. The craft stays at the Mun and is not meant to come back.
 
 Mun Probe 1's ascent left 1,139 m/s in orbit. Mun Orbiter A leaves about 1,950 m/s in orbit, and the trip needs about 1,180 m/s (transfer 857 m/s, a correction of about 25 m/s and the capture of about 300 m/s), so about 770 m/s is spare.
 
@@ -105,8 +105,8 @@ Later versions will be listed here, each with its own craft file.
 
 - [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/), the mission article, with the flight log and the funds record
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- Mun Probe 1, the craft before this one, flown in [Step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
-- Minmus Orbiter M3, the craft after this one, flown in [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
+- [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), the craft before this one, flown in [Step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
+- [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), the craft after this one, flown in [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 
 ## References
 

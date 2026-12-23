@@ -58,7 +58,7 @@ Thirteen craft have flown so far. Each has its own article with parts, design hi
 | --- | --- |
 | Hops, up to the edge of space | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) |
 | Part tests and science hops, uncrewed | [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/), [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) |
-| Sounding flights | TD-12 Test Sounding, [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) |
+| Sounding flights | [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/), [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) |
 | Orbiters | [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/), [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/), [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) |
 | Moon probes | [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) |
 

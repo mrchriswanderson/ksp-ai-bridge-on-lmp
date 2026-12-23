@@ -33,7 +33,7 @@ The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 8
 
 **What the mission needs.** More than 70 km straight up with a crew that survives: far more energy than the [Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) gave (apex 9.8 km), so a bigger solid booster, and a way to throw the dead booster away. The pilot must come down under a parachute, and the g-forces must stay inside what a kerbal tolerates.
 
-**The craft: Hammer Hop 1** (9 parts, 4.63 metric tons at lift-off, K$3,397, [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 1,790 m/s in vacuum):
+**The craft: [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/)** (9 parts, 4.63 metric tons at lift-off, K$3,397, [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 1,790 m/s in vacuum):
 
 | Part | Where | Why |
 | --- | --- | --- |

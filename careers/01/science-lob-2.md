@@ -25,7 +25,7 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
 
 ## The vehicle, and why
 
-**Science Sounding 2** is [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) changed for four readings and a spare decoupler (30 parts, 16.28 metric tons, K$16,485 by the build tool; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,792 m/s in vacuum; the build tool calls it "barely stable", with the air's push 0.23 m behind the center of mass; no clipping warning). From the top:
+**[Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/)** is [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) changed for four readings and a spare decoupler (30 parts, 16.28 metric tons, K$16,485 by the build tool; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,792 m/s in vacuum; the build tool calls it "barely stable", with the air's push 0.23 m behind the center of mass; no clipping warning). From the top:
 
 | Part | Role |
 | --- | --- |
@@ -41,7 +41,7 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
 
 **Why this craft.** The Kerbin subjects "in space near Kerbin" (taken at about 100 km on the way up), "flying at Kerbin", "over the Grasslands" and the barometer reading were still untouched in this save, so one sounding flight that had already been proven in a live flight could earn all of them. The spare TD-12 lets the same flight complete the "TD-12 landed at Kerbin" contract.
 
-**What changed from Science Orbiter 1 and TD-12 Test Sounding.** The [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and two [basic fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) came out. A second Science Jr., the barometer and the spare TD-12 went in, which is 30 parts again. The extra instruments cost delta-v: after the ascent cut-off 574 m/s were left, against 698 m/s on Science Orbiter 1.
+**What changed from [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/).** The [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and two [basic fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) came out. A second Science Jr., the barometer and the spare TD-12 went in, which is 30 parts again. The extra instruments cost delta-v: after the ascent cut-off 574 m/s were left, against 698 m/s on Science Orbiter 1.
 
 **Options tried in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).**
 

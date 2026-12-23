@@ -4,7 +4,7 @@ title: "Orbiter 2"
 permalink: /careers/01/crafts/orbiter-2/
 ---
 
-**Orbiter 2** was Orbiter 1 with a reaction wheel in place of the Mystery Goo, built to reach [orbit](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying), de-orbit and come back, so that a round trip could be proven with no crew before any kerbal rides the same launcher. Flown by Margaret H on 23 December 2026 (UTC), it reached orbit, flew the de-orbit burn and entry, and opened its parachute, but was lost at touchdown at 4.3 m/s under a fully open parachute.
+**Orbiter 2** was [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) with a reaction wheel in place of the Mystery Goo, built to reach [orbit](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying), de-orbit and come back, so that a round trip could be proven with no crew before any kerbal rides the same launcher. Flown by Margaret H on 23 December 2026 (UTC), it reached orbit, flew the de-orbit burn and entry, and opened its parachute, but was lost at touchdown at 4.3 m/s under a fully open parachute.
 
 | Orbiter 2 | |
 | --- | --- |
@@ -108,7 +108,7 @@ Later versions will be listed here. No Orbiter 3 was built: the round trip is pr
 
 - [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- Orbiter 1, the craft it was based on, which stays in orbit
+- [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), the craft it was based on, which stays in orbit
 - [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/), where the round trip was proven instead
 
 ## References

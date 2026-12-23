@@ -4,7 +4,7 @@ title: "Minmus Orbiter M3"
 permalink: /careers/01/crafts/minmus-orbiter-m3/
 ---
 
-**Minmus Orbiter M3** was the first craft of Career 1 to orbit [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe that sent two sets of science home, one from high above Minmus and one from a low orbit. Flown by Margaret H in a live flight on 23 December 2026, it entered an orbit of 25.04 by 24.99 km with 716 m/s of delta-v left and earned three first-time awards (flyby, science and orbit of Minmus). It is the third design of its family, after the simulator options M and M2. (K$ is the Kerbal dollar.)
+**Minmus Orbiter M3** was the first craft of Career 1 to orbit [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe that sent two sets of science home, one from high above Minmus and one from a low orbit. Flown by Margaret H in a live flight on 23 December 2026, it entered an orbit of 25.04 by 24.99 km with 716 m/s of delta-v left and earned three first-time awards (flyby, science and orbit of Minmus). It was chosen over the earlier designs M and M2, which are described on the step page. (K$ is the Kerbal dollar.)
 
 | Minmus Orbiter M3 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/minmus-orbiter-m3/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 (17.39 metric tons of 18) |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 (30 parts) |
-| Launch history | 1 live flight (2026-12-23), 1 simulator flight of M3 (after one each of M and M2) |
+| Launch history | 1 live flight (2026-12-23), 1 simulator flight of M3; the earlier designs M and M2 are on the step page |
 | Outcome | In orbit of Minmus at 25.04 by 24.99 km; two sets of science sent; +89.9 science |
 | Flown in | [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) |
 
@@ -54,7 +54,7 @@ Two haul offers were left for another flight. A contract offered a Stack Separat
 
 ## Design
 
-The design is Mun Orbiter A with the two Mystery Goo units removed and a second Science Jr. and two more batteries added. From the top, the parts are:
+The design is [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) with the two Mystery Goo units removed and a second Science Jr. and two more batteries added. From the top, the parts are:
 
 - **Payload and control:** one [Probodobodyne Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik) probe core and one [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel).
 - **Science and radio:** two [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), one for each set of readings; one [2HOT Thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer) for the Temperature Scan, which stays ready after a send; and one [Communotron 16](https://wiki.kerbalspaceprogram.com/wiki/Communotron_16) antenna, which must be extended before the first send.
@@ -131,8 +131,8 @@ Later versions will be listed here, each with its own craft file.
 
 - [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), the mission article, with the flight log
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- Mun Orbiter A, the craft before this one, flown in [Step 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
-- Science Sounding 2, the craft after this one, flown in [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
+- [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), the craft before this one, flown in [Step 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
+- [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/), the craft after this one, flown in [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 
 ## References
 

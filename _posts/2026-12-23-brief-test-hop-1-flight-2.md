@@ -5,7 +5,7 @@ date: 2026-12-23 05:32:00 +0000
 categories: brief
 ---
 
-*Jack G's second live flight of Test Hop 1 completed two part-test contracts and the probe came home at 0.3 m/s.*
+*Jack G's second live flight of [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) completed two part-test contracts and the probe came home at 0.3 m/s.*
 
 | | |
 | --- | --- |

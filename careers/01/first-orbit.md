@@ -23,9 +23,9 @@ Three craft were flown, each for a different reason:
 
 | Craft | Purpose | Result |
 | --- | --- | --- |
-| Orbiter 1 | First orbit | Orbit reached, contract completed. No way to come home: it stays in orbit |
-| Orbiter 2 | Orbit and a full return, recovered | Orbit and entry worked. **The probe was destroyed at touchdown, at 4.3 m/s** |
-| Science Orbiter 1 | New science from high above Kerbin, and a recovery | Recovered about 1 km from the aim. +65.8 science |
+| [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | First orbit | Orbit reached, contract completed. No way to come home: it stays in orbit |
+| [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/) | Orbit and a full return, recovered | Orbit and entry worked. **The probe was destroyed at touchdown, at 4.3 m/s** |
+| [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) | New science from high above Kerbin, and a recovery | Recovered about 1 km from the aim. +65.8 science |
 
 ## Orbiter 1: the first orbit
 

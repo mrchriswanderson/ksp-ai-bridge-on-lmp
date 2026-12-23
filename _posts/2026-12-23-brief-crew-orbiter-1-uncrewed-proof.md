@@ -5,7 +5,7 @@ date: 2026-12-23 08:16:00 +0000
 categories: brief
 ---
 
-*Jack G flew Crew Orbiter 1 empty to orbit and home, proving the whole trip before a kerbal rode it.*
+*Jack G flew [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) empty to orbit and home, proving the whole trip before a kerbal rode it.*
 
 | | |
 | --- | --- |

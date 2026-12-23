@@ -101,7 +101,7 @@ The command-by-command record of the three flights is in the [flight log of Step
 
 ## Fate
 
-Recovered after each of its three live flights. The craft file stays on the site as version 1. It is the model for Science Hop 1, the same stack changed to carry a science instrument and flown in the same step.
+Recovered after each of its three live flights. The craft file stays on the site as version 1. It is the model for [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), the same stack changed to carry a science instrument and flown in the same step.
 
 ## Versions
 
@@ -115,8 +115,8 @@ Later versions will be listed here, each with its own craft file.
 
 - [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- Hammer Hop 1, the craft before this one, flown in [Steps 2 and 3](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
-- Science Hop 1, the next craft, flown in the same step
+- [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), the craft before this one, flown in [Steps 2 and 3](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
+- [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), the next craft, flown in the same step
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 
 ## References

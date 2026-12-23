@@ -45,7 +45,7 @@ No contract was offered for a landing, so none was accepted for this flight.
 
 By stage the build tool gave 863, 1,631 and 2,829 m/s. Mass of each part: not recorded.
 
-**Why this craft.** It is the one-way Minmus orbiter of step 10b (Minmus Orbiter M3) with a lander's changes. The three legs and two solar panels take the place of the second Science Jr. and four of the batteries, and the Mystery Goo of M3 is not carried. One Science Jr. can be read once: after its Materials Study is sent it is "inoperable (needs a scientist to restore)", so the landed probe gives one Materials Study and one Temperature Scan, and the 2HOT stays ready. Charge is the limit on the ground: the batteries are the only supply at night, and the panels give 0.7 units a second in daylight. A third battery would need a free part slot, and all 30 are used.
+**Why this craft.** It is the one-way Minmus orbiter of step 10b ([Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/)) with a lander's changes. The three legs and two solar panels take the place of the second Science Jr. and four of the batteries, and the Mystery Goo of M3 is not carried. One Science Jr. can be read once: after its Materials Study is sent it is "inoperable (needs a scientist to restore)", so the landed probe gives one Materials Study and one Temperature Scan, and the 2HOT stays ready. Charge is the limit on the ground: the batteries are the only supply at night, and the panels give 0.7 units a second in daylight. A third battery would need a free part slot, and all 30 are used.
 
 **The options we tried in the simulator** (a separate save, with every part unlocked):
 

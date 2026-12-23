@@ -5,7 +5,7 @@ date: 2026-12-23 08:36:00 +0000
 categories: brief
 ---
 
-*Margaret H's Science Orbiter 1 flew a sounding flight to 265 km and returned 65.8 new science.*
+*Margaret H's [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) flew a sounding flight to 265 km and returned 65.8 new science.*
 
 | | |
 | --- | --- |
@@ -32,6 +32,6 @@ categories: brief
 - "Space high" readings were new and paid about three times as much recovered as sent.
 - A sounding flight needs no de-orbit burn: a small prograde burn aims the landing.
 
-**Next**: the same profile was rebuilt as TD-12 Test Sounding.
+**Next**: the same profile was rebuilt as [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/).
 
 *Related:* [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

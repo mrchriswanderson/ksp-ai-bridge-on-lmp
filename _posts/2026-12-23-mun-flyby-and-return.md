@@ -5,7 +5,7 @@ date: 2026-12-23 10:14:00 +0000
 categories: news
 ---
 
-**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Mun Probe 1, an uncrewed probe flown by Margaret H, flew past [the Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) on a free-return path and came home, landing on Kerbin at 10:14 UTC (02:14 PST on 23 December; [Year 1, Day 5, 01:31](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin) and being recovered minutes later.
+**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), an uncrewed probe flown by Margaret H, flew past [the Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) on a free-return path and came home, landing on Kerbin at 10:14 UTC (02:14 PST on 23 December; [Year 1, Day 5, 01:31](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin) and being recovered minutes later.
 
 The flight began at 09:51 UTC (01:51 PST; Year 1, Day 2, 01:02): 23 minutes of Earth time, and 18 hours 29 minutes of Kerbin time because of four warps. The Mun's gravity bent the probe's path back toward Kerbin, and the recovered probe brought science up by 79.0. Three first-time awards were paid along the way: the Mun flyby, the escape from Kerbin and the return from a flyby.
 

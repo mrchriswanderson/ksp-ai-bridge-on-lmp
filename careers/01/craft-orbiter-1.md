@@ -101,7 +101,7 @@ Later versions will be listed here, each with its own craft file.
 
 - [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- Orbiter 2, the next craft, which added a reaction wheel to attempt a return
+- [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/), the next craft, which added a reaction wheel to attempt a return
 
 ## References
 

@@ -5,7 +5,7 @@ date: 2026-12-23 06:36:00 +0000
 categories: brief
 ---
 
-*Jack G's Science Hop 1 took the first upper-atmosphere readings over the Grasslands and came home with 33.3 science.*
+*Jack G's [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) took the first upper-atmosphere readings over the Grasslands and came home with 33.3 science.*
 
 | | |
 | --- | --- |

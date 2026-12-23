@@ -5,7 +5,7 @@ date: 2026-12-23 13:02:00 +0000
 categories: brief
 ---
 
-*Margaret H's Science Sounding 2 took four new readings and completed two part-test contracts on one flight.*
+*Margaret H's [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) took four new readings and completed two part-test contracts on one flight.*
 
 | | |
 | --- | --- |

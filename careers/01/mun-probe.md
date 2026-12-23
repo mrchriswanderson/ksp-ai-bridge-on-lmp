@@ -25,7 +25,7 @@ No contract asked for this. A matching one ("Science data from space around the 
 
 ## The vehicle, and why
 
-**Mun Probe 1** (30 parts, 17.72 metric tons of the 18-metric-ton pad limit, K$14,560, about 5,150 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in vacuum), from the top:
+**[Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/)** (30 parts, 17.72 metric tons of the 18-metric-ton pad limit, K$14,560, about 5,150 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in vacuum), from the top:
 
 | Part | Role |
 | --- | --- |

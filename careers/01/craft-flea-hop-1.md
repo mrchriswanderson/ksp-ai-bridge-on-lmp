@@ -66,7 +66,7 @@ Jack G launched on 23 December 2026 at 03:54 UTC (19:54 PST on 22 December). The
 
 ## Fate
 
-Recovered after its only live flight. The parts came back as funds. The craft file stays on the site as version 1 and is the model for the next craft, Hammer Hop 1 (flown in [Step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)), which kept the pod and the parachute and swapped the booster.
+Recovered after its only live flight. The parts came back as funds. The craft file stays on the site as version 1 and is the model for the next craft, [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) (flown in [Step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)), which kept the pod and the parachute and swapped the booster.
 
 ## Versions
 
@@ -78,7 +78,7 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- Hammer Hop 1, the next craft, flown in [Step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
+- [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), the next craft, flown in [Step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 - [Sounding rocket](https://en.wikipedia.org/wiki/Sounding_rocket) and [Sub-orbital spaceflight](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) on Wikipedia, for the kind of flight

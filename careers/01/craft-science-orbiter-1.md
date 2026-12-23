@@ -47,7 +47,7 @@ permalink: /careers/01/crafts/science-orbiter-1/
 
 ## Background
 
-Science Orbiter 1 was the third craft of [Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), after Orbiter 1, which reached the first orbit and stays there, and Orbiter 2, which was lost at touchdown. The program needed new science, and the readings already taken near Kerbin were worth nothing more. A sounding flight goes up to the edge of space on an arc with its instruments and comes down again without going into orbit.
+Science Orbiter 1 was the third craft of [Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), after [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), which reached the first orbit and stays there, and [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/), which was lost at touchdown. The program needed new science, and the readings already taken near Kerbin were worth nothing more. A sounding flight goes up to the edge of space on an arc with its instruments and comes down again without going into orbit.
 
 An orbiter of the Orbiter 2 line with a science instrument and winglets would have reached orbit with only 33 m/s left, too little for a higher apoapsis and a de-orbit burn. A straight sounding flight up to 265 km needs less delta-v, passes through "space low" and "space high" (which pays more), and lands near the space center by itself. The Stability research node (18 science) was bought for the winglets, because with only basic fins the same craft tumbled at Mach 1 in the simulator.
 

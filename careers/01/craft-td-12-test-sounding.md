@@ -46,7 +46,7 @@ permalink: /careers/01/crafts/td12-test-sounding/
 
 ## Background
 
-The contract asked for a TD-12 decoupler to be staged between 140 and 150 km on a sub-orbital path over [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds). It had been held since 04:10 UTC (20:10 PST on 22 December; Kerbin Y1 D1 01:16) because no craft flown so far could do it. The reward was K$49,500, 10.9 reputation and 6 science. Science Orbiter 1 had already flown a sounding profile to 265 km in a live flight, so the same profile was reused, with the decoupler under test placed as the probe's own decoupler.
+The contract asked for a TD-12 decoupler to be staged between 140 and 150 km on a sub-orbital path over [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds). It had been held since 04:10 UTC (20:10 PST on 22 December; Kerbin Y1 D1 01:16) because no craft flown so far could do it. The reward was K$49,500, 10.9 reputation and 6 science. [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) had already flown a sounding profile to 265 km in a live flight, so the same profile was reused, with the decoupler under test placed as the probe's own decoupler.
 
 A second contract, to stage the Thumper at 80 to 90 km, was tried in the simulator with the empty Thumper under the Swivel. That stack tumbled and hit the ground, so that contract was dropped from this craft.
 

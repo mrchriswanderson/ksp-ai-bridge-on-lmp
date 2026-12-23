@@ -27,7 +27,7 @@ It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
-**Minmus Orbiter M3** (30 parts, 17.39 metric tons, K$15,520; 1,808 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) left in the 80 km orbit), from the top:
+**[Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/)** (30 parts, 17.39 metric tons, K$15,520; 1,808 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) left in the 80 km orbit), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -45,7 +45,7 @@ It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/
 
 | Craft | Parts | Mass | Price | What it showed |
 | --- | --- | --- | --- | --- |
-| Minmus Orbiter M (Mun Orbiter A with a second Science Jr. and a second Goo, 4 batteries) | 30 | 17.48 t | K$16,960 | 1,551 m/s left after the ascent; one full set cost 267.6 charge and left 94 of 362: a second set does not fit |
+| Minmus Orbiter M ([Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) with a second Science Jr. and a second Goo, 4 batteries) | 30 | 17.48 t | K$16,960 | 1,551 m/s left after the ascent; one full set cost 267.6 charge and left 94 of 362: a second set does not fit |
 | Minmus Orbiter M2 (M with the HG-5 relay antenna) | 31 | not read | not read | Rejected: the Communotron 16 reaches Minmus once it is extended, so the extra part is not worth its weight and price |
 | Minmus Orbiter M3 (no Goo, 6 batteries) | 30 | 17.39 t | K$15,520 | Two sets of Materials Study and Temperature Scan, 4 items in all; 176 of 610 charge left after the practice run |
 

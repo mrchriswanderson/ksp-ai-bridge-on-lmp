@@ -47,9 +47,9 @@ permalink: /careers/01/crafts/crew-orbiter-1/
 
 ## Background
 
-No contract asked for a crewed orbit: the "Orbit Kerbin!" contract had already been completed by the uncrewed probe Orbiter 1. The reason was the career's own: a crewed orbit is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1. The rule for the flight was therefore that the same craft flies uncrewed first, and a crew rides only a launcher that has already made the whole trip.
+No contract asked for a crewed orbit: the "Orbit Kerbin!" contract had already been completed by the uncrewed probe [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/). The reason was the career's own: a crewed orbit is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1. The rule for the flight was therefore that the same craft flies uncrewed first, and a crew rides only a launcher that has already made the whole trip.
 
-The launcher is the Thumper and Swivel line first flown by Orbiter 1. The practice runs of Orbiter 2 had shown that a full-power Thumper tumbled at Mach 1.0 to 1.2, so the tumble had to be designed out before a crew rode it. The Astronaut Complex stayed at level 1, so there was no spacewalk and no flag in orbit; nothing before the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) needed level 2.
+The launcher is the Thumper and Swivel line first flown by Orbiter 1. The practice runs of [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/) had shown that a full-power Thumper tumbled at Mach 1.0 to 1.2, so the tumble had to be designed out before a crew rode it. The Astronaut Complex stayed at level 1, so there was no spacewalk and no flag in orbit; nothing before the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) needed level 2.
 
 ## Design
 

@@ -4,7 +4,7 @@ title: "Science Hop 1"
 permalink: /careers/01/crafts/science-hop-1/
 ---
 
-**Science Hop 1** was the first science rocket of Career 1: Test Hop 1 changed to carry a science instrument. An uncrewed three-booster stack, it climbed to 32,319 meters, took readings in the upper atmosphere and brought the probe home to be recovered with the data. Flown by Jack G on 23 December 2026, it landed at 0.6 m/s and brought in 33.3 science from the recovered readings. Funds on this page are in K$, the Kerbal dollar.
+**Science Hop 1** was the first science rocket of Career 1: [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) changed to carry a science instrument. An uncrewed three-booster stack, it climbed to 32,319 meters, took readings in the upper atmosphere and brought the probe home to be recovered with the data. Flown by Jack G on 23 December 2026, it landed at 0.6 m/s and brought in 33.3 science from the recovered readings. Funds on this page are in K$, the Kerbal dollar.
 
 | Science Hop 1 | |
 | --- | --- |
@@ -80,7 +80,7 @@ With the science, Jack G researched Flight Control (45 science), which brings th
 
 ## Fate
 
-Recovered after its only live flight. The craft file stays on the site as version 1. The next craft in the craft list is TD-12 Test Sounding.
+Recovered after its only live flight. The craft file stays on the site as version 1. The next craft in the craft list is [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/).
 
 ## Versions
 
@@ -94,7 +94,7 @@ Later versions will be listed here, each with its own craft file.
 
 - [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- Test Hop 1, the craft this one was changed from, flown in the same step
+- [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/), the craft this one was changed from, flown in the same step
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 
 ## References

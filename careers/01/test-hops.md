@@ -25,7 +25,7 @@ Earn funds and science with no crew at risk. With the first probe core researche
 | Test [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) Radial-Mount Parachute in flight over Kerbin | Stage the radial parachute at 8 to 11 km, at 180 to 270 m/s | K$28,125, 8 reputation, 4 science |
 | Test [Mk12-R](https://wiki.kerbalspaceprogram.com/wiki/Mk12-R_Radial-Mount_Drogue_Chute) Radial-Mount Drogue Chute in flight over Kerbin | Stage the drogue at 2,000 to 10,000 m, at 240 to 410 m/s | K$22,500, 6 reputation, 3 science |
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The step also carries science for the recovery, and ends with a second craft, Science Hop 1, that carries a science instrument.
+(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The step also carries science for the recovery, and ends with a second craft, [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), that carries a science instrument.
 
 It is done when the probe is recovered and the three part-test contracts in the table (the Hammer, the Mk2-R radial parachute and the Mk12-R drogue) read "Completed".
 
@@ -35,7 +35,7 @@ It is done when the probe is recovered and the three part-test contracts in the 
 
 **What the mission needs.** The Hammer must be staged at about 32 km while still rising at a speed in the window, and the radial parachute at about 9 km on the way down. One Hammer cannot reach 30 km: the drag low in the air near Mach 1 takes the energy. So the craft is a stack of three Hammers, each dropped when it is spent, and the one under test is staged near the top of the climb. On top sits a light probe group that comes down alone under parachutes and is recovered.
 
-**Test Hop 1** (30 of the 30 parts the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) allows at level 1, 7.78 metric tons, K$5,024), from the top:
+**[Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/)** (30 of the 30 parts the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) allows at level 1, 7.78 metric tons, K$5,024), from the top:
 
 | Part | Role |
 | --- | --- |

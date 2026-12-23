@@ -95,7 +95,7 @@ Recovery brought 23 science (crew report 5, temperature scan 8, Mystery Goo 10) 
 
 ## Fate
 
-Recovered after its only live flight. The craft file stays on the site as version 1. The next craft, Test Hop 1, kept the Hammer and the decoupler but became an uncrewed stack of three Hammers (flown in [Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)).
+Recovered after its only live flight. The craft file stays on the site as version 1. The next craft, [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/), kept the Hammer and the decoupler but became an uncrewed stack of three Hammers (flown in [Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)).
 
 ## Versions
 
