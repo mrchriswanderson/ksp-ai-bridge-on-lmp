@@ -57,7 +57,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## What went wrong, and what we changed
 
-- **The prediction tool ignores a planned but unburned node**, though its text says that maneuver nodes are included. Reproduced offline in 3 of 3 tries. Workaround: read the prediction from the planner that made the node, and use the prediction tool after the burn.
+- **R4-389: the prediction tool (`ksp_land` with `predict=true`) ignores a planned but unburned node**, though its text says that maneuver nodes are included. Reproduced offline in 3 of 3 tries. Workaround: read the prediction from the planner that made the node, and use the prediction tool after the burn.
 - **R4-388** (part ids are new at every launch): the decoupler is staged by a flight plan's `stage` step, not by a part id read on the pad.
 - **Goo heat:** the Goo on the Science Jr. reached 77.8 %. Move it behind the instrument, or accept it.
 - **Held contracts** (no craft that has flown can do them): a rendezvous of two vessels, five crew-report surveys off the flown tracks, atmospheric surveys at far waypoints, and the Mun surface science.

@@ -112,7 +112,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 - **A no-go until the Orbiter 2 loss was understood** (**R4-387**, see step 5): the crewed launch was held from 07:37 to 08:37, then released on the three points above.
 - **The abort tests were run offline only**, at 20 km and 45 km for the high ones, and not from the pad itself, because the abort needs the engine to lift the stack first.
 - **`ksp_crew list` does not show the g-force setting** for a kerbal on the pad. It shows the budget only for a kerbal in flight.
-- **A tool note:** `ksp_land` with `predict=true` before the burn answers "does not come down into any air".
+- **R4-389:** `ksp_land` with `predict=true` before the burn ignores the planned, unburned node and answers "does not come down into any air". After the burn it works. Read the prediction from the planner that made the node, then check it with `ksp_land` once the burn is done.
 
 ## Pictures
 
