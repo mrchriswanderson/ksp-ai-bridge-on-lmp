@@ -86,5 +86,5 @@ Later versions will be listed here, each with its own craft file.
 ## References
 
 1. [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/), the mission article, with the simulator runs, the flight log and the funds record.
-2. [Game terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the game's wiki page for every part.
+2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Flea-Hop-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1-v1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.
