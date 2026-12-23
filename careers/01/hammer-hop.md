@@ -7,6 +7,7 @@ permalink: /careers/01/hammer-hop/
 # Step 2: the Hammer hop to space (this also does step 3)
 
 - **Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed
+- **Craft flown:** [Hammer Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in a live flight, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December)
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)

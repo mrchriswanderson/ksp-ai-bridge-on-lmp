@@ -7,6 +7,7 @@ permalink: /careers/01/td12-lob/
 # Step 4b: the TD-12 test sounding
 
 - **Flown:** 2026-12-23, success: contract completed, recovered
+- **Craft flown:** [TD-12 Test Sounding, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Jack G, in a live flight, 2026-12-23, 10:20 to 10:36 UTC (02:20 to 02:36 PST on 23 December)
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) (the same sounding-flight profile)

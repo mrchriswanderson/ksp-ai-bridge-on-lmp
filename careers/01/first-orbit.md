@@ -7,6 +7,7 @@ permalink: /careers/01/first-orbit/
 # Step 5: the first orbit (Orbiter 1), the lost Orbiter 2, and Science Orbiter 1
 
 - **Flown:** 2026-12-23, partly: the first orbit reached and a science sounding flight recovered; Orbiter 2 was lost at touchdown
+- **Craft flown:** [Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-1-v1.craft); [Orbiter 2, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-2-v1.craft); [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Orbiter-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in a live flight, 2026-12-23, 05:20 to 08:36 UTC (21:20 PST on 22 December to 00:36 PST on 23 December)
 - **Before this:** [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)

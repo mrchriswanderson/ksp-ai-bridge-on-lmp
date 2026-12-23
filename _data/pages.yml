@@ -12,6 +12,7 @@
     - {url: /careers/01/settings/, title: "Settings", what: "Every server and game setting of the run, and whose setting it is"}
     - {url: /careers/01/offline-practice/, title: "How we test: the simulator", what: "The six stages of a step, the real time spent rehearsing, and what a rehearsal cannot test"}
     - {url: /careers/01/game-terms/, title: "Game terms and parts", what: "The Kerbal Space Program words and parts used here, with links"}
+    - {url: /careers/01/crafts/, title: "The craft list", what: "Every craft flown, its version and craft file, and the step that flew it"}
 - section: "Career 1: the steps"
   pages:
     - {url: /careers/01/flea-hop/, title: "Step 1: the Flea hop", what: "The first flight: one solid booster and a parachute"}
