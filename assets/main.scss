@@ -1,0 +1,44 @@
+---
+# The site's stylesheet: the minima theme, then the colour themes (Light, Dark, Device).
+---
+@import "minima";
+
+@mixin dark-colours {
+  color: #d9dde3;
+  background-color: #15181c;
+  body { color: #d9dde3; background-color: #15181c; }
+  a { color: #6cb2ff; }
+  a:visited { color: #a99cff; }
+  a:hover { color: #9ccbff; }
+  h1, h2, h3, h4, h5, h6, strong { color: #eef1f5; }
+  .site-header { border-top-color: #3a4048; border-bottom-color: #2c3138; }
+  .site-title, .site-title:visited { color: #eef1f5; }
+  .site-nav { background-color: #15181c; border-color: #2c3138; }
+  .site-nav .page-link { color: #d9dde3; }
+  .site-nav .menu-icon > svg { fill: #d9dde3; }
+  .site-footer { border-top-color: #2c3138; }
+  .footer-col-wrapper, .post-meta, .rss-subscribe, blockquote { color: #9aa3ad; }
+  blockquote { border-left-color: #3a4048; }
+  table { color: #d9dde3; border-color: #3a4048; }
+  table th { background-color: #232830; border-color: #3a4048; color: #eef1f5; }
+  table td { border-color: #3a4048; }
+  table tr:nth-child(even) { background-color: #1b1f25; }
+  table tr:nth-child(odd) { background-color: #15181c; }
+  pre, code { background-color: #1f242b; border-color: #3a4048; color: #e6e9ee; }
+  .highlight, .highlighter-rouge .highlight { background-color: #1f242b; }
+  hr { border-color: #2c3138; }
+  img { border-color: #3a4048; }
+  .theme-switch select { color: #d9dde3; background-color: #1f242b; border-color: #3a4048; }
+}
+
+html[data-theme="dark"] { @include dark-colours; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) { @include dark-colours; }
+}
+
+/* Pictures are mostly dark in-game scenes: a thin frame keeps their edge visible on either background. */
+.post-content img, .page-content img { border: 1px solid #d0d0d0; border-radius: 3px; }
+/* Wide tables scroll inside the page instead of breaking it. */
+.post-content table, .page-content table { display: block; overflow-x: auto; }
+.theme-switch { display: inline-block; margin-left: 12px; font-size: 14px; }
+.theme-switch select { font-size: 14px; padding: 1px 4px; border: 1px solid #c8c8c8; border-radius: 3px; background-color: #fdfdfd; color: #111; }

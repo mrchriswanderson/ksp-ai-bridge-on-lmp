@@ -1,0 +1,43 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Colour theme: "light", "dark" or "device" (follow the browser). Set before the page is drawn.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  {%- seo -%}
+  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+  {%- feed_meta -%}
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var nav = document.querySelector(".site-nav .trigger") || document.querySelector(".site-header .wrapper");
+      if (!nav) return;
+      var cur = "device";
+      try { cur = localStorage.getItem("theme") || "device"; } catch (e) {}
+      var box = document.createElement("span");
+      box.className = "theme-switch";
+      var sel = document.createElement("select");
+      sel.setAttribute("aria-label", "Colour theme");
+      [["device", "Theme: Device"], ["light", "Theme: Light"], ["dark", "Theme: Dark"]].forEach(function (o) {
+        var opt = document.createElement("option");
+        opt.value = o[0]; opt.textContent = o[1];
+        if (o[0] === cur) opt.selected = true;
+        sel.appendChild(opt);
+      });
+      sel.addEventListener("change", function () {
+        var v = sel.value;
+        if (v === "device") document.documentElement.removeAttribute("data-theme");
+        else document.documentElement.setAttribute("data-theme", v);
+        try { if (v === "device") localStorage.removeItem("theme"); else localStorage.setItem("theme", v); } catch (e) {}
+      });
+      box.appendChild(sel);
+      nav.appendChild(box);
+    });
+  </script>
+</head>
