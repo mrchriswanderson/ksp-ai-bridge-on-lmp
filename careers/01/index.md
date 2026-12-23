@@ -21,6 +21,8 @@ Each step is marked **Flown**, with its date and how it came out. New to the pro
 | 7 and 8 | Satellite and rescue contracts | Not flown yet (none offered) |
 | 9 | [The first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/): an uncrewed free return past the Mun, recovered, three first-time awards | Flown 2026-12-23, Player B. **Success:** flyby recovered, landed 28 km off the aim |
 | 10 | [The first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/): an uncrewed probe in a polar orbit of the Mun, 40 km high | Flown 2026-12-23, Player B. **Success:** in orbit of the Mun, contract completed |
+| 10b | [The first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/): an uncrewed probe in a polar orbit of Minmus, 25 km high | Flown 2026-12-23, Player B. **Success:** in orbit of Minmus, two sets of science sent, +89.9 science |
+| 11 | [Science Lob 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/): a lob to 265 km that takes four new readings and tests a decoupler and a heat shield | Flown 2026-12-23, Player B. **Success:** recovered, +58.6 science, 2 contracts completed |
 
 Every page of the site, these included, is listed on [All pages](/ksp-ai-bridge-on-lmp/site-index/).
 
