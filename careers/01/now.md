@@ -4,7 +4,7 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: 2026-12-23 16:31 UTC (08:31 PST).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
+**Updated: 2026-12-23 16:47 UTC (08:47 PST).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
@@ -13,8 +13,8 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 | Who | Doing | Where |
 | --- | --- | --- |
 | Jack G | Flying **B3U4**, the uncrewed twin of the crewed Mun lander B3C3: the same stack with a probe core instead of a crew, a launch escape system on top (jettisoned at 30 km) and science instruments on the descent stage. Its job is to fly the whole crewed profile once without a crew: orbit, a Mun landing on a checked spot, ascent, return and splashdown. Rolled out at 16:29 UTC (08:29 PST). Launch Pad 2 and the level 2 Vehicle Assembly Building were bought at its join | Live flight |
-| Margaret H | Between flights after **Minmus Lander Probe 2** (see below) | Simulator, then live flight |
-| Don E, the reserve test pilot | A reserve beside the two flight players, not flying in the career. Works beside the career so the run is not held up: repeats odd tool behavior on a separate test server until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check | Simulator and test server |
+| Margaret H | Redesigning **Minmus Lander Probe 3** for the new pad and Vehicle Assembly Building: a bigger tank for fuel margin, more batteries and panels, aimed at a new Minmus biome. Its live flight comes after B3U4 is down | Simulator |
+| Don E, the reserve test pilot | Login Don-E since 16:40 UTC (08:40 PST). Idle until the next bug reproduction or simulator check. A reserve beside the two flight players, not flying in the career. Works beside the career so the run is not held up: repeats odd tool behavior on a separate test server until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check | Simulator and test server |
 
 ## Just finished
 
@@ -23,7 +23,7 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 - **A free contract:** the Minmus orbiter, still in orbit, sent a reading for "Science data from space around Minmus" (+50,560 funds).
 - **Electrics** researched (solar panels).
 - **The new logins:** Jack G has logged in as Jack-G since 14:25 UTC (06:25 PST) and Margaret H as Margaret-H since 15:12 UTC (07:12 PST). Earlier pictures show Player-A and Player-B.
-- **Abort results for the crewed lander, in the simulator:** six aborts from the real pad at 80 % escape-motor thrust, and in-flight aborts at 3 to 60 km at 65 %, all brought the crew home within the G limit.
+- **Abort results for the crewed lander, in the simulator:** six aborts from the real pad at 80 % escape-motor thrust, and in-flight aborts at 3 to 60 km at 65 %, all brought the crew home within the G limit. Don E flew the same six pad aborts and every in-flight abort height independently: the two pilots' results are within 0.5 % of each other, all inside the crew G limit.
 - Earlier today: Biome Sounding 1 and 2, Sounding Flight 1, and [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/).
 
 Program totals at 16:31 UTC: science 69.8, reputation 197.7, funds 529,558 by the server's record. Funds fell from 834,658 because Launch Pad 2 (50,000) and the level 2 Vehicle Assembly Building (225,000) were bought at 16:28 UTC (08:28 PST), and B3U4 cost 30,100 at roll-out.
@@ -38,6 +38,8 @@ Program totals at 16:31 UTC: science 69.8, reputation 197.7, funds 529,558 by th
 ## Next
 
 - The B3U4 flight: Mun landing, ascent, return and splashdown.
+- Then Minmus Lander Probe 3, aimed at a new Minmus biome.
+- Docking research when science reaches 180 (two nodes of 90).
 - Then the crewed landing with one kerbal, which needs the Astronaut Complex at level 2.
 - Docking needs two research nodes, Miniaturization and Advanced Flight Control (180 science).
 - On Thursday 24 December from 14:00 UTC (06:00 PST) the career pauses for about three hours for other testing.
