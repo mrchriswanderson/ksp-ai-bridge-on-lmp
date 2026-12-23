@@ -72,7 +72,7 @@ Craft files: [Test-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-
 
 | | Test Hop 1 | Science Hop 1 |
 | --- | --- | --- |
-| Total cost | 5,024 funds by the build tool | 5,913 funds by the build tool |
+| Total cost | 5,024 funds by the build tool, and 5,024 paid at each roll-out | 5,913 funds by the build tool and at roll-out; 3,867 comes back at recovery |
 | Research | 70 science: Engineering 101 (5; TD-12 decoupler), Basic Rocketry (5; Hammer), Survivability (15; Mk12-R drogue, Mk2-R parachute), Basic Science (45; Stayputnik probe core, Z-100 battery) | The same 70, and from them the SC-9001 Science Jr. (Basic Science) and the PresMat Barometer (Survivability) |
 | Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); Launch Pad level 1 (7.78 tonnes of 18). Mission Control level 2, to hold the part-test contracts | Vehicle Assembly Building at 30 parts; Launch Pad (7.49 tonnes) |
 | Also needed | No crew. The contracts accepted before launch (Hammer test, Mk2-R test, drogue test); the probe core set to hibernate while warping | No crew. The temperature-survey contract was accepted, but is not needed to build |

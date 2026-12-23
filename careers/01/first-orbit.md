@@ -126,7 +126,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 | | Orbiter 1 | Orbiter 2 | Science Orbiter 1 |
 | --- | --- | --- | --- |
-| Total cost (build tool) | 7,365 funds | 7,110 funds | 14,455 funds |
+| Total cost | 7,365 funds, paid at roll-out | 7,055 funds paid at roll-out (the build tool said 7,110) | 14,455 funds paid at roll-out; 5,370 comes back at recovery |
 | Research | 90 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; Thumper, FL-T200) | 135: the same, and Flight Control (45; reaction wheel) | 153: the same, and Stability (18; winglets) |
 | Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); Launch Pad level 1 (15.51 tonnes of 18) | The same (15.52 tonnes) | The same (16.1 tonnes). Mission Control and Tracking Station level 2 for the aiming burn |
 | Also needed | No crew; the "Orbit Kerbin!" contract accepted before launch | No crew | No crew |

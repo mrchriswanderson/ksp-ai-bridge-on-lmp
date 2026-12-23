@@ -59,7 +59,7 @@ Craft file: [Mun-Probe-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe
 
 | | Mun Probe 1 |
 | --- | --- |
-| Total cost | 14,560 funds by the build tool, paid at roll-out |
+| Total cost | 14,560 funds, paid at roll-out; 4,452 comes back at recovery |
 | Research | 198 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20), Flight Control (45), Stability (18), and Advanced Rocketry (45; the LV-909 "Terrier" engine and the FL-T400 tank) |
 | Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); Launch Pad level 1 (17.72 tonnes of 18). Mission Control and Tracking Station level 2 for the transfer and the correction burns (manoeuvre nodes) |
 | Also needed | No crew. No contract needed: the readings were taken for their science |

@@ -43,7 +43,7 @@ Craft file: [Mun-Orbiter-A.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orb
 
 | | Mun Orbiter A |
 | --- | --- |
-| Total cost | 14,360 funds by the build tool, paid at roll-out |
+| Total cost | 14,360 funds, paid at roll-out |
 | Research | 198 science: the same eight nodes as Mun Probe 1, including Advanced Rocketry (45; the Terrier) |
 | Buildings | Vehicle Assembly Building level 1 (28 of 30 parts); Launch Pad level 1 (17.23 tonnes of 18). Mission Control and Tracking Station level 2 for the transfer, the correction and the capture (manoeuvre nodes) |
 | Also needed | No crew. The contract "Science data from space around the Mun" accepted before launch |
