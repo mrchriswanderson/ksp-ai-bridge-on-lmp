@@ -17,13 +17,13 @@
     - {url: /careers/01/flea-hop/, title: "Step 1: the Flea hop", what: "The first flight: one solid booster and a parachute"}
     - {url: /careers/01/hammer-hop/, title: "Steps 2 and 3: the Hammer hop to space", what: "A crewed flight to 80 km and back"}
     - {url: /careers/01/test-hops/, title: "Step 4: the uncrewed test hops", what: "Three part-test contracts and a science hop"}
-    - {url: /careers/01/td12-lob/, title: "Step 4b: the TD-12 test lob", what: "A lob to 265 km that tests a decoupler on the way down"}
-    - {url: /careers/01/first-orbit/, title: "Step 5: the first orbit", what: "The first uncrewed orbit, a probe lost at touchdown, and a science lob"}
+    - {url: /careers/01/td12-lob/, title: "Step 4b: the TD-12 test sounding", what: "A sounding flight to 265 km that tests a decoupler on the way down"}
+    - {url: /careers/01/first-orbit/, title: "Step 5: the first orbit", what: "The first uncrewed orbit, a probe lost at touchdown, and a science sounding flight"}
     - {url: /careers/01/first-crewed-orbit/, title: "Step 6: the first crewed orbit", what: "An uncrewed proof first, then a kerbal in orbit and home"}
     - {url: /careers/01/mun-probe/, title: "Step 9: the first Mun flyby", what: "An uncrewed free return past the Mun, recovered"}
     - {url: /careers/01/mun-orbiter/, title: "Step 10: the first Mun orbiter", what: "An uncrewed probe in a polar orbit of the Mun"}
     - {url: /careers/01/minmus-orbiter/, title: "Step 10b: the first Minmus orbiter", what: "An uncrewed probe in orbit of Minmus"}
-    - {url: /careers/01/science-lob-2/, title: "Step 11: Science Lob 2", what: "A science lob that takes four new readings"}
+    - {url: /careers/01/science-lob-2/, title: "Step 11: Science Sounding 2", what: "A sounding flight that takes four new readings"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}

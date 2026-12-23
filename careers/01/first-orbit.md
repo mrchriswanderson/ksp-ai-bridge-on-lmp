@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Career 1, step 5: the first orbit, a lost probe, and a science lob"
+title: "Career 1, step 5: the first orbit, a lost probe, and a science sounding flight"
 permalink: /careers/01/first-orbit/
 ---
 
 # Step 5: the first orbit (Orbiter 1), the lost Orbiter 2, and Science Orbiter 1
 
-- **Flown:** 2026-12-23, partly: the first orbit reached and a science lob recovered; Orbiter 2 was lost at touchdown
+- **Flown:** 2026-12-23, partly: the first orbit reached and a science sounding flight recovered; Orbiter 2 was lost at touchdown
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in a live flight, 2026-12-23, 05:20 to 08:36 UTC (21:20 PST on 22 December to 00:36 PST on 23 December)
 - **Before this:** [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)
@@ -79,13 +79,15 @@ Flown in the simulator, the Hammer stack tumbled at Mach 1 and used all 30 parts
 
 Funds: 313,771 before launch, 300,011 after.
 
-## Science Orbiter 1: a lob for new science
+## Science Orbiter 1: a sounding flight for new science
 
-**Why a lob and not an orbit.** The Orbiter 2 line with a science instrument and winglets would reach orbit with only 33 m/s left, too little for a higher [apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and a de-orbit burn. A straight lob up to **265 km** needs less delta-v, passes through "space low" and "space high" (which pays more), and lands near the space centre by itself.
+A sounding flight, as with a real sounding rocket, goes up to the edge of space on an arc with its instruments and comes back down without going into orbit.
+
+**Why a sounding flight and not an orbit.** The Orbiter 2 line with a science instrument and winglets would reach orbit with only 33 m/s left, too little for a higher [apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and a de-orbit burn. A straight sounding flight up to **265 km** needs less delta-v, passes through "space low" and "space high" (which pays more), and lands near the space centre by itself.
 
 **The craft** (30 parts, 16.1 tonnes, 14,455 funds, delta-v 3,904 m/s, lift-off thrust-to-weight 1.35; **Stability**, 18 science, bought for the winglets): Stayputnik, reaction wheel, an SC-9001 [Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), the heat shield, a decoupler, 5 FL-T200 tanks, the Swivel, a decoupler, the Thumper limited to 85 %, 12 winglets and fins, a **symmetric pair** of Mk2-R parachutes, a Z-100 battery, a thermometer and a Mystery Goo. With only basic fins instead of winglets the same craft tumbled at Mach 1.
 
-**The flight.** Thumper out at 49.5 s; the Swivel at 70 % throttle until the apoapsis reached 265,000 m (cut-off at 137 s, about 698 m/s left); a 240-second coast; at the top, run the science and close the instrument door and the Goo's cover; then a small prograde burn of 85 m/s placed 20 seconds ahead to aim the fall at the space centre (the tool `ksp_land` with `predict=true` shows where it lands; the planner's own correction refuses a steep lob). `ksp_land` with `deorbit=false` and `stage=true` separates, holds the shield forward and opens the parachutes.
+**The flight.** Thumper out at 49.5 s; the Swivel at 70 % throttle until the apoapsis reached 265,000 m (cut-off at 137 s, about 698 m/s left); a 240-second coast; at the top, run the science and close the instrument door and the Goo's cover; then a small prograde burn of 85 m/s placed 20 seconds ahead to aim the fall at the space centre (the tool `ksp_land` with `predict=true` shows where it lands; the planner's own correction refuses a steep sounding flight). `ksp_land` with `deorbit=false` and `stage=true` separates, holds the shield forward and opens the parachutes.
 
 | | Simulator run 1 | Simulator run 2 | Live flight |
 | --- | --- | --- | --- |
@@ -108,7 +110,7 @@ The live flight, 08:22 to 08:36 UTC (00:22 to 00:36 PST on 23 December), was flo
 
 Science went from 16.1 to 81.9 (+65.8). Funds 326,579 to 317,494 (the craft cost 14,455); reputation stayed at 109. A 12 g peak at entry is a probe's profile, not a crew's.
 
-**Findings.** "Space low" subjects are now worth nothing; "space high" is new, and worth about three times as much when recovered. A lob needs no de-orbit burn: one degree of pitch moves the landing about three degrees of longitude, and a small prograde burn does the rest.
+**Findings.** "Space low" subjects are now worth nothing; "space high" is new, and worth about three times as much when recovered. A sounding flight needs no de-orbit burn: one degree of pitch moves the landing about three degrees of longitude, and a small prograde burn does the rest.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-05-orbiter-1-vab-side.png" alt="Orbiter 1 in the Vehicle Assembly Building, seen from the side">
@@ -192,7 +194,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 | 137 | 08:24:36 | 23 Dec 00:24:36 | Plan done | Step 7 (wait for an apoapsis above 265,000 m) done; step 8 (throttle 0) done |
 | 137 | 08:24:37 | 23 Dec 00:24:37 | Situation | Flying to sub-orbital |
 | 383 | 08:28:43 | 23 Dec 00:28:43 | Program: execute manoeuvre node | The aiming burn, 85 m/s prograde, in 16 s |
-| 405 | 08:29:04 | 23 Dec 00:29:04 | Program ended | Burn done: 85 m/s, residual 0.016. Orbit 266.3 km by minus 597 km (a lob that falls into the atmosphere) |
+| 405 | 08:29:04 | 23 Dec 00:29:04 | Program ended | Burn done: 85 m/s, residual 0.016. Orbit 266.3 km by minus 597 km (a sounding flight that falls into the atmosphere) |
 | 411 to 416 | 08:29:11 to 08:29:15 | 23 Dec 00:29:11 to 00:29:15 | Program: landing, with a warp | The landing program started; 100 times on rails, 3 s real, 3 min 33 s of game time |
 | 678 | 08:29:16 | 23 Dec 00:29:16 | Staging | Stage 1 fired before entry: the probe separates from what is below |
 | 703 | 08:29:41 | 23 Dec 00:29:41 | Situation | Enters the atmosphere at 1,539 m/s |

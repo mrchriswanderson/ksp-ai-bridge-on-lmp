@@ -1,10 +1,10 @@
 ---
 layout: page
-title: "Career 1, step 11: Science Lob 2"
+title: "Career 1, step 11: Science Sounding 2"
 permalink: /careers/01/science-lob-2/
 ---
 
-# Step 11: Science Lob 2
+# Step 11: Science Sounding 2
 
 - **Flown:** 2026-12-23, success: recovered at 13:02:49 UTC (05:02:49 PST on 23 December) with +58.6 science; 2 contracts completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
@@ -20,11 +20,11 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
 
 - **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)** (contract id f9015fbd): stage a TD-12 decoupler on the ground. Reward 4,725 funds, 1 science and 0.9 reputation.
 - **Test Heat Shield (1.25m) at the Launch Site** (contract id e4131ad6): test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward 4,725 funds, 1 science and 0.9 reputation.
-- **Science from a lob**, all of it recovered: Materials Study in space near Kerbin, Materials Study flying at Kerbin, Temperature Scan over the Grasslands, and Atmospheric Pressure Scan flying at Kerbin. The values read before launch were 25, 17.5, 5.6 and 8.4, together 56.5.
+- **Science from a sounding flight**, all of it recovered: Materials Study in space near Kerbin, Materials Study flying at Kerbin, Temperature Scan over the Grasslands, and Atmospheric Pressure Scan flying at Kerbin. The values read before launch were 25, 17.5, 5.6 and 8.4, together 56.5.
 
 ## The vehicle, and why
 
-**Science Lob 2** is [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [TD12 Lob](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) changed for four readings and a spare decoupler (30 parts, 16.28 tonnes, 16,485 funds by the build tool; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,792 m/s in vacuum; the build tool calls it "barely stable", with the air's push 0.23 m behind the centre of mass; no clipping warning). From the top:
+**Science Sounding 2** is [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) changed for four readings and a spare decoupler (30 parts, 16.28 tonnes, 16,485 funds by the build tool; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,792 m/s in vacuum; the build tool calls it "barely stable", with the air's push 0.23 m behind the centre of mass; no clipping warning). From the top:
 
 | Part | Role |
 | --- | --- |
@@ -38,9 +38,9 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
 | TD-12 decoupler, BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) (limited to 85 %) | The first stage, fired alone |
 | 4 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) on the Thumper, 6 on the lowest tank | Keep the stack straight |
 
-**Why this craft.** The Kerbin subjects "in space near Kerbin" (taken at about 100 km on the way up), "flying at Kerbin", "over the Grasslands" and the barometer reading were still untouched in this save, so one lob that had already been proven in a live flight could earn all of them. The spare TD-12 lets the same flight complete the "TD-12 landed at Kerbin" contract.
+**Why this craft.** The Kerbin subjects "in space near Kerbin" (taken at about 100 km on the way up), "flying at Kerbin", "over the Grasslands" and the barometer reading were still untouched in this save, so one sounding flight that had already been proven in a live flight could earn all of them. The spare TD-12 lets the same flight complete the "TD-12 landed at Kerbin" contract.
 
-**What changed from Science Orbiter 1 and TD12 Lob.** The [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and two [basic fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) came out. A second Science Jr., the barometer and the spare TD-12 went in, which is 30 parts again. The extra instruments cost delta-v: after the ascent cut-off 574 m/s were left, against 698 m/s on Science Orbiter 1.
+**What changed from Science Orbiter 1 and TD-12 Test Sounding.** The [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and two [basic fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) came out. A second Science Jr., the barometer and the spare TD-12 went in, which is 30 parts again. The extra instruments cost delta-v: after the ascent cut-off 574 m/s were left, against 698 m/s on Science Orbiter 1.
 
 **Options tried in the simulator.**
 
@@ -49,15 +49,15 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
 - **Aim burns.** In run 2 three nodes (85, 40 and 50 m/s, 175 m/s in all) moved the landing from the Highlands to the Grasslands.
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-11-science-lob-2-vab-side.png" alt="Science Lob 2 in the Vehicle Assembly Building, seen from the side">
-  <figcaption>Science Lob 2 in the Vehicle Assembly Building, side view.</figcaption>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-11-science-lob-2-vab-side.png" alt="Science Sounding 2 in the Vehicle Assembly Building, seen from the side">
+  <figcaption>Science Sounding 2 in the Vehicle Assembly Building, side view.</figcaption>
 </figure>
 
-Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2.craft) (save it as `Science Lob 2.craft` in your save's `Ships/VAB` folder).
+Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2.craft) (save it as `Science Lob 2.craft` in your save's `Ships/VAB` folder). (The craft kept its first name in the game's files, from before we called these flights soundings.)
 
 ## What it takes to build it
 
-| | Science Lob 2 |
+| | Science Sounding 2 |
 | --- | --- |
 | Total cost | 16,485 funds by the build tool, paid at roll-out; 6,926 comes back at recovery |
 | Research | 153 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; BACC Thumper and FL-T200 tanks), Flight Control (45; reaction wheel), Stability (18; winglets). No new research was bought for this craft |
@@ -89,7 +89,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. One flight plan
 | not recorded | not recorded | not recorded | `ksp_science run`, then Close Doors | Science Jr. A: "Materials Study while in space near Kerbin", taken at 100,039 m on the way up, value if recovered 25 |
 | 170 to 389 | 12:55:48 to 12:55:53 | 23 Dec 04:55:48 to 04:55:53 | Warp | 50 times on rails, 5 s real, 3 min 40 s of game time |
 | 423.5 | 12:56:02 | 23 Dec 04:56:02 | `ksp_node` and execute | The aiming node: 175 m/s prograde, 17 s ahead |
-| 447 | 12:56:26 | 23 Dec 04:56:26 | Program ended | Burn done: 175 m/s, residual 0.019 m/s. Orbit apoapsis 270.7 km, periapsis -595.3 km (a lob that falls into the atmosphere) |
+| 447 | 12:56:26 | 23 Dec 04:56:26 | Program ended | Burn done: 175 m/s, residual 0.019 m/s. Orbit apoapsis 270.7 km, periapsis -595.3 km (a sounding flight that falls into the atmosphere) |
 | 454 | 12:56:32 | 23 Dec 04:56:32 | `ksp_land` with `deorbit=false` and `stage=true` | The atmospheric landing program started |
 | 456 to 619 | 12:56:34 to 12:56:38 | 23 Dec 04:56:34 to 04:56:38 | Warp | 50 times on rails, 4 s real, 2 min 43 s of game time |
 | 644.5 | 12:56:39 | 23 Dec 04:56:39 | Staging | Stage 2 fired before the entry: the part below the parachutes dropped (24 parts before) |
@@ -133,17 +133,17 @@ Every change of funds the server recorded for this flight, in order. The two pla
 | 12:52:39 | 23 Dec 04:52:39 | Rolling the craft out to the pad | -16,485 |
 | 12:52:48 | 23 Dec 04:52:48 | Contract reward (heat shield test at the launch site) | +4,725 |
 | 13:02:28 | 23 Dec 05:02:28 | Contract reward (TD-12 landed at Kerbin) | +4,725 |
-| 13:02:46 | 23 Dec 05:02:46 | Recovering Science Lob 2 | +6,926 |
+| 13:02:46 | 23 Dec 05:02:46 | Recovering Science Sounding 2 | +6,926 |
 | 13:02:56 | 23 Dec 05:02:56 | Contract advance (the new contract, see below) | +1,800 |
 |  |  | **Net for the step** | **+3,491** |
 
-New contract accepted after the recovery: **Test Heat Shield (1.25m) landed at Kerbin**. It needs a landing with the 1.25 m shield and its Run Test button there, which a Science Lob flies.
+New contract accepted after the recovery: **Test Heat Shield (1.25m) landed at Kerbin**. It needs a landing with the 1.25 m shield and its Run Test button there, which a science sounding flight flies.
 
 ## What we learned in the simulator
 
 - **Where the spare decoupler sits decides what survives.** Above the instruments, one stage after touchdown threw away every reading. Below them and above the shield, only the shield leaves. We moved it.
 - **R4-390: a flight plan step of type `science` only reads the science status; it does not run the experiment.** It was found in run 2: the step ended "done" with the instrument still "ready", so Science Jr. A was taken by a tool call on the way down. The step that runs an experiment is `science_run`. The tool text lists `science_run`, and `science` is the bridge's read command, which a plan step passes through. The issue is low and open for the next release, r5. Our rule: take the science with tool calls, or use `science_run` in a plan.
-- **A heavier craft shifts the landing.** The extra instruments leave 575 m/s instead of 698, and the apoapsis decides where the lob lands (303 km landed on mountains). We read `ksp_land` with `predict=true` after each aiming burn.
+- **A heavier craft shifts the landing.** The extra instruments leave 575 m/s instead of 698, and the apoapsis decides where the sounding flight lands (303 km landed on mountains). We read `ksp_land` with `predict=true` after each aiming burn.
 - **`ksp_land` fires only the decoupler stage.** The chutes open by their own action, so the parachute stage is still waiting on the ground and needs an extra `stage` press.
 - **The live flight repeated the simulator result:** apoapsis 265.26 against 265.23 km, 574 against 575 m/s left, touchdown 3.6 against 3.8 m/s, peak g 13.0 against 13.28, max q 47.2 against 48 kPa. The aim differed: the live flight needed one 175 m/s burn where the simulator used three (85, 40 and 50), and landed one degree east of the simulator result.
 
@@ -154,6 +154,6 @@ Nothing went wrong in the live flight.
 ## Pictures
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-11-science-lob-2-pad.png" alt="Science Lob 2 on the launch pad in daylight">
-  <figcaption>Science Lob 2 on the pad, just before lift-off.</figcaption>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-11-science-lob-2-pad.png" alt="Science Sounding 2 on the launch pad in daylight">
+  <figcaption>Science Sounding 2 on the pad, just before lift-off.</figcaption>
 </figure>

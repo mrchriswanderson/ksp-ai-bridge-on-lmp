@@ -13,13 +13,13 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 | Who | Doing | Where |
 | --- | --- | --- |
 | Jack G | Building the crewed Mun lander, **B3C2**: the Mun launcher with a launch escape system on a jettison decoupler and a bigger tank for a 10 % fuel margin, and its uncrewed twin **B3U3** (the same stack with a probe core and science instruments). Next: the climbs, the full set of crewed aborts with a new level-0 test kerbal, the power check, and an aimed landing back on Kerbin | Simulator |
-| Margaret H | Rehearsing **Biome Lob 1**: a lob east into the sea for splashed science, carrying a TD-18 decoupler for a haul contract. If every target passes in the simulator it flies live | Simulator, then live flight |
+| Margaret H | Rehearsing **Biome Sounding 1**: a sounding flight east into the sea for splashed science, carrying a TD-18 decoupler for a haul contract. If every target passes in the simulator it flies live | Simulator, then live flight |
 | A third player | Idle, ready to fly Jack G's abort set again independently | Test server and simulator |
 
 ## Just finished
 
-- **Sounding Lob 1** (Margaret H, 13:28 to 13:39 UTC, 05:28 to 05:39 PST): the Flea haul contract was met on the climb at 58 km and 242 m/s, and a 1.25 m heat shield test was done after touchdown. +19.5 science. Its step page follows.
-- [Step 11: Science Lob 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), recovered at 13:02 UTC (05:02 PST), +58.6 science. It paid for the last research node: **all four nodes of the crewed Mun lander are researched.**
+- **Sounding Flight 1** (Margaret H, 13:28 to 13:39 UTC, 05:28 to 05:39 PST): the Flea haul contract was met on the climb at 58 km and 242 m/s, and a 1.25 m heat shield test was done after touchdown. +19.5 science. Its step page follows.
+- [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), recovered at 13:02 UTC (05:02 PST), +58.6 science. It paid for the last research node: **all four nodes of the crewed Mun lander are researched.**
 - [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), 12:03 to 12:23 UTC (04:03 to 04:23 PST).
 
 Totals at 13:57 UTC: science 41, funds 692,006, reputation 174.7.
@@ -31,7 +31,7 @@ Totals at 13:57 UTC: science 41, funds 692,006, reputation 174.7.
 
 ## Next
 
-- Biome Lob 1 live, then lobs to the Highlands and the Shores.
+- Biome Sounding 1 live, then sounding flights to the Highlands and the Shores.
 - Jack G's abort set, then the uncrewed twin's first live flight: a Mun landing and return.
 - Then the crewed landing with one kerbal, which needs the Launch Pad at level 2 and the Astronaut Complex at level 2.
 - Held until a craft can do it: a temperature survey that needs a probe that can land.

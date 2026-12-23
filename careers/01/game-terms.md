@@ -39,6 +39,7 @@ A reader's index of the Kerbal Space Program words used in the Career 1 pages, e
 | Mission elapsed time (MET) | The time since lift-off | [Terminology](https://wiki.kerbalspaceprogram.com/wiki/Terminology) |
 | Staging | Firing the next group of engines, decouplers or parachutes | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) |
 | Free return | A path past a moon that the moon's gravity bends back home | [Free-return trajectory](https://en.wikipedia.org/wiki/Free-return_trajectory) (Wikipedia; the game's wiki has no page for it) |
+| Sounding flight | A flight up to the edge of space on an arc, with instruments, back down without orbiting and recovered: what a real sounding rocket does | [Sounding rocket](https://en.wikipedia.org/wiki/Sounding_rocket), [Sub-orbital spaceflight](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
 
 ## Career
 

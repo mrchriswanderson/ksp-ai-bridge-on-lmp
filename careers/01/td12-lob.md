@@ -1,15 +1,15 @@
 ---
 layout: page
-title: "Career 1, step 4b: the TD-12 test lob"
+title: "Career 1, step 4b: the TD-12 test sounding"
 permalink: /careers/01/td12-lob/
 ---
 
-# Step 4b: the TD-12 test lob (TD12 Lob)
+# Step 4b: the TD-12 test sounding
 
 - **Flown:** 2026-12-23, success: contract completed, recovered
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Jack G, in a live flight, 2026-12-23, 10:20 to 10:36 UTC (02:20 to 02:36 PST on 23 December)
-- **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) (the same lob profile)
+- **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) (the same sounding-flight profile)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
@@ -20,27 +20,27 @@ Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD
 
 ## The vehicle, and why
 
-**TD12 Lob** is Science Orbiter 1 of step 5 rebuilt as a lob (30 parts, 16.105 tonnes, 14,455 funds; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,904 m/s; "barely stable"): probe core, reaction wheel, [Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), a **symmetric pair** of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes, a [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) battery, thermometer and [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), the [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29), then **the TD-12 that is under test** (it is the pod's decoupler), 5 [FL-T200](https://wiki.kerbalspaceprogram.com/wiki/FL-T200_Fuel_Tank) tanks, 6 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) and 2 fins, the [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine), a second TD-12, the [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) limited to 85 % with 4 winglets. It reuses a profile already proven in a live flight.
+**TD-12 Test Sounding** is Science Orbiter 1 of step 5 rebuilt as a sounding flight (30 parts, 16.105 tonnes, 14,455 funds; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,904 m/s; "barely stable"): probe core, reaction wheel, [Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), a **symmetric pair** of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes, a [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) battery, thermometer and [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), the [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29), then **the TD-12 that is under test** (it is the pod's decoupler), 5 [FL-T200](https://wiki.kerbalspaceprogram.com/wiki/FL-T200_Fuel_Tank) tanks, 6 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) and 2 fins, the [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine), a second TD-12, the [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) limited to 85 % with 4 winglets. It reuses a profile already proven in a live flight.
 
 **Option dropped: the Thumper contract.** A second contract, to stage the Thumper at 80 to 90 km, was tried with a stack that carried the empty Thumper under the Swivel. It tumbled (the nose 93 degrees off the airflow at 80 seconds) and hit the ground at 137 seconds. A 1.5-tonne dead booster under the Swivel makes the stack unstable. That contract needs a craft of its own.
 
 **A clip, avoided.** A Mystery Goo at height 0.1 clipped into the battery (73 % inside); it sits lower, with no clipping warning.
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-vab-side.png" alt="TD12 Lob in the Vehicle Assembly Building, seen from the side">
-  <figcaption>TD12 Lob in the Vehicle Assembly Building, side view.</figcaption>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-vab-side.png" alt="TD-12 Test Sounding in the Vehicle Assembly Building, seen from the side">
+  <figcaption>TD-12 Test Sounding in the Vehicle Assembly Building, side view.</figcaption>
 </figure>
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-vab-3q.png" alt="TD12 Lob in the Vehicle Assembly Building, seen from the side and slightly above">
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-vab-3q.png" alt="TD-12 Test Sounding in the Vehicle Assembly Building, seen from the side and slightly above">
   <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
 
-Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.craft) (save it as `TD12 Lob.craft` in your save's `Ships/VAB` folder).
+Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.craft) (save it as `TD12 Lob.craft` in your save's `Ships/VAB` folder). (The craft kept its first name in the game's files, from before we called these flights soundings.)
 
 ## What it takes to build it
 
-| | TD12 Lob |
+| | TD-12 Test Sounding |
 | --- | --- |
 | Total cost | 14,455 funds by the build tool, paid at roll-out; 5,382 comes back at recovery |
 | Research | 153 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; BACC Thumper and FL-T200 tanks), Flight Control (45; reaction wheel), Stability (18; winglets) |
@@ -59,7 +59,7 @@ The same flight plan was first flown in the simulator (a separate save): TD-12 s
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. Two flight plans flew this lob. `lob-ascent-server` had eight steps: stage the Thumper; pitch 90, heading 270; wait for an altitude above 400 m; pitch 89, heading 270; wait for the Thumper to burn out; throttle 70 % and stage the Swivel; wait for an apoapsis above 265,000 m; throttle 0. `td12-stage-and-land` had three: wait for an altitude below 146,000 m and a vertical speed below -1 m/s; stage the TD-12; land. The game's flight record keeps each step and its result; the plan text itself was not saved.
+Flight time is in seconds after lift-off; UTC is the clock time. Two flight plans flew this sounding flight. `lob-ascent-server` had eight steps: stage the Thumper; pitch 90, heading 270; wait for an altitude above 400 m; pitch 89, heading 270; wait for the Thumper to burn out; throttle 70 % and stage the Swivel; wait for an apoapsis above 265,000 m; throttle 0. `td12-stage-and-land` had three: wait for an altitude below 146,000 m and a vertical speed below -1 m/s; stage the TD-12; land. The game's flight record keeps each step and its result; the plan text itself was not saved.
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Two flight plan
 | 141 to 357 | 10:24:06 to 10:24:11 | 23 Dec 02:24:06 to 02:24:11 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time |
 | 388 to 394 | 10:24:17 to 10:24:22 | 23 Dec 02:24:17 to 02:24:22 | `ksp_node` | The aiming node is set (twice) |
 | 406 | 10:24:34 | 23 Dec 02:24:34 | `ksp_execute_node` | 85 m/s prograde |
-| 422 | 10:24:50 | 23 Dec 02:24:50 | Program ended | Burn done: 85 m/s, residual 0.016. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 265.3 km by minus 596.4 km (a lob that falls into the atmosphere) |
+| 422 | 10:24:50 | 23 Dec 02:24:50 | Program ended | Burn done: 85 m/s, residual 0.016. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 265.3 km by minus 596.4 km (a sounding flight that falls into the atmosphere) |
 | 425 | 10:24:53 | 23 Dec 02:24:53 | Second plan, step 1 | Waits for an altitude below 146,000 m and a vertical speed below -1 m/s |
 | 633 | 10:28:21 | 23 Dec 02:28:21 | Step 1 done, step 2 | The altitude condition is met, falling at 146 km: the TD-12 is staged and 15 parts come off. "Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin." completes (49,500 funds) |
 | 633 | 10:28:21 | 23 Dec 02:28:21 | Step 3 | Atmospheric landing program started |
@@ -87,7 +87,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Two flight plan
 - **Staged inside 140 to 150 km:** yes, at 146 km.
 - **Heat:** peak 77.8 %, the Mystery Goo at 23.7 km (limit we set 85 %). No part lost.
 - **Peak g:** 12.23 at entry (a probe's profile), maximum q 37.5 kPa.
-- **Funds, science, reputation:** 445,115 / 126.6 / 129 before; 499,998 / 132.8 / 139.9 after. No science experiment was run on the lob.
+- **Funds, science, reputation:** 445,115 / 126.6 / 129 before; 499,998 / 132.8 / 139.9 after. No science experiment was run on the sounding flight.
 
 Only this live flight was under way: a flying player holds the other player's warp, and one flight at a time was run.
 
@@ -118,6 +118,6 @@ Every change of funds the server recorded for this step's flights, in order. The
 ## Pictures
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-pad.png" alt="TD12 Lob on the launch pad at night">
-  <figcaption>TD12 Lob on the pad, at night.</figcaption>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-pad.png" alt="TD-12 Test Sounding on the launch pad at night">
+  <figcaption>TD-12 Test Sounding on the pad, at night.</figcaption>
 </figure>
