@@ -39,7 +39,7 @@ No contract asked for this. A matching one ("Science data from space around the 
 | 4 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries | On the Terrier tank: 410 units of charge in all, dropped with the tank before entry. Electrics (90 science) is not yet researched, so there are no solar panels |
 | 2 x FL-T400 and the LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
 | BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster), thrust limited to 85 % | The first stage |
-| 12 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | On the Thumper, the lowest tank and the Terrier tank, for stability at Mach 0.5 to 1.3 |
+| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | On the Thumper, the lowest tank and the Terrier tank, for stability at Mach 0.5 to 1.3 |
 
 Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the pod separates); the parachutes. Delta-v: Thumper 876, Swivel 1,621, Terrier 2,600 in the first practice run. No Pad 2 was needed (17.72 metric tons is under 18) and no VAB 2 (30 parts is exactly the limit).
 
