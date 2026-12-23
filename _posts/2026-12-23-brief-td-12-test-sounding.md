@@ -5,18 +5,18 @@ date: 2026-12-23 10:36:00 +0000
 categories: brief
 ---
 
-*Jack G's TD-12 Test Sounding staged a decoupler at 146 km and landed on the Grasslands, earning 49,500 funds.*
+*Jack G's TD-12 Test Sounding staged a decoupler at 146 km and landed on the Grasslands, earning K$49,500. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)*
 
 | | |
 | --- | --- |
 | Mission | Step 4b, test a TD-12 decoupler between 140 and 150 km on a sub-orbital path |
 | Craft | TD-12 Test Sounding, v1 |
 | Flown by | Jack G, live sounding flight |
-| Launched | 10:21 UTC (02:21 PST on 23 December) |
-| Recovered | 10:36 UTC (02:36 PST on 23 December) |
+| Launched | 10:21 UTC (02:21 PST on 23 December); Kerbin date Year 1, Day 5, 01:38 |
+| Recovered | 10:36 UTC (02:36 PST on 23 December); Kerbin date Year 1, Day 5, 01:57 |
 | Apex | Apoapsis 265.3 km |
 | Result | Success: contract completed, craft recovered |
-| Program funds | Server record: -14,455 roll-out, +49,500 contract, +5,382 recovery; net +40,427 |
+| Program funds | Server record: -K$14,455 roll-out, +K$49,500 contract, +K$5,382 recovery; net +K$40,427 |
 | Science | 6 from the contract; no experiment was run |
 | Anomalies | R4-388 (part ids change at every launch); [R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4) (prediction ignores an unburned node) |
 

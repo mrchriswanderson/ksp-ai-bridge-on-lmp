@@ -26,7 +26,7 @@ The moments that matter, each with its real date and time and its game date.
 | Real date and time (UTC) | Los Angeles (PST) | Game date | Event |
 | --- | --- | --- | --- |
 | 2026-12-22 | 2026-12-22 | (not started) | Career 1 announced |
-| 2026-12-23 02:53:35 | 2026-12-22 18:53:35 | Y1 D01 00:01 (read at 02:55:35, 18:55:35 PST on 22 December: UT 119.68) | The server "KSP Career 1 (r4)" starts: day 1 of the run, the zero of this page. Funds 25,000, science 0, reputation 0; crew respawn off, mod control on |
+| 2026-12-23 02:53:35 | 2026-12-22 18:53:35 | Y1 D01 00:01 (read at 02:55:35, 18:55:35 PST on 22 December: UT 119.68) | The server "KSP Career 1 (r4)" starts: day 1 of the run, the zero of this page. Funds K$25,000 (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.), science 0, reputation 0; crew respawn off, mod control on |
 | 2026-12-23 03:54 | 2026-12-22 19:54 | Y1 D01 | The first flight: Flea Hop 1, Jebediah Kerman, 9.8 km |
 | 2026-12-23 04:34 | 2026-12-22 20:34 | Y1 D01 | Hammer Hop 1: Valentina Kerman is the first kerbal in space |
 | 2026-12-23 05:41 | 2026-12-22 21:41 | Y1 D01 | Orbiter 1 reaches orbit: "Orbit Kerbin!" completed |

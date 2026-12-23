@@ -9,11 +9,11 @@ permalink: /careers/01/test-hops/
 - **Flown:** 2026-12-23, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown
 - **Craft flown:** [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-1-v1.craft); [Science Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight, 2026-12-23, 04:57 to 06:37 UTC (20:57 to 22:37 PST on 22 December)
+- **Flown by:** Jack G, in a live flight, 2026-12-23, 04:57 to 06:37 UTC (20:57 to 22:37 PST on 22 December; Kerbin Y1 D1 02:03 to 03:43)
 - **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the Kerbin date beside them. A Kerbin date such as Y1 D1 02:03 reads Year 1, Day 1, 02:03 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
 
 ## Mission objective
 
@@ -21,11 +21,11 @@ Earn funds and science with no crew at risk. With the first probe core researche
 
 | Contract | What it asks | Pays on completion |
 | --- | --- | --- |
-| Test [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) Solid Fuel Booster in flight over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin) | Stage the Hammer at 30,000 to 36,000 m, at 100 to 270 m/s | 22,500 funds, 6 reputation, 3 science |
-| Test [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) Radial-Mount Parachute in flight over Kerbin | Stage the radial parachute at 8 to 11 km, at 180 to 270 m/s | 28,125 funds, 8 reputation, 4 science |
-| Test [Mk12-R](https://wiki.kerbalspaceprogram.com/wiki/Mk12-R_Radial-Mount_Drogue_Chute) Radial-Mount Drogue Chute in flight over Kerbin | Stage the drogue at 2,000 to 10,000 m, at 240 to 410 m/s | 22,500 funds, 6 reputation, 3 science |
+| Test [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) Solid Fuel Booster in flight over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin) | Stage the Hammer at 30,000 to 36,000 m, at 100 to 270 m/s | K$22,500, 6 reputation, 3 science |
+| Test [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) Radial-Mount Parachute in flight over Kerbin | Stage the radial parachute at 8 to 11 km, at 180 to 270 m/s | K$28,125, 8 reputation, 4 science |
+| Test [Mk12-R](https://wiki.kerbalspaceprogram.com/wiki/Mk12-R_Radial-Mount_Drogue_Chute) Radial-Mount Drogue Chute in flight over Kerbin | Stage the drogue at 2,000 to 10,000 m, at 240 to 410 m/s | K$22,500, 6 reputation, 3 science |
 
-The step also carries science for the recovery, and ends with a second craft, Science Hop 1, that carries a science instrument.
+(K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The step also carries science for the recovery, and ends with a second craft, Science Hop 1, that carries a science instrument.
 
 It is done when the probe is recovered and the three part-test contracts in the table (the Hammer, the Mk2-R radial parachute and the Mk12-R drogue) read "Completed".
 
@@ -35,7 +35,7 @@ It is done when the probe is recovered and the three part-test contracts in the 
 
 **What the mission needs.** The Hammer must be staged at about 32 km while still rising at a speed in the window, and the radial parachute at about 9 km on the way down. One Hammer cannot reach 30 km: the drag low in the air near Mach 1 takes the energy. So the craft is a stack of three Hammers, each dropped when it is spent, and the one under test is staged near the top of the climb. On top sits a light probe group that comes down alone under parachutes and is recovered.
 
-**Test Hop 1** (30 of the 30 parts the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) allows at level 1, 7.78 metric tons, 5,024 funds), from the top:
+**Test Hop 1** (30 of the 30 parts the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) allows at level 1, 7.78 metric tons, K$5,024), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -100,7 +100,7 @@ Craft files: [Test-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-
 
 | | Test Hop 1 | Science Hop 1 |
 | --- | --- | --- |
-| Total cost | 5,024 funds by the build tool, and 5,024 paid at each roll-out | 5,913 funds by the build tool and at roll-out; 3,867 comes back at recovery |
+| Total cost | K$5,024 by the build tool, and K$5,024 paid at each roll-out | K$5,913 by the build tool and at roll-out; K$3,867 comes back at recovery |
 | Research | 70 science: Engineering 101 (5; TD-12 decoupler), Basic Rocketry (5; Hammer), Survivability (15; Mk12-R drogue, Mk2-R parachute), Basic Science (45; Stayputnik probe core, Z-100 battery) | The same 70, and from them the [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.) (Basic Science) and the [PresMat Barometer](https://wiki.kerbalspaceprogram.com/wiki/PresMat_Barometer) (Survivability) |
 | Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (7.78 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2, to hold the part-test contracts | Vehicle Assembly Building at 30 parts; Launch Pad (7.49 metric tons) |
 | Also needed | No crew. The contracts accepted before launch (Hammer test, Mk2-R test, drogue test); the probe core set to hibernate while warping | No crew. The temperature-survey contract was accepted, but is not needed to build |
@@ -120,80 +120,80 @@ In the live flights, in order:
 
 ### The four flights
 
-| Flight | Launch (UTC) | Launch, Los Angeles (PST) | What happened | Recovered | Recovered, Los Angeles (PST) |
-| --- | --- | --- | --- | --- | --- |
-| Test Hop 1, flight 1 | 04:57 | 22 Dec 20:57 | A wait ended 1.2 seconds after lift-off on a server message, and the next call staged the main Hammer too early. The apex was 18.9 km, no contract window was reached. The probe was brought down on its parachutes anyway (drogue at 4,250 m and 287 m/s, 8.5 g) and landed at 3.2 m/s | 05:13 | 22 Dec 21:13 |
-| Test Hop 1, flight 2 | 05:14 | 22 Dec 21:14 | Hammer test completed at 05:16:17 UTC, 21:16:17 PST on 22 December (staged at 32,250 m, 147.9 m/s). Radial-parachute test completed at 05:17:40 UTC, 21:17:40 PST. Landed at 0.3 m/s | 05:32 | 22 Dec 21:32 |
-| Test Hop 1, flight 3 | 05:41 | 22 Dec 21:41 | The drogue contract, accepted before this flight. Drogue staged at 9,427 m and 253 m/s, radials at 8,766 m and 219 m/s. Apex 32,018 m. Landed at 0.4 m/s. Completed | 05:59 | 22 Dec 21:59 |
-| Science Hop 1 | 06:13 | 22 Dec 22:13 | The same stack with a Science Jr. instrument and a barometer on the probe and no Flea. See below | 06:36 | 22 Dec 22:36 |
+| Flight | Launch (UTC) | Launch, Los Angeles (PST) | Launch, Kerbin | What happened | Recovered | Recovered, Los Angeles (PST) | Recovered, Kerbin |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Test Hop 1, flight 1 | 04:57 | 22 Dec 20:57 | Y1 D1 02:03 | A wait ended 1.2 seconds after lift-off on a server message, and the next call staged the main Hammer too early. The apex was 18.9 km, no contract window was reached. The probe was brought down on its parachutes anyway (drogue at 4,250 m and 287 m/s, 8.5 g) and landed at 3.2 m/s | 05:13 | 22 Dec 21:13 | Y1 D1 02:20 |
+| Test Hop 1, flight 2 | 05:14 | 22 Dec 21:14 | Y1 D1 02:20 | Hammer test completed at 05:16:17 UTC, 21:16:17 PST on 22 December (Kerbin Y1 D1 02:22; staged at 32,250 m, 147.9 m/s). Radial-parachute test completed at 05:17:40 UTC, 21:17:40 PST (Kerbin Y1 D1 02:24). Landed at 0.3 m/s | 05:32 | 22 Dec 21:32 | Y1 D1 02:39 |
+| Test Hop 1, flight 3 | 05:41 | 22 Dec 21:41 | Y1 D1 02:47 | The drogue contract, accepted before this flight. Drogue staged at 9,427 m and 253 m/s, radials at 8,766 m and 219 m/s. Apex 32,018 m. Landed at 0.4 m/s. Completed | 05:59 | 22 Dec 21:59 | Y1 D1 03:06 |
+| Science Hop 1 | 06:13 | 22 Dec 22:13 | Y1 D1 03:19 | The same stack with a Science Jr. instrument and a barometer on the probe and no Flea. See below | 06:36 | 22 Dec 22:36 | Y1 D1 03:43 |
 
-**Science Hop 1** (30 parts, 7.49 metric tons, 5,913 funds) is Test Hop 1 without the Flea, the Goo and the thermometer, with an SC-9001 Science Jr. under the probe core and a PresMat Barometer on the side. The main Hammer has 9 fins: with the fins lower on the stack, the decoupler destroyed three of eight in the practice run. It flew once in a live flight: apex 32,319 m; at the apex the Science Jr. and the barometer ran in the upper atmosphere ("Materials Study" 22.5 science if recovered, 7.9 if sent; "Atmospheric Pressure Scan" 10.8 if recovered, 5.4 if sent), and the Science Jr.'s door was closed before the fall. The drogue staged at 10,482 m and 205 m/s, the radials 2.4 seconds later at 10,000 m and 180 m/s, and the probe landed at 0.6 m/s.
+**Science Hop 1** (30 parts, 7.49 metric tons, K$5,913) is Test Hop 1 without the Flea, the Goo and the thermometer, with an SC-9001 Science Jr. under the probe core and a PresMat Barometer on the side. The main Hammer has 9 fins: with the fins lower on the stack, the decoupler destroyed three of eight in the practice run. It flew once in a live flight: apex 32,319 m; at the apex the Science Jr. and the barometer ran in the upper atmosphere ("Materials Study" 22.5 science if recovered, 7.9 if sent; "Atmospheric Pressure Scan" 10.8 if recovered, 5.4 if sent), and the Science Jr.'s door was closed before the fall. The drogue staged at 10,482 m and 205 m/s, the radials 2.4 seconds later at 10,000 m and 180 m/s, and the probe landed at 0.6 m/s.
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. These flights used single calls and no flight plan: each row is a call and the game's own record of what it did. The Hammer boosters are stages 5, 4 and 3, the Flea is stage 2, the drogue stage 1 and the two radial parachutes stage 0.
+Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. These flights used single calls and no flight plan: each row is a call and the game's own record of what it did. The Hammer boosters are stages 5, 4 and 3, the Flea is stage 2, the drogue stage 1 and the two radial parachutes stage 0.
 
-### Test Hop 1, flight 1 (04:57 UTC, 20:57 PST on 22 December)
+### Test Hop 1, flight 1 (04:57 UTC, 20:57 PST on 22 December; Kerbin Y1 D1 02:03)
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| 0 | 04:57:37 | 22 Dec 20:57:37 | `ksp_control` stage (5) | Lift-off: the first Hammer lights (30 parts, 7.78 metric tons) |
-| 1.4 | 04:57:39 | 22 Dec 20:57:39 | `ksp_control` stage (4) | **Staged 1.4 s after lift-off**, while the first Hammer still burned: the game warned it "would throw away a Hammer which has propellant". Six parts off; the second Hammer lights |
-| 25 | 04:58:03 | 22 Dec 20:58:03 | Flameout | The second Hammer burns out |
-| 113.5 | 04:59:31 | 22 Dec 20:59:31 | `ksp_control` stage (3) | After a 16.7 s pause to think: the third Hammer lights |
-| 125 | 04:59:43 | 22 Dec 20:59:43 | `ksp_control` stage (2) | Flea shroud jettisoned: 8 parts, 0.83 metric tons left |
-| 127 | 04:59:44 | 22 Dec 20:59:44 | `ksp_control` stage (1) | The drogue is staged at 287 m/s and 4,250 m (8.5 g) |
-| 128.6 | 04:59:46 | 22 Dec 20:59:46 | `ksp_control` stage (0) | The two radial parachutes semi-deploy at 225 m/s and 3,868 m (5.7 g): outside the contract's altitude window |
-| 167 | 05:00:24 | 22 Dec 21:00:24 | Parachute | Open at 3.2 m/s |
-| 958 | 05:13:36 | 22 Dec 21:13:36 | Parachutes | Cut at 64 m |
-| 962 | 05:13:46 | 22 Dec 21:13:46 | Recovery | Recovered: +3,074 funds. No contract completed |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 04:57:37 | 22 Dec 20:57:37 | Y1 D1 02:04 | `ksp_control` stage (5) | Lift-off: the first Hammer lights (30 parts, 7.78 metric tons) |
+| 1.4 | 04:57:39 | 22 Dec 20:57:39 | Y1 D1 02:04 | `ksp_control` stage (4) | **Staged 1.4 s after lift-off**, while the first Hammer still burned: the game warned it "would throw away a Hammer which has propellant". Six parts off; the second Hammer lights |
+| 25 | 04:58:03 | 22 Dec 20:58:03 | Y1 D1 02:04 | Flameout | The second Hammer burns out |
+| 113.5 | 04:59:31 | 22 Dec 20:59:31 | Y1 D1 02:05 | `ksp_control` stage (3) | After a 16.7 s pause to think: the third Hammer lights |
+| 125 | 04:59:43 | 22 Dec 20:59:43 | Y1 D1 02:06 | `ksp_control` stage (2) | Flea shroud jettisoned: 8 parts, 0.83 metric tons left |
+| 127 | 04:59:44 | 22 Dec 20:59:44 | Y1 D1 02:06 | `ksp_control` stage (1) | The drogue is staged at 287 m/s and 4,250 m (8.5 g) |
+| 128.6 | 04:59:46 | 22 Dec 20:59:46 | Y1 D1 02:06 | `ksp_control` stage (0) | The two radial parachutes semi-deploy at 225 m/s and 3,868 m (5.7 g): outside the contract's altitude window |
+| 167 | 05:00:24 | 22 Dec 21:00:24 | Y1 D1 02:06 | Parachute | Open at 3.2 m/s |
+| 958 | 05:13:36 | 22 Dec 21:13:36 | Y1 D1 02:20 | Parachutes | Cut at 64 m |
+| 962 | 05:13:46 | 22 Dec 21:13:46 | Y1 D1 02:20 | Recovery | Recovered: +K$3,074. No contract completed |
 
-### Test Hop 1, flight 2 (05:14 UTC, 21:14 PST on 22 December)
+### Test Hop 1, flight 2 (05:14 UTC, 21:14 PST on 22 December; Kerbin Y1 D1 02:20)
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| 0 | 05:14:33 | 22 Dec 21:14:33 | `ksp_control` stage (5) | Lift-off |
-| 9.4 | 05:14:42 | 22 Dec 21:14:42 | Flameout | The first Hammer burns out |
-| 11.5 | 05:14:44 | 22 Dec 21:14:44 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
-| 35 | 05:15:08 | 22 Dec 21:15:08 | Flameout | The second Hammer burns out |
-| 80 | 05:15:53 | 22 Dec 21:15:53 | Contract | The altitude window of the Hammer test (30,000 to 36,000 m) is met |
-| 104.4 | 05:16:17 | 22 Dec 21:16:17 | `ksp_control` stage (3) | The test Hammer is staged at 32,250 m and 147.9 m/s: "Test RT-10 Hammer in flight over Kerbin" completes (22,500 funds) |
-| 115.5 | 05:16:28 | 22 Dec 21:16:28 | `ksp_control` stage (2) | Flea shroud jettisoned |
-| 185.4 | 05:17:38 | 22 Dec 21:17:38 | `ksp_control` stage (1) | The drogue at 242 m/s and 8,591 m (1.4 g) |
-| 187.4 | 05:17:40 | 22 Dec 21:17:40 | `ksp_control` stage (0) | The two radial parachutes at 220 m/s and 8,124 m (2.9 g): "Test Mk2-R Radial-Mount Parachute" completes (28,125 funds) |
-| 214 | 05:18:07 | 22 Dec 21:18:07 | Parachute | The drogue fully deployed at 80 m/s and 5,315 m |
-| 282 | 05:19:15 | 22 Dec 21:19:15 | Parachute | The Mk2-R pair deployed at 33 m/s and 2,814 m |
-| 1,070 | 05:32:23 | 22 Dec 21:32:23 | Parachutes | Cut at 318 m |
-| 1,077 | 05:32:38 | 22 Dec 21:32:38 | Recovery | Recovered: +3,055 funds |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 05:14:33 | 22 Dec 21:14:33 | Y1 D1 02:20 | `ksp_control` stage (5) | Lift-off |
+| 9.4 | 05:14:42 | 22 Dec 21:14:42 | Y1 D1 02:21 | Flameout | The first Hammer burns out |
+| 11.5 | 05:14:44 | 22 Dec 21:14:44 | Y1 D1 02:21 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
+| 35 | 05:15:08 | 22 Dec 21:15:08 | Y1 D1 02:21 | Flameout | The second Hammer burns out |
+| 80 | 05:15:53 | 22 Dec 21:15:53 | Y1 D1 02:22 | Contract | The altitude window of the Hammer test (30,000 to 36,000 m) is met |
+| 104.4 | 05:16:17 | 22 Dec 21:16:17 | Y1 D1 02:22 | `ksp_control` stage (3) | The test Hammer is staged at 32,250 m and 147.9 m/s: "Test RT-10 Hammer in flight over Kerbin" completes (K$22,500) |
+| 115.5 | 05:16:28 | 22 Dec 21:16:28 | Y1 D1 02:22 | `ksp_control` stage (2) | Flea shroud jettisoned |
+| 185.4 | 05:17:38 | 22 Dec 21:17:38 | Y1 D1 02:24 | `ksp_control` stage (1) | The drogue at 242 m/s and 8,591 m (1.4 g) |
+| 187.4 | 05:17:40 | 22 Dec 21:17:40 | Y1 D1 02:24 | `ksp_control` stage (0) | The two radial parachutes at 220 m/s and 8,124 m (2.9 g): "Test Mk2-R Radial-Mount Parachute" completes (K$28,125) |
+| 214 | 05:18:07 | 22 Dec 21:18:07 | Y1 D1 02:24 | Parachute | The drogue fully deployed at 80 m/s and 5,315 m |
+| 282 | 05:19:15 | 22 Dec 21:19:15 | Y1 D1 02:25 | Parachute | The Mk2-R pair deployed at 33 m/s and 2,814 m |
+| 1,070 | 05:32:23 | 22 Dec 21:32:23 | Y1 D1 02:38 | Parachutes | Cut at 318 m |
+| 1,077 | 05:32:38 | 22 Dec 21:32:38 | Y1 D1 02:39 | Recovery | Recovered: +K$3,055 |
 
-### Test Hop 1, flight 3 (05:41 UTC, 21:41 PST on 22 December)
+### Test Hop 1, flight 3 (05:41 UTC, 21:41 PST on 22 December; Kerbin Y1 D1 02:47)
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| 0 | 05:41:45 | 22 Dec 21:41:45 | `ksp_control` stage (5) | Lift-off |
-| 11.8 | 05:41:57 | 22 Dec 21:41:57 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
-| 130.7 | 05:43:56 | 22 Dec 21:43:56 | `ksp_control` stage (3) | The third Hammer is lit near the top of the climb |
-| 136 | 05:44:01 | 22 Dec 21:44:01 | `ksp_science` | The science experiments run |
-| 145.9 | 05:44:11 | 22 Dec 21:44:11 | `ksp_control` stage (2) | Flea shroud jettisoned |
-| 172.6 | 05:44:38 | 22 Dec 21:44:38 | `ksp_control` stage (1) | The drogue at 253 m/s and 9,427 m (1.3 g): "Test Mk12-R Radial-Mount Drogue Chute" completes (22,500 funds) |
-| 175.4 | 05:44:40 | 22 Dec 21:44:40 | `ksp_control` stage (0) | The two radial parachutes at 219 m/s and 8,766 m (2.7 g) |
-| 1,068 | 05:59:33 | 22 Dec 21:59:33 | Parachutes | Cut at 292 m |
-| 1,072 | 05:59:44 | 22 Dec 21:59:44 | Recovery | Recovered: +3,062 funds |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 05:41:45 | 22 Dec 21:41:45 | Y1 D1 02:48 | `ksp_control` stage (5) | Lift-off |
+| 11.8 | 05:41:57 | 22 Dec 21:41:57 | Y1 D1 02:48 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
+| 130.7 | 05:43:56 | 22 Dec 21:43:56 | Y1 D1 02:50 | `ksp_control` stage (3) | The third Hammer is lit near the top of the climb |
+| 136 | 05:44:01 | 22 Dec 21:44:01 | Y1 D1 02:50 | `ksp_science` | The science experiments run |
+| 145.9 | 05:44:11 | 22 Dec 21:44:11 | Y1 D1 02:50 | `ksp_control` stage (2) | Flea shroud jettisoned |
+| 172.6 | 05:44:38 | 22 Dec 21:44:38 | Y1 D1 02:51 | `ksp_control` stage (1) | The drogue at 253 m/s and 9,427 m (1.3 g): "Test Mk12-R Radial-Mount Drogue Chute" completes (K$22,500) |
+| 175.4 | 05:44:40 | 22 Dec 21:44:40 | Y1 D1 02:51 | `ksp_control` stage (0) | The two radial parachutes at 219 m/s and 8,766 m (2.7 g) |
+| 1,068 | 05:59:33 | 22 Dec 21:59:33 | Y1 D1 03:05 | Parachutes | Cut at 292 m |
+| 1,072 | 05:59:44 | 22 Dec 21:59:44 | Y1 D1 03:06 | Recovery | Recovered: +K$3,062 |
 
-### Science Hop 1 (06:13 UTC, 22:13 PST on 22 December)
+### Science Hop 1 (06:13 UTC, 22:13 PST on 22 December; Kerbin Y1 D1 03:19)
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| 0 | 06:13:36 | 22 Dec 22:13:36 | `ksp_control` stage (5) | Lift-off (30 parts, 7.49 metric tons) |
-| 12.7 | 06:13:49 | 22 Dec 22:13:49 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
-| 102 | 06:15:18 | 22 Dec 22:15:18 | `ksp_control` stage (3) | The third Hammer lights (24 to 13 parts) |
-| 114 | 06:15:30 | 22 Dec 22:15:30 | `ksp_control` stage (2) | Six parts off (13 to 7 parts, 0.54 metric tons) |
-| 191.7 | 06:16:48 | 22 Dec 22:16:48 | `ksp_control` stage (1) | The drogue at 205 m/s and 10,482 m (1.3 g) |
-| 194.2 | 06:16:50 | 22 Dec 22:16:50 | `ksp_control` stage (0) | The two radial parachutes at 180 m/s and 10,000 m (2.5 g) |
-| 248 | 06:17:44 | 22 Dec 22:17:44 | Parachute | The drogue fully deployed at 65 m/s and 5,703 m |
-| 332 | 06:19:08 | 22 Dec 22:19:08 | Parachute | The Mk2-R pair deployed at 27 m/s and 3,205 m |
-| 1,378 | 06:36:34 | 22 Dec 22:36:34 | Parachutes | Cut at 707 m |
-| 1,381 | 06:36:45 | 22 Dec 22:36:45 | Recovery | Recovered: +3,867 funds and the science aboard |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 06:13:36 | 22 Dec 22:13:36 | Y1 D1 03:20 | `ksp_control` stage (5) | Lift-off (30 parts, 7.49 metric tons) |
+| 12.7 | 06:13:49 | 22 Dec 22:13:49 | Y1 D1 03:20 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
+| 102 | 06:15:18 | 22 Dec 22:15:18 | Y1 D1 03:21 | `ksp_control` stage (3) | The third Hammer lights (24 to 13 parts) |
+| 114 | 06:15:30 | 22 Dec 22:15:30 | Y1 D1 03:21 | `ksp_control` stage (2) | Six parts off (13 to 7 parts, 0.54 metric tons) |
+| 191.7 | 06:16:48 | 22 Dec 22:16:48 | Y1 D1 03:23 | `ksp_control` stage (1) | The drogue at 205 m/s and 10,482 m (1.3 g) |
+| 194.2 | 06:16:50 | 22 Dec 22:16:50 | Y1 D1 03:23 | `ksp_control` stage (0) | The two radial parachutes at 180 m/s and 10,000 m (2.5 g) |
+| 248 | 06:17:44 | 22 Dec 22:17:44 | Y1 D1 03:24 | Parachute | The drogue fully deployed at 65 m/s and 5,703 m |
+| 332 | 06:19:08 | 22 Dec 22:19:08 | Y1 D1 03:25 | Parachute | The Mk2-R pair deployed at 27 m/s and 3,205 m |
+| 1,378 | 06:36:34 | 22 Dec 22:36:34 | Y1 D1 03:42 | Parachutes | Cut at 707 m |
+| 1,381 | 06:36:45 | 22 Dec 22:36:45 | Y1 D1 03:43 | Recovery | Recovered: +K$3,867 and the science aboard |
 
 ## Mission results
 
@@ -201,14 +201,14 @@ Read from the game after each recovery:
 
 | After | Funds | Science | Reputation |
 | --- | --- | --- | --- |
-| The join, 04:56 (20:56 PST on 22 December) | 85,234 | 7.5 | 53 |
-| Flight 1, recovered 05:13 (21:13 PST) | 83,283 | 8.3 | 53 |
-| Flight 2, recovered 05:32 (21:32 PST) | 141,539 | 32.7 | 69 |
-| Science Hop 1, recovered 06:36 (22:36 PST) | 313,771 | 67.1 | 104 |
+| The join, 04:56 UTC (20:56 PST on 22 December; Kerbin Y1 D1 02:02) | K$85,234 | 7.5 | 53 |
+| Flight 1, recovered 05:13 UTC (21:13 PST; Kerbin Y1 D1 02:20) | K$83,283 | 8.3 | 53 |
+| Flight 2, recovered 05:32 UTC (21:32 PST; Kerbin Y1 D1 02:39) | K$141,539 | 32.7 | 69 |
+| Science Hop 1, recovered 06:36 UTC (22:36 PST; Kerbin Y1 D1 03:43) | K$313,771 | 67.1 | 104 |
 
-The jumps include what the other player earned in the same hours, and the two contract advances accepted in between. Contracts completed: the Hammer test (22,500 funds, 6 reputation, 3 science) and the Mk2-R test (28,125, 8, 4) on flight 2, the drogue test (22,500, 6, 3) on flight 3. Science Hop 1 added 33.3 science (22.5 + 10.8) for the recovered readings, from the first time any craft took readings in the upper atmosphere over Grasslands.
+The jumps include what the other player earned in the same hours, and the two contract advances accepted in between. Contracts completed: the Hammer test (K$22,500, 6 reputation, 3 science) and the Mk2-R test (K$28,125, 8, 4) on flight 2, the drogue test (K$22,500, 6, 3) on flight 3. Science Hop 1 added 33.3 science (22.5 + 10.8) for the recovered readings, from the first time any craft took readings in the upper atmosphere over Grasslands.
 
-A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (three landed thermometer readings about 850 km from the pad; 29,706 funds in advance, 111,210 in all, 9 science), was accepted before Science Hop 1 and held for a probe that can land.
+A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (three landed thermometer readings about 850 km from the pad; K$29,706 in advance, K$111,210 in all, 9 science), was accepted before Science Hop 1 and held for a probe that can land.
 
 **Research afterwards.** With 67.1 science, Jack G researched **Flight Control** (45 science): the [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel), the KV-2 "Pea" reentry module and two [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet). The reaction wheel is the part the uncrewed stacks have been missing. 22.1 science is left; **Stability** (18) is next.
 
@@ -216,23 +216,23 @@ A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (th
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | Los Angeles (PST) | What | Funds |
-| --- | --- | --- | --- |
-| 04:57:30 | 22 Dec 20:57:30 | Rolling the craft out to the pad | -5,024 |
-| 05:13:46 | 22 Dec 21:13:46 | Recovering the craft | +3,074 |
-| 05:14:25 | 22 Dec 21:14:25 | Rolling the craft out to the pad | -5,024 |
-| 05:16:08 | 22 Dec 21:16:08 | First-time award (during flight 2) | +9,600 |
-| 05:16:17 | 22 Dec 21:16:17 | Contract reward | +22,500 |
-| 05:17:40 | 22 Dec 21:17:40 | Contract reward | +28,125 |
-| 05:32:38 | 22 Dec 21:32:38 | Recovering the craft | +3,055 |
-| 05:34:00 | 22 Dec 21:34:00 | Contract advance (the drogue test, accepted before flight 3) | +9,000 |
-| 05:41:32 | 22 Dec 21:41:32 | Rolling the craft out to the pad | -5,024 |
-| 05:44:38 | 22 Dec 21:44:38 | Contract reward | +22,500 |
-| 05:59:44 | 22 Dec 21:59:44 | Recovering the craft | +3,062 |
-| 06:12:45 | 22 Dec 22:12:45 | Contract advance (the temperature survey, accepted and held) | +29,706 |
-| 06:13:27 | 22 Dec 22:13:27 | Rolling the craft out to the pad | -5,913 |
-| 06:36:45 | 22 Dec 22:36:45 | Recovering the craft | +3,867 |
-| | | **Net for the step** | **+113,502** |
+| UTC | Los Angeles (PST) | Kerbin | What | Funds |
+| --- | --- | --- | --- | --- |
+| 04:57:30 | 22 Dec 20:57:30 | Y1 D1 02:03 | Rolling the craft out to the pad | -K$5,024 |
+| 05:13:46 | 22 Dec 21:13:46 | Y1 D1 02:20 | Recovering the craft | +K$3,074 |
+| 05:14:25 | 22 Dec 21:14:25 | Y1 D1 02:20 | Rolling the craft out to the pad | -K$5,024 |
+| 05:16:08 | 22 Dec 21:16:08 | Y1 D1 02:22 | First-time award (during flight 2) | +K$9,600 |
+| 05:16:17 | 22 Dec 21:16:17 | Y1 D1 02:22 | Contract reward | +K$22,500 |
+| 05:17:40 | 22 Dec 21:17:40 | Y1 D1 02:24 | Contract reward | +K$28,125 |
+| 05:32:38 | 22 Dec 21:32:38 | Y1 D1 02:39 | Recovering the craft | +K$3,055 |
+| 05:34:00 | 22 Dec 21:34:00 | Y1 D1 02:40 | Contract advance (the drogue test, accepted before flight 3) | +K$9,000 |
+| 05:41:32 | 22 Dec 21:41:32 | Y1 D1 02:47 | Rolling the craft out to the pad | -K$5,024 |
+| 05:44:38 | 22 Dec 21:44:38 | Y1 D1 02:51 | Contract reward | +K$22,500 |
+| 05:59:44 | 22 Dec 21:59:44 | Y1 D1 03:06 | Recovering the craft | +K$3,062 |
+| 06:12:45 | 22 Dec 22:12:45 | Y1 D1 03:19 | Contract advance (the temperature survey, accepted and held) | +K$29,706 |
+| 06:13:27 | 22 Dec 22:13:27 | Y1 D1 03:19 | Rolling the craft out to the pad | -K$5,913 |
+| 06:36:45 | 22 Dec 22:36:45 | Y1 D1 03:43 | Recovering the craft | +K$3,867 |
+| | | | **Net for the step** | **+K$113,502** |
 
 ## What we learned in the simulator
 
@@ -242,7 +242,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Anomalies in the live flights, and lessons learned
 
-- **A tool wait ended early on a server message ([R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3)).** The server's own notice "Player-A's flight holds the warp" (the login name then was Player-A) ended a `ksp_wait` 1.2 seconds after lift-off, and the next call staged the main Hammer while the kick Hammer still burned. The wait's reply gave no sign that its condition was not met, and the calls had been sent in one block, so they ran in order regardless. Flight 1 missed its two part tests; the probe was recovered, and the flight cost about 5,000 funds. **What we changed:** every wait now also carries a chat condition that no server message can satisfy, a stage call is sent only after the wait says its condition is met, and one call per step. The fix, in release r5, is that a server notice never ends a wait, and that an early end says so.
+- **A tool wait ended early on a server message ([R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3)).** The server's own notice "Player-A's flight holds the warp" (the login name then was Player-A) ended a `ksp_wait` 1.2 seconds after lift-off, and the next call staged the main Hammer while the kick Hammer still burned. The wait's reply gave no sign that its condition was not met, and the calls had been sent in one block, so they ran in order regardless. Flight 1 missed its two part tests; the probe was recovered, and the flight cost about K$5,000. **What we changed:** every wait now also carries a chat condition that no server message can satisfy, a stage call is sent only after the wait says its condition is met, and one call per step. The fix, in release r5, is that a server notice never ends a wait, and that an early end says so.
 
 ## Pictures
 

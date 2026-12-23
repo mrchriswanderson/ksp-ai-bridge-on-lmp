@@ -9,21 +9,21 @@ permalink: /careers/01/mun-orbiter/
 - **Flown:** 2026-12-23, success: in orbit of the Mun, contract completed
 - **Craft flown:** [Mun Orbiter A, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orbiter-A-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 10:43 to 10:57 UTC (02:43 to 02:57 PST on 23 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 10:43 to 10:57 UTC (02:43 to 02:57 PST on 23 December); on the Kerbin calendar, lift-off at Year 1, Day 5, 02:05 and the last read-out at Year 1, Day 6, 02:22
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Kerbin dates are the game's own calendar, read from the game clock in the flight record: "Y1 D5 02:05" means Year 1, Day 5, 02:05 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight.
 
 ## Mission objective
 
-Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance 19,125 funds; 70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of step 9. The orbiter stays at the Mun: it is not meant to come back.
+Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of step 9. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The orbiter stays at the Mun: it is not meant to come back.
 
 It needs no new research and no new building: the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
 ## The vehicle, and why
 
-**Mun Orbiter A** (28 parts, 17.23 metric tons, 14,360 funds; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 5,962 m/s in vacuum: [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) 909, [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) 1,741, [Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine) 3,311; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.26), from the top:
+**Mun Orbiter A** (28 parts, 17.23 metric tons, K$14,360; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 5,962 m/s in vacuum: [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) 909, [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) 1,741, [Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine) 3,311; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.26), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -37,11 +37,11 @@ It needs no new research and no new building: the [Launch Pad](https://wiki.kerb
 
 **Why this craft.** Mun Probe 1's ascent used about 4,010 m/s and left 1,139 m/s in orbit. This craft has about 1,950 m/s in orbit. A Mun orbit needs the transfer (857 m/s), a correction (about 25) and the capture (about 300): about 1,180 m/s, with about 770 m/s of margin. All the parts were already in hand.
 
-**The option we rejected: a probe that comes home.** It would need about 1,770 m/s in orbit, about 630 m/s more than the Mun Probe 1 stack has, plus the shield, decoupler and parachutes (0.5 metric tons, 5 parts). That means Launch Pad level 2 (50,000 funds) and probably the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 2 (225,000), or the Fuel Systems research (90 science). It would return an estimated 100 to 130 science against about 40 to 45 for the orbiter. Not worth a building or a node.
+**The option we rejected: a probe that comes home.** It would need about 1,770 m/s in orbit, about 630 m/s more than the Mun Probe 1 stack has, plus the shield, decoupler and parachutes (0.5 metric tons, 5 parts). That means Launch Pad level 2 (K$50,000) and probably the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 2 (K$225,000), or the Fuel Systems research (90 science). It would return an estimated 100 to 130 science against about 40 to 45 for the orbiter. Not worth a building or a node.
 
 **What an orbiter cannot do.** Science Jr., thermometer and Goo each read one subject for the whole low orbit ("in space near the Mun"), not one per region. A region-by-region survey needs a different instrument (the GRAVMAX, from the Advanced Science Tech node, not yet researched).
 
-**A fix for every returning probe.** The first Mun probe ran out of electric charge 10 km above the ground. A test in the simulator put two Z-100 batteries on the probe core: at entry, peak g 3.6, heat max 64.3 %, charge 193 of 210 at 157 m above the ground. Two batteries on the core are now standard for every returning probe.
+**A fix for every returning probe.** The first Mun probe ran out of electric charge 10 km above the ground. A test in the simulator put two Z-100 batteries on the probe core: at entry, peak g 3.6, charge 193 of 210 at 157 m above the ground. The hottest part was the 1.25 m heat shield, at about 1,849 °C (3,360 °F, 2,122 K), 64.3 % of the part's limit (limit 3,027 °C / 5,480 °F). Two batteries on the core are now standard for every returning probe.
 
 **The simulator run** (the same craft, in a separate save with every part unlocked): orbit 81.3 by 78.6 km, a transfer burn of 861 m/s, a Mun orbit of 46.7 by 46.6 km after a 271 m/s capture, and the three experiments sent one at a time: Materials Study 157.4 units of charge, Goo 61.2, Temperature Scan 48.9, leaving 118 of 410. The margin on charge was thin (410 against 330 needed). The simulator shows no science values, so those had to be read in the live flight.
 
@@ -61,7 +61,7 @@ Craft file: [Mun-Orbiter-A.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orb
 
 | | Mun Orbiter A |
 | --- | --- |
-| Total cost | 14,360 funds, paid at roll-out |
+| Total cost | K$14,360, paid at roll-out |
 | Research | 198 science: the same eight nodes as Mun Probe 1, including Advanced Rocketry (45; the Terrier) |
 | Buildings | Vehicle Assembly Building level 1 (28 of 30 parts); Launch Pad level 1 (17.23 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the transfer, the correction and the capture ([maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. The contract "Science data from space around the Mun" accepted before launch |
@@ -72,7 +72,7 @@ In the live flight, Margaret H alone, after Jack G's flight of the same hour was
 
 | Phase | What happened |
 | --- | --- |
-| Ascent | `ksp_ascent` to 80 km. Orbit 81.3 by 78.6 km, inclination 3.51, 1,957 m/s left, heat max 33.6 % |
+| Ascent | `ksp_ascent` to 80 km. Orbit 81.3 by 78.6 km, inclination 3.51, 1,957 m/s left. Heat peak: the hottest part, Science Jr., about 130 °C (266 °F, 403 K), 33.6 % of the part's limit (limit 927 °C / 1,700 °F) |
 | Transfer | `ksp_vessels` target the Mun, `ksp_plan` with `transfer` and a [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) of 40 km: a node of 857.7 m/s (burned with warp), and a 14.1 m/s plane correction |
 | Correction | After the burn, `ksp_plan` with `correct`, `body=Mun`, `periapsis_km=40` re-aimed it: 14.5 m/s. Mun periapsis 40.2 km, a polar pass. 1,083 m/s left |
 | Warps | To 60 seconds before the node, then to the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) (2,228.8 km from the Mun), with the probe core set to hibernate while warping. The announced end of the second warp was 700 seconds off |
@@ -80,41 +80,41 @@ In the live flight, Margaret H alone, after Jack G's flight of the same hour was
 | Science | Read before sending, in the Midlands: Materials Study 75 recovered / 26.2 if sent; Temperature Scan 24 / 12; Goo 30 / 9 |
 | Sends | Charge 390.6 before; Materials Study first, then Goo, then Temperature Scan: 267.5 used, 123 left |
 
-The contract completed at the Materials Study send: 51,425 funds (the advance was paid earlier), 5.5 reputation, 3 science.
+The contract completed at the Materials Study send: K$51,425 (the advance was paid earlier), 5.5 reputation, 3 science.
 
 ## Flight log, command by command
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (349 minutes of game time in about a minute of real time).
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| 0 | 10:44:09 | 23 Dec 02:44:09 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
-| 50 | 10:45:00 | 23 Dec 02:45:00 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
-| 112 | 10:46:03 | 23 Dec 02:46:03 | Coast | The craft turned 33 degrees off the airflow with the engine off, and was steered back with the Swivel at 20 % |
-| 165 | 10:46:56 | 23 Dec 02:46:56 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
-| 198 | 10:47:28 | 23 Dec 02:47:28 | Staging | The Swivel flamed out; stage 0 auto-staged |
-| 258 | 10:48:29 | 23 Dec 02:48:29 | Situation | Sub-orbital to orbit |
-| 260 | 10:48:31 | 23 Dec 02:48:31 | Program ended | Ascent finished: 81.3 by 78.6 km, inclination 3.51 degrees |
-| 271 | 10:48:41 | 23 Dec 02:48:41 | Program: execute maneuver node | Two nodes: the transfer burn, 857.7 m/s prograde, and a plane correction of 14.1 m/s |
-| 275 to 287 | 10:48:45 to 10:48:57 | 23 Dec 02:48:45 to 02:48:57 | Warp | 50 times, 3 min 40 s of game time, stopped by the shared alarm |
-| 389 | 10:50:39 | 23 Dec 02:50:39 | Program ended | Transfer burn done: 859.9 m/s, residual 0.495. Orbit 11,498.2 by 80.7 km |
-| 399 to 405 | 10:50:50 to 10:50:56 | 23 Dec 02:50:50 to 02:50:56 | Warp | 1,000 times, 6 s real, 1 h 27 min of game time |
-| 409 | 10:50:59 | 23 Dec 02:50:59 | Program: execute maneuver node | Plane correction re-aimed after the burn: 14.5 m/s |
-| 471 | 10:52:02 | 23 Dec 02:52:02 | Program ended | Correction done. Orbit 11,486.1 by 84 km, inclination 2.59 degrees |
-| 475 to 485 | 10:52:05 to 10:52:15 | 23 Dec 02:52:05 to 02:52:15 | Warp | 1,000 times, 10 s real, 2 h 45 min of game time |
-| 486 | 10:52:16 | 23 Dec 02:52:16 | Situation | Enters the Mun's sphere of influence |
-| 493 | 10:52:23 | 23 Dec 02:52:23 | Program: execute maneuver node | Capture burn, 269.5 m/s retrograde, in 5,650 s |
-| 500 to 533 | 10:52:30 to 10:53:03 | 23 Dec 02:52:30 to 02:53:03 | Warp | 1,000 times, 33 s real, 1 h 32 min of game time; stopped by the shared alarm |
-| 609 | 10:54:19 | 23 Dec 02:54:19 | Situation | Captured: in orbit of the Mun. First-time award for the orbit of the Mun |
-| 618 | 10:54:29 | 23 Dec 02:54:29 | Program ended | Capture done: 270.6 m/s, residual 0.099. Orbit 40.4 by 40.3 km, inclination 84.93 degrees |
-| 637 | 10:54:47 | 23 Dec 02:54:47 | Contract | The first science sent home completes "Science data from space around the Mun" |
-| 679 to 716 | 10:55:29 to 10:56:07 | 23 Dec 02:55:29 to 02:56:07 | Science | Two more transmissions (the Goo and the thermometer scan) |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 10:44:09 | 23 Dec 02:44:09 | Y1 D5 02:05 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
+| 50 | 10:45:00 | 23 Dec 02:45:00 | Y1 D5 02:06 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
+| 112 | 10:46:03 | 23 Dec 02:46:03 | Y1 D5 02:07 | Coast | The craft turned 33 degrees off the airflow with the engine off, and was steered back with the Swivel at 20 % |
+| 165 | 10:46:56 | 23 Dec 02:46:56 | Y1 D5 02:08 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
+| 198 | 10:47:28 | 23 Dec 02:47:28 | Y1 D5 02:08 | Staging | The Swivel flamed out; stage 0 auto-staged |
+| 258 | 10:48:29 | 23 Dec 02:48:29 | Y1 D5 02:09 | Situation | Sub-orbital to orbit |
+| 260 | 10:48:31 | 23 Dec 02:48:31 | Y1 D5 02:09 | Program ended | Ascent finished: 81.3 by 78.6 km, inclination 3.51 degrees |
+| 271 | 10:48:41 | 23 Dec 02:48:41 | Y1 D5 02:10 | Program: execute maneuver node | Two nodes: the transfer burn, 857.7 m/s prograde, and a plane correction of 14.1 m/s |
+| 275 to 287 | 10:48:45 to 10:48:57 | 23 Dec 02:48:45 to 02:48:57 | Y1 D5 02:10 to 02:13 | Warp | 50 times, 3 min 40 s of game time, stopped by the shared alarm |
+| 389 | 10:50:39 | 23 Dec 02:50:39 | Y1 D5 02:15 | Program ended | Transfer burn done: 859.9 m/s, residual 0.495. Orbit 11,498.2 by 80.7 km |
+| 399 to 405 | 10:50:50 to 10:50:56 | 23 Dec 02:50:50 to 02:50:56 | Y1 D5 02:15 to 03:42 | Warp | 1,000 times, 6 s real, 1 h 27 min of game time |
+| 409 | 10:50:59 | 23 Dec 02:50:59 | Y1 D5 03:51 | Program: execute maneuver node | Plane correction re-aimed after the burn: 14.5 m/s |
+| 471 | 10:52:02 | 23 Dec 02:52:02 | Y1 D5 03:52 | Program ended | Correction done. Orbit 11,486.1 by 84 km, inclination 2.59 degrees |
+| 475 to 485 | 10:52:05 to 10:52:15 | 23 Dec 02:52:05 to 02:52:15 | Y1 D5 03:52 to Y1 D6 00:38 | Warp | 1,000 times, 10 s real, 2 h 45 min of game time |
+| 486 | 10:52:16 | 23 Dec 02:52:16 | Y1 D6 00:45 | Situation | Enters the Mun's sphere of influence |
+| 493 | 10:52:23 | 23 Dec 02:52:23 | Y1 D6 00:45 | Program: execute maneuver node | Capture burn, 269.5 m/s retrograde, in 5,650 s |
+| 500 to 533 | 10:52:30 to 10:53:03 | 23 Dec 02:52:30 to 02:53:03 | Y1 D6 00:45 to 02:18 | Warp | 1,000 times, 33 s real, 1 h 32 min of game time; stopped by the shared alarm |
+| 609 | 10:54:19 | 23 Dec 02:54:19 | Y1 D6 02:19 | Situation | Captured: in orbit of the Mun. First-time award for the orbit of the Mun |
+| 618 | 10:54:29 | 23 Dec 02:54:29 | Y1 D6 02:19 | Program ended | Capture done: 270.6 m/s, residual 0.099. Orbit 40.4 by 40.3 km, inclination 84.93 degrees |
+| 637 | 10:54:47 | 23 Dec 02:54:47 | Y1 D6 02:19 | Contract | The first science sent home completes "Science data from space around the Mun" |
+| 679 to 716 | 10:55:29 to 10:56:07 | 23 Dec 02:55:29 to 02:56:07 | Y1 D6 02:20 to 02:21 | Science | Two more transmissions (the Goo and the thermometer scan) |
 
 ## Mission results
 
 - **The orbit:** 40.4 by 40.3 km around the Mun, both ends under 60 km, with 812 m/s of delta-v left.
 - **Science:** 132.8 before, 185 after: +52.2 (47.2 sent, and 3 for the contract; 2.0 is not explained).
-- **Funds and reputation:** 499,998 to 562,023; reputation 139.9 to 149.3.
+- **Funds and reputation:** K$499,998 to K$562,023; reputation 139.9 to 149.3.
 - **World first:** the orbit of the Mun.
 
 After the sends, the Science Jr. and the Goo are "inoperable (needs a scientist to restore)", and only the thermometer stays ready. A probe that does not return can therefore send one set of readings, and no more.
@@ -123,12 +123,12 @@ After the sends, the Science Jr. and the Goo are "inoperable (needs a scientist 
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | Los Angeles (PST) | What | Funds |
-| --- | --- | --- | --- |
-| 10:44:03 | 23 Dec 02:44:03 | Rolling the craft out to the pad | -14,360 |
-| 10:54:19 | 23 Dec 02:54:19 | First-time award (orbit of the Mun) | +24,960 |
-| 10:54:47 | 23 Dec 02:54:47 | Contract reward (Science data from space around the Mun; its advance of 19,125 was paid at 10:20:44, 02:20:44 PST, when the contract was accepted) | +51,425 |
-| | | **Net for the step** | **+62,025** |
+| UTC | Los Angeles (PST) | Kerbin date | What | Funds |
+| --- | --- | --- | --- | --- |
+| 10:44:03 | 23 Dec 02:44:03 | not recorded | Rolling the craft out to the pad | -K$14,360 |
+| 10:54:19 | 23 Dec 02:54:19 | Y1 D6 02:19 | First-time award (orbit of the Mun) | +K$24,960 |
+| 10:54:47 | 23 Dec 02:54:47 | Y1 D6 02:19 | Contract reward (Science data from space around the Mun; its advance of K$19,125 was paid at 10:20:44, 02:20:44 PST, when the contract was accepted; Kerbin date not recorded) | +K$51,425 |
+| | | | **Net for the step** | **+K$62,025** |
 
 ## What we learned in the simulator
 

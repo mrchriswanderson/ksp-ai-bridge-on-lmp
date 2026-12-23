@@ -12,11 +12,11 @@ categories: brief
 | Mission | Step 4, the uncrewed test hops (flight 2 of 3) |
 | Craft | Test Hop 1, v1 |
 | Flown by | Jack G, live flight |
-| Launched | 05:14 UTC (21:14 PST on 22 December) |
-| Recovered | 05:32 UTC (21:32 PST on 22 December) |
+| Launched | 05:14 UTC (21:14 PST on 22 December); Kerbin date Year 1, Day 1, 02:20 |
+| Recovered | 05:32 UTC (21:32 PST on 22 December); Kerbin date Year 1, Day 1, 02:39 |
 | Apex | About 32.3 km |
 | Result | Success: the Hammer test and the radial parachute test completed |
-| Program funds | Server record: -5,024 roll-out, +9,600 first-time award, +22,500 and +28,125 contract rewards, +3,055 recovery |
+| Program funds | Server record: -K$5,024 roll-out, +K$9,600 first-time award, +K$22,500 and +K$28,125 contract rewards, +K$3,055 recovery. K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
 | Science | 3 and 4 from the two contracts |
 | Anomalies | None recorded on this flight |
 
@@ -31,6 +31,6 @@ categories: brief
 
 - Staging the test Hammer by altitude, one call per step, put it inside the speed window with room to spare. Flight 1 had missed it after a tool wait ended early ([R4-386](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/3)).
 
-**Next**: flight 3 flew at 05:41 UTC for the drogue contract.
+**Next**: flight 3 flew at 05:41 UTC (21:41 PST; Year 1, Day 1, 02:48) for the drogue contract.
 
 *Related:* [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

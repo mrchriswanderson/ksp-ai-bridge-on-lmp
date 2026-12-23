@@ -9,11 +9,11 @@ permalink: /careers/01/flea-hop/
 - **Flown:** 2026-12-23, success: recovered, 2 contracts completed
 - **Craft flown:** [Flea Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)
-- **Flown by:** Jack G, in a live flight, 2026-12-23
+- **Flown by:** Jack G, in a live flight, 2026-12-23, 03:54 to 04:05 UTC (19:54 to 20:05 PST on 22 December; Kerbin Y1 D1 01:00 to 01:11)
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the Kerbin date beside them. A Kerbin date such as Y1 D1 01:00 reads Year 1, Day 1, 01:00 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
 
 ## Mission objective
 
@@ -24,13 +24,13 @@ The first flight of the career, with the cheapest rocket the start parts allow: 
 
 It is done when the craft is recovered, the two contracts above read "Completed", and science has been spent on the first tech nodes.
 
-The career starts with 25,000 funds, no science and no reputation, a 30-part, 18-metric-ton craft limit (level 1 buildings) and ten parts. The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in the simulator, a separate save on the same game install that never touches the server.
+The career starts with K$25,000, no science and no reputation, a 30-part, 18-metric-ton craft limit (level 1 buildings) and ten parts. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in the simulator, a separate save on the same game install that never touches the server.
 
 ## The vehicle, and why
 
 **What the mission needs.** Contracts that ask only for a first launch and some science data from Kerbin need no orbit and no real altitude. They need a crewed pod that leaves the pad, something to measure with, and a safe landing, for as little money as possible. Ten start parts are available ([Mk1 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1_Command_Pod), KV-1 reentry module, [RT-5 Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) booster, [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute), [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), a [basic fin](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin), a girder segment, a jetpack, a personal parachute and the AI Bridge's own onboard computer). There is no decoupler, no thermometer and no probe core yet, so the choice is small.
 
-**The craft: Flea Hop 1** (6 parts, 2.59 metric tons with crew, 3,622 funds):
+**The craft: Flea Hop 1** (6 parts, 2.59 metric tons with crew, K$3,622):
 
 | Part | Where | Why |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/k
 
 | | Flea Hop 1 |
 | --- | --- |
-| Total cost | 3,622 funds by the build tool; 3,657 paid at roll-out with Jebediah Kerman aboard (35 more than uncrewed); 3,500.57 comes back at recovery |
+| Total cost | K$3,622 by the build tool; K$3,657 paid at roll-out with Jebediah Kerman aboard (K$35 more than uncrewed); K$3,500.57 comes back at recovery |
 | Research | None: every part is in the starting set (Mk1 Command Pod, Mk16 Parachute, RT-5 Flea, Mystery Goo) |
 | Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (30 parts, 18 metric tons; the craft is 6 parts, 2.59 metric tons) |
 | Also needed | A pilot, for the stability assist. In the editor: Flea thrust 40 %, parachute deploy altitude 5,000 m |
@@ -88,7 +88,7 @@ The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/k
 
 In the live flight, in order:
 
-1. Join. The status read-out gave: bridge r4 (d40ce28), tools 4ed3bd4379fa, LMP client and server both 0.30.0r4, no version warning, mod control on with 548 allowed parts, crew respawn off. Funds 28,360 (25,000 plus the 3,360 the other player's two contract advances paid), science 0, reputation 0. The two contracts were already accepted.
+1. Join. The status read-out gave: bridge r4 (d40ce28), tools 4ed3bd4379fa, LMP client and server both 0.30.0r4, no version warning, mod control on with 548 allowed parts, crew respawn off. Funds K$28,360 (K$25,000 plus the K$3,360 the other player's two contract advances paid), science 0, reputation 0. The two contracts were already accepted.
 2. `ksp_multiplayer parts` on the craft: ok, no refused parts. Mod control is on, so a craft with a part the server does not allow cannot launch.
 3. Build the craft in the Vehicle Assembly Building with `ksp_build`. The check before launch passed (6 parts against a limit of 30, 2.59 metric tons against 18).
 4. Set the Flea thrust to 40 % and the parachute deploy altitude to 5,000 m in the editor. Read both back on the pad: the parachute reads "Safe".
@@ -103,23 +103,23 @@ In the live flight, in order:
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. This flight used single calls and no flight plan.
+Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. This flight used single calls and no flight plan.
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| 0 | 03:54:30 | 22 Dec 19:54:30 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here |
-| 0 | 03:54:31 | 22 Dec 19:54:31 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 metric tons) |
-| 1.1 | 03:54:32 | 22 Dec 19:54:32 | Contract | "Launch our first vessel!" completes (2,080 funds); first-time award for the first launch |
-| 1.5 to 30.1 | 03:54:32 to 03:55:01 | 22 Dec 19:54:32 to 19:55:01 | First-time awards | Six awards of 9,600 funds each for the first records of altitude, speed and distance |
-| 2 | 03:54:33 | 22 Dec 19:54:33 | Situation | On the pad to flying |
-| 22.1 | 03:54:53 | 22 Dec 19:54:53 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it |
-| 57.3 | 03:55:28 | 22 Dec 19:55:28 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s |
-| 89.5 | 03:56:00 | 22 Dec 19:56:00 | Parachute | Fully deployed at 208 m/s and 5,057 m |
-| 97.6 | 03:56:08 | 22 Dec 19:56:08 | Parachute | Open, 12 m/s |
-| 634.5 | 04:05:05 | 22 Dec 20:05:05 | Landing | First-time award for the landing (1,600 funds); the parachute is cut at 67 m |
-| 637 | 04:05:08 | 22 Dec 20:05:08 | Situation | Flying to landed |
-| 642 | 04:05:19 | 22 Dec 20:05:19 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +3,501 funds |
-| after | 04:05:30 to 04:05:41 | 22 Dec 20:05:30 to 20:05:41 | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 03:54:30 | 22 Dec 19:54:30 | Y1 D1 01:00 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here |
+| 0 | 03:54:31 | 22 Dec 19:54:31 | Y1 D1 01:00 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 metric tons) |
+| 1.1 | 03:54:32 | 22 Dec 19:54:32 | Y1 D1 01:00 | Contract | "Launch our first vessel!" completes (K$2,080); first-time award for the first launch |
+| 1.5 to 30.1 | 03:54:32 to 03:55:01 | 22 Dec 19:54:32 to 19:55:01 | Y1 D1 01:00 to 01:01 | First-time awards | Six awards of K$9,600 each for the first records of altitude, speed and distance |
+| 2 | 03:54:33 | 22 Dec 19:54:33 | Y1 D1 01:00 | Situation | On the pad to flying |
+| 22.1 | 03:54:53 | 22 Dec 19:54:53 | Y1 D1 01:01 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it |
+| 57.3 | 03:55:28 | 22 Dec 19:55:28 | Y1 D1 01:01 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s |
+| 89.5 | 03:56:00 | 22 Dec 19:56:00 | Y1 D1 01:02 | Parachute | Fully deployed at 208 m/s and 5,057 m |
+| 97.6 | 03:56:08 | 22 Dec 19:56:08 | Y1 D1 01:02 | Parachute | Open, 12 m/s |
+| 634.5 | 04:05:05 | 22 Dec 20:05:05 | Y1 D1 01:11 | Landing | First-time award for the landing (K$1,600); the parachute is cut at 67 m |
+| 637 | 04:05:08 | 22 Dec 20:05:08 | Y1 D1 01:11 | Situation | Flying to landed |
+| 642 | 04:05:19 | 22 Dec 20:05:19 | Y1 D1 01:11 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +K$3,501 |
+| after | 04:05:30 to 04:05:41 | 22 Dec 20:05:30 to 20:05:41 | Y1 D1 01:11 to 01:12 | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought |
 
 ## Mission results
 
@@ -127,26 +127,26 @@ Read from the game, after the recovery:
 
 | Item | Result |
 | --- | --- |
-| Launch | 2026-12-23 03:54 UTC (19:54 PST on 22 December), lift-off |
+| Launch | 2026-12-23 03:54 UTC (19:54 PST on 22 December; Kerbin Y1 D1 01:00), lift-off |
 | Apex | 9,841 m, 54 s after lift-off |
 | Touchdown | about 6.6 to 7 m/s, on land, upright (target: 8) |
 | G | per-frame peak 9.01 at the parachute's full opening; sampled about 3 on the way up, about 5.4 at the opening, about 3 at touchdown; pilot's G budget used 7.3 % (target: 25 %) |
 | Experiments run | Crew Report and Goo on the pad; Goo in flight over Kerbin; Goo landed at the Shores |
-| Contracts | "Launch our first vessel!" and "Gather scientific data from Kerbin." both Completed. Their payments: 2,080 funds, 1 reputation, 1 science for the first; 4,160 funds, 2 reputation, 1 science for the second |
-| Program totals: funds, science and reputation | before the flight 28,360 / 0 / 0; after recovery 109,644 / 29.5 / 19 |
-| New contracts | "Escape the atmosphere!" (advance 11,200; completed pays 64,000 funds in all, 8 science, 16 reputation) and "Orbit Kerbin!" (advance 16,800; 96,000 funds, 12 science, 20 reputation), accepted at the end of the step (2 of the 2 active slots) |
+| Contracts | "Launch our first vessel!" and "Gather scientific data from Kerbin." both Completed. Their payments: K$2,080, 1 reputation, 1 science for the first; K$4,160, 2 reputation, 1 science for the second |
+| Program totals: funds, science and reputation | before the flight K$28,360 / 0 / 0; after recovery K$109,644 / 29.5 / 19 |
+| New contracts | "Escape the atmosphere!" (advance K$11,200; completed pays K$64,000 in all, 8 science, 16 reputation) and "Orbit Kerbin!" (advance K$16,800; K$96,000, 12 science, 20 reputation), accepted at the end of the step (2 of the 2 active slots) |
 
-The funds rose by 81,284 between the join and the recovery (the two new contracts' advances, 11,200 and 16,800, came later: 109,644 to 137,644). The server's record keeps a line for every change, with its reason. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+The funds rose by K$81,284 between the join and the recovery (the two new contracts' advances, K$11,200 and K$16,800, came later: K$109,644 to K$137,644). The server's record keeps a line for every change, with its reason. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds |
 | --- | --- |
-| Rollout: the craft goes to the pad, and its price (3,657 funds) is paid | -3,657 |
-| Contract rewards: "Launch our first vessel!" (2,080 + 3,200 for its objective) and "Gather scientific data from Kerbin." (4,160 + 6,400) | +15,840 |
-| First-time milestones, called "progression" (first launch 1,600; six altitude, speed and distance record steps in the first 30 seconds, 9,600 each; first landing 1,600; two more firsts at the recovery, 1,600 and 3,200) | +65,600 |
-| Recovery of the craft | +3,500.57 |
-| Total | +81,283.57 |
+| Rollout: the craft goes to the pad, and its price (K$3,657) is paid | -K$3,657 |
+| Contract rewards: "Launch our first vessel!" (K$2,080 + K$3,200 for its objective) and "Gather scientific data from Kerbin." (K$4,160 + K$6,400) | +K$15,840 |
+| First-time milestones, called "progression" (first launch K$1,600; six altitude, speed and distance record steps in the first 30 seconds, K$9,600 each; first landing K$1,600; two more firsts at the recovery, K$1,600 and K$3,200) | +K$65,600 |
+| Recovery of the craft | +K$3,500.57 |
+| Total | +K$81,283.57 |
 
-Each first-time milestone also gave 2 reputation. Nothing is unexplained. The lesson: the first-time milestones of the first flight pay far more than the contracts do. The two new contracts' advances came after, and took the funds to 137,644.
+Each first-time milestone also gave 2 reputation. Nothing is unexplained. The lesson: the first-time milestones of the first flight pay far more than the contracts do. The two new contracts' advances came after, and took the funds to K$137,644.
 
 **Research.** The 29.5 science bought three nodes:
 

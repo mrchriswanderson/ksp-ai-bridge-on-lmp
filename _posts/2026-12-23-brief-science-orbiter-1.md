@@ -12,11 +12,11 @@ categories: brief
 | Mission | Step 5, new science from high above Kerbin |
 | Craft | Science Orbiter 1, v1 |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 08:22 UTC (00:22 PST on 23 December) |
-| Recovered | 08:36 UTC (00:36 PST on 23 December) |
+| Launched | 08:22 UTC (00:22 PST on 23 December); Kerbin date Year 1, Day 1, 05:28 |
+| Recovered | 08:36 UTC (00:36 PST on 23 December); Kerbin date Year 1, Day 1, 05:47 |
 | Apex | Apoapsis 265.3 km |
 | Result | Success: landed at -0.378 / -78.192, about 1 km from the aim |
-| Program funds | Server record: -14,455 roll-out, +5,370 recovery |
+| Program funds | Server record: -K$14,455 roll-out, +K$5,370 recovery. K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
 | Science | +65.8 (16.1 to 81.9) |
 | Anomalies | None recorded on this flight |
 

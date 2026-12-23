@@ -5,13 +5,13 @@ date: 2026-12-23 10:54:00 +0000
 categories: news
 ---
 
-**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Mun Orbiter A, an uncrewed probe flown by Margaret H, is in orbit of the Mun, the first craft of Career 1 to get there. The capture burn finished at 10:54 UTC (02:54 PST on 23 December), leaving the probe in a polar orbit of 40.4 by 40.3 km.
+**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Mun Orbiter A, an uncrewed probe flown by Margaret H, is in orbit of the Mun, the first craft of Career 1 to get there. The capture burn finished at 10:54 UTC (02:54 PST on 23 December; Year 1, Day 6, 02:19 on Kerbin), leaving the probe in a polar orbit of 40.4 by 40.3 km.
 
 The first science the probe sent home completed the contract "Science data from space around the Mun". The first-time award for the orbit of the Mun came with it, and science rose by 52.2 in all.
 
 The probe sent three readings by radio: a Materials Study, a Mystery Goo reading and a Temperature Scan. Radio pays only a fraction of what a recovered reading does, and the Science Jr. and the Goo cannot be used again. The orbiter stays at the Mun and was never meant to come home.
 
-The flight began at 10:44 UTC (02:44 PST) and used four warps. It covered 349 minutes of game time in about a minute of real time. The capture left 812 m/s of delta-v in the tanks.
+The flight began at 10:44 UTC (02:44 PST; Year 1, Day 5, 02:05) and used four warps. They covered 349 minutes of Kerbin time (5 hours 49 minutes) in about a minute of Earth time. The capture left 812 m/s of delta-v in the tanks.
 
 **What comes next:** The lander's four research nodes cost 315 science in all. The career had 185 at the time.
 

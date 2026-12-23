@@ -5,13 +5,13 @@ date: 2026-12-23 05:41:00 +0000
 categories: news
 ---
 
-**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Orbiter 1, an uncrewed probe flown by Margaret H, reached orbit of Kerbin at 05:41 UTC (21:41 PST on 22 December), 264 seconds after launch.
+**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Orbiter 1, an uncrewed probe flown by Margaret H, reached orbit of Kerbin at 05:41 UTC (21:41 PST on 22 December; Year 1, Day 1, 02:47 on Kerbin), 264 seconds after launch.
 
-The orbit measures 87.5 by 79.8 km, with 180 m/s of delta-v left. The "Orbit Kerbin!" contract completed on the spot and paid 31,200 funds.
+The orbit measures 87.5 by 79.8 km, with 180 m/s of delta-v left. The "Orbit Kerbin!" contract completed on the spot and paid K$31,200. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
 
 Orbiter 1 has no way home. Its Stayputnik probe core has no reaction wheel, so the probe cannot be pointed for a de-orbit burn and stays in orbit. The ride was also rough: the build tool called the stack aerodynamically unstable, and in the coast at 52 km it tumbled 59 degrees off the airflow. Steering with the engine gimbal brought it back, and no part was lost.
 
-The craft used all 30 parts that level 1 buildings allow, weighed 15.51 metric tons and cost 7,365 funds, with a BACC Thumper booster and an LV-T45 Swivel engine. It was chosen over a Hammer design that tumbled at Mach 1 in the simulator, and General Rocketry was the research that made it possible.
+The craft used all 30 parts that level 1 buildings allow, weighed 15.51 metric tons and cost K$7,365, with a BACC Thumper booster and an LV-T45 Swivel engine. It was chosen over a Hammer design that tumbled at Mach 1 in the simulator, and General Rocketry was the research that made it possible.
 
 **What comes next.** Orbiter 2 carries a reaction wheel and is meant to fly the whole trip down and be recovered.
 

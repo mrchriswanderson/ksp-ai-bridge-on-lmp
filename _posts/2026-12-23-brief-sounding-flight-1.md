@@ -12,11 +12,11 @@ categories: brief
 | Mission | Haul an RT-5 Flea above Kerbin; test the 1.25 m heat shield landed |
 | Craft | Sounding Flight 1 (30 parts, 17.59 metric tons) |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 13:28 UTC (05:28 PST on 23 December) |
-| Recovered | 13:39 UTC (05:39 PST on 23 December) |
+| Launched | 13:28 UTC (05:28 PST on 23 December); Kerbin date Year 1, Day 13, 05:29 |
+| Recovered | 13:39 UTC (05:39 PST on 23 December); Kerbin date Year 1, Day 13, 05:41 |
 | Apex | 60.03 km |
 | Result | Success: landed at -0.096 / -77.868, 3.2 m/s |
-| Program funds | 679,663 before, 692,006 after (game read-outs) |
+| Program funds | K$679,663 before, K$692,006 after (game read-outs). K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
 | Science | +19.5 (21.5 to 41) |
 | Anomalies | None recorded |
 

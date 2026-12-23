@@ -6,26 +6,26 @@ permalink: /careers/01/science-lob-2/
 
 # Step 11: Science Sounding 2
 
-- **Flown:** 2026-12-23, success: recovered at 13:02:49 UTC (05:02:49 PST on 23 December) with +58.6 science; 2 contracts completed
+- **Flown:** 2026-12-23, success: recovered at 13:02:49 UTC (05:02:49 PST on 23 December; Kerbin Year 1, Day 13, 05:03) with +58.6 science; 2 contracts completed
 - **Craft flown:** [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 12:52 to 13:03 UTC (04:52 to 05:03 PST on 23 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 12:52 to 13:03 UTC (04:52 to 05:03 PST on 23 December); on the Kerbin calendar, lift-off at Year 1, Day 13, 04:46 and recovery at Year 1, Day 13, 05:03
 - **Before this:** [Step 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Kerbin dates are the game's own calendar, read from the game clock in the flight record: "Y1 D13 04:46" means Year 1, Day 13, 04:46 (a Kerbin day has 6 hours and a year 426 days). This flight had almost no warp, so the two clocks ran side by side.
 
 ## Mission objective
 
 Earn new science from subjects no earlier flight had taken, and finish two part-test [contracts](https://wiki.kerbalspaceprogram.com/wiki/Contract) on the same flight:
 
-- **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)** (contract id f9015fbd): stage a TD-12 decoupler on the ground. Reward 4,725 funds, 1 science and 0.9 reputation.
-- **Test Heat Shield (1.25m) at the Launch Site** (contract id e4131ad6): test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward 4,725 funds, 1 science and 0.9 reputation.
+- **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)** (contract id f9015fbd): stage a TD-12 decoupler on the ground. Reward K$4,725, 1 science and 0.9 reputation. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
+- **Test Heat Shield (1.25m) at the Launch Site** (contract id e4131ad6): test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward K$4,725, 1 science and 0.9 reputation.
 - **Science from a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket)**, all of it recovered: Materials Study in space near Kerbin, Materials Study flying at Kerbin, Temperature Scan over the Grasslands, and Atmospheric Pressure Scan flying at Kerbin. The values read before launch were 25, 17.5, 5.6 and 8.4, together 56.5.
 
 ## The vehicle, and why
 
-**Science Sounding 2** is [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) changed for four readings and a spare decoupler (30 parts, 16.28 metric tons, 16,485 funds by the build tool; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,792 m/s in vacuum; the build tool calls it "barely stable", with the air's push 0.23 m behind the center of mass; no clipping warning). From the top:
+**Science Sounding 2** is [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) changed for four readings and a spare decoupler (30 parts, 16.28 metric tons, K$16,485 by the build tool; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,792 m/s in vacuum; the build tool calls it "barely stable", with the air's push 0.23 m behind the center of mass; no clipping warning). From the top:
 
 | Part | Role |
 | --- | --- |
@@ -60,7 +60,7 @@ Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science
 
 | | Science Sounding 2 |
 | --- | --- |
-| Total cost | 16,485 funds by the build tool, paid at roll-out; 6,926 comes back at recovery |
+| Total cost | K$16,485 by the build tool, paid at roll-out; K$6,926 comes back at recovery |
 | Research | 153 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; BACC Thumper and FL-T200 tanks), Flight Control (45; reaction wheel), Stability (18; winglets). No new research was bought for this craft |
 | Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (16.28 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the aiming burn (a [maneuver node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. The two part-test contracts accepted before launch. The multiplayer parts check refused 0 parts |
@@ -80,37 +80,37 @@ Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science
 
 Flight time is in seconds after lift-off; UTC is the clock time. One flight plan, `sci-lob-2-ascent-server`, flew the ascent. It had eight steps: (1) control: stage the Thumper; (2) attitude: pitch 90, heading 270; (3) wait for an altitude above 400 m; (4) attitude: pitch 89, heading 270; (5) wait for the Thumper to burn out (thrust below 5); (6) control: throttle 70 % and stage the Swivel; (7) wait for an apoapsis above 265,000 m; (8) control: throttle 0. Everything else was a tool call. The flight record keeps each step and its result; the plan text itself was not saved.
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| before lift-off | 12:52:48 | 23 Dec 04:52:48 | `ksp_part_action` Run Test (heat shield) | "Test Heat Shield (1.25m) at the Launch Site." completes: +4,725 funds, +1 science, +0.9 reputation |
-| 0 | 12:52:58 | 23 Dec 04:52:58 | Plan steps 1 and 2 | Stage 4: the Thumper lights (30 parts, 16.28 metric tons); pitch 90, heading 270. Lift-off |
-| 12.8 | 12:53:11 | 23 Dec 04:53:11 | Plan steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 |
-| 49.5 | 12:53:48 | 23 Dec 04:53:48 | Plan steps 5 and 6 | The Thumper has burned out; throttle 70 % and stage 3: six parts come off (decoupler, the Thumper, four winglets) and the Swivel lights (24 parts, 8.44 metric tons) |
-| 139.3 | 12:55:17 | 23 Dec 04:55:17 | Plan steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
-| not recorded | not recorded | not recorded | `ksp_science run`, then Close Doors | Science Jr. A: "Materials Study while in space near Kerbin", taken at 100,039 m on the way up, value if recovered 25 |
-| 170 to 389 | 12:55:48 to 12:55:53 | 23 Dec 04:55:48 to 04:55:53 | Warp | 50 times on rails, 5 s real, 3 min 40 s of game time |
-| 423.5 | 12:56:02 | 23 Dec 04:56:02 | `ksp_node` and execute | The aiming node: 175 m/s prograde, 17 s ahead |
-| 447 | 12:56:26 | 23 Dec 04:56:26 | Program ended | Burn done: 175 m/s, residual 0.019 m/s. Orbit apoapsis 270.7 km, periapsis -595.3 km (a sounding flight that falls into the atmosphere) |
-| 454 | 12:56:32 | 23 Dec 04:56:32 | `ksp_land` with `deorbit=false` and `stage=true` | The atmospheric landing program started |
-| 456 to 619 | 12:56:34 to 12:56:38 | 23 Dec 04:56:34 to 04:56:38 | Warp | 50 times on rails, 4 s real, 2 min 43 s of game time |
-| 644.5 | 12:56:39 | 23 Dec 04:56:39 | Staging | Stage 2 fired before the entry: the part below the parachutes dropped (24 parts before) |
-| 669.6 | 12:57:04 | 23 Dec 04:57:04 | Situation | Enters the atmosphere at 1,551 m/s; 3 times physics warp for 22 s of game time |
-| 711 | 12:57:31 | 23 Dec 04:57:31 | Parachutes | Two Mk2-R parachutes out at 11,137 m and 384 m/s (7.5 g) |
-| not recorded | not recorded | not recorded | `ksp_science run` three times | The three flying readings at 130 m/s, 5,801 m above sea level, 5,076 m above the ground, over the Grasslands: Materials Study 17.5, Temperature Scan 5.6, Atmospheric Pressure Scan 8.4 |
-| 776.5 | 12:58:36 | 23 Dec 04:58:36 | Parachutes | Fully deployed at 95 m/s and 997 m above the ground; open at 3.8 m/s |
-| 1,005 | 13:02:25 | 23 Dec 05:02:25 | Parachutes | Cut at 728 m above sea level (3 m above the ground) |
-| 1,007 | 13:02:27 | 23 Dec 05:02:27 | Situation, `stage` | Landed. Stage 1 fired: "nothing separated, deployed or ignited" (the parachutes were already cut) |
-| 1,008 | 13:02:28 | 23 Dec 05:02:28 | `stage` | Stage 0: two parts come off (TD-12 decoupler, heat shield; 11 to 9 parts, 1.05 to 0.72 metric tons). "Test TD-12 Decoupler landed at Kerbin." completes: +4,725 funds, +1 science, +0.9 reputation |
-| 1,011 | 13:02:31 | 23 Dec 05:02:31 | Program ended | Landed at -0.089 / -77.217 (Grasslands, 728 m above sea level), 3.6 m/s, peak 13.0 g |
-| after | 13:02:49 | 23 Dec 05:02:49 | Recovery | Recovered: +6,926 funds and the science aboard |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| before lift-off | 12:52:48 | 23 Dec 04:52:48 | Y1 D13 04:46 | `ksp_part_action` Run Test (heat shield) | "Test Heat Shield (1.25m) at the Launch Site." completes: +K$4,725, +1 science, +0.9 reputation |
+| 0 | 12:52:58 | 23 Dec 04:52:58 | Y1 D13 04:46 | Plan steps 1 and 2 | Stage 4: the Thumper lights (30 parts, 16.28 metric tons); pitch 90, heading 270. Lift-off |
+| 12.8 | 12:53:11 | 23 Dec 04:53:11 | Y1 D13 04:46 | Plan steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 |
+| 49.5 | 12:53:48 | 23 Dec 04:53:48 | Y1 D13 04:47 | Plan steps 5 and 6 | The Thumper has burned out; throttle 70 % and stage 3: six parts come off (decoupler, the Thumper, four winglets) and the Swivel lights (24 parts, 8.44 metric tons) |
+| 139.3 | 12:55:17 | 23 Dec 04:55:17 | Y1 D13 04:48 | Plan steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
+| not recorded | not recorded | not recorded | not recorded | `ksp_science run`, then Close Doors | Science Jr. A: "Materials Study while in space near Kerbin", taken at 100,039 m on the way up, value if recovered 25 |
+| 170 to 389 | 12:55:48 to 12:55:53 | 23 Dec 04:55:48 to 04:55:53 | Y1 D13 04:49 to 04:52 | Warp | 50 times on rails, 5 s real, 3 min 40 s of game time |
+| 423.5 | 12:56:02 | 23 Dec 04:56:02 | Y1 D13 04:53 | `ksp_node` and execute | The aiming node: 175 m/s prograde, 17 s ahead |
+| 447 | 12:56:26 | 23 Dec 04:56:26 | Y1 D13 04:53 | Program ended | Burn done: 175 m/s, residual 0.019 m/s. Orbit apoapsis 270.7 km, periapsis -595.3 km (a sounding flight that falls into the atmosphere) |
+| 454 | 12:56:32 | 23 Dec 04:56:32 | Y1 D13 04:53 | `ksp_land` with `deorbit=false` and `stage=true` | The atmospheric landing program started |
+| 456 to 619 | 12:56:34 to 12:56:38 | 23 Dec 04:56:34 to 04:56:38 | Y1 D13 04:53 to 04:56 | Warp | 50 times on rails, 4 s real, 2 min 43 s of game time |
+| 644.5 | 12:56:39 | 23 Dec 04:56:39 | Y1 D13 04:57 | Staging | Stage 2 fired before the entry: the part below the parachutes dropped (24 parts before) |
+| 669.6 | 12:57:04 | 23 Dec 04:57:04 | Y1 D13 04:57 | Situation | Enters the atmosphere at 1,551 m/s; 3 times physics warp for 22 s of game time |
+| 711 | 12:57:31 | 23 Dec 04:57:31 | Y1 D13 04:58 | Parachutes | Two Mk2-R parachutes out at 11,137 m and 384 m/s (7.5 g) |
+| not recorded | not recorded | not recorded | not recorded | `ksp_science run` three times | The three flying readings at 130 m/s, 5,801 m above sea level, 5,076 m above the ground, over the Grasslands: Materials Study 17.5, Temperature Scan 5.6, Atmospheric Pressure Scan 8.4 |
+| 776.5 | 12:58:36 | 23 Dec 04:58:36 | Y1 D13 04:59 | Parachutes | Fully deployed at 95 m/s and 997 m above the ground; open at 3.8 m/s |
+| 1,005 | 13:02:25 | 23 Dec 05:02:25 | Y1 D13 05:03 | Parachutes | Cut at 728 m above sea level (3 m above the ground) |
+| 1,007 | 13:02:27 | 23 Dec 05:02:27 | Y1 D13 05:03 | Situation, `stage` | Landed. Stage 1 fired: "nothing separated, deployed or ignited" (the parachutes were already cut) |
+| 1,008 | 13:02:28 | 23 Dec 05:02:28 | Y1 D13 05:03 | `stage` | Stage 0: two parts come off (TD-12 decoupler, heat shield; 11 to 9 parts, 1.05 to 0.72 metric tons). "Test TD-12 Decoupler landed at Kerbin." completes: +K$4,725, +1 science, +0.9 reputation |
+| 1,011 | 13:02:31 | 23 Dec 05:02:31 | Y1 D13 05:03 | Program ended | Landed at -0.089 / -77.217 (Grasslands, 728 m above sea level), 3.6 m/s, peak 13.0 g |
+| after | 13:02:49 | 23 Dec 05:02:49 | Y1 D13 05:03 | Recovery | Recovered: +K$6,926 and the science aboard |
 
 ## Mission results
 
-- **Contracts:** 2 completed. "Test Heat Shield (1.25m) at the Launch Site" (id e4131ad6) completed on the pad at 12:52:48 (04:52:48 PST on 23 December). "Test TD-12 Decoupler landed at Kerbin" (id f9015fbd) completed at 13:02:28 (05:02:28 PST), when the spare TD-12 was staged on the ground.
+- **Contracts:** 2 completed. "Test Heat Shield (1.25m) at the Launch Site" (id e4131ad6) completed on the pad at 12:52:48 (04:52:48 PST on 23 December; Y1 D13 04:46). "Test TD-12 Decoupler landed at Kerbin" (id f9015fbd) completed at 13:02:28 (05:02:28 PST; Y1 D13 05:03), when the spare TD-12 was staged on the ground.
 - **Ascent:** apoapsis 265.26 km, 574 m/s left (the plan was to stay between 255 and 275 km with at least 520 m/s).
 - **Aim:** one burn of 175 m/s, then the prediction read after it. The landing was on the Grasslands, at -0.089 / -77.217, where the prediction (-0.092 / -77.22) had put it.
 - **Touchdown:** 3.6 m/s (the limit we set was 5 m/s). Max q 47.2 kPa; peak g 13.0, a probe's profile.
-- **Heat:** no part heat reading was taken. The airstream lines show Science Jr. at 298 K of its 1,200 K limit. No part was lost.
+- **Heat:** the hottest part in the flight record was the 1.25 m heat shield during the entry, at 12:57:19 UTC (04:57:19 PST, Y1 D13 04:57): about 1,499 °C (2,730 °F, 1,772 K), 53.7 % of the part's limit (limit 3,027 °C / 5,480 °F). The airstream lines show Science Jr. at 25 °C (77 °F, 298 K), against its limit of 927 °C (1,700 °F, 1,200 K). No part was lost.
 - **Science per experiment**, all recovered:
 
 | Experiment and subject | Recovered |
@@ -121,22 +121,22 @@ Flight time is in seconds after lift-off; UTC is the clock time. One flight plan
 | Atmospheric Pressure Scan, flying at Kerbin (barometer) | 8.4 |
 | Two contract rewards | 2 |
 
-- **Program totals: funds, science and reputation:** 661,487 / 7.9 / 167.9 at the start of the flight record; 677,863 / 66.5 / 169.7 at the end. Science: +58.6 (+2 from the two contracts, then +56.5 at recovery, shown as 56.6 by rounding in the game's own read-outs).
-- **Afterwards:** 45 science was spent on a new research node (General Construction) at 13:03:53 UTC (05:03:53 PST on 23 December), taking science to 21.5.
+- **Program totals: funds, science and reputation:** K$661,487 / 7.9 / 167.9 at the start of the flight record; K$677,863 / 66.5 / 169.7 at the end. Science: +58.6 (+2 from the two contracts, then +56.5 at recovery, shown as 56.6 by rounding in the game's own read-outs).
+- **Afterwards:** 45 science was spent on a new research node (General Construction) at 13:03:53 UTC (05:03:53 PST on 23 December; Y1 D13 05:04), taking science to 21.5.
 
 ### Program funds, from the server's record
 
 Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | Los Angeles (PST) | What | Funds |
-| --- | --- | --- | --- |
-| 12:52:15 | 23 Dec 04:52:15 | Contract advance (accepted before the launch) | +1,800 |
-| 12:52:39 | 23 Dec 04:52:39 | Rolling the craft out to the pad | -16,485 |
-| 12:52:48 | 23 Dec 04:52:48 | Contract reward (heat shield test at the launch site) | +4,725 |
-| 13:02:28 | 23 Dec 05:02:28 | Contract reward (TD-12 landed at Kerbin) | +4,725 |
-| 13:02:46 | 23 Dec 05:02:46 | Recovering Science Sounding 2 | +6,926 |
-| 13:02:56 | 23 Dec 05:02:56 | Contract advance (the new contract, see below) | +1,800 |
-|  |  | **Net for the step** | **+3,491** |
+| UTC | Los Angeles (PST) | Kerbin date | What | Funds |
+| --- | --- | --- | --- | --- |
+| 12:52:15 | 23 Dec 04:52:15 | not recorded | Contract advance (accepted before the launch) | +K$1,800 |
+| 12:52:39 | 23 Dec 04:52:39 | not recorded | Rolling the craft out to the pad | -K$16,485 |
+| 12:52:48 | 23 Dec 04:52:48 | Y1 D13 04:46 | Contract reward (heat shield test at the launch site) | +K$4,725 |
+| 13:02:28 | 23 Dec 05:02:28 | Y1 D13 05:03 | Contract reward (TD-12 landed at Kerbin) | +K$4,725 |
+| 13:02:46 | 23 Dec 05:02:46 | Y1 D13 05:03 | Recovering Science Sounding 2 | +K$6,926 |
+| 13:02:56 | 23 Dec 05:02:56 | Y1 D13 05:03 | Contract advance (the new contract, see below) | +K$1,800 |
+|  |  |  | **Net for the step** | **+K$3,491** |
 
 New contract accepted after the recovery: **Test Heat Shield (1.25m) landed at Kerbin**. It needs a landing with the 1.25 m shield and its Run Test button there, which a science sounding flight flies.
 

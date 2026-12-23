@@ -12,11 +12,11 @@ categories: brief
 | Mission | Step 11, new science and two part-test contracts |
 | Craft | Science Sounding 2, v1 |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 12:52 UTC (04:52 PST on 23 December) |
-| Recovered | 13:02 UTC (05:02 PST on 23 December) |
+| Launched | 12:52 UTC (04:52 PST on 23 December); Kerbin date Year 1, Day 13, 04:46 |
+| Recovered | 13:02 UTC (05:02 PST on 23 December); Kerbin date Year 1, Day 13, 05:03 |
 | Apex | Apoapsis 265.26 km |
 | Result | Success: landed at 3.6 m/s on the Grasslands |
-| Program funds | Server record: -16,485 roll-out, +4,725 twice (contracts), +6,926 recovery; net +3,491 including a +1,800 advance |
+| Program funds | Server record: -K$16,485 roll-out, +K$4,725 twice (contracts), +K$6,926 recovery; net +K$3,491 including a +K$1,800 advance. K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
 | Science | +58.6 |
 | Anomalies | None in the live flight |
 
@@ -32,6 +32,6 @@ categories: brief
 - A spare decoupler placed above the instruments would have thrown away the science, so it sits below them.
 - A flight plan step of type `science` does not run an experiment ([R4-390](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/5)).
 
-**Next**: 45 science went into General Construction at 13:03 UTC.
+**Next**: 45 science went into General Construction at 13:03 UTC (05:03 PST; Year 1, Day 13, 05:03).
 
 *Related:* [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

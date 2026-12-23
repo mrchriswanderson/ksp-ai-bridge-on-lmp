@@ -5,13 +5,13 @@ date: 2026-12-23 16:14:00 +0000
 categories: news
 ---
 
-**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Minmus Lander Probe 2, an uncrewed probe flown by Margaret H, landed on Minmus at about 16:14 UTC (08:14 PST on 23 December), the first landing on Minmus in Career 1. It touched down on the Midlands at latitude 0, longitude 160, at 1.5 m/s and 1 m from the chosen spot.
+**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Minmus Lander Probe 2, an uncrewed probe flown by Margaret H, landed on Minmus at about 16:14 UTC (08:14 PST on 23 December; Year 1, Day 38, 04:18 on Kerbin), the first landing on Minmus in Career 1. It touched down on the Midlands at latitude 0, longitude 160, at 1.5 m/s and 1 m from the chosen spot.
 
-The probe had launched at about 15:47 UTC (07:47 PST) and first entered a 25.1 km polar orbit of Minmus. It landed with 96 m/s of delta-v left.
+The probe had launched at about 15:47 UTC (07:47 PST; Year 1, Day 14, 02:00) and first entered a 25.1 km polar orbit of Minmus. It landed with 96 m/s of delta-v left.
 
 The chosen spot was not the first plan. The original site was on the Greater Flats, but a go/no-go gate ruled it out. The gate allowed a landing only with a 15 % fuel margin, and the site was off the track and in night.
 
-Two first-time awards were paid, Suborbit and Landing at Minmus, for +63,800 funds and +9 reputation. Two science readings sent home added +63.7 science.
+Two first-time awards were paid, Suborbit and Landing at Minmus, for +K$63,800 and +9 reputation. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) Two science readings sent home added +63.7 science.
 
 The probe stays on Minmus, where it now keeps the Midlands company.
 

@@ -12,11 +12,11 @@ categories: brief
 | Mission | Step 4, the uncrewed test hops (the science hop) |
 | Craft | Science Hop 1, v1 |
 | Flown by | Jack G, live flight |
-| Launched | 06:13 UTC (22:13 PST on 22 December) |
-| Recovered | 06:36 UTC (22:36 PST on 22 December) |
+| Launched | 06:13 UTC (22:13 PST on 22 December); Kerbin date Year 1, Day 1, 03:20 |
+| Recovered | 06:36 UTC (22:36 PST on 22 December); Kerbin date Year 1, Day 1, 03:43 |
 | Apex | 32,319 m |
 | Result | Success: probe recovered with its readings |
-| Program funds | Server record: -5,913 roll-out, +3,867 recovery |
+| Program funds | Server record: -K$5,913 roll-out, +K$3,867 recovery. K$ is the Kerbal dollar; the game itself shows funds with a √ sign. |
 | Science | +33.3 from recovered readings (22.5 and 10.8); program total 67.1 |
 | Anomalies | None recorded |
 

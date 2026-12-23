@@ -9,11 +9,11 @@ permalink: /careers/01/mun-probe/
 - **Flown:** 2026-12-23, success: the Mun flyby recovered, landed 28 km off the aim
 - **Craft flown:** [Mun Probe 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 09:50 to 10:15 UTC (01:50 to 02:15 PST on 23 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 09:50 to 10:15 UTC (01:50 to 02:15 PST on 23 December; Year 1, Day 2, 01:02 to Day 5, 01:31 on the Kerbin clock)
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside them, and the Kerbin date where the flight record gives it. In the tables a Kerbin date reads "Y1 D2 01:02": Year 1, Day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours, a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead in 23 minutes of Earth time.
 
 Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) first.
 
@@ -21,11 +21,11 @@ Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such 
 
 An uncrewed [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of the Mun on a **[free return](https://en.wikipedia.org/wiki/Free-return_trajectory)**: the probe leaves [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin), passes the Mun, and the Mun's gravity throws it back so that it falls into Kerbin's atmosphere without another big burn. It takes two science readings "in space high over the Mun", and is recovered on Kerbin, so the readings pay in full.
 
-No contract asked for this. A matching one ("Science data from space around the Mun", 70,550 funds in all) appeared only after the flight. The reward came from science and from three **first-time awards**: first flyby of the Mun, first escape from Kerbin, and first return from a flyby.
+No contract asked for this. A matching one ("Science data from space around the Mun", K$70,550 in all) appeared only after the flight. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) The reward came from science and from three **first-time awards**: first flyby of the Mun, first escape from Kerbin, and first return from a flyby.
 
 ## The vehicle, and why
 
-**Mun Probe 1** (30 parts, 17.72 metric tons of the 18-metric-ton pad limit, 14,560 funds, about 5,150 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in vacuum), from the top:
+**Mun Probe 1** (30 parts, 17.72 metric tons of the 18-metric-ton pad limit, K$14,560, about 5,150 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in vacuum), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -49,9 +49,9 @@ Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the
 
 | Run | Craft | What it showed |
 | --- | --- | --- |
-| 1 | 29 parts, 17.76 t, 15,190 funds; Goo and thermometer on the Science Jr., 2 solar panels | A plain transfer burn (857.5 m/s) gave a Mun pass that **does not return** (Kerbin [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 11,400 km after the Mun). A hand-placed prograde correction of 21 m/s, 10 minutes after the burn, gave a Kerbin periapsis of 23.5 km after the Mun. The Goo reached 95 % of its heat limit, and charge ran flat (the panels gave 0.047 a second at 11 % exposure while the craft tumbled) |
-| 2 | 30 parts, 17.76 t; a battery added, the Goo moved up | The same free-return recipe, but the trim was set after the first periapsis, so the warp ran into the air with no trim flown. The entry periapsis was 47.7 km, the planner said "would skip back out", and it was flown anyway: the Goo and a battery on the side of the Science Jr. burned off at 47.9 km and the craft skipped out. **Parts beside a 1.25 m shield do not stay in its wake at 3 km/s. Entry periapsis must be 30 to 44 km to land** |
-| 3 | 30 parts, 17.72 t, 14,550 funds; no Goo; batteries on the Terrier tank | Passed. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 79.6 by 78.5 km, transfer 856.8 m/s, free-return node 22.4 m/s (Mun pass 2,192 km, exit periapsis 69 km), entry trim 97.6 m/s, entry 2,985 m/s, heat max 63.1 %, 2.4 g, touchdown 3.2 m/s, 11 km west of the prediction. About 17.8 hours of game time |
+| 1 | 29 parts, 17.76 t, K$15,190; Goo and thermometer on the Science Jr., 2 solar panels | A plain transfer burn (857.5 m/s) gave a Mun pass that **does not return** (Kerbin [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 11,400 km after the Mun). A hand-placed prograde correction of 21 m/s, 10 minutes after the burn, gave a Kerbin periapsis of 23.5 km after the Mun. The Goo reached 868 °C (1,594 °F, 1,141 K), 95 % of the part's limit (limit 927 °C / 1,700 °F), and charge ran flat (the panels gave 0.047 a second at 11 % exposure while the craft tumbled) |
+| 2 | 30 parts, 17.76 t; a battery added, the Goo moved up | The same free-return recipe, but the trim was set after the first periapsis, so the warp ran into the air with no trim flown. The entry periapsis was 47.7 km, the planner said "would skip back out", and it was flown anyway: the Goo and a battery on the side of the Science Jr. burned off at 47.9 km (both reached their limit of 927 °C / 1,700 °F, 1,200 K) and the craft skipped out. **Parts beside a 1.25 m shield do not stay in its wake at 3 km/s. Entry periapsis must be 30 to 44 km to land** |
+| 3 | 30 parts, 17.72 t, K$14,550; no Goo; batteries on the Terrier tank | Passed. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 79.6 by 78.5 km, transfer 856.8 m/s, free-return node 22.4 m/s (Mun pass 2,192 km, exit periapsis 69 km), entry trim 97.6 m/s, entry 2,985 m/s, heat max 63.1 %, 2.4 g, touchdown 3.2 m/s, 11 km west of the prediction. About 17.8 hours of game time |
 
 **The recipe for the free return** (the numbers shift with the launch time; the rule is what counts):
 
@@ -76,7 +76,7 @@ Craft file: [Mun-Probe-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe
 
 | | Mun Probe 1 |
 | --- | --- |
-| Total cost | 14,560 funds, paid at roll-out; 4,452 comes back at recovery |
+| Total cost | K$14,560, paid at roll-out; K$4,452 comes back at recovery |
 | Research | 198 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20), Flight Control (45), Stability (18), and Advanced Rocketry (45; the LV-909 "Terrier" engine and the FL-T400 tank) |
 | Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (17.72 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the transfer and the correction burns ([maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. No contract needed: the readings were taken for their science |
@@ -85,19 +85,19 @@ Craft file: [Mun-Probe-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe
 
 In the live flight, Margaret H alone (Jack G was working in the simulator). **Every warp was announced in the multiplayer chat with its end time**, and made only while the other player was not in an ascent, burn, entry or landing. Every wait carried the extra condition described in [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/).
 
-| Phase | What happened (game time UT in seconds) |
+| Phase | What happened (game time UT in seconds; the Kerbin date is the same moment on the Kerbin clock) |
 | --- | --- |
-| Ascent | Launch at UT 25,337. Orbit 79.7 by 78.5 km, inclination 0.24, 1,139 m/s left, heat max 33.3 % |
-| Transfer | 856.9 m/s at UT 27,322.9, executed with warp, 282 m/s left |
+| Ascent | Launch at UT 25,337 (Year 1, Day 2, 01:02). Orbit 79.7 by 78.5 km, inclination 0.24, 1,139 m/s left, heat peak 128 °C (262 °F, 401 K), 33.4 % of the part's limit (limit 927 °C / 1,700 °F), on the Science Jr. |
+| Transfer | 856.9 m/s at UT 27,322.9 (Year 1, Day 2, 01:35), executed with warp, 282 m/s left |
 | Free return | A node at +580 s, prograde 22 m/s; Mun pass 2,148 to 2,151 km, exit periapsis 66 km, 260 m/s left |
-| Warp 1 | To the Mun's sphere of influence, UT 27,934 to 55,562 (2,228.6 km from the Mun) |
+| Warp 1 | To the Mun's sphere of influence, UT 27,934 to 55,562 (Year 1, Day 2, 01:45 to Day 3, 03:26; 2,228.6 km from the Mun) |
 | Science | In space high over the Mun (the Lowlands): Materials Study and Temperature Scan, both taken, the instrument door closed |
-| Warp 2 | To the exit, UT 55,562 to 59,018. The end had been announced as about UT 57,980: the exit took longer than in practice. The rule since: announce the tool's own end time |
-| Entry trim | A 24 m/s radial correction at UT 59,347.8: periapsis 41.9 km, predicted landing -0.086 / -77.73, 236 m/s left |
-| Warps 3 and 4 | 17,000 seconds, then to 180 seconds before the air, UT 91,047. The prediction did not change |
-| Entry | Separate the pod, 2,982 m/s, heat max 59.6 %, 2.63 g sampled, parachutes out at 17,583 m and 357 m/s (2.4 g), fully open 998 m above ground at 84 m/s |
+| Warp 2 | To the exit, UT 55,562 to 59,018 (Year 1, Day 3, 03:26 to 04:23). The end had been announced as about UT 57,980 (Year 1, Day 3, 04:06): the exit took longer than in practice. The rule since: announce the tool's own end time |
+| Entry trim | A 24 m/s radial correction at UT 59,347.8 (Year 1, Day 3, 04:29): periapsis 41.9 km, predicted landing -0.086 / -77.73, 236 m/s left |
+| Warps 3 and 4 | 17,000 seconds, then to 180 seconds before the air, UT 91,047 (Year 1, Day 5, 01:17). The prediction did not change |
+| Entry | Separate the pod, 2,982 m/s, heat peak 1,697 °C (3,086 °F, 1,970 K), 59.7 % of the part's limit (limit 3,027 °C / 5,480 °F), on the heat shield, 2.63 g sampled, parachutes out at 17,583 m and 357 m/s (2.4 g), fully open 998 m above ground at 84 m/s |
 | Landing | 3.3 m/s, -0.094 / -80.341, 1,566 m, on land in the highlands west of the Grasslands, upright. **28 km west of the prediction**, because the probe's own 10 units of charge ran out at 10.2 km and it could not hold the aimed attitude to the ground |
-| Recovery | UT 91,898 (about 66,500 s, 18.5 hours, of game time after launch) |
+| Recovery | UT 91,898 (Year 1, Day 5, 01:31; about 66,500 s, 18.5 hours, of game time after launch) |
 
 The probe landed outside the grassland window we had planned for, but upright and with no part lost.
 
@@ -105,34 +105,34 @@ The probe landed outside the grassland window we had planned for, but upright an
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and nine warps. The warps are the real time spent and the game time they covered: every warp was announced in the chat first.
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| 0 | 09:51:25 | 23 Dec 01:51:25 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off |
-| 49 | 09:52:15 | 23 Dec 01:52:15 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged |
-| 109 | 09:53:15 | 23 Dec 01:53:15 | Staging | The Swivel flamed out; stage 2 auto-staged |
-| 176 | 09:54:22 | 23 Dec 01:54:22 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
-| 262 | 09:55:48 | 23 Dec 01:55:48 | Situation | Sub-orbital to orbit |
-| 265 | 09:55:51 | 23 Dec 01:55:51 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees |
-| 273 | 09:55:59 | 23 Dec 01:55:59 | Program: execute maneuver node | Transfer burn, 856.9 m/s prograde, in 1,703 s |
-| 275 to 301 | 09:56:01 to 09:56:27 | 23 Dec 01:56:01 to 01:56:27 | Warp | 100 times on rails, 26 s real, 27 minutes of game time; stopped early by the shared alarm 60 s before the node |
-| 410 | 09:58:16 | 23 Dec 01:58:16 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km |
-| 417 | 09:58:23 | 23 Dec 01:58:23 | Program: execute maneuver node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it |
-| 515 | 10:00:01 | 23 Dec 02:00:01 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km |
-| 524 to 527 | 10:00:09 to 10:00:12 | 23 Dec 02:00:09 to 02:00:12 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of game time |
-| 527 | 10:00:13 | 23 Dec 02:00:13 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin |
-| 539 to 543 | 10:00:25 to 10:00:29 | 23 Dec 02:00:25 to 02:00:29 | Warp | 1,000 times, 4 s real, 51 min of game time |
-| 544 | 10:00:30 | 23 Dec 02:00:30 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's |
-| 680 | 10:02:46 | 23 Dec 02:02:46 | Program: execute maneuver node | Entry trim, 24 m/s radial, in 193 s, after a short warp |
-| 775 | 10:04:21 | 23 Dec 02:04:21 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km |
-| 788 to 828 | 10:04:34 to 10:05:13 | 23 Dec 02:04:34 to 02:05:13 | Warps | Two warps at 1,000 times: 8 h 31 min of game time in 32 s real |
-| 831 | 10:05:17 | 23 Dec 02:05:17 | Program: atmospheric landing | Started, with a short 50 times warp |
-| 838 | 10:05:23 | 23 Dec 02:05:23 | Staging | Stage 1 fired before entry: the pod separates from what is below |
-| 863 | 10:05:48 | 23 Dec 02:05:48 | Situation | Enters the atmosphere at 2,982 m/s |
-| 994 | 10:08:00 | 23 Dec 02:08:00 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) |
-| 1,032 | 10:08:38 | 23 Dec 02:08:38 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer |
-| 1,101 | 10:09:47 | 23 Dec 02:09:47 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s |
-| 1,364 | 10:14:10 | 23 Dec 02:14:10 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby |
-| after | 10:14:27 | 23 Dec 02:14:27 | Recovery | Recovered: +4,452 funds and the science aboard |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin date | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 09:51:25 | 23 Dec 01:51:25 | Y1 D2 01:02 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off |
+| 49 | 09:52:15 | 23 Dec 01:52:15 | Y1 D2 01:03 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged |
+| 109 | 09:53:15 | 23 Dec 01:53:15 | Y1 D2 01:04 | Staging | The Swivel flamed out; stage 2 auto-staged |
+| 176 | 09:54:22 | 23 Dec 01:54:22 | Y1 D2 01:05 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
+| 262 | 09:55:48 | 23 Dec 01:55:48 | Y1 D2 01:06 | Situation | Sub-orbital to orbit |
+| 265 | 09:55:51 | 23 Dec 01:55:51 | Y1 D2 01:06 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees |
+| 273 | 09:55:59 | 23 Dec 01:55:59 | Y1 D2 01:06 | Program: execute maneuver node | Transfer burn, 856.9 m/s prograde, in 1,703 s |
+| 275 to 301 | 09:56:01 to 09:56:27 | 23 Dec 01:56:01 to 01:56:27 | Y1 D2 01:07 to 01:33 | Warp | 100 times on rails, 26 s real, 27 minutes of game time; stopped early by the shared alarm 60 s before the node |
+| 410 | 09:58:16 | 23 Dec 01:58:16 | Y1 D2 01:35 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km |
+| 417 | 09:58:23 | 23 Dec 01:58:23 | Y1 D2 01:35 | Program: execute maneuver node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it |
+| 515 | 10:00:01 | 23 Dec 02:00:01 | Y1 D2 01:45 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km |
+| 524 to 527 | 10:00:09 to 10:00:12 | 23 Dec 02:00:09 to 02:00:12 | Y1 D2 01:45 to Y1 D3 03:25 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of game time |
+| 527 | 10:00:13 | 23 Dec 02:00:13 | Y1 D3 03:25 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin |
+| 539 to 543 | 10:00:25 to 10:00:29 | 23 Dec 02:00:25 to 02:00:29 | Y1 D3 03:26 to 04:16 | Warp | 1,000 times, 4 s real, 51 min of game time |
+| 544 | 10:00:30 | 23 Dec 02:00:30 | Y1 D3 04:23 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's |
+| 680 | 10:02:46 | 23 Dec 02:02:46 | Y1 D3 04:25 | Program: execute maneuver node | Entry trim, 24 m/s radial, in 193 s, after a short warp |
+| 775 | 10:04:21 | 23 Dec 02:04:21 | Y1 D3 04:29 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km |
+| 788 to 828 | 10:04:34 to 10:05:13 | 23 Dec 02:04:34 to 02:05:13 | Y1 D3 04:29 to Y1 D5 01:08 | Warps | Two warps at 1,000 times: 8 h 31 min of game time in 32 s real |
+| 831 | 10:05:17 | 23 Dec 02:05:17 | Y1 D5 01:17 | Program: atmospheric landing | Started, with a short 50 times warp |
+| 838 | 10:05:23 | 23 Dec 02:05:23 | Y1 D5 01:20 | Staging | Stage 1 fired before entry: the pod separates from what is below |
+| 863 | 10:05:48 | 23 Dec 02:05:48 | Y1 D5 01:20 | Situation | Enters the atmosphere at 2,982 m/s |
+| 994 | 10:08:00 | 23 Dec 02:08:00 | Y1 D5 01:25 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) |
+| 1,032 | 10:08:38 | 23 Dec 02:08:38 | Y1 D5 01:25 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer |
+| 1,101 | 10:09:47 | 23 Dec 02:09:47 | Y1 D5 01:26 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s |
+| 1,364 | 10:14:10 | 23 Dec 02:14:10 | Y1 D5 01:31 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby |
+| after | 10:14:27 | 23 Dec 02:14:27 | Y1 D5 01:31 | Recovery | Recovered: +K$4,452 and the science aboard |
 
 ## Mission results
 
@@ -151,22 +151,22 @@ The readings, all recovered:
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| UTC | Los Angeles (PST) | What | Funds |
-| --- | --- | --- | --- |
-| 09:50:18 | 23 Dec 01:50:18 | Contract advance (a contract accepted before the launch) | +18,000 |
-| 09:51:13 | 23 Dec 01:51:13 | Rolling the craft out to the pad | -14,560 |
-| 09:57:51 | 23 Dec 01:57:51 | First-time award | +9,600 |
-| 10:00:13 | 23 Dec 02:00:13 | First-time award | +26,000 |
-| 10:00:13 | 23 Dec 02:00:13 | First-time award | +26,400 |
-| 10:00:30 | 23 Dec 02:00:30 | First-time award | +18,720 |
-| 10:14:08 | 23 Dec 02:14:08 | First-time award | +26,000 |
-| 10:14:27 | 23 Dec 02:14:27 | First-time award | +12,480 |
-| 10:14:27 | 23 Dec 02:14:27 | Recovering the craft | +4,452 |
-| | | **Net for the step** | **+127,092** |
+| UTC | Los Angeles (PST) | Kerbin date | What | Funds |
+| --- | --- | --- | --- | --- |
+| 09:50:18 | 23 Dec 01:50:18 | not recorded | Contract advance (a contract accepted before the launch) | +K$18,000 |
+| 09:51:13 | 23 Dec 01:51:13 | Y1 D2 01:02 | Rolling the craft out to the pad | -K$14,560 |
+| 09:57:51 | 23 Dec 01:57:51 | Y1 D2 01:35 | First-time award | +K$9,600 |
+| 10:00:13 | 23 Dec 02:00:13 | Y1 D3 03:25 | First-time award | +K$26,000 |
+| 10:00:13 | 23 Dec 02:00:13 | Y1 D3 03:25 | First-time award | +K$26,400 |
+| 10:00:30 | 23 Dec 02:00:30 | Y1 D3 04:23 | First-time award | +K$18,720 |
+| 10:14:08 | 23 Dec 02:14:08 | Y1 D5 01:31 | First-time award | +K$26,000 |
+| 10:14:27 | 23 Dec 02:14:27 | Y1 D5 01:31 | First-time award | +K$12,480 |
+| 10:14:27 | 23 Dec 02:14:27 | Y1 D5 01:31 | Recovering the craft | +K$4,452 |
+| | | | **Net for the step** | **+K$127,092** |
 
 ## What we learned in the simulator
 
-- **The Goo** reached 95 % of its heat limit in the first practice run and was destroyed in the second, so we left it off the craft for the live flight. No Goo reading was taken.
+- **The Goo** reached 868 °C (1,594 °F, 1,141 K), 95 % of the part's limit (limit 927 °C / 1,700 °F), in the first practice run and was destroyed in the second, so we left it off the craft for the live flight. No Goo reading was taken.
 
 ## Anomalies in the live flight, and lessons learned
 

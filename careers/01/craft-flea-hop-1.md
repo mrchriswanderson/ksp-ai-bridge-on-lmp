@@ -4,8 +4,6 @@ title: "Flea Hop 1"
 permalink: /careers/01/crafts/flea-hop-1/
 ---
 
-# Flea Hop 1
-
 **Flea Hop 1** was the first rocket of Career 1: a six-part, one-booster vehicle built to be the cheapest possible first flight. Flown by Jack G on 23 December 2026, with the pilot Jebediah Kerman aboard, it rose to 9,841 meters on a single [solid booster](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) and came down by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) beside the launch pad. It completed the career's first two contracts and brought in the first funds, science and reputation.
 
 | Flea Hop 1 | |

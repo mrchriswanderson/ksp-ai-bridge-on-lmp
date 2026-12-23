@@ -13,7 +13,7 @@ Three programs have settings, and the "Whose" column says which one each belongs
 - **LMP fork**: a server setting added by the LunaMultiplayer fork this career runs on (release 0.30.0r4).
 - **Bridge**: a setting of the KSP AI Bridge, kept in each player's own game.
 
-The server's settings live in its `Config` folder, one file per group; the names below are the names in those files. Anything not listed is at its default.
+The server's settings live in its `Config` folder, one file per group; the names below are the names in those files. Anything not listed is at its default. Funds are written in K$ (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.)
 
 ## The game
 
@@ -37,7 +37,7 @@ The server's settings live in its `Config` folder, one file per group; the names
 
 | Setting | Value | Whose | What it means |
 | --- | --- | --- | --- |
-| StartingFunds, StartingScience, StartingReputation | 25000, 0, 0 | KSP | stock Normal |
+| StartingFunds, StartingScience, StartingReputation | 25000, 0, 0 (K$25,000, 0 science, 0 reputation) | KSP | stock Normal |
 | Funds, science and reputation gain and loss multipliers | all 1 | KSP | stock Normal: nothing is made easier or harder |
 | BypassEntryPurchaseAfterResearch | true | KSP | a researched part needs no second purchase: in stock career a part must also be bought with funds after its tech node is researched; with this on, researching the node is enough. Only that one-time unlock fee is skipped: every craft still pays the normal price of its parts each time it rolls out to the pad |
 | PartUpgrades | true | KSP | |

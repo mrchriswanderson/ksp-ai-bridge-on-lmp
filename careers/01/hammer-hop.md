@@ -9,24 +9,23 @@ permalink: /careers/01/hammer-hop/
 - **Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed
 - **Craft flown:** [Hammer Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December; Kerbin Y1 D1 01:40 to 01:49)
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
-
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the Kerbin date beside them. A Kerbin date such as Y1 D1 01:40 reads Year 1, Day 1, 01:40 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's game clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December).
 ## Mission objective
 
 Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where the game counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)):
 
-- **Escape the atmosphere!** Needs a flight above 70 km. Advance 11,200, completion 20,800 funds, 8 reputation, 4 science. It would have expired within about a day, so this hop was flown first.
-- **Haul [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) into flight above Kerbin.** The Mk16 parachute must be flying between 6,000 and 9,000 m at 200 to 280 m/s, which the fall back from space passes through. Advance 8,438, completion 21,094 funds, 5 reputation, 2 science.
+- **Escape the atmosphere!** Needs a flight above 70 km. Advance K$11,200, completion K$20,800, 8 reputation, 4 science. (K$ is the Kerbal dollar; the game itself shows funds with a √ sign.) It would have expired within about a day, so this hop was flown first.
+- **Haul [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) into flight above Kerbin.** The Mk16 parachute must be flying between 6,000 and 9,000 m at 200 to 280 m/s, which the fall back from space passes through. Advance K$8,438, completion K$21,094, 5 reputation, 2 science.
 
 It is done when the craft and its pilot are recovered and the two contracts above read "Completed".
 
 The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and step 3 is not flown separately.
 
-**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Jack G bought Mission Control level 2 (75,000 funds, at 04:08 UTC, 20:08 PST on 22 December): it allows seven. That is how the two contracts above could be accepted.
+**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Jack G bought Mission Control level 2 (K$75,000, at 04:08 UTC, 20:08 PST on 22 December, Kerbin Y1 D1 01:14): it allows seven. That is how the two contracts above could be accepted.
 
 **Why a crew, and not a probe?** No probe core is unlocked yet. The first one, the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), is in the Basic Science node (45 science), behind Engineering 101 and Survivability. An uncrewed hop could not stage its parachute without a probe core. So this one flight is crewed, the exception to the rule that a new rocket flies without crew first. From Basic Science on, new launchers fly uncrewed first.
 
@@ -34,7 +33,7 @@ The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 8
 
 **What the mission needs.** More than 70 km straight up with a crew that survives: far more energy than the [Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) gave (apex 9.8 km), so a bigger solid booster, and a way to throw the dead booster away. The pilot must come down under a parachute, and the g-forces must stay inside what a kerbal tolerates.
 
-**The craft: Hammer Hop 1** (9 parts, 4.63 metric tons at lift-off, 3,397 funds, [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 1,790 m/s in vacuum):
+**The craft: Hammer Hop 1** (9 parts, 4.63 metric tons at lift-off, K$3,397, [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 1,790 m/s in vacuum):
 
 | Part | Where | Why |
 | --- | --- | --- |
@@ -50,7 +49,7 @@ Stages: stage 2 the Hammer, stage 1 the decoupler, stage 0 the parachute. The [t
 
 **Why the Hammer is limited to 40 %.** At full thrust the Hammer gives 11 to 13 g at burnout, far over the 6 g target we set. At 40 % it gives 4.7 to 5.0 g, and the apex is still above 80 km.
 
-**What it cost to unlock.** Engineering 101 (the decoupler and the thermometer) and Basic Rocketry (the Hammer): 10 science, and no funds. On this server a researched part needs no second purchase (the game setting "No entry purchase required on research", see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)), so the parts' one-time unlock fees (1,600, 2,500 and 1,200 funds) were not charged: the server's funds record shows no such charge. Only the unlock fee is skipped: the craft still paid the normal price of its parts when it rolled out (3,432 funds in the server's record).
+**What it cost to unlock.** Engineering 101 (the decoupler and the thermometer) and Basic Rocketry (the Hammer): 10 science, and no funds. On this server a researched part needs no second purchase (the game setting "No entry purchase required on research", see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)), so the parts' one-time unlock fees (K$1,600, K$2,500 and K$1,200) were not charged: the server's funds record shows no such charge. Only the unlock fee is skipped: the craft still paid the normal price of its parts when it rolled out (K$3,432 in the server's record).
 
 **The craft was flown seven times in the simulator first.** The simulator is a separate save on the same game install, with no server and no consequences. Its runs, in order:
 
@@ -88,9 +87,9 @@ Craft file: [Hammer-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-H
 
 | | Hammer Hop 1 |
 | --- | --- |
-| Total cost | 3,397 funds by the build tool; 3,432 paid at roll-out with Valentina Kerman aboard; 2,690.08 comes back at recovery |
+| Total cost | K$3,397 by the build tool; K$3,432 paid at roll-out with Valentina Kerman aboard; K$2,690.08 comes back at recovery |
 | Research | 10 science: Engineering 101 (5; the TD-12 decoupler and the 2HOT thermometer) and Basic Rocketry (5; the RT-10 Hammer). No funds: see "What it cost to unlock" above |
-| Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (the craft is 9 parts, 4.63 metric tons). Mission Control level 2 (75,000 funds) to hold the two contracts it completes ("Escape the atmosphere!" and the Mk16 parachute haul) |
+| Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (the craft is 9 parts, 4.63 metric tons). Mission Control level 2 (K$75,000) to hold the two contracts it completes ("Escape the atmosphere!" and the Mk16 parachute haul) |
 | Also needed | A pilot. In the editor: Hammer thrust 40 %. Before launch: accept "Escape the atmosphere!" and the Mk16 parachute contract |
 
 ## Flight profile
@@ -111,23 +110,23 @@ The whole flight took about 9 minutes in real time, with no warps.
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. The flight plan was named `hammer-hop-server` and had seven steps. The game's flight record keeps each step and its result; the plan text itself was not saved.
+Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. The flight plan was named `hammer-hop-server` and had seven steps. The game's flight record keeps each step and its result; the plan text itself was not saved.
 
-| Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
-| --- | --- | --- | --- | --- |
-| 0 | 04:35:22 | 22 Dec 20:35:22 | Plan step 1 of 7, control | Stability assist on; stage 2 fired and lit the RT-10 Hammer. Lift-off |
-| 2 | 04:35:24 | 22 Dec 20:35:24 | Situation | On the pad to flying |
-| 12 to 36 | 04:35:34 to 04:35:58 | 22 Dec 20:35:34 to 20:35:58 | Contract objectives | The speed windows of the part-test and haul contracts are met in turn |
-| 59 | 04:36:21 | 22 Dec 20:36:21 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 metric ton left |
-| 59 | 04:36:21 | 22 Dec 20:36:21 | Plan step 4 of 7, wait | Wait until the altitude is below 9,000 m and the vertical speed below -20 m/s |
-| 130 | 04:37:32 | 22 Dec 20:37:32 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight): space is reached. "Escape the atmosphere!" completes |
-| 233 | 04:39:15 | 22 Dec 20:39:15 | Situation | Sub-orbital to flying, on the way down |
-| 329 | 04:40:52 | 22 Dec 20:40:52 | Plan step 5 of 7 | Step 4 done. "Haul Mk16 Parachute into flight above Kerbin." completes |
-| 341 | 04:41:03 | 22 Dec 20:41:03 | Plan steps 6 and 7 | Step 5 done (altitude below 6,000 m). Step 6 (control): stage 0 fired; the Mk16 went from stowed to semi-deployed at 254 m/s and 5,990 m (1.2 g). Step 7: wait until landed |
-| 367 | 04:41:29 | 22 Dec 20:41:29 | Parachute | Fully deployed at 141 m/s and 1,205 m; fully open at 6.9 m/s |
-| 449 | 04:42:52 | 22 Dec 20:42:52 | Plan done | Step 7 done: landed. The parachute is cut at 210 m altitude |
-| 451 | 04:42:54 | 22 Dec 20:42:54 | Situation | Flying to landed |
-| after | 04:43:07 | 22 Dec 20:43:07 | Recovery | Recovered: +2,690 funds, and the science aboard is credited |
+| Flight time (s) | UTC | Los Angeles (PST) | Kerbin | Command | What happened |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 04:35:22 | 22 Dec 20:35:22 | Y1 D1 01:41 | Plan step 1 of 7, control | Stability assist on; stage 2 fired and lit the RT-10 Hammer. Lift-off |
+| 2 | 04:35:24 | 22 Dec 20:35:24 | Y1 D1 01:41 | Situation | On the pad to flying |
+| 12 to 36 | 04:35:34 to 04:35:58 | 22 Dec 20:35:34 to 20:35:58 | Y1 D1 01:41 to 01:42 | Contract objectives | The speed windows of the part-test and haul contracts are met in turn |
+| 59 | 04:36:21 | 22 Dec 20:36:21 | Y1 D1 01:42 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 metric ton left |
+| 59 | 04:36:21 | 22 Dec 20:36:21 | Y1 D1 01:42 | Plan step 4 of 7, wait | Wait until the altitude is below 9,000 m and the vertical speed below -20 m/s |
+| 130 | 04:37:32 | 22 Dec 20:37:32 | Y1 D1 01:43 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight): space is reached. "Escape the atmosphere!" completes |
+| 233 | 04:39:15 | 22 Dec 20:39:15 | Y1 D1 01:45 | Situation | Sub-orbital to flying, on the way down |
+| 329 | 04:40:52 | 22 Dec 20:40:52 | Y1 D1 01:47 | Plan step 5 of 7 | Step 4 done. "Haul Mk16 Parachute into flight above Kerbin." completes |
+| 341 | 04:41:03 | 22 Dec 20:41:03 | Y1 D1 01:47 | Plan steps 6 and 7 | Step 5 done (altitude below 6,000 m). Step 6 (control): stage 0 fired; the Mk16 went from stowed to semi-deployed at 254 m/s and 5,990 m (1.2 g). Step 7: wait until landed |
+| 367 | 04:41:29 | 22 Dec 20:41:29 | Y1 D1 01:47 | Parachute | Fully deployed at 141 m/s and 1,205 m; fully open at 6.9 m/s |
+| 449 | 04:42:52 | 22 Dec 20:42:52 | Y1 D1 01:49 | Plan done | Step 7 done: landed. The parachute is cut at 210 m altitude |
+| 451 | 04:42:54 | 22 Dec 20:42:54 | Y1 D1 01:49 | Situation | Flying to landed |
+| after | 04:43:07 | 22 Dec 20:43:07 | Y1 D1 01:49 | Recovery | Recovered: +K$2,690, and the science aboard is credited |
 
 ## Mission results
 
@@ -138,40 +137,40 @@ Read from the game:
 | Apex | 80.1 km (target: at least 78 km) |
 | Space reached | 130 s after lift-off |
 | G | entry sampled about 4 to 5 g; one-frame peak 6.70 g at the parachute's full opening (141 m/s, 996 m above ground); the pilot's G budget used 0.9 % |
-| Heat | the thermometer's skin reading peaked at 38.5 % of its limit (871 m/s at 23 km); the pod's own at 15.5 % |
+| Heat | the hottest instrument was the 2HOT thermometer's skin: 225 °C (437 °F, 498 K), 41.5 % of the part's limit (limit 927 °C / 1,700 °F), 63 s after lift-off, just after the decoupler dropped the fins. On the way down it peaked at 189 °C (372 °F, 462 K), 38.5 % of its limit, at 871 m/s and 23 km. The three fins, dropped at 59 s, were hotter before that, at 58.4 % of their own limit. The pod's own skin peaked at 15.5 % of its limit |
 | Touchdown | about 5.6 m/s, on land (target: 8) |
 | Electric charge | 47 of 50 at touchdown |
 | Science recovered | Crew Report 5, Temperature Scan 8, Mystery Goo 10: 23 science from space low |
-| Contracts | "Escape the atmosphere!": 20,800 funds, 8 reputation, 4 science. "Haul Mk16 Parachute into flight above Kerbin.": 21,094 funds, 5 reputation, 2 science |
-| Program totals: funds, science and reputation | at the join 86,832 / 4.5 / 19; after the recovery 223,984 / 52.5 / 53 |
+| Contracts | "Escape the atmosphere!": K$20,800, 8 reputation, 4 science. "Haul Mk16 Parachute into flight above Kerbin.": K$21,094, 5 reputation, 2 science |
+| Program totals: funds, science and reputation | at the join K$86,832 / 4.5 / 19; after the recovery K$223,984 / 52.5 / 53 |
 
-Where the funds came from, from the server's record of every change (86,832 at the join, 223,984 after the recovery):
+Where the funds came from, from the server's record of every change (K$86,832 at the join, K$223,984 after the recovery):
 
 | What | Funds |
 | --- | --- |
-| Rolling the craft out to the pad: its price is paid (a minus is funds spent, a plus is funds earned) | -3,432 |
-| Contract rewards (32,000 + 20,800 for the flight above the atmosphere, 21,094 for the parachute test) | +73,894 |
-| First-time milestones ("progression"): five records of 9,600 on the way up and at the top, and 16,000 for reaching space | +64,000 |
-| Recovering the craft | +2,690 |
-| **Total** | **+137,152** |
+| Rolling the craft out to the pad: its price is paid (a minus is funds spent, a plus is funds earned) | -K$3,432 |
+| Contract rewards (K$32,000 + K$20,800 for the flight above the atmosphere, K$21,094 for the parachute test) | +K$73,894 |
+| First-time milestones ("progression"): five records of K$9,600 on the way up and at the top, and K$16,000 for reaching space | +K$64,000 |
+| Recovering the craft | +K$2,690 |
+| **Total** | **+K$137,152** |
 
-**Research and buildings bought afterwards, 04:43 to 04:44 UTC (20:43 to 20:44 PST on 22 December):**
+**Research and buildings bought afterwards, 04:43 to 04:44 UTC (20:43 to 20:44 PST on 22 December; Kerbin Y1 D1 01:49 to 01:50):**
 
 | What | Cost | What it gives |
 | --- | --- | --- |
 | Basic Science (research) | 45 science | The Stayputnik probe core (first uncrewed control), the [Z-100 battery](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack), the [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), the Experiment Storage Unit, radiators and the HG-5 antenna |
-| [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 (building) | 150,000 funds | [Maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) and patched conics (with Mission Control 2, bought earlier) |
+| [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 (building) | K$150,000 | [Maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) and patched conics (with Mission Control 2, bought earlier) |
 
-After these: 73,984 funds, 7.5 science, 53 reputation. The first milestone of the plan is reached: maneuver nodes work, and three to four of seven contract slots are in use.
+After these: K$73,984, 7.5 science, 53 reputation. The first milestone of the plan is reached: maneuver nodes work, and three to four of seven contract slots are in use.
 
-The buying rule we set before the flight was to buy Tracking Station 2 only if funds were at least 170,000 (150,000 plus a 20,000 reserve). Funds were 223,984.
+The buying rule we set before the flight was to buy Tracking Station 2 only if funds were at least K$170,000 (K$150,000 plus a K$20,000 reserve). Funds were K$223,984.
 
 ## What we learned in the simulator
 
 No kerbal was lost in the career. What the simulator taught:
 
 - **Two kerbals were lost in the simulator** (runs 1 and 3), and both losses taught us about the flight plan's parachute step. Rule since then: a parachute step needs an altitude to trigger on as well as a speed, a check that the parachute is in the stage, and never a speed-only optional wait.
-- **The pod has no antenna that can send science.** The pod's own antenna carries control only. A Communotron 16-S or 16 (Engineering 101, 750 funds each) is needed, and the pod's 50 units of electric charge allow about one transmission. We carry data home by recovery.
+- **The pod has no antenna that can send science.** The pod's own antenna carries control only. A Communotron 16-S or 16 (Engineering 101, K$750 each) is needed, and the pod's 50 units of electric charge allow about one transmission. We carry data home by recovery.
 - **The peak g at the parachute's opening** was above the 6 g target in the practice runs and again in the live flight (6.7 g). We accepted it, as in step 1: one frame, 0.9 % of the pilot's budget.
 - **Tool text:** `ksp_wait`'s `watch` rejects the name `speed` (use `surface_speed`); the goo's "Close" button is "Toggle Cover".
 
