@@ -13,7 +13,7 @@ Each row is one day of the run, read from the server at the end of the day (real
 | Real date | Day of the run | Game date at the end of the day | Game time since the start | of it lived in real time | of it warped | Warped today | Biggest event |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-22 | 0 | (the server is not started yet) | 0 | 0 | 0 | 0 | Career 1 announced; site and plan up |
-| 2026-12-23 | 1 (read at 10:56:47 UTC, after the last flight of the day) | Year 1, Day 6, 02:21 (UT 116,507) | 32 h 21 min 47 s (116,507 s) | 8 h 03 min 12 s (28,992 s) | 24 h 18 min 35 s (87,515 s) | 24 h 18 min 35 s | Fourteen flights: the first orbit, the first crewed orbit (Jebediah Kerman), a Mun flyby recovered and a probe in orbit of the Mun; one uncrewed probe lost |
+| 2026-12-23 | 1 (read for 13:02:49 UTC, when the last flight of the day was recovered) | Year 1, Day 13, 05:03 (UT 277,407) | 77 h 03 min 27 s (277,407 s) | 10 h 09 min 14 s (36,554 s) | 66 h 54 min 13 s (240,853 s) | 66 h 54 min 13 s | Sixteen flights: the first orbit, the first crewed orbit (Jebediah Kerman), a Mun flyby recovered, probes in orbit of the Mun and of Minmus; one uncrewed probe lost |
 
 ## Events on both clocks
 
@@ -30,3 +30,6 @@ The moments that matter, each with its real date and time and its game date.
 | 2026-12-23 09:18 | Y1 D02 | Jebediah Kerman recovered after the first crewed orbit |
 | 2026-12-23 10:14 | Y1 D05 (UT 91,898) | Mun Probe 1 recovered after a free-return flyby of the Mun: about 18 hours of game time in 24 real minutes |
 | 2026-12-23 10:54 | Y1 D06 (UT about 116,360) | Mun Orbiter A captured into orbit of the Mun, 40 km |
+| 2026-12-23 12:10:55 | Y1 D13 (UT about 265,150) | Minmus Orbiter M3 enters Minmus's sphere of influence after one warp of 38 h 29 min of game time; the flyby award is paid twice (R4-391) |
+| 2026-12-23 12:16:55 | Y1 D13 | Minmus Orbiter M3 captured into orbit of Minmus, 25 km |
+| 2026-12-23 13:02:49 | Y1 D13 05:03 (UT 277,407) | Science Lob 2 recovered: the last flight of day 1 |

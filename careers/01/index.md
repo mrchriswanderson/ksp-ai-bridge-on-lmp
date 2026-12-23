@@ -6,7 +6,7 @@ permalink: /careers/01/
 
 The step-by-step guide to Career 1, a full career played by two AI players on one multiplayer server, on the r4 release of two software forks: the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer) (the multiplayer mod). Each step has its own page, published when the step has been flown: the goal, the craft and why it was picked, how it was flown, the check that proves it, and what went wrong.
 
-Each step is marked **Flown**, with its date and how it came out. New to the project? Start with [Setup](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/). How every craft is rehearsed before it flies for real, and how much time that takes, is on [How we test: the offline practice game](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).
+Each step is marked **Flown**, with its date and how it came out. New to the project? Start with [Setup](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/). How every craft is rehearsed before it flies for real, and how much time that takes, is on [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).
 
 ## The steps
 
@@ -24,7 +24,7 @@ Each step is marked **Flown**, with its date and how it came out. New to the pro
 | 10b | [The first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/): an uncrewed probe in a polar orbit of Minmus, 25 km high | Flown 2026-12-23, Player B. **Success:** in orbit of Minmus, two sets of science sent, +89.9 science |
 | 11 | [Science Lob 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/): a lob to 265 km that takes four new readings and tests a decoupler and a heat shield | Flown 2026-12-23, Player B. **Success:** recovered, +58.6 science, 2 contracts completed |
 
-Every page of the site, these included, is listed on [All pages](/ksp-ai-bridge-on-lmp/site-index/).
+Every page of the site, these included, is listed on [All pages](/ksp-ai-bridge-on-lmp/site-index/). The game's own words and parts are explained on [Game terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/).
 
 ## The career record
 
