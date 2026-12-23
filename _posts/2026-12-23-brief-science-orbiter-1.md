@@ -10,7 +10,7 @@ categories: brief
 | | |
 | --- | --- |
 | Mission | Step 5, new science from high above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) |
-| Craft | Science Orbiter 1, v1 |
+| Craft | [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) |
 | Flown by | Margaret H, live sounding flight |
 | Launched | 08:22 UTC (00:22 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 1, 05:28 |
 | Recovered | 08:36 UTC (00:36 PST on 23 December); Kerbin date Year 1, Day 1, 05:47 |

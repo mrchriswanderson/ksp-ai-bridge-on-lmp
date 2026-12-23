@@ -15,4 +15,4 @@ The rule for this flight was that a crew rides only a launcher that has made the
 
 **What comes next.** The [Astronaut Complex](/ksp-ai-bridge-on-lmp/careers/01/buildings/) stays at level 1, so there is no spacewalk yet, and the career turns toward [the Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds).
 
-*Related:* [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | Crew Orbiter 1, the craft | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | [Crew Orbiter 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

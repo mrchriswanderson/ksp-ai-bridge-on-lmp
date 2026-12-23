@@ -10,7 +10,7 @@ categories: brief
 | | |
 | --- | --- |
 | Mission | Step 6, the first crewed orbit (uncrewed proof) |
-| Craft | Crew Orbiter 1, v1 |
+| Craft | [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) |
 | Flown by | Jack G, live flight |
 | Launched | 07:35 UTC (23:35 PST on 22 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 1, 04:41 |
 | Recovered | 08:16 UTC (00:16 PST on 23 December); Kerbin date Year 1, Day 1, 05:22 |

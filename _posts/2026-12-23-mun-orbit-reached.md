@@ -15,4 +15,4 @@ The flight began at 10:44 UTC (02:44 PST; Year 1, Day 5, 02:05) and used four wa
 
 **What comes next:** The lander's four research nodes cost 315 science in all. The career had 185 at the time.
 
-*Related:* [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) | Mun Orbiter A | [All craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | [All craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

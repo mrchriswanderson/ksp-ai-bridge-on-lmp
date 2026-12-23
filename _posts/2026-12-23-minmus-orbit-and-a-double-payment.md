@@ -15,4 +15,4 @@ The craft was built with two Science Jr. instruments, since each can be read onl
 
 **What comes next:** R4-391 is open for the next release. Every award should be credited once.
 
-*Related:* [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) | Minmus Orbiter M3 | [All craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | [All craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

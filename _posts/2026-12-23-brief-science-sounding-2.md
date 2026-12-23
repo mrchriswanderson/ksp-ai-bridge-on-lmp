@@ -10,7 +10,7 @@ categories: brief
 | | |
 | --- | --- |
 | Mission | Step 11, new science and two part-test contracts |
-| Craft | Science Sounding 2, v1 |
+| Craft | [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) |
 | Flown by | Margaret H, live sounding flight |
 | Launched | 12:52 UTC (04:52 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 13, 04:46 |
 | Recovered | 13:02 UTC (05:02 PST on 23 December); Kerbin date Year 1, Day 13, 05:03 |
