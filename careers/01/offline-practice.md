@@ -8,11 +8,48 @@ permalink: /careers/01/offline-practice/
 
 ## The process
 
-1. **A design is flown once offline before it flies on the server.** This is the rule for every new craft, and for every risky segment (the first ascent, the first landing, the first entry). The server flight is the one that counts.
-2. **Each run is judged against targets set before the flight.** For example: parachute fully open at least 500 m above the ground, touchdown at 8 m/s or less, g-forces at 6 or less (later restated for a single-frame peak), heat at 85 % of a part's limit or less, electric charge above zero at the parachute, parts in symmetric pairs, no part clipped into another, at most 30 parts and 18 tonnes. When a target cannot be met, the rule is to stop and report, not to widen it.
-3. **A passed run is accepted, or a failed one changes the design.** The design then goes to the server with the same build call. Before the launch: `ksp_multiplayer parts` checks every part against the server's list, and a line in the multiplayer chat tells the other player that a flight is coming.
-4. **Uncrewed before crewed.** A launcher that will carry a kerbal first flies the whole trip uncrewed on the server.
-5. **The offline game is only a rehearsal.** Parts the career has not researched may be unlocked there, so a design is built only from parts the career has (plus at most one new node).
+Career 1 is a stock career on a multiplayer server where nothing can be undone: no reverts, no quick-loads, no crew respawn. Every flight on the server is the real one; everything before it is practice in the offline game. A step goes through six stages.
+
+1. **Study (no flying).** The player who leads the step designs the craft for the goal and writes down what it needs: research nodes, buildings, part count and mass against the buildings' limits (30 parts and 18 tonnes on the first pad), delta-v for each stage against what the mission needs, and electric charge for the whole trip. The study ends with a recommendation and its open questions. Research and building purchases are decided only from a study, because both are final.
+2. **Offline run.** The player flies the whole profile in the offline game, with the exact tool calls it will use on the server, and records each result against its target: delta-v left after each burn, peak heat as a share of each part's limit, charge at each point, the landing point against the prediction, the touchdown speed. A new design, and every risky segment (the first ascent of a launcher, the first landing, the first capture at a moon, the first entry of a capsule), is flown here first.
+3. **Acceptance.** The run is read and one of three things happens: it is accepted, a changed run is ordered, or the design is dropped. Accepted means every target was met, the calls are written down in order, and the numbers the server flight will be held to are known.
+4. **The go-ahead for the server.** It carries the whole envelope: each target with the offline number beside it ("delta-v left at least 1,600; offline 1,703"), which target wins when two conflict, the contracts to accept before the first time warp, and the standing rules (no revert, how to wait for an event, part ids, pictures, times). Before the launch, `ksp_multiplayer parts` checks every part against the server's list, and a line in the multiplayer chat tells the other player that a flight is coming.
+5. **Server flight.** The player checks each target itself as it flies. If a target cannot be met, the rule is to **hold and report, never to widen the target**: a correction from outside usually arrives too late, because the craft has moved on, so the envelope has to be complete beforehand. A crew rides only a design that has already flown the same profile **uncrewed** on the server.
+6. **Result.** Science, funds, reputation, contracts completed, the offers read and anything odd are reported, the choice and its reason are written in the day's record, and the next step is named.
+
+### How targets are set and restated
+
+- A target comes from an offline number plus a margin, or from a run that failed. An entry periapsis of 47.7 km skipped back out of the air offline and 43.8 km landed, so the corridor became 32 to 40 km.
+- Targets change when the server differs from the offline game: a research node not yet bought on the server, science values the offline game does not show, a different launch time that changes the transfer's inclination, or a tool that behaves differently with a planned node.
+- **When two targets conflict, the order is written beforehand.** For a probe that stays in orbit around a moon: first, never hit the moon (periapsis above the highest peaks at every point); second, take each reading only in its situation (space high or space low); third, the delta-v and charge numbers. This order was added after the first Mun probe (below).
+
+### When a run is repeated, a go-ahead is held, or a design is dropped
+
+- **Repeated:** a target was missed but the cause is understood and a change can fix it (a part moved, a part dropped, a steeper entry), or one clean run is not proof (the build tool warned "unstable" at Mach 1.1 although the ascent held: two more ascents were ordered).
+- **Held:** a target was missed on the server, a loss is not yet understood, or a change would put an untried call or sequence on the server.
+- **Dropped:** the numbers cannot close (delta-v short, part count over the building's limit) or a cheaper path exists.
+
+### Nine examples from day 1 (UTC, 2026-12-23)
+
+| Time | What happened | What it was |
+| --- | --- | --- |
+| 07:34 to 07:36 | An uncrewed probe broke at touchdown under a single off-centre parachute. The next launch, the uncrewed proof of the first crewed orbiter, was held until its craft showed no clipped parts and an offline check passed. New rule: parachutes in symmetric pairs or one on the axis | A go-ahead held, a rule added |
+| 08:17 to 08:37 | The first crewed orbit waited 20 minutes after its uncrewed proof, until reproduction runs of the lost probe showed that the cause was not in the crewed design (0 of 5 offline landings broke) | A go-ahead held |
+| 09:22 to 09:49 | Mun flyby probe. Run 1 landed, but a science instrument reached 95 % of its heat limit. Run 2 lost two side-mounted parts to heat and skipped out of the air at a 47.7 km periapsis, and the server flight was held. Run 3 dropped the instrument, moved the batteries to a stage dropped before entry, and passed (heat max 63 %) | A run repeated twice, a part dropped |
+| 09:52 | A part-test contract (stage a decoupler at 140 to 150 km on a sub-orbital path) was accepted just before the Mun probe's launch. Staging by hand in a 10-second window on the way down would have changed the rehearsed entry, so it was refused on that flight and flown later on its own lob with a profile the server had already proven (offline 10:14, completed on the server by 10:36) | An untried sequence refused |
+| 10:05 to 10:16 | On the server, the Mun probe's entry trim could not meet both the periapsis corridor (32 to 40 km) and the landing aim. The player widened the corridor to 32 to 44 km itself and entered at 41.9 km: the probe landed intact, 28 km off. Two targets had been set without saying which wins. From then on every go-ahead states the order, and a target that cannot be met means hold | A target restated, the process changed |
+| 10:25 to 10:43 | The landing-prediction call ignored a planned, unburned manoeuvre node although its text says nodes are included (R4-389). Reproduced offline 3 of 3. The pre-burn prediction now comes from the planner that made the node, and the prediction call is read only after the burn | A bug found, a rule made |
+| 10:32 | A Mun orbiter that returns its science was dropped: about 630 m/s short on the first pad, and it would need a bigger pad and a bigger hangar or new tanks for about 100 to 130 science. The cheaper orbiter that stays and transmits flew instead (10:42 to 10:57, contract completed) | A design dropped |
+| 10:54 | A crewed Mun launcher with two solid boosters (36 parts, 75 tonnes) was dropped for a 30-part version without boosters (50.7 tonnes) that fits the current hangar and needs only the second launch pad | A design dropped |
+| 12:01 | A Minmus orbiter's offline run showed the moon periapsis drifting from 25 km to 36 km (space high) between the transfer burn and the arrival. The go-ahead now orders a second correction read after the arrival | A target restated from an offline finding |
+
+### Bugs on the way
+
+A loss or an odd tool reply does not stop the career: the flight goes on with a workaround, and the case is reproduced on a separate test server and offline, with a use case written for the fix in the next release. Day 1 examples: the touchdown loss (R4-387, not reproduced in 8 runs, closed for testing; the parachute rule stays); a part id that failed in an abort plan (R4-388: part ids are new at every launch, so a plan read before a recovery and a second roll-out pointed at a vessel that no longer existed; rule: read ids again after every roll-out); the wait that ended on any server chat line (R4-386; rule: every wait names a chat word that no one types).
+
+### The offline game is only a rehearsal
+
+Parts the career has not researched may be unlocked there, so a design is built only from parts the career has (plus at most one new node).
 
 ## Real time, day 1
 
