@@ -6,7 +6,12 @@ permalink: /careers/01/hammer-hop/
 
 # Step 2: the Hammer hop to space (this also does step 3)
 
-**Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 04:34 to 04:43 UTC   **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed
+- **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
+- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 04:34 to 04:43 UTC
+- **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
+- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+
 ## Goal
 
 Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where the game counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near Kerbin):

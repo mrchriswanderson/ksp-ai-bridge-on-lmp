@@ -6,7 +6,12 @@ permalink: /careers/01/first-crewed-orbit/
 
 # Step 6: the first crewed orbit (Crew Orbiter 1)
 
-**Flown:** 2026-12-23, success: Jebediah Kerman in orbit and home safely   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player A, on the Career 1 server, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC, the crewed flight 08:38 to 09:18 UTC   **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Flown:** 2026-12-23, success: Jebediah Kerman in orbit and home safely
+- **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
+- **Flown by:** Player A, on the Career 1 server, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC, the crewed flight 08:38 to 09:18 UTC
+- **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
+- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+
 ## Goal
 
 Put a kerbal in orbit and bring the kerbal back alive: orbit above 70 km, a de-orbit burn, a landing on the target land with no part lost, and a recovered pod, with the pilot's g-forces and the heat under the limits we set. No contract of its own asked for it: the "Orbit Kerbin!" contract had already been completed by the uncrewed probe of step 5. The reasons are the career's: it is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1.

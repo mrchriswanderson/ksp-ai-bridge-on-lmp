@@ -6,7 +6,11 @@ permalink: /careers/01/mun-probe/
 
 # Step 9: the first Mun flyby and return (Mun Probe 1)
 
-**Flown:** 2026-12-23, success: the Mun flyby recovered, landed 28 km off the aim   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 09:50 to 10:15 UTC   **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Flown:** 2026-12-23, success: the Mun flyby recovered, landed 28 km off the aim
+- **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
+- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 09:50 to 10:15 UTC
+- **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
+- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the Mun first.
 
