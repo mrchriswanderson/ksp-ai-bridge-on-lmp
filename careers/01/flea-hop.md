@@ -17,15 +17,15 @@ permalink: /careers/01/flea-hop/
 The first flight of the career, with the cheapest rocket the start parts allow: straight up on one solid booster, a parachute down, a recovery. It earns the first funds, the first science and the first reputation, and it completes the two contracts offered at the start:
 
 - **Launch our first vessel!** (done at lift-off)
-- **Gather scientific data from Kerbin.** (done once the science is recovered)
+- **Gather scientific data from [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin).** (done once the science is recovered)
 
 It is done when the craft is recovered, the two contracts above read "Completed", and science has been spent on the first tech nodes.
 
-The career starts with 25,000 funds, no science and no reputation, a 30-part, 18-tonne craft limit (level 1 buildings) and ten parts. The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in an offline practice game, a separate save on the same game install that never touches the server.
+The career starts with 25,000 funds, no science and no reputation, a 30-part, 18-tonne craft limit (level 1 buildings) and ten parts. The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in the simulator, a separate save on the same game install that never touches the server.
 
 ## The craft, and why
 
-**What the mission needs.** Contracts that ask only for a first launch and some science data from Kerbin need no orbit and no real altitude. They need a crewed pod that leaves the pad, something to measure with, and a safe landing, for as little money as possible. Ten start parts are available (Mk1 Command Pod, KV-1 reentry module, RT-5 Flea booster, Mk16 Parachute, Mystery Goo, a basic fin, a girder segment, a jetpack, a personal parachute and the AI Bridge's own onboard computer). There is no decoupler, no thermometer and no probe core yet, so the choice is small.
+**What the mission needs.** Contracts that ask only for a first launch and some science data from Kerbin need no orbit and no real altitude. They need a crewed pod that leaves the pad, something to measure with, and a safe landing, for as little money as possible. Ten start parts are available ([Mk1 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1_Command_Pod), KV-1 reentry module, [RT-5 Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) booster, [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute), [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), a [basic fin](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin), a girder segment, a jetpack, a personal parachute and the AI Bridge's own onboard computer). There is no decoupler, no thermometer and no probe core yet, so the choice is small.
 
 **The craft: Flea Hop 1** (6 parts, 2.59 tonnes with crew, 3,622 funds):
 
@@ -36,11 +36,11 @@ The career starts with 25,000 funds, no science and no reputation, a 30-part, 18
 | RT-5 "Flea" booster | below the pod | The cheapest engine; cannot be shut down once lit |
 | 3 x Mystery Goo | on the pod, at 0, 90 and 180 degrees | Three samples at three places: pad, in the air, landed. A unit at the fourth side, at -90 degrees, was refused by the build because it blocks the hatch |
 
-The build tool's numbers: delta-v 841 m/s in vacuum, 714 m/s at sea level; stages: stage 1 the Flea, stage 0 the parachute. One build warning remains: the rocket is aerodynamically unstable from Mach 0.5, because the fins were not used. The pilot's stability assist held the climb straight (pitch 87 to 89 degrees) in every flight.
+The build tool's numbers: [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 841 m/s in vacuum, 714 m/s at sea level; stages: stage 1 the Flea, stage 0 the parachute. One build warning remains: the rocket is aerodynamically unstable from Mach 0.5, because the fins were not used. The pilot's stability assist held the climb straight (pitch 87 to 89 degrees) in every flight.
 
-**Option considered: the full Flea.** At full thrust the Flea gives about 11 g at burnout on this 1.5-tonne rocket, far over the 6 g target we set. Its thrust is therefore limited to 40 % in the editor: 76.8 kN in vacuum, a thrust-to-weight ratio of 2.56 at lift-off, 5.1 at burnout, a burn of 22 seconds and about 3 g on the way up.
+**Option considered: the full Flea.** At full thrust the Flea gives about 11 g at burnout on this 1.5-tonne rocket, far over the 6 g target we set. Its thrust is therefore limited to 40 % in the editor: 76.8 kN in vacuum, a [thrust-to-weight ratio](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) of 2.56 at lift-off, 5.1 at burnout, a burn of 22 seconds and about 3 g on the way up.
 
-**Option considered: when the parachute opens.** The Mk16's "deploy altitude" can be set in the editor. The offline practice game flew the same craft three times:
+**Option considered: when the parachute opens.** The Mk16's "deploy altitude" can be set in the editor. The simulator flew the same craft three times:
 
 | | Run 1 | Run 2 | Run 3 |
 | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/k
 | --- | --- |
 | Total cost | 3,622 funds by the build tool; 3,657 paid at roll-out with Jebediah Kerman aboard (35 more than uncrewed); 3,500.57 comes back at recovery |
 | Research | None: every part is in the starting set (Mk1 Command Pod, Mk16 Parachute, RT-5 Flea, Mystery Goo) |
-| Buildings | Launch Pad and Vehicle Assembly Building at level 1 (30 parts, 18 tonnes; the craft is 6 parts, 2.59 tonnes) |
+| Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (30 parts, 18 tonnes; the craft is 6 parts, 2.59 tonnes) |
 | Also needed | A pilot, for the stability assist. In the editor: Flea thrust 40 %, parachute deploy altitude 5,000 m |
 
 ## How it is flown
@@ -149,13 +149,13 @@ Each first-time milestone also gave 2 reputation. Nothing is unexplained. The le
 
 | Node | Science | Parts it brings |
 | --- | --- | --- |
-| Engineering 101 | 5 | TD-12 Decoupler, 2HOT Thermometer, Communotron 16-S, Communotron 16 |
-| Basic Rocketry | 5 | RT-10 "Hammer", LV-T45 "Swivel", FL-T100 tank |
-| Survivability | 15 | Heat shields (0.625 m, 1.25 m), PresMat Barometer, small radiator, 1.25 m service bay, LT-05 micro landing strut, Mk12-R drogue, Mk2-R radial parachute |
+| Engineering 101 | 5 | [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler), [2HOT Thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer), [Communotron 16-S](https://wiki.kerbalspaceprogram.com/wiki/Communotron_16-S), Communotron 16 |
+| Basic Rocketry | 5 | [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster), [LV-T45 "Swivel"](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine), FL-T100 tank |
+| Survivability | 15 | [Heat shields](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) (0.625 m, 1.25 m), [PresMat Barometer](https://wiki.kerbalspaceprogram.com/wiki/PresMat_Barometer), small radiator, 1.25 m service bay, LT-05 micro landing strut, [Mk12-R](https://wiki.kerbalspaceprogram.com/wiki/Mk12-R_Radial-Mount_Drogue_Chute) drogue, [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) radial parachute |
 
-4.5 science is left. The first probe core, the Stayputnik, is in **Basic Science** (45 science), behind Engineering 101 and Survivability: 40.5 science more is needed. Researching a node unlocks its parts with no unlock fee. In a stock career every part also has a one-time "entry cost" in funds after its node is researched; the server setting BypassEntryPurchaseAfterResearch is on, so that fee is skipped (see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)). It is only the unlock fee that is skipped: every craft still pays the normal price of its parts, when it rolls out to the pad.
+4.5 science is left. The first probe core, the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), is in **Basic Science** (45 science), behind Engineering 101 and Survivability: 40.5 science more is needed. Researching a node unlocks its parts with no unlock fee. In a stock career every part also has a one-time "entry cost" in funds after its node is researched; the server setting BypassEntryPurchaseAfterResearch is on, so that fee is skipped (see the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/)). It is only the unlock fee that is skipped: every craft still pays the normal price of its parts, when it rolls out to the pad.
 
-## What we learned in the offline practice game
+## What we learned in the simulator
 
 What the practice flights taught us:
 

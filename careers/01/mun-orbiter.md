@@ -14,33 +14,33 @@ permalink: /careers/01/mun-orbiter/
 
 ## Goal
 
-Put an uncrewed probe into a low orbit around the Mun (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance 19,125 funds; 70,550 in all with 3 science and 5.5 reputation), which appeared right after the flyby of step 9. The orbiter stays at the Mun: it is not meant to come back.
+Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance 19,125 funds; 70,550 in all with 3 science and 5.5 reputation), which appeared right after the flyby of step 9. The orbiter stays at the Mun: it is not meant to come back.
 
-It needs no new research and no new building: the Launch Pad at level 1 is enough.
+It needs no new research and no new building: the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
 ## The craft, and why
 
-**Mun Orbiter A** (28 parts, 17.23 tonnes, 14,360 funds; delta-v 5,962 m/s in vacuum: Thumper 909, Swivel 1,741, Terrier 3,311; lift-off thrust-to-weight 1.26), from the top:
+**Mun Orbiter A** (28 parts, 17.23 tonnes, 14,360 funds; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 5,962 m/s in vacuum: [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) 909, [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) 1,741, [Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine) 3,311; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.26), from the top:
 
 | Part | Role |
 | --- | --- |
-| Stayputnik probe core and Small Inline Reaction Wheel | Control and pointing |
-| SC-9001 Science Jr., 2HOT thermometer, Mystery Goo, Communotron 16 antenna | The science, and the radio to send it |
-| FL-T400 tank and LV-909 "Terrier" | The third stage |
-| 4 x Z-100 batteries, on the Terrier tank | 410 units of electric charge: the radio is the hungry part |
-| TD-12 decoupler, 2 x FL-T400, LV-T45 Swivel | The second stage |
+| [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik) probe core and [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel) | Control and pointing |
+| [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), [2HOT thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer), [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), [Communotron 16](https://wiki.kerbalspaceprogram.com/wiki/Communotron_16) antenna | The science, and the radio to send it |
+| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "Terrier" | The third stage |
+| 4 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries, on the Terrier tank | 410 units of electric charge: the radio is the hungry part |
+| [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler, 2 x FL-T400, LV-T45 Swivel | The second stage |
 | TD-12 decoupler, BACC Thumper (limited to 85 %) | The first stage |
-| 10 AV-T1 winglets | Stability, as in step 9 |
+| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | Stability, as in step 9 |
 
 **Why this craft.** Mun Probe 1's ascent used about 4,010 m/s and left 1,139 m/s in orbit. This craft has about 1,950 m/s in orbit. A Mun orbit needs the transfer (857 m/s), a correction (about 25) and the capture (about 300): about 1,180 m/s, with about 770 m/s of margin. All the parts were already in hand.
 
-**The option we rejected: a probe that comes home.** It would need about 1,770 m/s in orbit, about 630 m/s more than the Mun Probe 1 stack has, plus the shield, decoupler and parachutes (0.5 tonnes, 5 parts). That means Launch Pad level 2 (50,000 funds) and probably the Vehicle Assembly Building level 2 (225,000), or the Fuel Systems research (90 science). It would return an estimated 100 to 130 science against about 40 to 45 for the orbiter. Not worth a building or a node.
+**The option we rejected: a probe that comes home.** It would need about 1,770 m/s in orbit, about 630 m/s more than the Mun Probe 1 stack has, plus the shield, decoupler and parachutes (0.5 tonnes, 5 parts). That means Launch Pad level 2 (50,000 funds) and probably the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 2 (225,000), or the Fuel Systems research (90 science). It would return an estimated 100 to 130 science against about 40 to 45 for the orbiter. Not worth a building or a node.
 
 **What an orbiter cannot do.** Science Jr., thermometer and Goo each read one subject for the whole low orbit ("in space near the Mun"), not one per region. A region-by-region survey needs a different instrument (the GRAVMAX, from the Advanced Science Tech node, not yet researched).
 
-**A fix for every returning probe.** The first Mun probe ran out of electric charge 10 km above the ground. A test in the offline practice game put two Z-100 batteries on the probe core: at entry, peak g 3.6, heat max 64.3 %, charge 193 of 210 at 157 m above the ground. Two batteries on the core are now standard for every returning probe.
+**A fix for every returning probe.** The first Mun probe ran out of electric charge 10 km above the ground. A test in the simulator put two Z-100 batteries on the probe core: at entry, peak g 3.6, heat max 64.3 %, charge 193 of 210 at 157 m above the ground. Two batteries on the core are now standard for every returning probe.
 
-**The offline practice run** (the same craft, in a separate save with every part unlocked): orbit 81.3 by 78.6 km, a transfer burn of 861 m/s, a Mun orbit of 46.7 by 46.6 km after a 271 m/s capture, and the three experiments sent one at a time: Materials Study 157.4 units of charge, Goo 61.2, Temperature Scan 48.9, leaving 118 of 410. The margin on charge was thin (410 against 330 needed). The practice game shows no science values, so those had to be read on the server.
+**The simulator run** (the same craft, in a separate save with every part unlocked): orbit 81.3 by 78.6 km, a transfer burn of 861 m/s, a Mun orbit of 46.7 by 46.6 km after a 271 m/s capture, and the three experiments sent one at a time: Materials Study 157.4 units of charge, Goo 61.2, Temperature Scan 48.9, leaving 118 of 410. The margin on charge was thin (410 against 330 needed). The simulator shows no science values, so those had to be read on the server.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-a-vab-side.png" alt="Mun Orbiter A in the Vehicle Assembly Building, seen from the side">
@@ -60,7 +60,7 @@ Craft file: [Mun-Orbiter-A.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orb
 | --- | --- |
 | Total cost | 14,360 funds, paid at roll-out |
 | Research | 198 science: the same eight nodes as Mun Probe 1, including Advanced Rocketry (45; the Terrier) |
-| Buildings | Vehicle Assembly Building level 1 (28 of 30 parts); Launch Pad level 1 (17.23 tonnes of 18). Mission Control and Tracking Station level 2 for the transfer, the correction and the capture (manoeuvre nodes) |
+| Buildings | Vehicle Assembly Building level 1 (28 of 30 parts); Launch Pad level 1 (17.23 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the transfer, the correction and the capture ([manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. The contract "Science data from space around the Mun" accepted before launch |
 
 ## How it is flown
@@ -70,9 +70,9 @@ On the Career 1 server, Player B alone, after Player A's flight of the same hour
 | Phase | What happened |
 | --- | --- |
 | Ascent | `ksp_ascent` to 80 km. Orbit 81.3 by 78.6 km, inclination 3.51, 1,957 m/s left, heat max 33.6 % |
-| Transfer | `ksp_vessels` target the Mun, `ksp_plan` with `transfer` and a periapsis of 40 km: a node of 857.7 m/s (burned with warp), and a 14.1 m/s plane correction |
+| Transfer | `ksp_vessels` target the Mun, `ksp_plan` with `transfer` and a [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) of 40 km: a node of 857.7 m/s (burned with warp), and a 14.1 m/s plane correction |
 | Correction | After the burn, `ksp_plan` with `correct`, `body=Mun`, `periapsis_km=40` re-aimed it: 14.5 m/s. Mun periapsis 40.2 km, a polar pass. 1,083 m/s left |
-| Warps | To 60 seconds before the node, then to the Mun's sphere of influence (2,228.8 km from the Mun), with the probe core set to hibernate while warping. The announced end of the second warp was 700 seconds off |
+| Warps | To 60 seconds before the node, then to the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) (2,228.8 km from the Mun), with the probe core set to hibernate while warping. The announced end of the second warp was 700 seconds off |
 | Capture | `ksp_plan` with `circularize` at the periapsis: 269.5 m/s. Orbit **40.4 by 40.3 km**, inclination 84.93 (polar), period 2,900 s, 812 m/s left. A first: orbit of the Mun |
 | Science | Read before sending, in the Midlands: Materials Study 75 recovered / 26.2 if sent; Temperature Scan 24 / 12; Goo 30 / 9 |
 | Sends | Charge 390.6 before; Materials Study first, then Goo, then Temperature Scan: 267.5 used, 123 left |
@@ -86,7 +86,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | Flight time (s) | UTC | Command | What happened |
 | --- | --- | --- | --- |
 | 0 | 10:44:09 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
-| 50 | 10:45:00 | Staging | The Thumper flamed out; stage 1 auto-staged |
+| 50 | 10:45:00 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
 | 112 | 10:46:03 | Coast | The craft turned 33 degrees off the airflow with the engine off, and was steered back with the Swivel at 20 % |
 | 165 | 10:46:56 | Situation | Flying to sub-orbital |
 | 198 | 10:47:28 | Staging | The Swivel flamed out; stage 0 auto-staged |
@@ -127,9 +127,9 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 10:54:47 | Contract reward (Science data from space around the Mun; its advance of 19,125 was paid at 10:20:44, when the contract was accepted) | +51,425 |
 | | **Net for the step** | **+62,025** |
 
-## What we learned in the offline practice game
+## What we learned in the simulator
 
-The offline practice run and the battery test are described above. They showed that the charge margin was thin (410 against 330 needed) and that two batteries on the probe core are standard for every returning probe. The practice game shows no science values, so those were read on the server (below).
+The simulator run and the battery test are described above. They showed that the charge margin was thin (410 against 330 needed) and that two batteries on the probe core are standard for every returning probe. The simulator shows no science values, so those were read on the server (below).
 
 ## What went wrong on the server, and what we learned
 

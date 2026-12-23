@@ -14,42 +14,42 @@ permalink: /careers/01/test-hops/
 
 ## Goal
 
-Earn funds and science with no crew at risk. With the first probe core researched (the Stayputnik, from Basic Science), the career can fly uncrewed. This step uses a single throw-away rocket stack, built from the parts the career has, to complete **part-test contracts**: contracts that pay when a named part is used in a named situation.
+Earn funds and science with no crew at risk. With the first probe core researched (the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), from Basic Science), the career can fly uncrewed. This step uses a single throw-away rocket stack, built from the parts the career has, to complete **part-test contracts**: contracts that pay when a named part is used in a named situation.
 
 | Contract | What it asks | Pays on completion |
 | --- | --- | --- |
-| Test RT-10 "Hammer" Solid Fuel Booster in flight over Kerbin | Stage the Hammer at 30,000 to 36,000 m, at 100 to 270 m/s | 22,500 funds, 6 reputation, 3 science |
-| Test Mk2-R Radial-Mount Parachute in flight over Kerbin | Stage the radial parachute at 8 to 11 km, at 180 to 270 m/s | 28,125 funds, 8 reputation, 4 science |
-| Test Mk12-R Radial-Mount Drogue Chute in flight over Kerbin | Stage the drogue at 2,000 to 10,000 m, at 240 to 410 m/s | 22,500 funds, 6 reputation, 3 science |
+| Test [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) Solid Fuel Booster in flight over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin) | Stage the Hammer at 30,000 to 36,000 m, at 100 to 270 m/s | 22,500 funds, 6 reputation, 3 science |
+| Test [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) Radial-Mount Parachute in flight over Kerbin | Stage the radial parachute at 8 to 11 km, at 180 to 270 m/s | 28,125 funds, 8 reputation, 4 science |
+| Test [Mk12-R](https://wiki.kerbalspaceprogram.com/wiki/Mk12-R_Radial-Mount_Drogue_Chute) Radial-Mount Drogue Chute in flight over Kerbin | Stage the drogue at 2,000 to 10,000 m, at 240 to 410 m/s | 22,500 funds, 6 reputation, 3 science |
 
 The step also carries science for the recovery, and ends with a second craft, Science Hop 1, that carries a science instrument.
 
 It is done when the probe is recovered and the three part-test contracts in the table (the Hammer, the Mk2-R radial parachute and the Mk12-R drogue) read "Completed".
 
-**Held back: the Flea haul.** A fourth contract, "Haul RT-5 Flea Solid Fuel Booster into flight above Kerbin" (carry it to 56,000 to 61,000 m at 120 to 260 m/s), was accepted too, but never flown. See "What went wrong".
+**Held back: the Flea haul.** A fourth contract, "Haul [RT-5 Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) Solid Fuel Booster into flight above Kerbin" (carry it to 56,000 to 61,000 m at 120 to 260 m/s), was accepted too, but never flown. See "What went wrong".
 
 ## The craft, and why
 
 **What the mission needs.** The Hammer must be staged at about 32 km while still rising at a speed in the window, and the radial parachute at about 9 km on the way down. One Hammer cannot reach 30 km: the drag low in the air near Mach 1 takes the energy. So the craft is a stack of three Hammers, each dropped when it is spent, and the one under test is staged near the top of the climb. On top sits a light probe group that comes down alone under parachutes and is recovered.
 
-**Test Hop 1** (30 of the 30 parts the Vehicle Assembly Building allows at level 1, 7.78 tonnes, 5,024 funds), from the top:
+**Test Hop 1** (30 of the 30 parts the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) allows at level 1, 7.78 tonnes, 5,024 funds), from the top:
 
 | Part | Role |
 | --- | --- |
 | Stayputnik probe core | Control. No reaction wheel and no top attachment point |
 | RT-5 "Flea" booster, carried empty | Carried for the haul contract |
-| Z-100 battery | Electric charge for the long descent (the core alone holds 10 units, and drains about 0.03 a second) |
+| [Z-100 battery](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) | Electric charge for the long descent (the core alone holds 10 units, and drains about 0.03 a second) |
 | Mk12-R drogue chute and two Mk2-R radial parachutes | The descent: the drogue first, the two radials 1.5 to 2.5 seconds later |
-| TD-12 decoupler | Drops the spent test Hammer |
+| [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler | Drops the spent test Hammer |
 | RT-10 "Hammer" booster, 64 units of fuel, 4 fins | The part under test, staged at about 32 km |
 | TD-12 decoupler | Drops the main Hammer |
 | RT-10 "Hammer" booster, full (375 units), 8 fins | The main burn |
 | TD-12 decoupler | Drops the kick Hammer |
 | RT-10 "Hammer" booster, 150 units, 4 fins | The kick at lift-off |
 
-Stages, top of the list last: the kick Hammer; the decoupler and the main Hammer; the decoupler and the test Hammer; the decoupler; the drogue; the radial parachutes. For the flights that carried science, a Mystery Goo and a thermometer were added to the probe group. No stability assist: the stack held its heading without it, even though the build tool warns that it is aerodynamically unstable.
+Stages, top of the list last: the kick Hammer; the decoupler and the main Hammer; the decoupler and the test Hammer; the decoupler; the drogue; the radial parachutes. For the flights that carried science, a [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and a thermometer were added to the probe group. No stability assist: the stack held its heading without it, even though the build tool warns that it is aerodynamically unstable.
 
-**The craft was flown thirteen times in an offline practice game first** (a separate save on the same game install, with every part unlocked and no server). The runs that decided the design:
+**The craft was flown thirteen times in the simulator first** (a separate save on the same game install, with every part unlocked and no server). The runs that decided the design:
 
 | Run | What was flown | What it showed |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ Stages, top of the list last: the kick Hammer; the decoupler and the main Hammer
 | 5 | Added a decoupler, the drogue, a battery, hibernate while warping; two fins on the main Hammer | The stack tumbled: apex 2.6 km. Fix: 8 fins on the main Hammer, 4 on the test Hammer |
 | 6 | Stable, but the fins drag | Apex 28 km. Fix: the kick Hammer from 100 to 150 units |
 | 7 | The final design | Staged at 31,901 m and 263.7 m/s, only 6 m/s under the limit of 270. The next burn went unstable in the thin air |
-| 8 | Descent from the apex with the spent Hammer dropped | The two parachute stage calls were refused: the game does not allow a second staging within 0.56 s. Staged by hand: drogue at 8,926 m and 245 m/s (1.3 g), radials at 8,350 m and 215 m/s (3.1 g). Landed at about 3 m/s |
+| 8 | Descent from the apex with the spent Hammer dropped | The two parachute stage calls were refused: the game does not allow a second [staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) within 0.56 s. Staged by hand: drogue at 8,926 m and 245 m/s (1.3 g), radials at 8,350 m and 215 m/s (3.1 g). Landed at about 3 m/s |
 | 9 to 12 | Different fins and fuel, and a lighter single-Hammer hop for the Flea haul | A single Hammer reaches 8.8 km. The Flea stack never got above 42 km (the haul needs 56 to 61 km) |
 | 13 | A clean run, with the science added | Hammer staged at 32,303 m and 170 m/s, radial at 8,560 m and 229 m/s, touchdown about 3 m/s. Every target met. This is the flight the server flights repeat |
 
@@ -98,8 +98,8 @@ Craft files: [Test-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-
 | | Test Hop 1 | Science Hop 1 |
 | --- | --- | --- |
 | Total cost | 5,024 funds by the build tool, and 5,024 paid at each roll-out | 5,913 funds by the build tool and at roll-out; 3,867 comes back at recovery |
-| Research | 70 science: Engineering 101 (5; TD-12 decoupler), Basic Rocketry (5; Hammer), Survivability (15; Mk12-R drogue, Mk2-R parachute), Basic Science (45; Stayputnik probe core, Z-100 battery) | The same 70, and from them the SC-9001 Science Jr. (Basic Science) and the PresMat Barometer (Survivability) |
-| Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); Launch Pad level 1 (7.78 tonnes of 18). Mission Control level 2, to hold the part-test contracts | Vehicle Assembly Building at 30 parts; Launch Pad (7.49 tonnes) |
+| Research | 70 science: Engineering 101 (5; TD-12 decoupler), Basic Rocketry (5; Hammer), Survivability (15; Mk12-R drogue, Mk2-R parachute), Basic Science (45; Stayputnik probe core, Z-100 battery) | The same 70, and from them the [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.) (Basic Science) and the [PresMat Barometer](https://wiki.kerbalspaceprogram.com/wiki/PresMat_Barometer) (Survivability) |
+| Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (7.78 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2, to hold the part-test contracts | Vehicle Assembly Building at 30 parts; Launch Pad (7.49 tonnes) |
 | Also needed | No crew. The contracts accepted before launch (Hammer test, Mk2-R test, drogue test); the probe core set to hibernate while warping | No crew. The temperature-survey contract was accepted, but is not needed to build |
 
 ## How it is flown
@@ -207,7 +207,7 @@ The jumps include what the other player earned in the same hours, and the two co
 
 A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (three landed thermometer readings about 850 km from the pad; 29,706 funds in advance, 111,210 in all, 9 science), was accepted before Science Hop 1 and held for a probe that can land.
 
-**Research afterwards.** With 67.1 science, Player A researched **Flight Control** (45 science): the Small Inline Reaction Wheel, the KV-2 "Pea" reentry module and two winglets. The reaction wheel is the part the uncrewed stacks have been missing. 22.1 science is left; **Stability** (18) is next.
+**Research afterwards.** With 67.1 science, Player A researched **Flight Control** (45 science): the [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel), the KV-2 "Pea" reentry module and two [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet). The reaction wheel is the part the uncrewed stacks have been missing. 22.1 science is left; **Stability** (18) is next.
 
 ### The server's funds record
 
@@ -231,7 +231,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 06:36:45 | Recovering the craft | +3,867 |
 | | **Net for the step** | **+113,502** |
 
-## What we learned in the offline practice game
+## What we learned in the simulator
 
 - **The Flea haul cannot be flown with this stack.** The practice runs showed that the stack tumbles whenever the top Hammer burns with the Flea group on it, so the haul was not flown on the server either. It is held until a launcher can steer (a reaction wheel, researched at the end of this step).
 - **A thin margin in the first design.** The run-7 staging was 6 m/s under the limit, so we staged the server flights at a height that leaves room.

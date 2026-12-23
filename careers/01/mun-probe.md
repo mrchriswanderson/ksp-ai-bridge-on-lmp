@@ -12,49 +12,49 @@ permalink: /careers/01/mun-probe/
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the Mun first.
+Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) first.
 
 ## Goal
 
-An uncrewed flyby of the Mun on a **free return**: the probe leaves Kerbin, passes the Mun, and the Mun's gravity throws it back so that it falls into Kerbin's atmosphere without another big burn. It takes two science readings "in space high over the Mun", and is recovered on Kerbin, so the readings pay in full.
+An uncrewed flyby of the Mun on a **[free return](https://en.wikipedia.org/wiki/Free-return_trajectory)**: the probe leaves [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin), passes the Mun, and the Mun's gravity throws it back so that it falls into Kerbin's atmosphere without another big burn. It takes two science readings "in space high over the Mun", and is recovered on Kerbin, so the readings pay in full.
 
 No contract asked for this. A matching one ("Science data from space around the Mun", 70,550 funds in all) appeared only after the flight. The reward came from science and from three **first-time awards**: first flyby of the Mun, first escape from Kerbin, and first return from a flyby.
 
 ## The craft, and why
 
-**Mun Probe 1** (30 parts, 17.72 tonnes of the 18-tonne pad limit, 14,560 funds, about 5,150 m/s of delta-v in vacuum), from the top:
+**Mun Probe 1** (30 parts, 17.72 tonnes of the 18-tonne pad limit, 14,560 funds, about 5,150 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in vacuum), from the top:
 
 | Part | Role |
 | --- | --- |
-| Stayputnik probe core | Control. Only 10 units of charge of its own |
-| Small Inline Reaction Wheel | Points every burn and the entry |
-| SC-9001 Science Jr. | The Materials Study |
-| 2HOT thermometer | The Temperature Scan |
-| 1.25 m heat shield and a TD-12 decoupler | The entry end of the probe |
-| A symmetric pair of Mk2-R parachutes | On the Science Jr. |
-| FL-T400 tank and LV-909 "Terrier" | The third stage, from **Advanced Rocketry** (45 science, bought by Player B at 08:37 UTC). The vacuum stage is what makes a Mun trip cheap |
-| 4 x Z-100 batteries | On the Terrier tank: 410 units of charge in all, dropped with the tank before entry. Electrics (90 science) is not yet researched, so there are no solar panels |
-| 2 x FL-T400 and the LV-T45 Swivel | The second stage |
-| BACC Thumper, thrust limited to 85 % | The first stage |
-| 12 AV-T1 winglets | On the Thumper, the lowest tank and the Terrier tank, for stability at Mach 0.5 to 1.3 |
+| [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik) probe core | Control. Only 10 units of charge of its own |
+| [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel) | Points every burn and the entry |
+| [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.) | The Materials Study |
+| [2HOT thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer) | The Temperature Scan |
+| 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) and a [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler | The entry end of the probe |
+| A symmetric pair of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes | On the Science Jr. |
+| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Player B at 08:37 UTC). The vacuum stage is what makes a Mun trip cheap |
+| 4 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries | On the Terrier tank: 410 units of charge in all, dropped with the tank before entry. Electrics (90 science) is not yet researched, so there are no solar panels |
+| 2 x FL-T400 and the LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
+| BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster), thrust limited to 85 % | The first stage |
+| 12 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | On the Thumper, the lowest tank and the Terrier tank, for stability at Mach 0.5 to 1.3 |
 
 Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the pod separates); the parachutes. Delta-v: Thumper 876, Swivel 1,621, Terrier 2,600 in the first practice run. No Pad 2 was needed (17.72 tonnes is under 18) and no VAB 2 (30 parts is exactly the limit).
 
 **Built from the lessons of the day:** parachutes in a symmetric pair, never one off-centre; shield first at entry; the reaction wheel to point every burn; a limit on the Thumper's thrust, after a full-power Thumper tumbled at Mach 1 in earlier designs.
 
-**Three offline practice runs came first** (an offline practice game with every part unlocked; it does not track science, so the values were read on the server):
+**Three simulator runs came first** (a separate save with every part unlocked and no server; it does not track science, so the values were read on the server):
 
 | Run | Craft | What it showed |
 | --- | --- | --- |
-| 1 | 29 parts, 17.76 t, 15,190 funds; Goo and thermometer on the Science Jr., 2 solar panels | A plain transfer burn (857.5 m/s) gave a Mun pass that **does not return** (Kerbin periapsis 11,400 km after the Mun). A hand-placed prograde correction of 21 m/s, 10 minutes after the burn, gave a Kerbin periapsis of 23.5 km after the Mun. The Goo reached 95 % of its heat limit, and charge ran flat (the panels gave 0.047 a second at 11 % exposure while the craft tumbled) |
+| 1 | 29 parts, 17.76 t, 15,190 funds; Goo and thermometer on the Science Jr., 2 solar panels | A plain transfer burn (857.5 m/s) gave a Mun pass that **does not return** (Kerbin [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 11,400 km after the Mun). A hand-placed prograde correction of 21 m/s, 10 minutes after the burn, gave a Kerbin periapsis of 23.5 km after the Mun. The Goo reached 95 % of its heat limit, and charge ran flat (the panels gave 0.047 a second at 11 % exposure while the craft tumbled) |
 | 2 | 30 parts, 17.76 t; a battery added, the Goo moved up | The same free-return recipe, but the trim was set after the first periapsis, so the warp ran into the air with no trim flown. The entry periapsis was 47.7 km, the planner said "would skip back out", and it was flown anyway: the Goo and a battery on the side of the Science Jr. burned off at 47.9 km and the craft skipped out. **Parts beside a 1.25 m shield do not stay in its wake at 3 km/s. Entry periapsis must be 30 to 44 km to land** |
-| 3 | 30 parts, 17.72 t, 14,550 funds; no Goo; batteries on the Terrier tank | Passed. Orbit 79.6 by 78.5 km, transfer 856.8 m/s, free-return node 22.4 m/s (Mun pass 2,192 km, exit periapsis 69 km), entry trim 97.6 m/s, entry 2,985 m/s, heat max 63.1 %, 2.4 g, touchdown 3.2 m/s, 11 km west of the prediction. About 17.8 hours of game time |
+| 3 | 30 parts, 17.72 t, 14,550 funds; no Goo; batteries on the Terrier tank | Passed. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 79.6 by 78.5 km, transfer 856.8 m/s, free-return node 22.4 m/s (Mun pass 2,192 km, exit periapsis 69 km), entry trim 97.6 m/s, entry 2,985 m/s, heat max 63.1 %, 2.4 g, touchdown 3.2 m/s, 11 km west of the prediction. About 17.8 hours of game time |
 
 **The recipe for the free return** (the numbers shift with the launch time; the rule is what counts):
 
 1. Target the Mun, `ksp_plan` with `transfer` (about 857 m/s), and burn it.
-2. Add a prograde node about 600 seconds after the burn (`ksp_node add in_seconds=600 prograde=P`) and read the result for each P: in run 3, 12 m/s gave a Mun pass of 733 km and an exit periapsis of 1,572 km; 15 gave 1,174 and 586; 18 gave 1,600 and 213; 20.5 gave 1,937 and 90; 22.4 gave 2,181 km and 68 km; 23.2 missed the Mun's sphere of influence. **Raise P until the Kerbin periapsis after the Mun is under 70 km**, then trim in 0.5 m/s steps.
-3. After the Mun, at the apoapsis, a correction burn aimed at the landing area: `ksp_plan correct` with `body=Kerbin`, a latitude and longitude, `aim_within_km` 400 and a periapsis corridor of 32 to 44 km (a corridor of 32 to 40 km with a tight aim was refused or missed by 59 km).
+2. Add a prograde node about 600 seconds after the burn (`ksp_node add in_seconds=600 prograde=P`) and read the result for each P: in run 3, 12 m/s gave a Mun pass of 733 km and an exit periapsis of 1,572 km; 15 gave 1,174 and 586; 18 gave 1,600 and 213; 20.5 gave 1,937 and 90; 22.4 gave 2,181 km and 68 km; 23.2 missed the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). **Raise P until the Kerbin periapsis after the Mun is under 70 km**, then trim in 0.5 m/s steps.
+3. After the Mun, at the [apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit), a correction burn aimed at the landing area: `ksp_plan correct` with `body=Kerbin`, a latitude and longitude, `aim_within_km` 400 and a periapsis corridor of 32 to 44 km (a corridor of 32 to 40 km with a tight aim was refused or missed by 59 km).
 4. Warp to the periapsis, separate the pod, `ksp_land` with `deorbit=false` and `stage=true`.
 
 <figure>
@@ -75,12 +75,12 @@ Craft file: [Mun-Probe-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe
 | --- | --- |
 | Total cost | 14,560 funds, paid at roll-out; 4,452 comes back at recovery |
 | Research | 198 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20), Flight Control (45), Stability (18), and Advanced Rocketry (45; the LV-909 "Terrier" engine and the FL-T400 tank) |
-| Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); Launch Pad level 1 (17.72 tonnes of 18). Mission Control and Tracking Station level 2 for the transfer and the correction burns (manoeuvre nodes) |
+| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (17.72 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the transfer and the correction burns ([manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. No contract needed: the readings were taken for their science |
 
 ## How it is flown
 
-On the Career 1 server, Player B alone (Player A was working offline). **Every warp was announced in the multiplayer chat with its end time**, and made only while the other player was not in an ascent, burn, entry or landing. Every wait carried the extra condition described in [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/).
+On the Career 1 server, Player B alone (Player A was working in the simulator). **Every warp was announced in the multiplayer chat with its end time**, and made only while the other player was not in an ascent, burn, entry or landing. Every wait carried the extra condition described in [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/).
 
 | Phase | What happened (game time UT in seconds) |
 | --- | --- |
@@ -105,7 +105,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | Flight time (s) | UTC | Command | What happened |
 | --- | --- | --- | --- |
 | 0 | 09:51:25 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off |
-| 49 | 09:52:15 | Staging | The Thumper flamed out; stage 3 auto-staged |
+| 49 | 09:52:15 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged |
 | 109 | 09:53:15 | Staging | The Swivel flamed out; stage 2 auto-staged |
 | 176 | 09:54:22 | Situation | Flying to sub-orbital |
 | 262 | 09:55:48 | Situation | Sub-orbital to orbit |
@@ -161,7 +161,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 10:14:27 | Recovering the craft | +4,452 |
 | | **Net for the step** | **+127,092** |
 
-## What we learned in the offline practice game
+## What we learned in the simulator
 
 - **The Goo** reached 95 % of its heat limit in the first practice run and was destroyed in the second, so we left it off the server craft. No Goo reading was taken.
 

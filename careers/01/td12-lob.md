@@ -14,11 +14,11 @@ permalink: /careers/01/td12-lob/
 
 ## Goal
 
-Complete the contract **Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin**: stage a TD-12 decoupler between 140 and 150 km, on a sub-orbital path. It had been held since 04:10 UTC because no craft type could do it. The reward: 49,500 funds, 10.9 reputation and 6 science.
+Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler on a sub-orbital trajectory over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler between 140 and 150 km, on a sub-orbital path. It had been held since 04:10 UTC because no craft type could do it. The reward: 49,500 funds, 10.9 reputation and 6 science.
 
 ## The craft, and why
 
-**TD12 Lob** is Science Orbiter 1 of step 5 rebuilt as a lob (30 parts, 16.105 tonnes, 14,455 funds; delta-v 3,904 m/s; "barely stable"): probe core, reaction wheel, Science Jr., a **symmetric pair** of Mk2-R parachutes, a Z-100 battery, thermometer and Mystery Goo, the heat shield, then **the TD-12 that is under test** (it is the pod's decoupler), 5 FL-T200 tanks, 6 winglets and 2 fins, the Swivel, a second TD-12, the Thumper limited to 85 % with 4 winglets. It reuses a profile already proven on the server.
+**TD12 Lob** is Science Orbiter 1 of step 5 rebuilt as a lob (30 parts, 16.105 tonnes, 14,455 funds; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,904 m/s; "barely stable"): probe core, reaction wheel, [Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), a **symmetric pair** of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes, a [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) battery, thermometer and [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), the [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29), then **the TD-12 that is under test** (it is the pod's decoupler), 5 [FL-T200](https://wiki.kerbalspaceprogram.com/wiki/FL-T200_Fuel_Tank) tanks, 6 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) and 2 fins, the [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine), a second TD-12, the [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) limited to 85 % with 4 winglets. It reuses a profile already proven on the server.
 
 **Option dropped: the Thumper contract.** A second contract, to stage the Thumper at 80 to 90 km, was tried with a stack that carried the empty Thumper under the Swivel. It tumbled (the nose 93 degrees off the airflow at 80 seconds) and hit the ground at 137 seconds. A 1.5-tonne dead booster under the Swivel makes the stack unstable. That contract needs a craft of its own.
 
@@ -42,18 +42,18 @@ Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.cra
 | --- | --- |
 | Total cost | 14,455 funds by the build tool, paid at roll-out; 5,382 comes back at recovery |
 | Research | 153 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; BACC Thumper and FL-T200 tanks), Flight Control (45; reaction wheel), Stability (18; winglets) |
-| Buildings | Vehicle Assembly Building at level 1 at its limit (30 parts); Launch Pad level 1 (16.1 tonnes of 18). Mission Control level 2 and Tracking Station level 2 for the aiming burn (a manoeuvre node) |
+| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (16.1 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the aiming burn (a [manoeuvre node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. The TD-12 contract accepted before launch |
 
 ## How it is flown
 
-1. The whole ascent is one flight plan: the Thumper out at 49.5 seconds; the Swivel at 70 % throttle until the apoapsis passes 265,000 m (cut-off at 136.8 seconds, apoapsis 265.3 km, 696 m/s left).
+1. The whole ascent is one flight plan: the Thumper out at 49.5 seconds; the Swivel at 70 % throttle until the [apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) passes 265,000 m (cut-off at 136.8 seconds, apoapsis 265.3 km, 696 m/s left).
 2. Warp to 30 seconds before the apoapsis (242.6 seconds of game time, announced in the chat). A prograde node of 85 m/s, 22 seconds ahead, aims the fall at the grasslands. **The prediction tool did not include the unburned node** (it showed a landing on mountains), so the prediction is read again after the burn: -0.187 / -77.754, inside the planned envelope.
 3. The test plan: wait until the altitude is below 146,000 m and the vertical speed below -1 m/s, stage the decoupler, then `ksp_land` with `deorbit=false`. The TD-12 fired at 632.7 seconds, at 146 km, falling and sub-orbital. The contract completed there.
 4. Entry at 1,536 m/s; the parachutes semi-open at 12.3 km and 404 m/s (7.9 g), fully open 999 m above ground at 82 m/s.
 5. Landing at 3.2 m/s on the grasslands at 0.181 / -77.747. Recovered at 10:36:08.
 
-The same flight plan was first flown in the offline practice game (a separate save): TD-12 staged at 146 km, landing at 3.3 m/s.
+The same flight plan was first flown in the simulator (a separate save): TD-12 staged at 146 km, landing at 3.3 m/s.
 
 ## The flight, command by command
 
@@ -68,7 +68,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Two flight plan
 | 141 to 357 | 10:24:06 to 10:24:11 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time |
 | 388 to 394 | 10:24:17 to 10:24:22 | `ksp_node` | The aiming node is set (twice) |
 | 406 | 10:24:34 | `ksp_execute_node` | 85 m/s prograde |
-| 422 | 10:24:50 | Program ended | Burn done: 85 m/s, residual 0.016. Orbit 265.3 km by minus 596.4 km (a lob that falls into the atmosphere) |
+| 422 | 10:24:50 | Program ended | Burn done: 85 m/s, residual 0.016. [Orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 265.3 km by minus 596.4 km (a lob that falls into the atmosphere) |
 | 425 | 10:24:53 | Second plan, step 1 | Waits for an altitude below 146,000 m and a vertical speed below -1 m/s |
 | 633 | 10:28:21 | Step 1 done, step 2 | The altitude condition is met, falling at 146 km: the TD-12 is staged and 15 parts come off. "Test TD-12 Decoupler on a sub-orbital trajectory over Kerbin." completes (49,500 funds) |
 | 633 | 10:28:21 | Step 3 | Atmospheric landing program started |
@@ -100,18 +100,18 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 10:36:05 | Recovering the craft | +5,382 |
 | | **Net for the step** | **+40,427** |
 
-## What we learned in the offline practice game
+## What we learned in the simulator
 
-- **The Thumper contract needs its own craft.** The offline run that carried the empty Thumper under the Swivel tumbled and hit the ground at 137 seconds, so we dropped that contract from this flight.
+- **The Thumper contract needs its own craft.** The simulator run that carried the empty Thumper under the Swivel tumbled and hit the ground at 137 seconds, so we dropped that contract from this flight.
 - **A Goo unit placed at height 0.1 clipped into the battery** (73 % inside). We moved it lower, with no clipping warning.
-- **The same two-plan flight passed offline** (the TD-12 staged at 146 km, landing at 3.3 m/s), and the server flight repeated it.
+- **The same two-plan flight passed in the simulator** (the TD-12 staged at 146 km, landing at 3.3 m/s), and the server flight repeated it.
 
 ## What went wrong on the server, and what we learned
 
-- **R4-389: the prediction tool (`ksp_land` with `predict=true`) ignores a planned but unburned node**, though its text says that maneuver nodes are included. We reproduced it offline in 3 of 3 tries after it showed on the server. Our workaround: read the prediction from the planner that made the node, and use the prediction tool after the burn.
+- **R4-389: the prediction tool (`ksp_land` with `predict=true`) ignores a planned but unburned node**, though its text says that maneuver nodes are included. We reproduced it in the simulator in 3 of 3 tries after it showed on the server. Our workaround: read the prediction from the planner that made the node, and use the prediction tool after the burn.
 - **R4-388** (part ids are new at every launch): we now stage the decoupler by a flight plan's `stage` step, not by a part id read on the pad.
 - **Goo heat:** the Goo on the Science Jr. reached 77.8 %. Next time we move it behind the instrument, or accept it.
-- **Held contracts** (no craft that has flown can do them): a rendezvous of two vessels, five crew-report surveys off the flown tracks, atmospheric surveys at far waypoints, and the Mun surface science. We hold them until a craft can do them.
+- **Held contracts** (no craft that has flown can do them): a rendezvous of two vessels, five crew-report surveys off the flown tracks, atmospheric surveys at far waypoints, and the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) surface science. We hold them until a craft can do them.
 
 ## Pictures
 

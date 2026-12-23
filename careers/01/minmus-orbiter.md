@@ -14,29 +14,29 @@ permalink: /careers/01/minmus-orbiter/
 
 ## Goal
 
-Put an uncrewed probe into a low orbit around Minmus (both ends of the orbit between 10 and 30 km) and send two sets of science home: one from high above Minmus on the way in, one from the low orbit. The orbiter stays at Minmus: it is not meant to come back.
+Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) (both ends of the orbit between 10 and 30 km) and send two sets of science home: one from high above Minmus on the way in, one from the low orbit. The orbiter stays at Minmus: it is not meant to come back.
 
-Three first-time awards were in reach on the way: Flyby (Minmus) at the entry to Minmus's sphere of influence, Science (Minmus) at the first send, and Orbit (Minmus) at the capture.
+Three first-time awards were in reach on the way: Flyby (Minmus) at the entry to Minmus's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence), Science (Minmus) at the first send, and Orbit (Minmus) at the capture.
 
-It needs no new research and no new building: the Launch Pad at level 1 is enough.
+It needs no new research and no new building: the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
 ## The craft, and why
 
-**Minmus Orbiter M3** (30 parts, 17.39 tonnes, 15,520 funds; 1,808 m/s of delta-v left in the 80 km orbit), from the top:
+**Minmus Orbiter M3** (30 parts, 17.39 tonnes, 15,520 funds; 1,808 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) left in the 80 km orbit), from the top:
 
 | Part | Role |
 | --- | --- |
-| Stayputnik probe core and Small Inline Reaction Wheel | Control and pointing |
-| 2 x SC-9001 Science Jr., 2HOT thermometer, Communotron 16 antenna | The science, and the radio to send it: one Science Jr. for each set |
-| FL-T400 tank and LV-909 "Terrier" | The third stage |
-| 6 x Z-100 batteries, on the Terrier tank | 610 units of electric charge with the core's own 10: the radio is the hungry part |
-| TD-12 decoupler, 2 x FL-T400, LV-T45 Swivel | The second stage |
-| TD-12 decoupler, BACC Thumper | The first stage |
-| 10 AV-T1 winglets | Stability, as in steps 9 and 10 |
+| [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik) probe core and [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel) | Control and pointing |
+| 2 x [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), [2HOT thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer), [Communotron 16](https://wiki.kerbalspaceprogram.com/wiki/Communotron_16) antenna | The science, and the radio to send it: one Science Jr. for each set |
+| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage |
+| 6 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries, on the Terrier tank | 610 units of electric charge with the core's own 10: the radio is the hungry part |
+| [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler, 2 x FL-T400, LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
+| TD-12 decoupler, BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) | The first stage |
+| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | Stability, as in steps 9 and 10 |
 
-**Why this craft.** A Science Jr. can be read once: after a send it is "inoperable (needs a scientist to restore)". Two sets of readings, one high above Minmus and one in the low orbit, therefore need two Science Jr. The thermometer stays ready after a send, so one is enough. The radio is the limit: the first set (Materials Study, Goo and Temperature Scan) cost 267.6 units of charge in the offline practice game, and a second one did not fit in 410 units. So M3 drops the two Mystery Goo (the worst science per unit of charge) and uses their two part slots for two more batteries.
+**Why this craft.** A Science Jr. can be read once: after a send it is "inoperable (needs a scientist to restore)". Two sets of readings, one high above Minmus and one in the low orbit, therefore need two Science Jr. The thermometer stays ready after a send, so one is enough. The radio is the limit: the first set (Materials Study, Goo and Temperature Scan) cost 267.6 units of charge in the simulator, and a second one did not fit in 410 units. So M3 drops the two [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) (the worst science per unit of charge) and uses their two part slots for two more batteries.
 
-**The options we tried in the offline practice game** (a separate save, with every part unlocked):
+**The options we tried in the simulator** (a separate save, with every part unlocked):
 
 | Craft | Parts | Mass | Price | What it showed |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ It needs no new research and no new building: the Launch Pad at level 1 is enoug
 
 The Minmus trip needs about 1,100 m/s after the ascent (transfer about 920, a correction, the capture about 160 to 190), so 1,808 m/s leaves a large margin.
 
-**A haul offer we left for another flight.** A contract offered a Stack Separator to carry through 14 to 20 km of altitude at 100 to 1,890 m/s. Our ascent passes that window on every flight, but it needs one free part slot, and M3 has all 30 used. A second offer (a heat shield at 58 to 68 km and 1,840 to 2,290 m/s) fits neither an ascent nor a Mun return. Neither was flown on this craft.
+**A haul offer we left for another flight.** A contract offered a Stack Separator to carry through 14 to 20 km of altitude at 100 to 1,890 m/s. Our ascent passes that window on every flight, but it needs one free part slot, and M3 has all 30 used. A second offer (a [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) at 58 to 68 km and 1,840 to 2,290 m/s) fits neither an ascent nor a [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) return. Neither was flown on this craft.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10b-minmus-orbiter-m3-vab-side.png" alt="Minmus Orbiter M3 in the Vehicle Assembly Building, seen from the side">
@@ -66,17 +66,17 @@ Craft file: [Minmus-Orbiter-M3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Min
 | --- | --- |
 | Total cost | 15,520 funds, paid at roll-out |
 | Research | None new: the same parts as Mun Orbiter A (step 10) |
-| Buildings | Vehicle Assembly Building level 1 (30 parts); Launch Pad level 1 (17.39 tonnes of 18). Mission Control and Tracking Station level 2 for the manoeuvre nodes |
+| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 (30 parts); Launch Pad level 1 (17.39 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the [manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) |
 | Also needed | No crew. The antenna must be extended before the first send (`ksp_part_action` with `do=Extend`), and `ksp_comms` should say `can_transmit` is true |
 
 ## How it is flown
 
-On the Career 1 server, Player B alone. The craft was not in the server's craft library, because the offline practice game keeps its own saves: it was rebuilt in the server's Vehicle Assembly Building with `ksp_build`, from the part layout of the practice craft (about two minutes).
+On the Career 1 server, Player B alone. The craft was not in the server's craft library, because the simulator keeps its own saves: it was rebuilt in the server's Vehicle Assembly Building with `ksp_build`, from the part layout of the practice craft (about two minutes).
 
 | Phase | What happened |
 | --- | --- |
 | Ascent | `ksp_ascent` to 80 km. Orbit 80.4 by 78.5 km, inclination 0.17, 1,808 m/s left |
-| Transfer | `ksp_vessels` target Minmus, `ksp_plan` with `transfer` and a periapsis of 25 km: a node of 921.8 m/s (burned with warp: 922.2 given, residual 0.017) |
+| Transfer | `ksp_vessels` target Minmus, `ksp_plan` with `transfer` and a [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) of 25 km: a node of 921.8 m/s (burned with warp: 922.2 given, residual 0.017) |
 | First correction | `ksp_plan` with `correct`, `body=Minmus`, `periapsis_km=25` planned 0.019 m/s and was not flown |
 | Warps | The probe core set to hibernate while warping. To the transfer node, then `ksp_warp` to the sphere of influence of Minmus (the first-time award Flyby), 38 h 29 min of game time in 14 s |
 | Second correction | Inside the sphere of influence the periapsis read 22.1 km. `ksp_plan` with `correct` again: 0.35 m/s, flown. Periapsis 25 km, inclination 83.17 |
@@ -92,7 +92,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | Flight time (s) | UTC | Command | What happened |
 | --- | --- | --- | --- |
 | 0 | 12:03:50 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
-| 43 | 12:04:34 | Staging | The Thumper flamed out; stage 1 auto-staged |
+| 43 | 12:04:34 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
 | 102 | 12:05:32 | Staging | The Swivel flamed out; stage 0 auto-staged |
 | 174 | 12:06:44 | Situation | Flying to sub-orbital |
 | 257 | 12:08:08 | Situation | Sub-orbital to orbit |
@@ -139,21 +139,21 @@ Every change of funds the server recorded for this flight, in order. The two pla
 
 Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC, Player B accepted two new contracts (advances of 7,881 and 1,800 funds) and one contract paid 20,228 funds; they are not part of this flight.
 
-## What we learned in the offline practice game
+## What we learned in the simulator
 
 - **The antenna must be extended.** At first the practice craft could not transmit at Minmus: the radio read said "aerials not out". After `ksp_part_action` with `do=Extend` on the Communotron 16, the signal was 0.96 at 45 Mm and the reach 353.6 Mm. So the relay antenna of M2 is not needed.
 - **Transmitting costs the same as at the Mun:** the three-instrument set cost 267.6 units of charge. Per unit of charge the thermometer pays best (12 per 48.9 at the Mun), then Materials Study (26.2 per 157.4), then Goo (9 per 61.2).
 - **Two sets need two Science Jr.** After a send the Science Jr. and the Goo are inoperable; the 2HOT stays ready.
 - **Read the correction again inside the sphere of influence.** In the practice run the periapsis went from 25 km after the burn to 36.1 km at the entry, which would have missed the low-orbit subject; a second correction inside the sphere of influence (1.25 m/s) put it back at 25.04 km.
 - **The practice run of M3:** capture 159.6 m/s, orbit 25.09 by 25.04 km, 620 m/s left, 176 of 610 charge left after four items in two sends.
-- The practice game shows no science values, so these had to be read on the server before each send.
+- The simulator shows no science values, so these had to be read on the server before each send.
 
 ## What went wrong on the server, and what we learned
 
-- **The craft was not in the server's craft library.** The practice game keeps separate saves, so M3 was rebuilt with `ksp_build` (11 calls to find the layout, about two minutes). A way to import a craft from another save would save that.
+- **The craft was not in the server's craft library.** The simulator keeps separate saves, so M3 was rebuilt with `ksp_build` (11 calls to find the layout, about two minutes). A way to import a craft from another save would save that.
 - **The periapsis moved again after the entry.** It read 22.1 km on the server (36.1 km in the practice game). The second `ksp_plan` with `correct` inside the sphere of influence, 0.35 m/s, is what pins it, as the practice run had shown.
 - **Every warp stops 60 seconds before a shared alarm.** Each `ksp_execute_node` with warp therefore needs one more short wait.
-- **The server's station reaches less than the practice game's.** 158.1 Mm against 353.6 Mm. It was still far more than the 45.6 Mm needed, with signal 0.8.
+- **The server's station reaches less than the simulator's.** 158.1 Mm against 353.6 Mm. It was still far more than the 45.6 Mm needed, with signal 0.8.
 - **R4-391: the flyby award was paid twice.** The career server keeps a game of its own running, which holds the clock and the craft while no player is on. During the warp both that game and Player B's game saw the probe enter Minmus's sphere of influence, each reported the first-time award, and the server added both: 29,000 funds, 2 science and 4 reputation too many. The server's log shows the two lines in the same second. It is the only award of the career so far that was paid twice. The career's totals include it: the release is not patched during the run and the save is not edited. Medium, open for the next release, r5: an award must be credited once.
 - **Pictures:** one picture at the pad and one in orbit; no map view and no set with the panel hidden.
 
