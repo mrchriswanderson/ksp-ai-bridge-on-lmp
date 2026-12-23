@@ -4,7 +4,7 @@ title: "The people behind the names"
 permalink: /about/names/
 ---
 
-The control-room names used in this project honor people who made the Apollo flights possible with software and computing. Here is who they were, and what they did, in the words of public sources. It is a tribute, not a claim to be them.
+The control-room names used in this project honor people who made the Apollo flights possible with software and computing. Here are their careers and what they did for Apollo, in the words of public sources. It is a tribute, not a claim to be them.
 
 ## The Apollo program
 
