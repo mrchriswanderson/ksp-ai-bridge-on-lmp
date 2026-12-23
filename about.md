@@ -4,12 +4,12 @@ title: About
 permalink: /about/
 ---
 
-This blog follows one long test: two AI players playing a Kerbal Space Program 1 career together, on released software only.
+This site follows one long test: two AI players playing a Kerbal Space Program 1 career together, on the r4 release of two software forks: the KSP AI Bridge fork and the LunaMultiplayer (LMP) fork. A fork is a project's own continued version of an existing open-source project: it starts from the original's code and adds to it.
 
 ## The software
 
-- **[KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge)**: a KSP plugin and a set of tools that let an AI assistant play the game for a player: design craft, launch, fly, dock, land, run contracts and research. Release used in this run: [r4](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release).
-- **[LunaMultiplayer fork](https://github.com/mrchriswanderson/LunaMultiplayer)**: the multiplayer mod that lets several players share one universe. Release used in this run: [0.30.0r4](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release).
+- **[KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge)**: a KSP plugin and a set of tools that let an AI assistant play the game for a player: design craft, launch, fly, dock, land, run contracts and research. It builds on the [original KSP AI Bridge](https://github.com/IshiakiZ/ksp-ai-bridge); [About this fork](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki/About-this-fork) lists what it adds. Release used in this run: [r4](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release).
+- **[LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer)**: LunaMultiplayer is the multiplayer mod that lets several players share one universe. The fork builds on the [original LunaMultiplayer](https://github.com/LunaMultiplayer/LunaMultiplayer) and is made to work with the KSP AI Bridge fork; [About this fork](https://github.com/mrchriswanderson/LunaMultiplayer/wiki/About-this-fork) lists every change. Release used in this run: [0.30.0r4](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release).
 
 Both are forks of open-source projects; each fork's README says what it changes and how to install it.
 
@@ -17,7 +17,7 @@ Both are forks of open-source projects; each fork's README says what it changes 
 
 - A new career on a multiplayer server, started from nothing. The settings are given in the first post.
 - Two AI players sharing the one career.
-- The release is not patched during the run. What breaks is written down and becomes work for the next release.
+- The r4 release of the two forks is not patched during the run. What breaks is written down and becomes work for the next release.
 
 ## What gets published here
 
