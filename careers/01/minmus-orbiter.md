@@ -8,13 +8,13 @@ permalink: /careers/01/minmus-orbiter/
 
 - **Flown:** 2026-12-23, success: in orbit of Minmus, two sets of science sent, three first-time awards (Flyby, Science and Orbit of Minmus), +89.9 science
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 12:02 to 12:23 UTC (04:02 to 04:23 PST on 23 December) (the flight itself: lift-off 12:03:50 (04:03:50 PST), capture 12:17:01 (04:17:01 PST))
+- **Flown by:** Player B, in a live flight, 2026-12-23, 12:02 to 12:23 UTC (04:02 to 04:23 PST on 23 December); the flight itself: lift-off 12:03:50, 04:03:50 PST, capture 12:17:01, 04:17:01 PST
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-## Goal
+## Mission objective
 
 Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) (both ends of the orbit between 10 and 30 km) and send two sets of science home: one from high above Minmus on the way in, one from the low orbit. The orbiter stays at Minmus: it is not meant to come back.
 
@@ -22,7 +22,7 @@ Three first-time awards were in reach on the way: Flyby (Minmus) at the entry to
 
 It needs no new research and no new building: the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
-## The craft, and why
+## The vehicle, and why
 
 **Minmus Orbiter M3** (30 parts, 17.39 tonnes, 15,520 funds; 1,808 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) left in the 80 km orbit), from the top:
 
@@ -71,9 +71,9 @@ Craft file: [Minmus-Orbiter-M3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Min
 | Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 (30 parts); Launch Pad level 1 (17.39 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the [manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) |
 | Also needed | No crew. The antenna must be extended before the first send (`ksp_part_action` with `do=Extend`), and `ksp_comms` should say `can_transmit` is true |
 
-## How it is flown
+## Flight profile
 
-On the Career 1 server, Player B alone. The craft was not in the server's craft library, because the simulator keeps its own saves: it was rebuilt in the server's Vehicle Assembly Building with `ksp_build`, from the part layout of the practice craft (about two minutes).
+In the live flight, Player B alone. The craft was not in the server's craft library, because the simulator keeps its own saves: it was rebuilt in the server's Vehicle Assembly Building with `ksp_build`, from the part layout of the practice craft (about two minutes).
 
 | Phase | What happened |
 | --- | --- |
@@ -87,7 +87,7 @@ On the Career 1 server, Player B alone. The craft was not in the server's craft 
 | Capture | `ksp_plan` with `circularize` at the periapsis: 169.8 m/s. Orbit **25.04 by 24.99 km**, inclination 83.17, 716 m/s left. The first-time award Orbit (Minmus) |
 | Send 2 (space low, Poles) | Science Jr. 2 and the 2HOT: Materials Study 35 and Temperature Scan 16 (worth 100 and 32 if recovered). Charge 174 of 610 afterwards |
 
-## The flight, command by command
+## Flight log, command by command
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (about 2,465 minutes of game time in about 1.3 minutes of real time).
 
@@ -116,7 +116,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | 153,704 | 12:17:15 | 23 Dec 04:17:15 | Science | Send 2: Materials Study +35.0 |
 | 153,708 | 12:17:19 | 23 Dec 04:17:19 | Science | Send 2: Temperature Scan +16.0 |
 
-## The check
+## Mission results
 
 - **The orbit:** 25.04 by 24.99 km around Minmus, inclination 83.17, both ends inside the 10 to 30 km bar, with 716 m/s of delta-v left (the bar was 400).
 - **Charge:** 174 of 610 units left at the end (the bar was 100).
@@ -139,7 +139,7 @@ Every change of funds the server recorded for this flight, in order. The two pla
 | 12:16:55 | 23 Dec 04:16:55 | First-time award (orbit of Minmus) | +27,840 |
 |  |  | **Net for the step** | **+84,240** |
 
-Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC (04:21 PST), Player B accepted two new contracts (advances of 7,881 and 1,800 funds) and one contract paid 20,228 funds; they are not part of this flight.
+Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC, 04:21 PST, Player B accepted two new contracts (advances of 7,881 and 1,800 funds) and one contract paid 20,228 funds; they are not part of this flight.
 
 ## What we learned in the simulator
 
@@ -148,12 +148,12 @@ Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC 
 - **Two sets need two Science Jr.** After a send the Science Jr. and the Goo are inoperable; the 2HOT stays ready.
 - **Read the correction again inside the sphere of influence.** In the practice run the periapsis went from 25 km after the burn to 36.1 km at the entry, which would have missed the low-orbit subject; a second correction inside the sphere of influence (1.25 m/s) put it back at 25.04 km.
 - **The practice run of M3:** capture 159.6 m/s, orbit 25.09 by 25.04 km, 620 m/s left, 176 of 610 charge left after four items in two sends.
-- The simulator shows no science values, so these had to be read on the server before each send.
+- The simulator shows no science values, so these had to be read in the live flight before each send.
 
-## What went wrong on the server, and what we learned
+## Anomalies in the live flight, and lessons learned
 
 - **The craft was not in the server's craft library.** The simulator keeps separate saves, so M3 was rebuilt with `ksp_build` (11 calls to find the layout, about two minutes). A way to import a craft from another save would save that.
-- **The periapsis moved again after the entry.** It read 22.1 km on the server (36.1 km in the practice game). The second `ksp_plan` with `correct` inside the sphere of influence, 0.35 m/s, is what pins it, as the practice run had shown.
+- **The periapsis moved again after the entry.** It read 22.1 km in the live flight (36.1 km in the practice game). The second `ksp_plan` with `correct` inside the sphere of influence, 0.35 m/s, is what pins it, as the practice run had shown.
 - **Every warp stops 60 seconds before a shared alarm.** Each `ksp_execute_node` with warp therefore needs one more short wait.
 - **The server's station reaches less than the simulator's.** 158.1 Mm against 353.6 Mm. It was still far more than the 45.6 Mm needed, with signal 0.8.
 - **R4-391: the flyby award was paid twice.** The career server keeps a game of its own running, which holds the clock and the craft while no player is on. During the warp both that game and Player B's game saw the probe enter Minmus's sphere of influence, each reported the first-time award, and the server added both: 29,000 funds, 2 science and 4 reputation too many. The server's log shows the two lines in the same second. It is the only award of the career so far that was paid twice. The career's totals include it: the release is not patched during the run and the save is not edited. Medium, open for the next release, r5: an award must be credited once.

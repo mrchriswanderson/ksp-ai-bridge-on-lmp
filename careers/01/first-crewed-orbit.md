@@ -8,13 +8,13 @@ permalink: /careers/01/first-crewed-orbit/
 
 - **Flown:** 2026-12-23, success: Jebediah Kerman in orbit and home safely
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player A, on the Career 1 server, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December), the crewed flight 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
+- **Flown by:** Player A, in a live flight, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December), the crewed flight 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-## Goal
+## Mission objective
 
 Put a kerbal in [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and bring the kerbal back alive: orbit above 70 km, a de-orbit burn, a landing on the target land with no part lost, and a recovered pod, with the pilot's g-forces and the heat under the limits we set. No contract of its own asked for it: the "Orbit [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)!" contract had already been completed by the uncrewed probe of step 5. The reasons are the career's: it is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1.
 
@@ -22,9 +22,9 @@ So the rule is: **the same craft flies uncrewed first, and a crew rides only a l
 
 The [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) is still at level 1 ("Kerbals can disembark only on Kerbin"), so there is no spacewalk and no flag in orbit. Level 2 (75,000 funds) was affordable, but nothing needed it before the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), so it was not bought.
 
-## The craft, and why
+## The vehicle, and why
 
-**Crew Orbiter 1** (24 parts, 16.38 tonnes, 6,705 funds on the server; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,680 m/s in vacuum: [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) 970 and [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) 2,710; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.56; stages: Thumper; decoupler and Swivel; the pod's decoupler; the parachutes):
+**Crew Orbiter 1** (24 parts, 16.38 tonnes, 6,705 funds at roll-out; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,680 m/s in vacuum: [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) 970 and [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) 2,710; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.56; stages: Thumper; decoupler and Swivel; the pod's decoupler; the parachutes):
 
 | Part | Role |
 | --- | --- |
@@ -41,7 +41,7 @@ The research behind it: **Flight Control** for the wheel (45 science) and **Stab
 
 **Aborts.** The [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 has no action groups, and no launch escape part is researched. An abort is therefore one flight plan of two steps run 0.1 seconds apart: decouple the pod, then open all parachutes (the ascent program is stopped first). Six aborts were flown in the simulator: at 170 m (31 m/s, 1.4 g), 2,100 m, 7,000 m (the last point with the Thumper still burning), 10,100 m (coasting), 20 km (with the Swivel burning, 3.44 g) and 45 km (after the Swivel burn). All six passed: parachutes fully open at least 500 m above ground, touchdown at 4.2 m/s or less, no part destroyed. There is **no abort from orbit**: the pod has no engine, so the Swivel stage must do the de-orbit burn before the pod leaves.
 
-**Two practice round trips** (a simulator run, 06:40 to 07:25 UTC (22:40 to 23:25 PST on 22 December)):
+**Two practice round trips** (a simulator run, 06:40 to 07:25 UTC, 22:40 to 23:25 PST on 22 December):
 
 | | Round trip 1 | Round trip 2 |
 | --- | --- | --- |
@@ -75,9 +75,9 @@ Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-O
 | Buildings | Vehicle Assembly Building level 1 (24 of 30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (16.38 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the de-orbit correction ([manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)). The Astronaut Complex stays at level 1: no spacewalk is needed |
 | Also needed | A pilot (Jebediah Kerman), after the same craft has flown the whole trip uncrewed |
 
-## How it is flown
+## Flight profile
 
-### The uncrewed proof (Player A, 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December))
+### The uncrewed proof, Player A, 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December)
 
 1. Roll the craft out with no crew (`crew` read back as 0), tell the other player in the chat, `ksp_ascent` to 80 km with no warp.
 2. Orbit **84.2 by 80.0 km**, inclination 0.64, 275 m/s left, 229 seconds after launch.
@@ -85,13 +85,13 @@ Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-O
 4. Separate the pod at 08:02 (00:02 PST on 23 December), about 100 seconds before the air, then `ksp_attitude` retrograde.
 5. Entry: heat max 58.6 %, g 2.71 sampled. Parachutes staged at 8,105 m and 253 m/s; fully open 998 m above ground; touchdown **0.3 m/s**, 9 km west of the prediction. Recovered 08:16 (00:16 PST).
 
-### The crewed flight (08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December))
+### The crewed flight, 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
 
 The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at 08:18 (00:18 PST on 23 December) and recovered from the pad at 08:20 (00:20 PST): the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Player B needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at 08:37 (00:37 PST).
 
 The go rested on three points: the simulator landings of the same probe stage had not broken in five tries; the uncrewed proof landed upright at 0.3 m/s; and the craft has no clipped parts and carries two parachutes (see the loss of Orbiter 2 in step 5).
 
-**An automatic abort watcher** ran beside the ascent: a second flight plan that waits for a part lost, or a turn rate above 25 degrees a second, or the nose more than 15 degrees off the airflow with dynamic pressure above 3 kPa below 30 km, and then stops the ascent, decouples the pod and opens the parachutes. **It fired falsely at 82.3 seconds** (about 30 km, the Swivel burning): the nose was 16 degrees off the airflow at 4.12 kPa, which is inside this craft's normal swing in the gravity turn at Mach 3.5. The first step stopped the ascent (throttle 0, stability assist on), the decouple step failed (see "What went wrong"), so nothing separated and Jebediah stayed at 0.03 g. Player A restarted the ascent at once from 43 km ([apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 75.6 km), and dropped the watcher for the rest of the flight.
+**An automatic abort watcher** ran beside the ascent: a second flight plan that waits for a part lost, or a turn rate above 25 degrees a second, or the nose more than 15 degrees off the airflow with dynamic pressure above 3 kPa below 30 km, and then stops the ascent, decouples the pod and opens the parachutes. **It fired falsely at 82.3 seconds** (about 30 km, the Swivel burning): the nose was 16 degrees off the airflow at 4.12 kPa, which is inside this craft's normal swing in the gravity turn at Mach 3.5. The first step stopped the ascent (throttle 0, stability assist on), the decouple step failed (see "Anomalies in the live flights, and lessons learned"), so nothing separated and Jebediah stayed at 0.03 g. Player A restarted the ascent at once from 43 km ([apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 75.6 km), and dropped the watcher for the rest of the flight.
 
 1. Orbit **82.2 by 77.8 km**, inclination 0.59, 227 m/s left, 228 seconds after launch; ascent g sampled at 5.29 to 5.46, peaking at circularisation.
 2. Coast in real time, no warp, with the stability assist on. The electric charge went from 160 to 131 in 17 minutes.
@@ -100,11 +100,11 @@ The go rested on three points: the simulator landings of the same probe stage ha
 5. Entry: heat max **57.4 %**; g sampled at most **2.72**; per-frame peak 9.28 at the parachute's opening. Parachutes staged at 8,205 m and 259 m/s, fully open 995 m above ground. The pod hung straight under the pair.
 6. Touchdown **0.2 m/s** on land at -0.053 / -78.217. Electric charge 98.5 of 160, ablator 170.8 of 200, no part lost. Recovered at 09:18 (01:18 PST on 23 December).
 
-## The flights, command by command
+## Flight log, command by command
 
 Flight time is in seconds after lift-off; UTC is the clock time. The uncrewed proof used single calls and programs. The crewed flight also ran a flight plan, `crew-abort-watch`, beside the ascent.
 
-### The uncrewed proof (07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December))
+### The uncrewed proof, 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
@@ -123,11 +123,11 @@ Flight time is in seconds after lift-off; UTC is the clock time. The uncrewed pr
 | 2,458 | 08:16:10 | 23 Dec 00:16:10 | Parachutes | Cut at 807 m. First-time award for the return from orbit (24,000 funds) |
 | 2,468 | 08:16:30 | 23 Dec 00:16:30 | Recovery | Recovered: +2,568 funds |
 
-### A short pad session (08:18 to 08:20 UTC (00:18 to 00:20 PST on 23 December))
+### A short pad session, 08:18 to 08:20 UTC (00:18 to 00:20 PST on 23 December)
 
 At 08:17:56 (00:17:56 PST on 23 December) the craft was rolled out with Jebediah Kerman aboard (6,740 funds), and at 08:18:42 (00:18:42 PST) it was recovered from the pad with a full refund. It never lifted off (see the text above for why).
 
-### The crewed flight (08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December))
+### The crewed flight, 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
@@ -149,7 +149,7 @@ At 08:17:56 (00:17:56 PST on 23 December) the craft was rolled out with Jebediah
 | 2,434 | 09:18:36 | 23 Dec 01:18:36 | Situation | Landed |
 | 2,437 | 09:18:49 | 23 Dec 01:18:49 | Recovery | Recovered: +2,599 funds, and Jebediah Kerman is promoted to level 1 |
 
-## The check
+## Mission results
 
 | Item | Result |
 | --- | --- |
@@ -182,7 +182,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 - **The abort tests were run in the simulator only**, at 20 km and 45 km for the high ones, and not from the pad itself, because the abort needs the engine to lift the stack first.
 
-## What went wrong on the server, and what we learned
+## Anomalies in the live flights, and lessons learned
 
 - **The abort watcher fired falsely.** Its limits (15 degrees off the airflow, 3 kPa) were copied from the tool's own example instead of from this craft's own swing in practice. No harm: the ascent was restarted. The decouple step also failed: it named the pod's decoupler by the **part id read on the pad at the first roll-out**, and part ids are new at every launch. In the simulator it was tested by name. **R4-388**: part ids are new at every launch, not a fault in the tool. Read them again after each roll-out, or choose the part by name. (The tool's message about this will be clearer in r5.)
 - **A no-go until the Orbiter 2 loss was understood** (**R4-387**, see step 5): the crewed launch was held from 07:37 to 08:37 (23:37 PST on 22 December to 00:37 PST on 23 December), then released on the three points above.

@@ -8,19 +8,19 @@ permalink: /careers/01/mun-orbiter/
 
 - **Flown:** 2026-12-23, success: in orbit of the Mun, contract completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 10:43 to 10:57 UTC (02:43 to 02:57 PST on 23 December)
+- **Flown by:** Player B, in a live flight, 2026-12-23, 10:43 to 10:57 UTC (02:43 to 02:57 PST on 23 December)
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-## Goal
+## Mission objective
 
 Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance 19,125 funds; 70,550 in all with 3 science and 5.5 reputation), which appeared right after the flyby of step 9. The orbiter stays at the Mun: it is not meant to come back.
 
 It needs no new research and no new building: the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
-## The craft, and why
+## The vehicle, and why
 
 **Mun Orbiter A** (28 parts, 17.23 tonnes, 14,360 funds; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 5,962 m/s in vacuum: [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) 909, [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) 1,741, [Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine) 3,311; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.26), from the top:
 
@@ -42,7 +42,7 @@ It needs no new research and no new building: the [Launch Pad](https://wiki.kerb
 
 **A fix for every returning probe.** The first Mun probe ran out of electric charge 10 km above the ground. A test in the simulator put two Z-100 batteries on the probe core: at entry, peak g 3.6, heat max 64.3 %, charge 193 of 210 at 157 m above the ground. Two batteries on the core are now standard for every returning probe.
 
-**The simulator run** (the same craft, in a separate save with every part unlocked): orbit 81.3 by 78.6 km, a transfer burn of 861 m/s, a Mun orbit of 46.7 by 46.6 km after a 271 m/s capture, and the three experiments sent one at a time: Materials Study 157.4 units of charge, Goo 61.2, Temperature Scan 48.9, leaving 118 of 410. The margin on charge was thin (410 against 330 needed). The simulator shows no science values, so those had to be read on the server.
+**The simulator run** (the same craft, in a separate save with every part unlocked): orbit 81.3 by 78.6 km, a transfer burn of 861 m/s, a Mun orbit of 46.7 by 46.6 km after a 271 m/s capture, and the three experiments sent one at a time: Materials Study 157.4 units of charge, Goo 61.2, Temperature Scan 48.9, leaving 118 of 410. The margin on charge was thin (410 against 330 needed). The simulator shows no science values, so those had to be read in the live flight.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-a-vab-side.png" alt="Mun Orbiter A in the Vehicle Assembly Building, seen from the side">
@@ -65,9 +65,9 @@ Craft file: [Mun-Orbiter-A.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orb
 | Buildings | Vehicle Assembly Building level 1 (28 of 30 parts); Launch Pad level 1 (17.23 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the transfer, the correction and the capture ([manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. The contract "Science data from space around the Mun" accepted before launch |
 
-## How it is flown
+## Flight profile
 
-On the Career 1 server, Player B alone, after Player A's flight of the same hour was recovered.
+In the live flight, Player B alone, after Player A's flight of the same hour was recovered.
 
 | Phase | What happened |
 | --- | --- |
@@ -81,7 +81,7 @@ On the Career 1 server, Player B alone, after Player A's flight of the same hour
 
 The contract completed at the Materials Study send: 51,425 funds (the advance was paid earlier), 5.5 reputation, 3 science.
 
-## The flight, command by command
+## Flight log, command by command
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (349 minutes of game time in about a minute of real time).
 
@@ -109,7 +109,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | 637 | 10:54:47 | 23 Dec 02:54:47 | Contract | The first science sent home completes "Science data from space around the Mun" |
 | 679 to 716 | 10:55:29 to 10:56:07 | 23 Dec 02:55:29 to 02:56:07 | Science | Two more transmissions (the Goo and the thermometer scan) |
 
-## The check
+## Mission results
 
 - **The orbit:** 40.4 by 40.3 km around the Mun, both ends under 60 km, with 812 m/s of delta-v left.
 - **Science:** 132.8 before, 185 after: +52.2 (47.2 sent, and 3 for the contract; 2.0 is not explained).
@@ -126,14 +126,14 @@ Every change of funds the server recorded for this step's flights, in order. The
 | --- | --- | --- | --- |
 | 10:44:03 | 23 Dec 02:44:03 | Rolling the craft out to the pad | -14,360 |
 | 10:54:19 | 23 Dec 02:54:19 | First-time award (orbit of the Mun) | +24,960 |
-| 10:54:47 | 23 Dec 02:54:47 | Contract reward (Science data from space around the Mun; its advance of 19,125 was paid at 10:20:44 (02:20:44 PST), when the contract was accepted) | +51,425 |
+| 10:54:47 | 23 Dec 02:54:47 | Contract reward (Science data from space around the Mun; its advance of 19,125 was paid at 10:20:44, 02:20:44 PST, when the contract was accepted) | +51,425 |
 | | | **Net for the step** | **+62,025** |
 
 ## What we learned in the simulator
 
-The simulator run and the battery test are described above. They showed that the charge margin was thin (410 against 330 needed) and that two batteries on the probe core are standard for every returning probe. The simulator shows no science values, so those were read on the server (below).
+The simulator run and the battery test are described above. They showed that the charge margin was thin (410 against 330 needed) and that two batteries on the probe core are standard for every returning probe. The simulator shows no science values, so those were read in the live flight (below).
 
-## What went wrong on the server, and what we learned
+## Anomalies in the live flight, and lessons learned
 
 - **Sending pays little.** A sent reading is worth 35 % (Materials Study), 50 % (Temperature Scan) or 30 % (Goo) of its recovered value. A probe that comes home pays two to three times more. The orbiter is meant to be a one-way, cheap contract.
 - **Two warp end times were announced from estimates** (700 seconds off). We now use the tool's own end time.

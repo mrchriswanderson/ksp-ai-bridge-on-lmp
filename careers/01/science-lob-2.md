@@ -8,13 +8,13 @@ permalink: /careers/01/science-lob-2/
 
 - **Flown:** 2026-12-23, success: recovered at 13:02:49 UTC (05:02:49 PST on 23 December) with +58.6 science; 2 contracts completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 12:52 to 13:03 UTC (04:52 to 05:03 PST on 23 December)
+- **Flown by:** Player B, in a live flight, 2026-12-23, 12:52 to 13:03 UTC (04:52 to 05:03 PST on 23 December)
 - **Before this:** [Step 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-## Goal
+## Mission objective
 
 Earn new science from subjects no earlier flight had taken, and finish two part-test [contracts](https://wiki.kerbalspaceprogram.com/wiki/Contract) on the same flight:
 
@@ -22,7 +22,7 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
 - **Test Heat Shield (1.25m) at the Launch Site** (contract id e4131ad6): test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward 4,725 funds, 1 science and 0.9 reputation.
 - **Science from a lob**, all of it recovered: Materials Study in space near Kerbin, Materials Study flying at Kerbin, Temperature Scan over the Grasslands, and Atmospheric Pressure Scan flying at Kerbin. The values read before launch were 25, 17.5, 5.6 and 8.4, together 56.5.
 
-## The craft, and why
+## The vehicle, and why
 
 **Science Lob 2** is [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [TD12 Lob](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) changed for four readings and a spare decoupler (30 parts, 16.28 tonnes, 16,485 funds by the build tool; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,792 m/s in vacuum; the build tool calls it "barely stable", with the air's push 0.23 m behind the centre of mass; no clipping warning). From the top:
 
@@ -38,7 +38,7 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
 | TD-12 decoupler, BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) (limited to 85 %) | The first stage, fired alone |
 | 4 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) on the Thumper, 6 on the lowest tank | Keep the stack straight |
 
-**Why this craft.** The Kerbin subjects "in space near Kerbin" (taken at about 100 km on the way up), "flying at Kerbin", "over the Grasslands" and the barometer reading were still untouched in this save, so one lob that had already been proven on the server could earn all of them. The spare TD-12 lets the same flight complete the "TD-12 landed at Kerbin" contract.
+**Why this craft.** The Kerbin subjects "in space near Kerbin" (taken at about 100 km on the way up), "flying at Kerbin", "over the Grasslands" and the barometer reading were still untouched in this save, so one lob that had already been proven in a live flight could earn all of them. The spare TD-12 lets the same flight complete the "TD-12 landed at Kerbin" contract.
 
 **What changed from Science Orbiter 1 and TD12 Lob.** The [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) and two [basic fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) came out. A second Science Jr., the barometer and the spare TD-12 went in, which is 30 parts again. The extra instruments cost delta-v: after the ascent cut-off 574 m/s were left, against 698 m/s on Science Orbiter 1.
 
@@ -64,18 +64,18 @@ Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science
 | Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (16.28 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the aiming burn (a [manoeuvre node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. The two part-test contracts accepted before launch. The multiplayer parts check refused 0 parts |
 
-## How it is flown
+## Flight profile
 
 1. Before launch, test the heat shield on the pad with the part action `Run Test`. The "Launch Site" contract completes at once. A part-menu button does the test here; [staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) does not.
 2. The whole ascent is one flight plan: the Thumper out at 49.5 seconds; the Swivel at 70 % throttle until the apoapsis passes 265,000 m (cut-off at 139.3 seconds, apoapsis 265.26 km, 574 m/s left).
-3. On the way up, wait for an altitude above 120,000 m, then take Science Jr. A with a **tool call** (`ksp_science run`) and close its doors. It was taken at 100,039 m on the server flight. Do not take it with a flight plan step of type `science` (see R4-390 below): a plan step that runs an experiment is `science_run`.
+3. On the way up, wait for an altitude above 120,000 m, then take Science Jr. A with a **tool call** (`ksp_science run`) and close its doors. It was taken at 100,039 m in the live flight. Do not take it with a flight plan step of type `science` (see R4-390 below): a plan step that runs an experiment is `science_run`.
 4. Warp to the apoapsis (announced in the chat). One prograde node of 175 m/s, about 20 seconds ahead, aims the fall. Read the landing with `ksp_land` and `predict=true` after the burn: it showed the Grasslands at -0.092 / -77.22, ground at 728 m.
 5. `ksp_land` with `deorbit=false` and `stage=true`: the pod decoupler fires before the entry and the shield is held forward.
 6. Under the parachutes, at 130 m/s, about 5.8 km above sea level and 5.1 km above the ground, take the three flying readings with three `ksp_science run` calls: Science Jr. B, the 2HOT and the barometer. Wait until the speed is below 130 m/s first. That wait ends on every flight event, so repeat it if it ends early.
 7. After touchdown press `stage` twice (`ksp_control stage=true`). The first press fires the parachute stage, which does nothing because the chutes are already cut. The second fires the spare TD-12: the decoupler and the shield come off, and the contract completes.
 8. Recover the craft and read the science.
 
-## The flight, command by command
+## Flight log, command by command
 
 Flight time is in seconds after lift-off; UTC is the clock time. One flight plan, `sci-lob-2-ascent-server`, flew the ascent. It had eight steps: (1) control: stage the Thumper; (2) attitude: pitch 90, heading 270; (3) wait for an altitude above 400 m; (4) attitude: pitch 89, heading 270; (5) wait for the Thumper to burn out (thrust below 5); (6) control: throttle 70 % and stage the Swivel; (7) wait for an apoapsis above 265,000 m; (8) control: throttle 0. Everything else was a tool call. The flight record keeps each step and its result; the plan text itself was not saved.
 
@@ -103,7 +103,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. One flight plan
 | 1,011 | 13:02:31 | 23 Dec 05:02:31 | Program ended | Landed at -0.089 / -77.217 (Grasslands, 728 m above sea level), 3.6 m/s, peak 13.0 g |
 | after | 13:02:49 | 23 Dec 05:02:49 | Recovery | Recovered: +6,926 funds and the science aboard |
 
-## The check
+## Mission results
 
 - **Contracts:** 2 completed. "Test Heat Shield (1.25m) at the Launch Site" (id e4131ad6) completed on the pad at 12:52:48 (04:52:48 PST on 23 December). "Test TD-12 Decoupler landed at Kerbin" (id f9015fbd) completed at 13:02:28 (05:02:28 PST), when the spare TD-12 was staged on the ground.
 - **Ascent:** apoapsis 265.26 km, 574 m/s left (the plan was to stay between 255 and 275 km with at least 520 m/s).
@@ -145,11 +145,11 @@ New contract accepted after the recovery: **Test Heat Shield (1.25m) landed at K
 - **R4-390: a flight plan step of type `science` only reads the science status; it does not run the experiment.** It was found in run 2: the step ended "done" with the instrument still "ready", so Science Jr. A was taken by a tool call on the way down. The step that runs an experiment is `science_run`. The tool text lists `science_run`, and `science` is the bridge's read command, which a plan step passes through. The issue is low and open for the next release, r5. Our rule: take the science with tool calls, or use `science_run` in a plan.
 - **A heavier craft shifts the landing.** The extra instruments leave 575 m/s instead of 698, and the apoapsis decides where the lob lands (303 km landed on mountains). We read `ksp_land` with `predict=true` after each aiming burn.
 - **`ksp_land` fires only the decoupler stage.** The chutes open by their own action, so the parachute stage is still waiting on the ground and needs an extra `stage` press.
-- **The server flight repeated the simulator result:** apoapsis 265.26 against 265.23 km, 574 against 575 m/s left, touchdown 3.6 against 3.8 m/s, peak g 13.0 against 13.28, max q 47.2 against 48 kPa. The aim differed: the server needed one 175 m/s burn where the simulator used three (85, 40 and 50), and landed one degree east of the simulator result.
+- **The live flight repeated the simulator result:** apoapsis 265.26 against 265.23 km, 574 against 575 m/s left, touchdown 3.6 against 3.8 m/s, peak g 13.0 against 13.28, max q 47.2 against 48 kPa. The aim differed: the live flight needed one 175 m/s burn where the simulator used three (85, 40 and 50), and landed one degree east of the simulator result.
 
-## What went wrong on the server, and what we learned
+## Anomalies in the live flight, and lessons learned
 
-Nothing went wrong on the server flight.
+Nothing went wrong in the live flight.
 
 ## Pictures
 

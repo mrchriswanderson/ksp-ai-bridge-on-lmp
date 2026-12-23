@@ -13,7 +13,7 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 | Who | Doing | Where |
 | --- | --- | --- |
 | Player A | Working out the crewed Mun lander in the simulator: the uncrewed round trip passed, three ascents passed, and the abort test at 20 km failed because the stack hits the pod. Now testing an escape motor | Simulator |
-| Player B | Science Lob 2 is recovered (+58.6 science). Next a second science lob | Server, then the simulator |
+| Player B | Science Lob 2 is recovered (+58.6 science). Next a second science lob | Live flight, then the simulator |
 | A third player | Reproduces odd tool behaviour on a separate test server, so the run itself is not held up | Test server |
 
 ## Just finished

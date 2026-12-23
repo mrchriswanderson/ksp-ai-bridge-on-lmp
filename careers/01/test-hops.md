@@ -8,13 +8,13 @@ permalink: /careers/01/test-hops/
 
 - **Flown:** 2026-12-23, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player A, on the Career 1 server, 2026-12-23, 04:57 to 06:37 UTC (20:57 to 22:37 PST on 22 December)
+- **Flown by:** Player A, in a live flight, 2026-12-23, 04:57 to 06:37 UTC (20:57 to 22:37 PST on 22 December)
 - **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-## Goal
+## Mission objective
 
 Earn funds and science with no crew at risk. With the first probe core researched (the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), from Basic Science), the career can fly uncrewed. This step uses a single throw-away rocket stack, built from the parts the career has, to complete **part-test contracts**: contracts that pay when a named part is used in a named situation.
 
@@ -28,9 +28,9 @@ The step also carries science for the recovery, and ends with a second craft, Sc
 
 It is done when the probe is recovered and the three part-test contracts in the table (the Hammer, the Mk2-R radial parachute and the Mk12-R drogue) read "Completed".
 
-**Held back: the Flea haul.** A fourth contract, "Haul [RT-5 Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) Solid Fuel Booster into flight above Kerbin" (carry it to 56,000 to 61,000 m at 120 to 260 m/s), was accepted too, but never flown. See "What went wrong".
+**Held back: the Flea haul.** A fourth contract, "Haul [RT-5 Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) Solid Fuel Booster into flight above Kerbin" (carry it to 56,000 to 61,000 m at 120 to 260 m/s), was accepted too, but never flown. See "Anomalies in the live flights, and lessons learned".
 
-## The craft, and why
+## The vehicle, and why
 
 **What the mission needs.** The Hammer must be staged at about 32 km while still rising at a speed in the window, and the radial parachute at about 9 km on the way down. One Hammer cannot reach 30 km: the drag low in the air near Mach 1 takes the energy. So the craft is a stack of three Hammers, each dropped when it is spent, and the one under test is staged near the top of the climb. On top sits a light probe group that comes down alone under parachutes and is recovered.
 
@@ -64,7 +64,7 @@ Stages, top of the list last: the kick Hammer; the decoupler and the main Hammer
 | 7 | The final design | Staged at 31,901 m and 263.7 m/s, only 6 m/s under the limit of 270. The next burn went unstable in the thin air |
 | 8 | Descent from the apex with the spent Hammer dropped | The two parachute stage calls were refused: the game does not allow a second [staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) within 0.56 s. Staged by hand: drogue at 8,926 m and 245 m/s (1.3 g), radials at 8,350 m and 215 m/s (3.1 g). Landed at about 3 m/s |
 | 9 to 12 | Different fins and fuel, and a lighter single-Hammer hop for the Flea haul | A single Hammer reaches 8.8 km. The Flea stack never got above 42 km (the haul needs 56 to 61 km) |
-| 13 | A clean run, with the science added | Hammer staged at 32,303 m and 170 m/s, radial at 8,560 m and 229 m/s, touchdown about 3 m/s. Every target met. This is the flight the server flights repeat |
+| 13 | A clean run, with the science added | Hammer staged at 32,303 m and 170 m/s, radial at 8,560 m and 229 m/s, touchdown about 3 m/s. Every target met. This is the flight the live flights repeat |
 
 What the runs taught:
 
@@ -104,12 +104,12 @@ Craft files: [Test-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-
 | Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (7.78 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2, to hold the part-test contracts | Vehicle Assembly Building at 30 parts; Launch Pad (7.49 tonnes) |
 | Also needed | No crew. The contracts accepted before launch (Hammer test, Mk2-R test, drogue test); the probe core set to hibernate while warping | No crew. The temperature-survey contract was accepted, but is not needed to build |
 
-## How it is flown
+## Flight profile
 
-On the Career 1 server, in order:
+In the live flights, in order:
 
 1. Join and read the status. `ksp_multiplayer parts` on the craft: ok, no refused part. Tell the other player in the chat that a launch is coming and ask for no warps.
-2. `ksp_launch` uncrewed. The launch is a flight plan of single steps. **Each wait carries a condition that a server message cannot satisfy** (see "What went wrong"), and each stage call is sent only after the wait's reply says its condition is met, one call per step.
+2. `ksp_launch` uncrewed. The launch is a flight plan of single steps. **Each wait carries a condition that a server message cannot satisfy** (see "Anomalies in the live flights, and lessons learned"), and each stage call is sent only after the wait's reply says its condition is met, one call per step.
 3. The kick Hammer burns for 9.4 seconds. Stage the decoupler and the main Hammer at 11.5 seconds. The main Hammer burns out at 35 seconds.
 4. Wait until the altitude is above 32,250 m (reached in about 2 seconds at 147.9 m/s, apex 32,263 m). Stage the decoupler and the test Hammer, at 104.4 seconds into the flight. The Hammer contract completes.
 5. At the top: run the science (Goo and thermometer, or the Science Jr. instrument), without sending it: the probe has no antenna, the data comes home with the probe.
@@ -119,20 +119,20 @@ On the Career 1 server, in order:
 
 ### The four flights
 
-| Flight | Launch (UTC) | Los Angeles (PST) | What happened | Recovered | Recovered, Los Angeles (PST) |
+| Flight | Launch (UTC) | Launch, Los Angeles (PST) | What happened | Recovered | Recovered, Los Angeles (PST) |
 | --- | --- | --- | --- | --- | --- |
 | Test Hop 1, flight 1 | 04:57 | 22 Dec 20:57 | A wait ended 1.2 seconds after lift-off on a server message, and the next call staged the main Hammer too early. The apex was 18.9 km, no contract window was reached. The probe was brought down on its parachutes anyway (drogue at 4,250 m and 287 m/s, 8.5 g) and landed at 3.2 m/s | 05:13 | 22 Dec 21:13 |
-| Test Hop 1, flight 2 | 05:14 | 22 Dec 21:14 | Hammer test completed at 05:16:17 (21:16:17 PST on 22 December) (staged at 32,250 m, 147.9 m/s). Radial-parachute test completed at 05:17:40 (21:17:40 PST). Landed at 0.3 m/s | 05:32 | 22 Dec 21:32 |
+| Test Hop 1, flight 2 | 05:14 | 22 Dec 21:14 | Hammer test completed at 05:16:17 UTC, 21:16:17 PST on 22 December (staged at 32,250 m, 147.9 m/s). Radial-parachute test completed at 05:17:40 UTC, 21:17:40 PST. Landed at 0.3 m/s | 05:32 | 22 Dec 21:32 |
 | Test Hop 1, flight 3 | 05:41 | 22 Dec 21:41 | The drogue contract, accepted before this flight. Drogue staged at 9,427 m and 253 m/s, radials at 8,766 m and 219 m/s. Apex 32,018 m. Landed at 0.4 m/s. Completed | 05:59 | 22 Dec 21:59 |
 | Science Hop 1 | 06:13 | 22 Dec 22:13 | The same stack with a Science Jr. instrument and a barometer on the probe and no Flea. See below | 06:36 | 22 Dec 22:36 |
 
-**Science Hop 1** (30 parts, 7.49 tonnes, 5,913 funds) is Test Hop 1 without the Flea, the Goo and the thermometer, with an SC-9001 Science Jr. under the probe core and a PresMat Barometer on the side. The main Hammer has 9 fins: with the fins lower on the stack, the decoupler destroyed three of eight in the practice run. It flew once on the server: apex 32,319 m; at the apex the Science Jr. and the barometer ran in the upper atmosphere ("Materials Study" 22.5 science if recovered, 7.9 if sent; "Atmospheric Pressure Scan" 10.8 if recovered, 5.4 if sent), and the Science Jr.'s door was closed before the fall. The drogue staged at 10,482 m and 205 m/s, the radials 2.4 seconds later at 10,000 m and 180 m/s, and the probe landed at 0.6 m/s.
+**Science Hop 1** (30 parts, 7.49 tonnes, 5,913 funds) is Test Hop 1 without the Flea, the Goo and the thermometer, with an SC-9001 Science Jr. under the probe core and a PresMat Barometer on the side. The main Hammer has 9 fins: with the fins lower on the stack, the decoupler destroyed three of eight in the practice run. It flew once in a live flight: apex 32,319 m; at the apex the Science Jr. and the barometer ran in the upper atmosphere ("Materials Study" 22.5 science if recovered, 7.9 if sent; "Atmospheric Pressure Scan" 10.8 if recovered, 5.4 if sent), and the Science Jr.'s door was closed before the fall. The drogue staged at 10,482 m and 205 m/s, the radials 2.4 seconds later at 10,000 m and 180 m/s, and the probe landed at 0.6 m/s.
 
-## The flights, command by command
+## Flight log, command by command
 
 Flight time is in seconds after lift-off; UTC is the clock time. These flights used single calls and no flight plan: each row is a call and the game's own record of what it did. The Hammer boosters are stages 5, 4 and 3, the Flea is stage 2, the drogue stage 1 and the two radial parachutes stage 0.
 
-### Test Hop 1, flight 1 (04:57 UTC) (20:57 PST on 22 December)
+### Test Hop 1, flight 1 (04:57 UTC, 20:57 PST on 22 December)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
@@ -147,7 +147,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. These flights u
 | 958 | 05:13:36 | 22 Dec 21:13:36 | Parachutes | Cut at 64 m |
 | 962 | 05:13:46 | 22 Dec 21:13:46 | Recovery | Recovered: +3,074 funds. No contract completed |
 
-### Test Hop 1, flight 2 (05:14 UTC) (21:14 PST on 22 December)
+### Test Hop 1, flight 2 (05:14 UTC, 21:14 PST on 22 December)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
@@ -165,7 +165,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. These flights u
 | 1,070 | 05:32:23 | 22 Dec 21:32:23 | Parachutes | Cut at 318 m |
 | 1,077 | 05:32:38 | 22 Dec 21:32:38 | Recovery | Recovered: +3,055 funds |
 
-### Test Hop 1, flight 3 (05:41 UTC) (21:41 PST on 22 December)
+### Test Hop 1, flight 3 (05:41 UTC, 21:41 PST on 22 December)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
@@ -179,7 +179,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. These flights u
 | 1,068 | 05:59:33 | 22 Dec 21:59:33 | Parachutes | Cut at 292 m |
 | 1,072 | 05:59:44 | 22 Dec 21:59:44 | Recovery | Recovered: +3,062 funds |
 
-### Science Hop 1 (06:13 UTC) (22:13 PST on 22 December)
+### Science Hop 1 (06:13 UTC, 22:13 PST on 22 December)
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
@@ -194,7 +194,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. These flights u
 | 1,378 | 06:36:34 | 22 Dec 22:36:34 | Parachutes | Cut at 707 m |
 | 1,381 | 06:36:45 | 22 Dec 22:36:45 | Recovery | Recovered: +3,867 funds and the science aboard |
 
-## The check
+## Mission results
 
 Read from the game after each recovery:
 
@@ -235,11 +235,11 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## What we learned in the simulator
 
-- **The Flea haul cannot be flown with this stack.** The practice runs showed that the stack tumbles whenever the top Hammer burns with the Flea group on it, so the haul was not flown on the server either. It is held until a launcher can steer (a reaction wheel, researched at the end of this step).
-- **A thin margin in the first design.** The run-7 staging was 6 m/s under the limit, so we staged the server flights at a height that leaves room.
+- **The Flea haul cannot be flown with this stack.** The practice runs showed that the stack tumbles whenever the top Hammer burns with the Flea group on it, so the haul was not flown in a live flight either. It is held until a launcher can steer (a reaction wheel, researched at the end of this step).
+- **A thin margin in the first design.** The run-7 staging was 6 m/s under the limit, so we staged the live flights at a height that leaves room.
 - **Staging is locked for 0.56 seconds** after each staging: a second call is refused with "Staging is locked right now". This is the game's own rule, not a fault, and we now keep calls at least one second apart.
 
-## What went wrong on the server, and what we learned
+## Anomalies in the live flights, and lessons learned
 
 - **A tool wait ended early on a server message (R4-386).** The server's own notice "Player-A's flight holds the warp" ended a `ksp_wait` 1.2 seconds after lift-off, and the next call staged the main Hammer while the kick Hammer still burned. The wait's reply gave no sign that its condition was not met, and the calls had been sent in one block, so they ran in order regardless. Flight 1 missed its two part tests; the probe was recovered, and the flight cost about 5,000 funds. **What we changed:** every wait now also carries a chat condition that no server message can satisfy, a stage call is sent only after the wait says its condition is met, and one call per step. The fix, in release r5, is that a server notice never ends a wait, and that an early end says so.
 

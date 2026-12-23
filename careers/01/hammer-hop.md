@@ -8,13 +8,13 @@ permalink: /careers/01/hammer-hop/
 
 - **Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, on the Career 1 server, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December)
+- **Flown by:** Player B, in a live flight, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December)
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-## Goal
+## Mission objective
 
 Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where the game counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)):
 
@@ -25,11 +25,11 @@ It is done when the craft and its pilot are recovered and the two contracts abov
 
 The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and step 3 is not flown separately.
 
-**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Player A bought Mission Control level 2 (75,000 funds, 04:08 UTC (20:08 PST on 22 December)): it allows seven. That is how the two contracts above could be accepted.
+**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Player A bought Mission Control level 2 (75,000 funds, at 04:08 UTC, 20:08 PST on 22 December): it allows seven. That is how the two contracts above could be accepted.
 
 **Why a crew, and not a probe?** No probe core is unlocked yet. The first one, the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), is in the Basic Science node (45 science), behind Engineering 101 and Survivability. An uncrewed hop could not stage its parachute without a probe core. So this one flight is crewed, the exception to the rule that a new rocket flies without crew first. From Basic Science on, new launchers fly uncrewed first.
 
-## The craft, and why
+## The vehicle, and why
 
 **What the mission needs.** More than 70 km straight up with a crew that survives: far more energy than the [Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) gave (apex 9.8 km), so a bigger solid booster, and a way to throw the dead booster away. The pilot must come down under a parachute, and the g-forces must stay inside what a kerbal tolerates.
 
@@ -69,7 +69,7 @@ What the runs taught:
 - **The decoupler is not optional**, and **a parachute step must never depend on one condition.** The two losses in the simulator came from this.
 - **The kerbal's g-force at the parachute's opening** (6.6 to 7.0 g for one frame) is above the 6 g target but the pilot's G budget used was about 1 %. As in step 1 we accept the one-frame peak.
 - **The Mystery Goo's cover** is closed with "Toggle Cover" after its run, or the open door takes the heat of re-entry. The goo has to be run by name, because the generic science run skips it as "already holds data".
-- **A reading taken at 70.0 km was only 51 seconds from the apex and too near the line.** On the server the readings were taken later, at 77.7 km.
+- **A reading taken at 70.0 km was only 51 seconds from the apex and too near the line.** In the live flight the readings were taken later, at 77.7 km.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-1-vab-side.png" alt="Hammer Hop 1 in the Vehicle Assembly Building, seen from the side">
@@ -92,9 +92,9 @@ Craft file: [Hammer-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-H
 | Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (the craft is 9 parts, 4.63 tonnes). Mission Control level 2 (75,000 funds) to hold the two contracts it completes ("Escape the atmosphere!" and the Mk16 parachute haul) |
 | Also needed | A pilot. In the editor: Hammer thrust 40 %. Before launch: accept "Escape the atmosphere!" and the Mk16 parachute contract |
 
-## How it is flown
+## Flight profile
 
-On the Career 1 server, in order:
+In the live flight, in order:
 
 1. Join, check the status read-out, and build the craft in the Vehicle Assembly Building with `ksp_build` (9 parts, 4.63 tonnes, the pre-flight check passes).
 2. `ksp_multiplayer parts` on the craft: ok, no refused parts.
@@ -108,7 +108,7 @@ On the Career 1 server, in order:
 
 The whole flight took about 9 minutes in real time, with no warps.
 
-## The flight, command by command
+## Flight log, command by command
 
 Flight time is in seconds after lift-off; UTC is the clock time. The flight plan was named `hammer-hop-server` and had seven steps. The game's flight record keeps each step and its result; the plan text itself was not saved.
 
@@ -128,7 +128,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. The flight plan
 | 451 | 04:42:54 | 22 Dec 20:42:54 | Situation | Flying to landed |
 | after | 04:43:07 | 22 Dec 20:43:07 | Recovery | Recovered: +2,690 funds, and the science aboard is credited |
 
-## The check
+## Mission results
 
 Read from the game:
 
@@ -154,7 +154,7 @@ Where the funds came from, from the server's record of every change (86,832 at t
 | Recovering the craft | +2,690 |
 | **Total** | **+137,152** |
 
-**Research and buildings bought afterwards (04:43 to 04:44 UTC (20:43 to 20:44 PST on 22 December)):**
+**Research and buildings bought afterwards, 04:43 to 04:44 UTC (20:43 to 20:44 PST on 22 December):**
 
 | What | Cost | What it gives |
 | --- | --- | --- |
@@ -171,10 +171,10 @@ No kerbal was lost in the career. What the simulator taught:
 
 - **Two kerbals were lost in the simulator** (runs 1 and 3), and both losses taught us about the flight plan's parachute step. Rule since then: a parachute step needs an altitude to trigger on as well as a speed, a check that the parachute is in the stage, and never a speed-only optional wait.
 - **The pod has no antenna that can send science.** The pod's own antenna carries control only. A Communotron 16-S or 16 (Engineering 101, 750 funds each) is needed, and the pod's 50 units of electric charge allow about one transmission. We carry data home by recovery.
-- **The peak g at the parachute's opening** was above the 6 g target in the practice runs and again on the server (6.7 g). We accepted it, as in step 1: one frame, 0.9 % of the pilot's budget.
+- **The peak g at the parachute's opening** was above the 6 g target in the practice runs and again in the live flight (6.7 g). We accepted it, as in step 1: one frame, 0.9 % of the pilot's budget.
 - **Tool text:** `ksp_wait`'s `watch` rejects the name `speed` (use `surface_speed`); the goo's "Close" button is "Toggle Cover".
 
-## What went wrong on the server, and what we learned
+## Anomalies in the live flight, and lessons learned
 
 - **A tool wait ended early on a server message** (R4-386): the server's own notice about warp ended a `ksp_wait`. It did not touch this flight but hit another one the same day, so every `ksp_wait` now also carries a condition that a server message cannot satisfy.
 - **No tool opens the [Research and Development](https://wiki.kerbalspaceprogram.com/wiki/Research_and_Development) or [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) screens** for a picture (R4-384, low).

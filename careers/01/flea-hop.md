@@ -8,13 +8,13 @@ permalink: /careers/01/flea-hop/
 
 - **Flown:** 2026-12-23, success: recovered, 2 contracts completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)
-- **Flown by:** Player A, on the Career 1 server, 2026-12-23
+- **Flown by:** Player A, in a live flight, 2026-12-23
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-## Goal
+## Mission objective
 
 The first flight of the career, with the cheapest rocket the start parts allow: straight up on one solid booster, a parachute down, a recovery. It earns the first funds, the first science and the first reputation, and it completes the two contracts offered at the start:
 
@@ -25,7 +25,7 @@ It is done when the craft is recovered, the two contracts above read "Completed"
 
 The career starts with 25,000 funds, no science and no reputation, a 30-part, 18-tonne craft limit (level 1 buildings) and ten parts. The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in the simulator, a separate save on the same game install that never touches the server.
 
-## The craft, and why
+## The vehicle, and why
 
 **What the mission needs.** Contracts that ask only for a first launch and some science data from Kerbin need no orbit and no real altitude. They need a crewed pod that leaves the pad, something to measure with, and a safe landing, for as little money as possible. Ten start parts are available ([Mk1 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1_Command_Pod), KV-1 reentry module, [RT-5 Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) booster, [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute), [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), a [basic fin](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin), a girder segment, a jetpack, a personal parachute and the AI Bridge's own onboard computer). There is no decoupler, no thermometer and no probe core yet, so the choice is small.
 
@@ -60,7 +60,7 @@ What the runs showed:
 - **The default deploy altitude is not safe.** Run 1 opened fully about 250 metres above the ground, short of the 500 metres we wanted. From 3,000 metres up, the parachute is open in time. We chose the maximum, 5,000 metres, for the most margin.
 - **The shock does not depend on the altitude.** Whatever the deploy altitude, the rocket is falling at about 205 m/s when the parachute opens fully, so the one-frame spike of 8 to 9 g is always there. The deploy altitude cannot soften it. Pressing "Deploy Chute" on a half-open parachute did nothing ("NOT DONE: nothing changed").
 - **A rocket with less fuel would not fall as fast**, but a smaller hop earns the same contracts. A second variant, with 45 units of fuel, was built and launched once, then dropped.
-- **The decision:** accept the one-frame spike. The target was restated to what matters for the pilot: sampled G at most 6, the pilot's G budget at most 25 %, touchdown at most 8 m/s, parachute fully open at least 500 m above ground, and a landing on land. The server flight used run 3's settings.
+- **The decision:** accept the one-frame spike. The target was restated to what matters for the pilot: sampled G at most 6, the pilot's G budget at most 25 %, touchdown at most 8 m/s, parachute fully open at least 500 m above ground, and a landing on land. The live flight used run 3's settings.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-1-vab-side.png" alt="Flea Hop 1 in the Vehicle Assembly Building, seen from the side: a Mk1 pod with three Goo units on a Flea booster">
@@ -83,9 +83,9 @@ The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/k
 | Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (30 parts, 18 tonnes; the craft is 6 parts, 2.59 tonnes) |
 | Also needed | A pilot, for the stability assist. In the editor: Flea thrust 40 %, parachute deploy altitude 5,000 m |
 
-## How it is flown
+## Flight profile
 
-On the Career 1 server, in order:
+In the live flight, in order:
 
 1. Join. The status read-out gave: bridge r4 (d40ce28), tools 4ed3bd4379fa, LMP client and server both 0.30.0r4, no version warning, mod control on with 548 allowed parts, crew respawn off. Funds 28,360 (25,000 plus the 3,360 the other player's two contract advances paid), science 0, reputation 0. The two contracts were already accepted.
 2. `ksp_multiplayer parts` on the craft: ok, no refused parts. Mod control is on, so a craft with a part the server does not allow cannot launch.
@@ -98,9 +98,9 @@ On the Career 1 server, in order:
 9. Stage the parachute at the apex (the half-open parachute is at 34 m/s). It opens fully at 5,057 m at 208 m/s, and is fully open at about 4,000 m above ground.
 10. Land (about 6.6 to 7 m/s) on land by the launch pad. Run the last Goo sample "landed" (Kerbin's Shores). The descent takes 10 minutes of real time, because a server does not allow warping to be used to skip it, so the other player stays still meanwhile.
 11. `ksp_flight_save` with the recover action. The pilot is back at the Space Centre, and the second contract completes.
-12. Research: spend the science, see "The check" below.
+12. Research: spend the science, see "Mission results" below.
 
-## The flight, command by command
+## Flight log, command by command
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight used single calls and no flight plan.
 
@@ -120,7 +120,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight use
 | 642 | 04:05:19 | 22 Dec 20:05:19 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +3,501 funds |
 | after | 04:05:30 to 04:05:41 | 22 Dec 20:05:30 to 20:05:41 | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought |
 
-## The check
+## Mission results
 
 Read from the game, after the recovery:
 
@@ -135,7 +135,7 @@ Read from the game, after the recovery:
 | Funds, science, reputation | before the flight 28,360 / 0 / 0; after recovery 109,644 / 29.5 / 19 |
 | New contracts | "Escape the atmosphere!" (advance 11,200; completed pays 64,000 funds in all, 8 science, 16 reputation) and "Orbit Kerbin!" (advance 16,800; 96,000 funds, 12 science, 20 reputation), accepted at the end of the step (2 of the 2 active slots) |
 
-The funds rose by 81,284 between the join and the recovery (the two new contracts' advances, 11,200 and 16,800, came later: 109,644 to 137,644). The server's record keeps a line for every change, with its reason: A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+The funds rose by 81,284 between the join and the recovery (the two new contracts' advances, 11,200 and 16,800, came later: 109,644 to 137,644). The server's record keeps a line for every change, with its reason. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds |
 | --- | --- |
@@ -162,10 +162,10 @@ Each first-time milestone also gave 2 reputation. Nothing is unexplained. The le
 What the practice flights taught us:
 
 - **Parachute deploy altitude:** the practice runs showed that the default (1,000 m) is too low for a hop that falls at about 205 m/s. We set 5,000 m, the maximum.
-- **Parachute shock:** we learned that the Mk16's opening shock (8 to 9 g for one frame) cannot be softened by the deploy altitude, and the server flight showed the same spike (9.01 g). A slower, heavier fall, or the Mk12-R drogue now unlocked by Survivability, would soften it on the next hop.
+- **Parachute shock:** we learned that the Mk16's opening shock (8 to 9 g for one frame) cannot be softened by the deploy altitude, and the live flight showed the same spike (9.01 g). A slower, heavier fall, or the Mk12-R drogue now unlocked by Survivability, would soften it on the next hop.
 - **Tool text:** we found that `ksp_part_action` "Deploy Chute" on a half-open Mk16 answers "NOT DONE". The Goo's "Close" button is "Toggle Cover" (the covers were left open: the data stays, and a hop has no entry heat).
 
-## What went wrong on the server, and what we learned
+## Anomalies in the live flight, and lessons learned
 
 No rule was broken and no bug turned up in this step. One thing cost time:
 
