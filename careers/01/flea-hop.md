@@ -6,7 +6,7 @@ permalink: /careers/01/flea-hop/
 
 # Step 1: the Flea hop
 
-**Flown:** 2026-12-23, success: recovered, both contracts completed   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)   **Flown by:** Player A, on the Career 1 server, 2026-12-23   **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+**Flown:** 2026-12-23, success: recovered, 2 contracts completed   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)   **Flown by:** Player A, on the Career 1 server, 2026-12-23   **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 ## Goal
 
 The first flight of the career, with the cheapest rocket the start parts allow: straight up on one solid booster, a parachute down, a recovery. It earns the first funds, the first science and the first reputation, and it completes the two contracts offered at the start:
@@ -14,7 +14,7 @@ The first flight of the career, with the cheapest rocket the start parts allow: 
 - **Launch our first vessel!** (done at lift-off)
 - **Gather scientific data from Kerbin.** (done once the science is recovered)
 
-It is done when the craft is recovered, both contracts read "Completed", and science has been spent on the first tech nodes.
+It is done when the craft is recovered, the two contracts above read "Completed", and science has been spent on the first tech nodes.
 
 The career starts with 25,000 funds, no science and no reputation, a 30-part, 18-tonne craft limit (level 1 buildings) and ten parts. The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in an offline practice game, a separate save on the same game install that never touches the server.
 

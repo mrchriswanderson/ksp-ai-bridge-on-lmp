@@ -6,7 +6,7 @@ permalink: /careers/01/hammer-hop/
 
 # Step 2: the Hammer hop to space (this also does step 3)
 
-**Flown:** 2026-12-23, success: 80.1 km, back safely, both contracts completed   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 04:34 to 04:43 UTC   **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+**Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 04:34 to 04:43 UTC   **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 ## Goal
 
 Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where the game counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near Kerbin):
@@ -14,7 +14,7 @@ Cross the line into space, straight up, with a crew, and come back: a crewed hop
 - **Escape the atmosphere!** Needs a flight above 70 km. Advance 11,200, completion 20,800 funds, 8 reputation, 4 science. It would have expired within about a day, so this hop was flown first.
 - **Haul Mk16 Parachute into flight above Kerbin.** The Mk16 parachute must be flying between 6,000 and 9,000 m at 200 to 280 m/s, which the fall back from space passes through. Advance 8,438, completion 21,094 funds, 5 reputation, 2 science.
 
-It is done when the craft and its pilot are recovered and both contracts read "Completed".
+It is done when the craft and its pilot are recovered and the two contracts above read "Completed".
 
 The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and step 3 is not flown separately.
 
@@ -72,7 +72,7 @@ Craft file: [Hammer-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-H
 | --- | --- |
 | Total cost | 3,397 funds by the build tool; 3,432 paid at roll-out with Valentina Kerman aboard; 2,690.08 comes back at recovery |
 | Research | 10 science: Engineering 101 (5; the TD-12 decoupler and the 2HOT thermometer) and Basic Rocketry (5; the RT-10 Hammer). No funds: see "What it cost to unlock" above |
-| Buildings | Launch Pad and Vehicle Assembly Building at level 1 (the craft is 9 parts, 4.63 tonnes). Mission Control level 2 (75,000 funds) to hold the two contracts it completes |
+| Buildings | Launch Pad and Vehicle Assembly Building at level 1 (the craft is 9 parts, 4.63 tonnes). Mission Control level 2 (75,000 funds) to hold the two contracts it completes ("Escape the atmosphere!" and the Mk16 parachute haul) |
 | Also needed | A pilot. In the editor: Hammer thrust 40 %. Before launch: accept "Escape the atmosphere!" and the Mk16 parachute contract |
 
 ## How it is flown

@@ -19,7 +19,7 @@ Earn funds and science with no crew at risk. With the first probe core researche
 
 The step also carries science for the recovery, and ends with a second craft, Science Hop 1, that carries a science instrument.
 
-It is done when the probe is recovered and the contracts read "Completed".
+It is done when the probe is recovered and the three part-test contracts in the table (the Hammer, the Mk2-R radial parachute and the Mk12-R drogue) read "Completed".
 
 **Held back: the Flea haul.** A fourth contract, "Haul RT-5 Flea Solid Fuel Booster into flight above Kerbin" (carry it to 56,000 to 61,000 m at 120 to 260 m/s), was accepted too, but never flown. See "What went wrong".
 

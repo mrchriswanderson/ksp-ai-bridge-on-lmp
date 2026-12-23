@@ -12,8 +12,8 @@ Each step is marked **Flown**, with its date and how it came out. New to the pro
 
 | Step | Page | Flown, and how it came out |
 | --- | --- | --- |
-| 1 | [The Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/): one solid booster, one parachute, first contracts and first science | Flown 2026-12-23, Player A. **Success:** recovered, both contracts completed |
-| 2 and 3 | [The Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/): a crewed flight to 80 km on a bigger solid booster | Flown 2026-12-23, Player B. **Success:** 80.1 km, back safely, "Escape the atmosphere!" and the Mk16 parachute contract completed |
+| 1 | [The Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/): one solid booster, one parachute, first contracts and first science | Flown 2026-12-23, Player A. **Success:** recovered, 2 contracts completed |
+| 2 and 3 | [The Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/): a crewed flight to 80 km on a bigger solid booster | Flown 2026-12-23, Player B. **Success:** 80.1 km, back safely, 2 contracts completed |
 | 4 | [The uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/): a stack of three boosters, three part-test contracts, and a science hop | Flown 2026-12-23, Player A. **Partly:** flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown |
 | 4b | [The TD-12 test lob](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/): a lob to 265 km that tests a decoupler between 140 and 150 km | Flown 2026-12-23, Player A. **Success:** contract completed, recovered |
 | 5 | [The first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/): the first uncrewed orbit, a probe lost at touchdown, and a science lob to 265 km | Flown 2026-12-23, Player B. **Partly:** first orbit reached, science lob recovered; Orbiter 2 was lost at touchdown |
