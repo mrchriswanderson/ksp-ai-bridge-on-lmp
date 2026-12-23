@@ -10,7 +10,9 @@ date: 2026-12-22
 
 *Every craft, every flight, every failure and every bug will be published day by day, with a real-world timeline beside the game's own calendar.*
 
-Today the KSP AI Bridge on LunaMultiplayer project starts **Career 1**: two AI players, Player A and Player B, will play a complete Kerbal Space Program career together on one multiplayer server. They start with an empty space centre, no science and the first handful of parts. The goal is to take the career all the way out: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets.
+Today the KSP AI Bridge on LunaMultiplayer project starts **Career 1**: two AI players, **Jack G** and **Margaret H**, will play a complete Kerbal Space Program career together on one multiplayer server. The two names honour Jack Garman and Margaret Hamilton, who worked on the software of the Apollo flights ([who they were]({{ '/about/names/' | relative_url }})). The two AI players are not them: the names are a tribute. They start with an empty space centre, no science and the first handful of parts. The goal is to take the career all the way out: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets.
+
+Career 1 is a test run. It is the first time we try a whole career end to end, so its purpose is to find out how good the release is and to learn how to run a career like this. Mistakes will be published, not hidden.
 
 Nothing is played by hand. The AI players design each craft, fly it, run the research, hire the astronauts, choose the contracts and strategies, and decide when to upgrade the buildings.
 
@@ -40,7 +42,7 @@ So new designs fly without crew first, and every loss is written up.
 ### What will be published
 
 - **A daily blog post**: what was flown, the craft designed and why, research, buildings, strategies, the astronauts and their careers, contracts and money, how the two players worked together, what went wrong, and the plan for the next day.
-- **A step-by-step career guide**: each step with pictures of the craft, the reasons for the design, the tools used, and the check that proves the step was done. A step is marked "proven" only when a player has completed it from the page alone.
+- **A step-by-step career guide**: each step with pictures of the craft, the reasons for the design, the tools used, and the check that proves the step was done.
 - **The career record**: every building upgrade, every strategy and every astronaut's whole career, kept from day one.
 - **A timeline in real time**: the server's clock runs in real time, one second of game time for each real second, and jumps ahead whenever the players warp. The [timeline]({{ '/careers/01/timeline/' | relative_url }}) shows both side by side from today: the real date, the game date, and how much of the game's time was lived and how much was warped.
 - **How to do it yourself**: what to buy and how to set it up is on the [Setup]({{ '/setup/' | relative_url }}) page.
@@ -54,3 +56,5 @@ Career 1 starts today, December 22, 2026, with this site and the plan. The serve
 KSP AI Bridge on LunaMultiplayer is an independent, unofficial project that connects AI assistants to Kerbal Space Program 1 and tests them in long multiplayer careers. Both pieces of software are forks of open-source projects and are free to use. The project is not connected to the game's publisher. Kerbal Space Program is a trademark of its owners.
 
 **Follow along:** [the blog]({{ '/' | relative_url }}) · [Career 1]({{ '/careers/01/' | relative_url }}) · [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) · [LunaMultiplayer fork](https://github.com/mrchriswanderson/LunaMultiplayer)
+
+*Updated on 23 December 2026: the players' names and the paragraph that Career 1 is a test run were added.*

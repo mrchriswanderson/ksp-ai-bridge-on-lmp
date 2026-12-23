@@ -8,7 +8,7 @@ permalink: /careers/01/minmus-orbiter/
 
 - **Flown:** 2026-12-23, success: in orbit of Minmus, two sets of science sent, three first-time awards (Flyby, Science and Orbit of Minmus), +89.9 science
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, in a live flight, 2026-12-23, 12:02 to 12:23 UTC (04:02 to 04:23 PST on 23 December); the flight itself: lift-off 12:03:50, 04:03:50 PST, capture 12:17:01, 04:17:01 PST
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 12:02 to 12:23 UTC (04:02 to 04:23 PST on 23 December); the flight itself: lift-off 12:03:50, 04:03:50 PST, capture 12:17:01, 04:17:01 PST
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -73,7 +73,7 @@ Craft file: [Minmus-Orbiter-M3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Min
 
 ## Flight profile
 
-In the live flight, Player B alone. The craft was not in the server's craft library, because the simulator keeps its own saves: it was rebuilt in the server's Vehicle Assembly Building with `ksp_build`, from the part layout of the practice craft (about two minutes).
+In the live flight, Margaret H alone. The craft was not in the server's craft library, because the simulator keeps its own saves: it was rebuilt in the server's Vehicle Assembly Building with `ksp_build`, from the part layout of the practice craft (about two minutes).
 
 | Phase | What happened |
 | --- | --- |
@@ -133,13 +133,13 @@ Every change of funds the server recorded for this flight, in order. The two pla
 | UTC | Los Angeles (PST) | What | Funds |
 | --- | --- | --- | --- |
 | 12:03:43 | 23 Dec 04:03:43 | Rolling the craft out to the pad | -15,520 |
-| 12:10:55 | 23 Dec 04:10:55 | First-time award (flyby of Minmus), from Player B's game | +29,000 |
+| 12:10:55 | 23 Dec 04:10:55 | First-time award (flyby of Minmus), from Margaret H's game | +29,000 |
 | 12:10:55 | 23 Dec 04:10:55 | The same award a second time, from the server's own game (R4-391: paid twice) | +29,000 |
 | 12:12:52 | 23 Dec 04:12:52 | First-time award (science at Minmus) | +13,920 |
 | 12:16:55 | 23 Dec 04:16:55 | First-time award (orbit of Minmus) | +27,840 |
 |  |  | **Net for the step** | **+84,240** |
 
-Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC, 04:21 PST, Player B accepted two new contracts (advances of 7,881 and 1,800 funds) and one contract paid 20,228 funds; they are not part of this flight.
+Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC, 04:21 PST, Margaret H accepted two new contracts (advances of 7,881 and 1,800 funds) and one contract paid 20,228 funds; they are not part of this flight.
 
 ## What we learned in the simulator
 
@@ -156,7 +156,7 @@ Of the net, 29,000 funds are the double payment. After the flight, at 12:21 UTC,
 - **The periapsis moved again after the entry.** It read 22.1 km in the live flight (36.1 km in the practice game). The second `ksp_plan` with `correct` inside the sphere of influence, 0.35 m/s, is what pins it, as the practice run had shown.
 - **Every warp stops 60 seconds before a shared alarm.** Each `ksp_execute_node` with warp therefore needs one more short wait.
 - **The server's station reaches less than the simulator's.** 158.1 Mm against 353.6 Mm. It was still far more than the 45.6 Mm needed, with signal 0.8.
-- **R4-391: the flyby award was paid twice.** The career server keeps a game of its own running, which holds the clock and the craft while no player is on. During the warp both that game and Player B's game saw the probe enter Minmus's sphere of influence, each reported the first-time award, and the server added both: 29,000 funds, 2 science and 4 reputation too many. The server's log shows the two lines in the same second. It is the only award of the career so far that was paid twice. The career's totals include it: the release is not patched during the run and the save is not edited. Medium, open for the next release, r5: an award must be credited once.
+- **R4-391: the flyby award was paid twice.** The career server keeps a game of its own running, which holds the clock and the craft while no player is on. During the warp both that game and Margaret H's game saw the probe enter Minmus's sphere of influence, each reported the first-time award, and the server added both: 29,000 funds, 2 science and 4 reputation too many. The server's log shows the two lines in the same second. It is the only award of the career so far that was paid twice. The career's totals include it: the release is not patched during the run and the save is not edited. Medium, open for the next release, r5: an award must be credited once.
 - **Pictures:** one picture at the pad and one in orbit; no map view and no set with the panel hidden.
 
 **What comes next:** the four research nodes planned next cost 315 science in all; with 274.9 science, 40.1 were missing.

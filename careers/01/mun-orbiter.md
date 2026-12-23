@@ -8,7 +8,7 @@ permalink: /careers/01/mun-orbiter/
 
 - **Flown:** 2026-12-23, success: in orbit of the Mun, contract completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, in a live flight, 2026-12-23, 10:43 to 10:57 UTC (02:43 to 02:57 PST on 23 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 10:43 to 10:57 UTC (02:43 to 02:57 PST on 23 December)
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -67,7 +67,7 @@ Craft file: [Mun-Orbiter-A.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orb
 
 ## Flight profile
 
-In the live flight, Player B alone, after Player A's flight of the same hour was recovered.
+In the live flight, Margaret H alone, after Jack G's flight of the same hour was recovered.
 
 | Phase | What happened |
 | --- | --- |

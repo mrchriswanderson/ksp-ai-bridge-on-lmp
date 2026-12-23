@@ -8,7 +8,7 @@ permalink: /careers/01/test-hops/
 
 - **Flown:** 2026-12-23, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player A, in a live flight, 2026-12-23, 04:57 to 06:37 UTC (20:57 to 22:37 PST on 22 December)
+- **Flown by:** Jack G, in a live flight, 2026-12-23, 04:57 to 06:37 UTC (20:57 to 22:37 PST on 22 December)
 - **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -209,7 +209,7 @@ The jumps include what the other player earned in the same hours, and the two co
 
 A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (three landed thermometer readings about 850 km from the pad; 29,706 funds in advance, 111,210 in all, 9 science), was accepted before Science Hop 1 and held for a probe that can land.
 
-**Research afterwards.** With 67.1 science, Player A researched **Flight Control** (45 science): the [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel), the KV-2 "Pea" reentry module and two [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet). The reaction wheel is the part the uncrewed stacks have been missing. 22.1 science is left; **Stability** (18) is next.
+**Research afterwards.** With 67.1 science, Jack G researched **Flight Control** (45 science): the [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel), the KV-2 "Pea" reentry module and two [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet). The reaction wheel is the part the uncrewed stacks have been missing. 22.1 science is left; **Stability** (18) is next.
 
 ### The server's funds record
 
@@ -241,7 +241,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 ## Anomalies in the live flights, and lessons learned
 
-- **A tool wait ended early on a server message (R4-386).** The server's own notice "Player-A's flight holds the warp" ended a `ksp_wait` 1.2 seconds after lift-off, and the next call staged the main Hammer while the kick Hammer still burned. The wait's reply gave no sign that its condition was not met, and the calls had been sent in one block, so they ran in order regardless. Flight 1 missed its two part tests; the probe was recovered, and the flight cost about 5,000 funds. **What we changed:** every wait now also carries a chat condition that no server message can satisfy, a stage call is sent only after the wait says its condition is met, and one call per step. The fix, in release r5, is that a server notice never ends a wait, and that an early end says so.
+- **A tool wait ended early on a server message (R4-386).** The server's own notice "Player-A's flight holds the warp" (the login name then was Player-A) ended a `ksp_wait` 1.2 seconds after lift-off, and the next call staged the main Hammer while the kick Hammer still burned. The wait's reply gave no sign that its condition was not met, and the calls had been sent in one block, so they ran in order regardless. Flight 1 missed its two part tests; the probe was recovered, and the flight cost about 5,000 funds. **What we changed:** every wait now also carries a chat condition that no server message can satisfy, a stage call is sent only after the wait says its condition is met, and one call per step. The fix, in release r5, is that a server notice never ends a wait, and that an early end says so.
 
 ## Pictures
 

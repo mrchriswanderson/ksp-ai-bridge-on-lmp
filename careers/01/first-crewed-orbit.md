@@ -8,7 +8,7 @@ permalink: /careers/01/first-crewed-orbit/
 
 - **Flown:** 2026-12-23, success: Jebediah Kerman in orbit and home safely
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player A, in a live flight, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December), the crewed flight 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
+- **Flown by:** Jack G, in a live flight, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December), the crewed flight 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -77,7 +77,7 @@ Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-O
 
 ## Flight profile
 
-### The uncrewed proof, Player A, 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December)
+### The uncrewed proof, Jack G, 07:35 to 08:16 UTC (23:35 PST on 22 December to 00:16 PST on 23 December)
 
 1. Roll the craft out with no crew (`crew` read back as 0), tell the other player in the chat, `ksp_ascent` to 80 km with no warp.
 2. Orbit **84.2 by 80.0 km**, inclination 0.64, 275 m/s left, 229 seconds after launch.
@@ -87,11 +87,11 @@ Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-O
 
 ### The crewed flight, 08:38 to 09:18 UTC (00:38 to 01:18 PST on 23 December)
 
-The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at 08:18 (00:18 PST on 23 December) and recovered from the pad at 08:20 (00:20 PST): the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Player B needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at 08:37 (00:37 PST).
+The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at 08:18 (00:18 PST on 23 December) and recovered from the pad at 08:20 (00:20 PST): the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Margaret H needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at 08:37 (00:37 PST).
 
 The go rested on three points: the simulator landings of the same probe stage had not broken in five tries; the uncrewed proof landed upright at 0.3 m/s; and the craft has no clipped parts and carries two parachutes (see the loss of Orbiter 2 in step 5).
 
-**An automatic abort watcher** ran beside the ascent: a second flight plan that waits for a part lost, or a turn rate above 25 degrees a second, or the nose more than 15 degrees off the airflow with dynamic pressure above 3 kPa below 30 km, and then stops the ascent, decouples the pod and opens the parachutes. **It fired falsely at 82.3 seconds** (about 30 km, the Swivel burning): the nose was 16 degrees off the airflow at 4.12 kPa, which is inside this craft's normal swing in the gravity turn at Mach 3.5. The first step stopped the ascent (throttle 0, stability assist on), the decouple step failed (see "Anomalies in the live flights, and lessons learned"), so nothing separated and Jebediah stayed at 0.03 g. Player A restarted the ascent at once from 43 km ([apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 75.6 km), and dropped the watcher for the rest of the flight.
+**An automatic abort watcher** ran beside the ascent: a second flight plan that waits for a part lost, or a turn rate above 25 degrees a second, or the nose more than 15 degrees off the airflow with dynamic pressure above 3 kPa below 30 km, and then stops the ascent, decouples the pod and opens the parachutes. **It fired falsely at 82.3 seconds** (about 30 km, the Swivel burning): the nose was 16 degrees off the airflow at 4.12 kPa, which is inside this craft's normal swing in the gravity turn at Mach 3.5. The first step stopped the ascent (throttle 0, stability assist on), the decouple step failed (see "Anomalies in the live flights, and lessons learned"), so nothing separated and Jebediah stayed at 0.03 g. Jack G restarted the ascent at once from 43 km ([apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 75.6 km), and dropped the watcher for the rest of the flight.
 
 1. Orbit **82.2 by 77.8 km**, inclination 0.59, 227 m/s left, 228 seconds after launch; ascent g sampled at 5.29 to 5.46, peaking at circularisation.
 2. Coast in real time, no warp, with the stability assist on. The electric charge went from 160 to 131 in 17 minutes.

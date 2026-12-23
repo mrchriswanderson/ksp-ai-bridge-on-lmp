@@ -8,7 +8,7 @@ permalink: /careers/01/first-orbit/
 
 - **Flown:** 2026-12-23, partly: the first orbit reached and a science lob recovered; Orbiter 2 was lost at touchdown
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, in a live flight, 2026-12-23, 05:20 to 08:36 UTC (21:20 PST on 22 December to 00:36 PST on 23 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 05:20 to 08:36 UTC (21:20 PST on 22 December to 00:36 PST on 23 December)
 - **Before this:** [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -58,11 +58,11 @@ Flown in the simulator, the Hammer stack tumbled at Mach 1 and used all 30 parts
 
 ## Orbiter 2: a round trip, and a loss
 
-**Why.** Before a crew rides a launcher, the whole trip down must be proven uncrewed. That needs a reaction wheel to point the de-orbit burn, which is the Small Inline Reaction Wheel of **Flight Control** (45 science, bought by Player A at about 06:36 UTC, 22:36 PST on 22 December; science 67.1 to 22.1). Orbiter 2 is Orbiter 1 with the Goo replaced by the wheel (30 parts, 15.52 tonnes, 7,110 funds, lift-off thrust-to-weight 1.31) and with the Thumper's thrust limited to 80 %.
+**Why.** Before a crew rides a launcher, the whole trip down must be proven uncrewed. That needs a reaction wheel to point the de-orbit burn, which is the Small Inline Reaction Wheel of **Flight Control** (45 science, bought by Jack G at about 06:36 UTC, 22:36 PST on 22 December; science 67.1 to 22.1). Orbiter 2 is Orbiter 1 with the Goo replaced by the wheel (30 parts, 15.52 tonnes, 7,110 funds, lift-off thrust-to-weight 1.31) and with the Thumper's thrust limited to 80 %.
 
 **The simulator showed why the limit.** With the Thumper at full thrust, three runs tumbled at Mach 1.0 to 1.2, at 9 to 10 km, right after the Thumper was dropped, even with the wheel working. The 80 % limit is a patch; the real cure is the winglets of **Stability**. In two limited runs the craft reached orbit (80.0 by 78.5 km), de-orbited (42.7 m/s, the wheel pointing within 1 degree, [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 30 km), opened its parachute (fully open about 997 m above ground), and landed at 1.1 to 1.2 m/s. The only target missed was heat: a battery reached 95 % of its limit on the way up. Moving the battery, the thermometer and the antenna onto the wheel, clipped into the probe and the shield, passed every target (hottest kept part 68 %), and that is the design that flew.
 
-**Flown in the live flight** by Player B, launched at 06:59 UTC (22:59 PST on 22 December). Orbit 79.9 by 78.5 km, inclination 0.73. The de-orbit burn (42.7 m/s at game time 15,960) was pointed within 1 degree, the periapsis 31.1 km; the probe separated, entered shield first, and opened its parachute at 167 m/s and 8,996 m (fully open 652 m above the ground at 58 m/s).
+**Flown in the live flight** by Margaret H, launched at 06:59 UTC (22:59 PST on 22 December). Orbit 79.9 by 78.5 km, inclination 0.73. The de-orbit burn (42.7 m/s at game time 15,960) was pointed within 1 degree, the periapsis 31.1 km; the probe separated, entered shield first, and opened its parachute at 167 m/s and 8,996 m (fully open 652 m above the ground at 58 m/s).
 
 **The loss.** At 07:34:27 UTC (23:34:27 PST on 22 December), at 346 m above sea level and 4.3 m/s under a fully open parachute, the bridge reported "structural failure at Small Inline Reaction Wheel" and the game reported that the vessel "crashed through terrain". The probe core exploded and the mission was lost. The landing was also far from the intended place (about 700 km west of the space centre): a rule of thumb for where a burn lands, used instead of the planner's own prediction, was wrong for a burn at that point of the orbit.
 

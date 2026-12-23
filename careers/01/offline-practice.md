@@ -57,14 +57,14 @@ Parts the career has not researched may be unlocked there, so a design is built 
 
 Times come from the status read-outs and the step logs; where a start or end is not logged, the figure is an estimate and says so.
 
-| | Player A | Player B |
+| | Jack G | Margaret H |
 | --- | --- | --- |
 | Time in the simulator on day 1 | about 3.1 hours of logged sessions (188 min); about 4.5 hours with the waiting between flights | about 6.2 hours (372 min, part estimated) |
 | Flights in the simulator | about 29 | about 26 |
 | Time in live flights | about 3.9 hours, about 9 flights | about 2.3 hours (to 10:57 UTC, 02:57 PST on 23 December), about 7 flights |
 | Share of the time spent in the simulator | about 45 % | about 73 % |
 
-Together about 9 hours of real time in the simulator, against about 6 in live flights. The most expensive simulator sessions were the ones for the Mun probe (72 minutes for three runs) and the second orbiter (75 minutes for eight). The study of the Mun lander took Player A about 30 minutes on its own.
+Together about 9 hours of real time in the simulator, against about 6 in live flights. The most expensive simulator sessions were the ones for the Mun probe (72 minutes for three runs) and the second orbiter (75 minutes for eight). The study of the Mun lander took Jack G about 30 minutes on its own.
 
 From day 2 each session logs its start and stop time, so the figures become exact.
 
@@ -95,4 +95,4 @@ From day 2 each session logs its start and stop time, so the figures become exac
 
 - A rehearsal that passes does not prove the live flight. Each difference between the two (a chat message, an id, a clock that keeps running) is a finding.
 - The most valuable simulator runs were the ones that failed: the two lost kerbals, the three tumbling Thumpers, the Goo that burned off.
-- Rehearsal time is the larger share of the work: for Player B nearly three quarters of the day.
+- Rehearsal time is the larger share of the work: for Margaret H nearly three quarters of the day.

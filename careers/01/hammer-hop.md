@@ -8,7 +8,7 @@ permalink: /careers/01/hammer-hop/
 
 - **Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, in a live flight, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December)
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -25,7 +25,7 @@ It is done when the craft and its pilot are recovered and the two contracts abov
 
 The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and step 3 is not flown separately.
 
-**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Player A bought Mission Control level 2 (75,000 funds, at 04:08 UTC, 20:08 PST on 22 December): it allows seven. That is how the two contracts above could be accepted.
+**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Jack G bought Mission Control level 2 (75,000 funds, at 04:08 UTC, 20:08 PST on 22 December): it allows seven. That is how the two contracts above could be accepted.
 
 **Why a crew, and not a probe?** No probe core is unlocked yet. The first one, the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), is in the Basic Science node (45 science), behind Engineering 101 and Survivability. An uncrewed hop could not stage its parachute without a probe core. So this one flight is crewed, the exception to the rule that a new rocket flies without crew first. From Basic Science on, new launchers fly uncrewed first.
 

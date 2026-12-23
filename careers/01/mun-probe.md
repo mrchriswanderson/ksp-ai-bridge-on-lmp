@@ -8,7 +8,7 @@ permalink: /careers/01/mun-probe/
 
 - **Flown:** 2026-12-23, success: the Mun flyby recovered, landed 28 km off the aim
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Player B, in a live flight, 2026-12-23, 09:50 to 10:15 UTC (01:50 to 02:15 PST on 23 December)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 09:50 to 10:15 UTC (01:50 to 02:15 PST on 23 December)
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -34,7 +34,7 @@ No contract asked for this. A matching one ("Science data from space around the 
 | [2HOT thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer) | The Temperature Scan |
 | 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) and a [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler | The entry end of the probe |
 | A symmetric pair of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes | On the Science Jr. |
-| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Player B at 08:37 UTC, 00:37 PST on 23 December). The vacuum stage is what makes a Mun trip cheap |
+| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Margaret H at 08:37 UTC, 00:37 PST on 23 December). The vacuum stage is what makes a Mun trip cheap |
 | 4 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries | On the Terrier tank: 410 units of charge in all, dropped with the tank before entry. Electrics (90 science) is not yet researched, so there are no solar panels |
 | 2 x FL-T400 and the LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
 | BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster), thrust limited to 85 % | The first stage |
@@ -82,7 +82,7 @@ Craft file: [Mun-Probe-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe
 
 ## Flight profile
 
-In the live flight, Player B alone (Player A was working in the simulator). **Every warp was announced in the multiplayer chat with its end time**, and made only while the other player was not in an ascent, burn, entry or landing. Every wait carried the extra condition described in [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/).
+In the live flight, Margaret H alone (Jack G was working in the simulator). **Every warp was announced in the multiplayer chat with its end time**, and made only while the other player was not in an ascent, burn, entry or landing. Every wait carried the extra condition described in [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/).
 
 | Phase | What happened (game time UT in seconds) |
 | --- | --- |
@@ -142,7 +142,7 @@ The readings, all recovered:
 | Materials Study (Science Jr.) | 50 | 17.5 |
 | Temperature Scan | 16 | 8 |
 
-**Science rose by 79.0** (47.6 to 126.6) at the recovery: the two readings, 66 together, and the first-time awards. The first-time awards were three: the Mun flyby, an escape from Kerbin, and the return from a flyby. Nothing was sent home; everything came back with the probe. The server's record of every change of funds is below. Funds before the launch included what Player A had earned in the same hours.
+**Science rose by 79.0** (47.6 to 126.6) at the recovery: the two readings, 66 together, and the first-time awards. The first-time awards were three: the Mun flyby, an escape from Kerbin, and the return from a flyby. Nothing was sent home; everything came back with the probe. The server's record of every change of funds is below. Funds before the launch included what Jack G had earned in the same hours.
 
 **What was not met.** The entry periapsis, 41.9 km, was outside the 32 to 40 km corridor planned: a tight corridor and a tight aim could not both be had, so the corridor was widened to 44 km. The landing was outside the planned window (see the table). The two were accepted because every target that protects the craft held: heat, charge at the parachutes, symmetric parachutes, touchdown speed.
 
@@ -173,7 +173,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 - **A conflict of targets.** The periapsis corridor and the landing aim could not both be kept. The lesson is to decide in advance which one wins, and to stop and report when a target cannot be met.
 - **A wrong warp end time** was announced. We now use the tool's own end time.
 - **A contract appeared after the flight** ("Science data from space around the Mun"), when the readings in hand might have completed it. Offers are now read before a long warp.
-- **A contract accepted but not flown on this probe:** the TD-12 decoupler test, flown and completed afterwards on a separate lob by Player A.
+- **A contract accepted but not flown on this probe:** the TD-12 decoupler test, flown and completed afterwards on a separate lob by Jack G.
 - No new numbered issue came from this step. R4-386 (a tool wait ended early on a server message) applied to every wait, and R4-387 and R4-388 shaped the craft (see [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
 
 ## Pictures

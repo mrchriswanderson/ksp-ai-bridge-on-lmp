@@ -8,7 +8,7 @@ permalink: /careers/01/flea-hop/
 
 - **Flown:** 2026-12-23, success: recovered, 2 contracts completed
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)
-- **Flown by:** Player A, in a live flight, 2026-12-23
+- **Flown by:** Jack G, in a live flight, 2026-12-23
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
