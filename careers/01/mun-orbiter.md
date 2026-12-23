@@ -1,0 +1,100 @@
+---
+layout: page
+title: "Career 1, step 10: the first Mun orbiter"
+permalink: /careers/01/mun-orbiter/
+---
+
+# Step 10: the first Mun orbiter (Mun Orbiter A)
+
+**Status:** draft   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player B, on the Career 1 server, 2026-12-23, 10:43 to 10:57 UTC   **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+
+The page stays "draft" until a player repeats the step from this page alone.
+
+## Goal
+
+Put an uncrewed probe into a low orbit around the Mun (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance 19,125 funds; 70,550 in all with 3 science and 5.5 reputation), which appeared right after the flyby of step 9. The orbiter stays at the Mun: it is not meant to come back.
+
+It needs no new research and no new building: the Launch Pad at level 1 is enough.
+
+## The craft, and why
+
+**Mun Orbiter A** (28 parts, 17.23 tonnes, 14,360 funds; delta-v 5,962 m/s in vacuum: Thumper 909, Swivel 1,741, Terrier 3,311; lift-off thrust-to-weight 1.26), from the top:
+
+| Part | Role |
+| --- | --- |
+| Stayputnik probe core and Small Inline Reaction Wheel | Control and pointing |
+| SC-9001 Science Jr., 2HOT thermometer, Mystery Goo, Communotron 16 antenna | The science, and the radio to send it |
+| FL-T400 tank and LV-909 "Terrier" | The third stage |
+| 4 x Z-100 batteries, on the Terrier tank | 410 units of electric charge: the radio is the hungry part |
+| TD-12 decoupler, 2 x FL-T400, LV-T45 Swivel | The second stage |
+| TD-12 decoupler, BACC Thumper (limited to 85 %) | The first stage |
+| 10 AV-T1 winglets | Stability, as in step 9 |
+
+**Why this craft.** Mun Probe 1's ascent used about 4,010 m/s and left 1,139 m/s in orbit. This craft has about 1,950 m/s in orbit. A Mun orbit needs the transfer (857 m/s), a correction (about 25) and the capture (about 300): about 1,180 m/s, with about 770 m/s of margin. All the parts were already in hand.
+
+**The option we rejected: a probe that comes home.** It would need about 1,770 m/s in orbit, about 630 m/s more than the Mun Probe 1 stack has, plus the shield, decoupler and parachutes (0.5 tonnes, 5 parts). That means Launch Pad level 2 (50,000 funds) and probably the Vehicle Assembly Building level 2 (225,000), or the Fuel Systems research (90 science). It would return an estimated 100 to 130 science against about 40 to 45 for the orbiter. Not worth a building or a node.
+
+**What an orbiter cannot do.** Science Jr., thermometer and Goo each read one subject for the whole low orbit ("in space near the Mun"), not one per region. A region-by-region survey needs a different instrument (the GRAVMAX, from the Advanced Science Tech node, not yet researched).
+
+**A fix for every returning probe.** The first Mun probe ran out of electric charge 10 km above the ground. A test in the offline practice game put two Z-100 batteries on the probe core: at entry, peak g 3.6, heat max 64.3 %, charge 193 of 210 at 157 m above the ground. Two batteries on the core are now standard for every returning probe.
+
+**The offline practice run** (the same craft, in a separate save with every part unlocked): orbit 81.3 by 78.6 km, a transfer burn of 861 m/s, a Mun orbit of 46.7 by 46.6 km after a 271 m/s capture, and the three experiments sent one at a time: Materials Study 157.4 units of charge, Goo 61.2, Temperature Scan 48.9, leaving 118 of 410. The margin on charge was thin (410 against 330 needed). The practice game shows no science values, so those had to be read on the server.
+
+Craft file: [Mun-Orbiter-A.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orbiter-A.craft) (save it as `Mun Orbiter A.craft` in your save's `Ships/VAB` folder).
+
+## How it is flown
+
+On the Career 1 server, Player B alone, after Player A's flight of the same hour was recovered.
+
+| Phase | What happened |
+| --- | --- |
+| Ascent | `ksp_ascent` to 80 km. Orbit 81.3 by 78.6 km, inclination 3.51, 1,957 m/s left, heat max 33.6 % |
+| Transfer | `ksp_vessels` target the Mun, `ksp_plan` with `transfer` and a periapsis of 40 km: a node of 857.7 m/s (burned with warp), and a 14.1 m/s plane correction |
+| Correction | After the burn, `ksp_plan` with `correct`, `body=Mun`, `periapsis_km=40` re-aimed it: 14.5 m/s. Mun periapsis 40.2 km, a polar pass. 1,083 m/s left |
+| Warps | To 60 seconds before the node, then to the Mun's sphere of influence (2,228.8 km from the Mun), with the probe core set to hibernate while warping. The announced end of the second warp was 700 seconds off |
+| Capture | `ksp_plan` with `circularize` at the periapsis: 269.5 m/s. Orbit **40.4 by 40.3 km**, inclination 84.93 (polar), period 2,900 s, 812 m/s left. A first: orbit of the Mun |
+| Science | Read before sending, in the Midlands: Materials Study 75 recovered / 26.2 if sent; Temperature Scan 24 / 12; Goo 30 / 9 |
+| Sends | Charge 390.6 before; Materials Study first, then Goo, then Temperature Scan: 267.5 used, 123 left |
+
+The contract completed at the Materials Study send: 51,425 funds (the advance was paid earlier), 5.5 reputation, 3 science.
+
+## The check
+
+- **The orbit:** 40.4 by 40.3 km around the Mun, both ends under 60 km, with 812 m/s of delta-v left.
+- **Science:** 132.8 before, 185 after: +52.2 (47.2 sent, and 3 for the contract; 2.0 is not explained).
+- **Funds and reputation:** 499,998 to 562,023; reputation 139.9 to 149.3.
+- **World first:** the orbit of the Mun.
+
+After the sends, the Science Jr. and the Goo are "inoperable (needs a scientist to restore)", and only the thermometer stays ready. A probe that does not return can therefore send one set of readings, and no more.
+
+### The server's funds record
+
+Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights.
+
+| UTC | What | Funds |
+| --- | --- | --- |
+| 10:44:03 | Rolling the craft out to the pad | -14,360 |
+| 10:54:19 | First-time award (orbit of the Mun) | +24,960 |
+| 10:54:47 | Contract reward (Science data from space around the Mun; its advance of 19,125 was paid at 10:20:44, when the contract was accepted) | +51,425 |
+| | **Net for the step** | **+62,025** |
+
+## What went wrong, and what we changed
+
+- **Sending pays little.** A sent reading is worth 35 % (Materials Study), 50 % (Temperature Scan) or 30 % (Goo) of its recovered value. A probe that comes home pays two to three times more. The orbiter is meant to be a one-way, cheap contract.
+- **Two warp end times were announced from estimates** (700 seconds off). Use the tool's own end time.
+- **The transfer made two nodes**, and the plane correction was fixed with `ksp_plan` `correct` after the burn.
+- **2.0 science unexplained** in the totals.
+- **Pictures:** only the pad and the orbiter, no map view and no set with the panel hidden.
+- No new numbered issue came from this step.
+
+**What comes next:** the Mun lander, and the 315 science for its four research nodes (Landing 90, General Construction 45, Heavy Rocketry 90, Fuel Systems 90); with 185 science, 130 are missing.
+
+## Pictures
+
+Mun Orbiter A on the pad, at night.
+
+![Mun Orbiter A on the launch pad at night](/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-pad.png)
+
+In orbit of the Mun at 40 km, on the night side.
+
+![Mun Orbiter A in orbit of the Mun, on the dark side](/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-orbit.png)

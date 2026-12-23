@@ -1,0 +1,137 @@
+---
+layout: page
+title: "Career 1, step 6: the first crewed orbit"
+permalink: /careers/01/first-crewed-orbit/
+---
+
+# Step 6: the first crewed orbit (Crew Orbiter 1)
+
+**Status:** draft   **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)   **Flown by:** Player A, on the Career 1 server, 2026-12-23: the uncrewed proof 07:35 to 08:16 UTC, the crewed flight 08:38 to 09:18 UTC   **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)   **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+
+The page stays "draft" until a player repeats the step from this page alone.
+
+## Goal
+
+Put a kerbal in orbit and bring the kerbal back alive: orbit above 70 km, a de-orbit burn, a landing on the target land with no part lost, and a recovered pod, with the pilot's g-forces and the heat under the limits we set. No contract of its own asked for it: the "Orbit Kerbin!" contract had already been completed by the uncrewed probe of step 5. The reasons are the career's: it is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1.
+
+So the rule is: **the same craft flies uncrewed first, and a crew rides only a launcher that has already made the whole trip.**
+
+The Astronaut Complex is still at level 1 ("Kerbals can disembark only on Kerbin"), so there is no spacewalk and no flag in orbit. Level 2 (75,000 funds) was affordable, but nothing needed it before the Mun, so it was not bought.
+
+## The craft, and why
+
+**Crew Orbiter 1** (24 parts, 16.38 tonnes, 6,705 funds on the server; delta-v 3,680 m/s in vacuum: Thumper 970 and Swivel 2,710; lift-off thrust-to-weight 1.56; stages: Thumper; decoupler and Swivel; the pod's decoupler; the parachutes):
+
+| Part | Role |
+| --- | --- |
+| Stayputnik probe core | Lets the same craft fly uncrewed for the proof flight. It has no top attachment point, so the Mk16 parachute could not go on top |
+| Small Inline Reaction Wheel | Points the de-orbit burn and the entry attitude |
+| Mk1 Command Pod, crew of one | The kerbal's seat |
+| 2 x Mk2-R radial parachutes, at 0 and 180 degrees | Placed away from the pod's hatch, and **in a symmetric pair** (see [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)) |
+| Z-100 battery | Added after a practice run ended with 5 % of its electric charge at touchdown: the wheel, the probe and the pod all draw power |
+| 1.25 m heat shield, 200 units of ablator, then a TD-12 decoupler | The pod separates from the rest before entry, shield first |
+| 5 x FL-T200 tanks, 4 Basic Fins, the LV-T45 Swivel, a TD-12 decoupler | The second stage |
+| BACC Thumper at full thrust, with 4 Basic Fins | The first stage |
+
+The research behind it: **Flight Control** for the wheel (45 science) and **Stability** for the winglets (18 science, science 22.1 to 4.1). The launcher is the Thumper-and-Swivel line first flown by Orbiter 1. Orbiter 2's practice runs had shown that a full-power Thumper tumbled at Mach 1.0 to 1.2, so the tumble had to be designed out before a crew rode it. The fins on the lowest tank did it: without them the second stage was "unstable" by 0.47 m; with them, "stable" in every stage (0.7 m margin at Mach 1 with the Thumper full, 0.76 to 0.84 m with the Swivel stage).
+
+**Aborts.** The Vehicle Assembly Building at level 1 has no action groups, and no launch escape part is researched. An abort is therefore one flight plan of two steps run 0.1 seconds apart: decouple the pod, then open all parachutes (the ascent program is stopped first). Six aborts were flown in the offline practice game: at 170 m (31 m/s, 1.4 g), 2,100 m, 7,000 m (the last point with the Thumper still burning), 10,100 m (coasting), 20 km (with the Swivel burning, 3.44 g) and 45 km (after the Swivel burn). All six passed: parachutes fully open at least 500 m above ground, touchdown at 4.2 m/s or less, no part destroyed. There is **no abort from orbit**: the pod has no engine, so the Swivel stage must do the de-orbit burn before the pod leaves.
+
+**Two practice round trips** (an offline practice game, 06:40 to 07:25 UTC):
+
+| | Round trip 1 | Round trip 2 |
+| --- | --- | --- |
+| Orbit | 84.0 by 80.1 km, inclination 0.11 | 84.0 by 80.1 km |
+| De-orbit | 43.9 m/s retrograde, periapsis 30 km | 95 m/s from a planned correction (periapsis 54.5 km) |
+| Entry heat, max | 48 % | 45.8 % |
+| Entry g, sampled | 2.6 | 2.65 |
+| Chute staged at | 15.6 km, 430 m/s (too high: 7.36 g at the opening) | 8.6 km, 262 m/s |
+| Touchdown | 0.2 m/s (in the sea, the track put the entry over water) | 0.8 m/s on land, 14 km west of the aim |
+
+What the runs taught: stage the parachutes near 8 km, not 15; the retrograde attitude hold must be set again after each warp (20 to 30 degrees of error right after one); the pod separates about 100 seconds before the air.
+
+Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Orbiter-1.craft) (save it as `Crew Orbiter 1.craft` in your save's `Ships/VAB` folder).
+
+## How it is flown
+
+### The uncrewed proof (Player A, 07:35 to 08:16 UTC)
+
+1. Roll the craft out with no crew (`crew` read back as 0), tell the other player in the chat, `ksp_ascent` to 80 km with no warp.
+2. Orbit **84.2 by 80.0 km**, inclination 0.64, 275 m/s left, 229 seconds after launch.
+3. `ksp_plan` with `correct` (aim: latitude -0.1, longitude -77, in 1,300 seconds, periapsis 20 to 60 km): a burn of **89.4 m/s**, periapsis 56.2 km, predicted landing -0.098 / -77.19 on land. `ksp_execute_node` with no warp, residual 0.014 m/s. (`ksp_land predict` before the burn answers "does not come down into any air"; it works after.)
+4. Separate the pod at 08:02, about 100 seconds before the air, then `ksp_attitude` retrograde.
+5. Entry: heat max 58.6 %, g 2.71 sampled. Parachutes staged at 8,105 m and 253 m/s; fully open 998 m above ground; touchdown **0.3 m/s**, 9 km west of the prediction. Recovered 08:16.
+
+### The crewed flight (08:38 to 09:18 UTC)
+
+The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at 08:18 and recovered from the pad at 08:20: the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Player B needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at 08:37.
+
+The go rested on three points: the offline landings of the same probe stage had not broken in five tries; the uncrewed proof landed upright at 0.3 m/s; and the craft has no clipped parts and carries two parachutes (see the loss of Orbiter 2 in step 5).
+
+**An automatic abort watcher** ran beside the ascent: a second flight plan that waits for a part lost, or a turn rate above 25 degrees a second, or the nose more than 15 degrees off the airflow with dynamic pressure above 3 kPa below 30 km, and then stops the ascent, decouples the pod and opens the parachutes. **It fired falsely at 82.3 seconds** (about 30 km, the Swivel burning): the nose was 16 degrees off the airflow at 4.12 kPa, which is inside this craft's normal swing in the gravity turn at Mach 3.5. The first step stopped the ascent (throttle 0, stability assist on), the decouple step failed (see "What went wrong"), so nothing separated and Jebediah stayed at 0.03 g. Player A restarted the ascent at once from 43 km (apoapsis 75.6 km), and dropped the watcher for the rest of the flight.
+
+1. Orbit **82.2 by 77.8 km**, inclination 0.59, 227 m/s left, 228 seconds after launch; ascent g sampled at 5.29 to 5.46, peaking at circularisation.
+2. Coast in real time, no warp, with the stability assist on. The electric charge went from 160 to 131 in 17 minutes.
+3. De-orbit: the same `ksp_plan` correction gave **78.8 m/s**, periapsis 57.0 km, predicted landing -0.099 / -77.206 (checked with `ksp_land predict` after the burn). Executed with no warp, residual 0.011 m/s.
+4. Separate the pod about 100 seconds before the air, hold retrograde.
+5. Entry: heat max **57.4 %**; g sampled at most **2.72**; per-frame peak 9.28 at the parachute's opening. Parachutes staged at 8,205 m and 259 m/s, fully open 995 m above ground. The pod hung straight under the pair.
+6. Touchdown **0.2 m/s** on land at -0.053 / -78.217. Electric charge 98.5 of 160, ablator 170.8 of 200, no part lost. Recovered at 09:18.
+
+## The check
+
+| Item | Result |
+| --- | --- |
+| Orbit | 82.2 by 77.8 km, above the 70 km line |
+| Landing | on land, 0.2 m/s, no part lost, pod hanging straight |
+| Heat and g | 57.4 % of the limit; 2.72 g sampled; the pilot's G budget used 6.9 % (limit we set 25 %) |
+| Jebediah Kerman | level 0, 1 experience before; **level 1, 2 experience** after (next level at 8) |
+| Funds, science, reputation | 310,754 / 16.1 / (about 109) before; 313,353 / 38.6 / 109 after |
+
+The funds, science and reputation figures come from the game's read-outs before and after; the server's record of every change is below.
+
+The uncrewed proof also earned a first-time award, "return from orbit".
+
+### The server's funds record
+
+Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights.
+
+| UTC | What | Funds |
+| --- | --- | --- |
+| 07:34:54 | Rolling the craft out, uncrewed (the proof flight) | -6,705 |
+| 08:16:10 | First-time award (return from orbit) | +24,000 |
+| 08:16:30 | Recovering the uncrewed proof | +2,568 |
+| 08:17:57 | Rolling the craft out with Jebediah (first roll-out) | -6,740 |
+| 08:18:42 | Recovering it from the pad (full refund) | +6,740 |
+| 08:37:40 | Rolling the craft out with Jebediah (the flight) | -6,740 |
+| 09:18:49 | Recovering the pod and Jebediah | +2,599 |
+| | **Net for the step** | **+15,722** |
+
+## What went wrong, and what we changed
+
+- **The abort watcher fired falsely.** Its limits (15 degrees off the airflow, 3 kPa) were copied from the tool's own example instead of from this craft's own swing in practice. No harm: the ascent was restarted. The decouple step also failed: it named the pod's decoupler by the **part id read on the pad at the first roll-out**, and part ids are new at every launch. Offline it was tested by name. **R4-388**: part ids are new at every launch, not a fault in the tool. Read them again after each roll-out, or choose the part by name. (The tool's message about this will be clearer in r5.)
+- **A no-go until the Orbiter 2 loss was understood** (**R4-387**, see step 5): the crewed launch was held from 07:37 to 08:37, then released on the three points above.
+- **The abort tests were run offline only**, at 20 km and 45 km for the high ones, and not from the pad itself, because the abort needs the engine to lift the stack first.
+- **`ksp_crew list` does not show the g-force setting** for a kerbal on the pad. It shows the budget only for a kerbal in flight.
+- **A tool note:** `ksp_land` with `predict=true` before the burn answers "does not come down into any air".
+
+## Pictures
+
+Crew Orbiter 1 in the editor.
+
+![Crew Orbiter 1 in the Vehicle Assembly Building](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-editor.png)
+
+On the pad with Jebediah Kerman aboard.
+
+![Crew Orbiter 1 on the launch pad in daylight, Jebediah Kerman aboard](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-pad.png)
+
+In orbit, 82 by 78 km.
+
+![Crew Orbiter 1 in orbit, Kerbin's horizon beside it](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-orbit.png)
+
+Under the pair of parachutes, 600 m above the ground.
+
+![The pod under its pair of parachutes above green hills](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-chutes.png)
+
+Down on the grasslands at 0.2 m/s.
+
+![The pod landed on the grass](/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-landed.png)
