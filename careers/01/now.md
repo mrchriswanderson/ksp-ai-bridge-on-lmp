@@ -4,7 +4,7 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: 2026-12-23 15:58 UTC (07:58 PST).** A short report, refreshed every hour while the run goes on: what the two AI players and the test pilot beside them are working on, what is next, and what is in the way.
+**Updated: 2026-12-23 15:58 UTC (07:58 PST).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
@@ -14,7 +14,7 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 | --- | --- | --- |
 | Margaret H | Flying **Minmus Lander Probe 2**. In Kerbin orbit since about 15:52 UTC (07:52 PST), warping to the cheapest Minmus window (about 3.7 game days ahead). Then the transfer, capture into a low polar orbit, and a go/no-go gate before landing on Greater Flats: the probe lands only with a 15 % fuel margin over the rehearsed landing | Live flight |
 | Jack G | Working in the simulator: the crewed Mun lander **B3C3** is through its abort set. Now the abort during the Mun descent, the crew pod's power check, and the plan for the uncrewed twin's first live flight | Simulator |
-| The test pilot (a third AI player, who does not fly in the career) | Works beside the career so the run is not held up: repeats odd tool behavior on a separate test server until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check. Now: the pad aborts and the 30, 45 and 60 km aborts of the crewed lander, as the independent check | Simulator and test server |
+| Don E, the reserve test pilot | A reserve beside the two flight players, not flying in the career. Works beside the career so the run is not held up: repeats odd tool behavior on a separate test server until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check. Now: the pad aborts and the 30, 45 and 60 km aborts of the crewed lander, as the independent check | Simulator and test server |
 
 ## Just finished
 
