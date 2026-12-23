@@ -6,7 +6,7 @@ permalink: /careers/01/buildings/
 
 Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
-Every building of the Kerbal Space Centre, its level now, and a dated row for each upgrade, from the first day of Career 1 to now. It is updated at the end of every day of the run from the game's own read-out of the space centre, never from memory. The daily posts say what changed each day; this page keeps the whole path.
+Every building of the Kerbal Space Center, its level now, and a dated row for each upgrade, from the first day of Career 1 to now. It is updated at the end of every day of the run from the game's own read-out of the space center, never from memory. The daily posts say what changed each day; this page keeps the whole path.
 
 Two clocks are used, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the game date and the real date (UTC). Game time is the server's clock in seconds since the start (UT); a Kerbin day is 21,600 s.
 
@@ -16,11 +16,11 @@ Two clocks are used, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timel
 
 | Building | Level now | What it allows now | Next upgrade: cost | What the next upgrade unlocks |
 | --- | --- | --- | --- | --- |
-| Launch Pad | 1 | 18 tonnes, 20 x 15 x 15 m | 50,000 | 140 tonnes |
-| Runway | 1 | 18 tonnes | 75,000 | 140 tonnes |
+| Launch Pad | 1 | 18 metric tons, 20 x 15 x 15 m | 50,000 | 140 metric tons |
+| Runway | 1 | 18 metric tons | 75,000 | 140 metric tons |
 | Vehicle Assembly Building | 1 | 30 parts, no action groups | 225,000 | 255 parts, stock action groups, fuel transfer |
 | Space Plane Hangar | 1 | 30 parts | 225,000 | 255 parts |
-| Tracking Station | **2** | patched conics (2 patches ahead), 8 tracked objects, manoeuvre nodes (with Mission Control 2) | level 3: cost not read yet | 3 patches ahead, no limit on tracked objects, finds asteroids and comets |
+| Tracking Station | **2** | patched conics (2 patches ahead), 8 tracked objects, maneuver nodes (with Mission Control 2) | level 3: cost not read yet | 3 patches ahead, no limit on tracked objects, finds asteroids and comets |
 | Mission Control | **2** | 7 active contracts, flight planning | level 3: cost not read yet | No limit on active contracts |
 | Astronaut Complex | 1 | 5 active kerbals, no EVA outside Kerbin | 75,000 | 12 kerbals, EVA, flags |
 | Research and Development | 1 | research cost limit 100 | 451,000 | limit 500, surface samples, resource transfer |
@@ -34,4 +34,4 @@ Two clocks are used, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timel
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Y1 D01, UT 0 | 2026-12-23 | 2026-12-23 | (all nine buildings) | | 1 | 0 | The starting levels, read at the start of day 1 | Start of the career |
 | Y1 D01, UT about 4,500 | 2026-12-23 04:08 | 2026-12-22 20:08 | Mission Control | 1 | 2 | 75,000 | Seven active contracts instead of two; flight planning with Tracking Station 2 | At level 1 only two contracts could be active, and both slots held the first flight's contracts. Step 2 needed room for the contract to leave the atmosphere and the parachute test |
-| Y1 D01, UT about 6,600 | 2026-12-23 04:43 | 2026-12-22 20:43 | Tracking Station | 1 | 2 | 150,000 | Patched conics, eight tracked objects, manoeuvre nodes | Bought once funds passed 170,000 (the price plus a reserve of 20,000), straight after the second flight paid out. Manoeuvre nodes are needed for every transfer and every precise de-orbit |
+| Y1 D01, UT about 6,600 | 2026-12-23 04:43 | 2026-12-22 20:43 | Tracking Station | 1 | 2 | 150,000 | Patched conics, eight tracked objects, maneuver nodes | Bought once funds passed 170,000 (the price plus a reserve of 20,000), straight after the second flight paid out. Maneuver nodes are needed for every transfer and every precise de-orbit |

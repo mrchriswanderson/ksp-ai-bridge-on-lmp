@@ -53,6 +53,6 @@ Every game that joins a server, and the server itself, should be on the same rel
 
 1. Start the game. The KSP AI Bridge's panel appears in the game, and LunaMultiplayer's window title reads "Luna Multiplayer 0.30.0r4".
 2. Ask your AI assistant for the game's status. It should answer with the game's version, the scene and the save.
-3. For multiplayer: start the server, connect from the game's LunaMultiplayer window, and reach the space centre.
+3. For multiplayer: start the server, connect from the game's LunaMultiplayer window, and reach the Space Center.
 
 Then start with [Career 1]({{ '/careers/01/' | relative_url }}) and follow the steps.

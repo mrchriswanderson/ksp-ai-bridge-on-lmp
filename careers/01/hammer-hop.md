@@ -33,13 +33,13 @@ The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 8
 
 **What the mission needs.** More than 70 km straight up with a crew that survives: far more energy than the [Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) gave (apex 9.8 km), so a bigger solid booster, and a way to throw the dead booster away. The pilot must come down under a parachute, and the g-forces must stay inside what a kerbal tolerates.
 
-**The craft: Hammer Hop 1** (9 parts, 4.63 tonnes at lift-off, 3,397 funds, [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 1,790 m/s in vacuum):
+**The craft: Hammer Hop 1** (9 parts, 4.63 metric tons at lift-off, 3,397 funds, [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 1,790 m/s in vacuum):
 
 | Part | Where | Why |
 | --- | --- | --- |
 | [Mk1 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1_Command_Pod) | top | Carries the pilot, and a crew report is an experiment of its own |
 | Mk16 Parachute | on top of the pod | The only parachute so far; needed for the contract too |
-| [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) | below the pod | Drops the burnt-out booster. Without it the dead booster stays on and the craft falls at about 1,000 m/s |
+| [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) | below the pod | Drops the burned-out booster. Without it the dead booster stays on and the craft falls at about 1,000 m/s |
 | [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) solid booster, thrust limited to 40 % | below the decoupler | The next size up from the Flea |
 | 3 x [Basic Fin](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) | on the Hammer | Keep the rocket pointing up |
 | [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) | on the pod | One of the three experiments |
@@ -89,21 +89,21 @@ Craft file: [Hammer-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-H
 | --- | --- |
 | Total cost | 3,397 funds by the build tool; 3,432 paid at roll-out with Valentina Kerman aboard; 2,690.08 comes back at recovery |
 | Research | 10 science: Engineering 101 (5; the TD-12 decoupler and the 2HOT thermometer) and Basic Rocketry (5; the RT-10 Hammer). No funds: see "What it cost to unlock" above |
-| Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (the craft is 9 parts, 4.63 tonnes). Mission Control level 2 (75,000 funds) to hold the two contracts it completes ("Escape the atmosphere!" and the Mk16 parachute haul) |
+| Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 (the craft is 9 parts, 4.63 metric tons). Mission Control level 2 (75,000 funds) to hold the two contracts it completes ("Escape the atmosphere!" and the Mk16 parachute haul) |
 | Also needed | A pilot. In the editor: Hammer thrust 40 %. Before launch: accept "Escape the atmosphere!" and the Mk16 parachute contract |
 
 ## Flight profile
 
 In the live flight, in order:
 
-1. Join, check the status read-out, and build the craft in the Vehicle Assembly Building with `ksp_build` (9 parts, 4.63 tonnes, the pre-flight check passes).
+1. Join, check the status read-out, and build the craft in the Vehicle Assembly Building with `ksp_build` (9 parts, 4.63 metric tons, the pre-flight check passes).
 2. `ksp_multiplayer parts` on the craft: ok, no refused parts.
 3. Set the Hammer's thrust to 40 % in the editor. Tell the other player in the chat that a launch is coming and ask for no warps.
 4. `ksp_launch` with Valentina Kerman as the pilot, read back. Then `ksp_flight_plan` with the same plan as the last practice run: stability assist on up to burnout, off after the decoupler; stage the decoupler after burnout; stage the parachute at 6,000 m or 250 m/s, whichever comes first.
 5. Burn, burnout at 22 km. Space (70 km) is reached 130 seconds after lift-off, and "Escape the atmosphere!" completes.
 6. Take the science at the top of the arc, 77.7 km, 25 seconds before the apex at 80.1 km: crew report, thermometer scan and Mystery Goo. Close the goo's cover.
 7. Fall back. The parachute staged at 5,990 m and 254 m/s. On the way down, passing 9,000 m at 271 m/s, the Mk16 contract is met (329 seconds into the flight) and it completes.
-8. Land under the parachute, about 5.6 m/s, on land at 210 m altitude. `ksp_flight_save` with the recover action. The pilot is back at the Space Centre.
+8. Land under the parachute, about 5.6 m/s, on land at 210 m altitude. `ksp_flight_save` with the recover action. The pilot is back at the Space Center.
 9. Research (see below).
 
 The whole flight took about 9 minutes in real time, with no warps.
@@ -117,9 +117,9 @@ Flight time is in seconds after lift-off; UTC is the clock time. The flight plan
 | 0 | 04:35:22 | 22 Dec 20:35:22 | Plan step 1 of 7, control | Stability assist on; stage 2 fired and lit the RT-10 Hammer. Lift-off |
 | 2 | 04:35:24 | 22 Dec 20:35:24 | Situation | On the pad to flying |
 | 12 to 36 | 04:35:34 to 04:35:58 | 22 Dec 20:35:34 to 20:35:58 | Contract objectives | The speed windows of the part-test and haul contracts are met in turn |
-| 59 | 04:36:21 | 22 Dec 20:36:21 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 tonne left |
+| 59 | 04:36:21 | 22 Dec 20:36:21 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 metric ton left |
 | 59 | 04:36:21 | 22 Dec 20:36:21 | Plan step 4 of 7, wait | Wait until the altitude is below 9,000 m and the vertical speed below -20 m/s |
-| 130 | 04:37:32 | 22 Dec 20:37:32 | Situation | Flying to sub-orbital: space is reached. "Escape the atmosphere!" completes |
+| 130 | 04:37:32 | 22 Dec 20:37:32 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight): space is reached. "Escape the atmosphere!" completes |
 | 233 | 04:39:15 | 22 Dec 20:39:15 | Situation | Sub-orbital to flying, on the way down |
 | 329 | 04:40:52 | 22 Dec 20:40:52 | Plan step 5 of 7 | Step 4 done. "Haul Mk16 Parachute into flight above Kerbin." completes |
 | 341 | 04:41:03 | 22 Dec 20:41:03 | Plan steps 6 and 7 | Step 5 done (altitude below 6,000 m). Step 6 (control): stage 0 fired; the Mk16 went from stowed to semi-deployed at 254 m/s and 5,990 m (1.2 g). Step 7: wait until landed |
@@ -142,7 +142,7 @@ Read from the game:
 | Electric charge | 47 of 50 at touchdown |
 | Science recovered | Crew Report 5, Temperature Scan 8, Mystery Goo 10: 23 science from space low |
 | Contracts | "Escape the atmosphere!": 20,800 funds, 8 reputation, 4 science. "Haul Mk16 Parachute into flight above Kerbin.": 21,094 funds, 5 reputation, 2 science |
-| Funds, science, reputation | at the join 86,832 / 4.5 / 19; after the recovery 223,984 / 52.5 / 53 |
+| Program totals: funds, science and reputation | at the join 86,832 / 4.5 / 19; after the recovery 223,984 / 52.5 / 53 |
 
 Where the funds came from, from the server's record of every change (86,832 at the join, 223,984 after the recovery):
 
@@ -159,9 +159,9 @@ Where the funds came from, from the server's record of every change (86,832 at t
 | What | Cost | What it gives |
 | --- | --- | --- |
 | Basic Science (research) | 45 science | The Stayputnik probe core (first uncrewed control), the [Z-100 battery](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack), the [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), the Experiment Storage Unit, radiators and the HG-5 antenna |
-| [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 (building) | 150,000 funds | [Manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) and patched conics (with Mission Control 2, bought earlier) |
+| [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 (building) | 150,000 funds | [Maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) and patched conics (with Mission Control 2, bought earlier) |
 
-After these: 73,984 funds, 7.5 science, 53 reputation. The first milestone of the plan is reached: manoeuvre nodes work, and three to four of seven contract slots are in use.
+After these: 73,984 funds, 7.5 science, 53 reputation. The first milestone of the plan is reached: maneuver nodes work, and three to four of seven contract slots are in use.
 
 The buying rule we set before the flight was to buy Tracking Station 2 only if funds were at least 170,000 (150,000 plus a 20,000 reserve). Funds were 223,984.
 
@@ -193,6 +193,6 @@ No kerbal was lost in the career. What the simulator taught:
 </figure>
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-landed.png" alt="The pod under its parachute, 54 metres above the ground">
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-landed.png" alt="The pod under its parachute, 54 meters above the ground">
   <figcaption>Seconds before touchdown, under the parachute at 5.6 m/s.</figcaption>
 </figure>

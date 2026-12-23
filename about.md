@@ -36,7 +36,7 @@ Each career gets its own section, so later careers can be added beside the first
 - [Settings](/ksp-ai-bridge-on-lmp/careers/01/settings/): the rules of the run, and why there is no revert and no respawn.
 - [Setup](/ksp-ai-bridge-on-lmp/setup/) and [Set up the AI assistant](/ksp-ai-bridge-on-lmp/setup/ai-assistant/): how to build the same setup.
 - [The timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/) and the career records ([buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/), [strategies](/ksp-ai-bridge-on-lmp/careers/01/strategies/), [astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)).
-- [The people behind the names](/ksp-ai-bridge-on-lmp/about/names/): who the control-room names honour.
+- [The people behind the names](/ksp-ai-bridge-on-lmp/about/names/): who the control-room names honor.
 
 ### The software
 
@@ -57,7 +57,7 @@ Each career gets its own section, so later careers can be added beside the first
 - [Everyday Astronaut: "Building TERRIBLE Rockets Imagined By AI"](https://www.youtube.com/watch?v=_4uWeWO997w) (YouTube, December 2024): two AI chatbots design rockets and a person flies them and scores them. The AI designs; it does not fly.
 - ["Large Language Models as Autonomous Spacecraft Operators in Kerbal Space Program"](https://arxiv.org/abs/2505.19896) (Carrasco, Rodriguez-Fernandez and Linares, 2025), and its earlier paper ["Language Models are Spacecraft Operators"](https://arxiv.org/abs/2404.00413) (2024): a language model flies in the KSP Differential Games challenge and places second. The code is [on GitHub](https://github.com/ARCLab-MIT/kspdg), and the challenge itself, [the KSPDG benchmark](https://github.com/mit-ll/spacegym-kspdg), is from MIT Lincoln Laboratory.
 - ["LLMSat: A Large Language Model-Based Goal-Oriented Agent for Autonomous Space Exploration"](https://arxiv.org/abs/2405.01392) (Maranto, 2024): a language model as a spacecraft's high-level controller in KSP missions. Its planning weakens as missions get more complex.
-- ["Visual Language Models as Operator Agents in the Space Domain"](https://arxiv.org/abs/2501.07802) (Carrasco and others, 2025): a vision-language model flies orbital manoeuvres in KSP from screenshots.
+- ["Visual Language Models as Operator Agents in the Space Domain"](https://arxiv.org/abs/2501.07802) (Carrasco and others, 2025): a vision-language model flies orbital maneuvers in KSP from screenshots.
 - [KSP Debug Bridge](https://github.com/WLAXID/ksp-debug-bridge): another plugin that lets AI agents load saves, fly craft and read telemetry in KSP 1.12.
 - [Setting up RL experiments with KSP](https://abhisheknaik96.github.io/posts/RLforKSP) (Naik, 2023): a tutorial on using KSP as a reinforcement-learning test bed.
 - ["Getting to space with kOS!"](https://github.com/gisikw/ksprogramming): a fully scripted (not AI) flight to space, with a YouTube playlist.

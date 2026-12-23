@@ -18,13 +18,13 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
 Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) (both ends of the orbit between 10 and 30 km) and send two sets of science home: one from high above Minmus on the way in, one from the low orbit. The orbiter stays at Minmus: it is not meant to come back.
 
-Three first-time awards were in reach on the way: Flyby (Minmus) at the entry to Minmus's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence), Science (Minmus) at the first send, and Orbit (Minmus) at the capture.
+Three first-time awards were in reach on the way: [Flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) (Minmus) at the entry to Minmus's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence), Science (Minmus) at the first send, and Orbit (Minmus) at the capture.
 
 It needs no new research and no new building: the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
 ## The vehicle, and why
 
-**Minmus Orbiter M3** (30 parts, 17.39 tonnes, 15,520 funds; 1,808 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) left in the 80 km orbit), from the top:
+**Minmus Orbiter M3** (30 parts, 17.39 metric tons, 15,520 funds; 1,808 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) left in the 80 km orbit), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -68,7 +68,7 @@ Craft file: [Minmus-Orbiter-M3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Min
 | --- | --- |
 | Total cost | 15,520 funds, paid at roll-out |
 | Research | None new: the same parts as Mun Orbiter A (step 10) |
-| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 (30 parts); Launch Pad level 1 (17.39 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the [manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) |
+| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 (30 parts); Launch Pad level 1 (17.39 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the [maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) |
 | Also needed | No crew. The antenna must be extended before the first send (`ksp_part_action` with `do=Extend`), and `ksp_comms` should say `can_transmit` is true |
 
 ## Flight profile
@@ -96,20 +96,20 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | 0 | 12:03:50 | 23 Dec 04:03:50 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off |
 | 43 | 12:04:34 | 23 Dec 04:04:34 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged |
 | 102 | 12:05:32 | 23 Dec 04:05:32 | Staging | The Swivel flamed out; stage 0 auto-staged |
-| 174 | 12:06:44 | 23 Dec 04:06:44 | Situation | Flying to sub-orbital |
+| 174 | 12:06:44 | 23 Dec 04:06:44 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
 | 257 | 12:08:08 | 23 Dec 04:08:08 | Situation | Sub-orbital to orbit |
 | 260 | 12:08:11 | 23 Dec 04:08:11 | Program ended | Ascent finished: 80.4 by 78.5 km, inclination 0.17 degrees |
-| 267 | 12:08:17 | 23 Dec 04:08:17 | Program: execute manoeuvre node | Transfer burn, 921.8 m/s (prograde 921.8, radial 3.02), node in 978 s |
+| 267 | 12:08:17 | 23 Dec 04:08:17 | Program: execute maneuver node | Transfer burn, 921.8 m/s (prograde 921.8, radial 3.02), node in 978 s |
 | 275 to 292 | 12:08:25 to 12:08:42 | 23 Dec 04:08:25 to 04:08:42 | Warp | 100 times, 17 s real, 15 min of game time; cut 60 s before the shared alarm of the burn |
 | 1,264 | 12:10:32 | 23 Dec 04:10:32 | Program ended | Transfer burn done: 922.2 m/s given, residual 0.017. Orbit 48,604.8 by 78.9 km |
 | 1,269 to 139,573 | 12:10:37 to 12:10:51 | 23 Dec 04:10:37 to 04:10:51 | Warp | 10,000 times, 14 s real, 38 h 29 min of game time |
 | 144,628 | 12:10:55 | 23 Dec 04:10:55 | Situation | Enters the sphere of influence of Minmus. First-time award for the flyby of Minmus |
-| 144,635 | 12:11:01 | 23 Dec 04:11:01 | Program: execute manoeuvre node | Correction, 0.35 m/s (prograde 0.006, normal 0.075, radial 0.34), node in 597 s |
+| 144,635 | 12:11:01 | 23 Dec 04:11:01 | Program: execute maneuver node | Correction, 0.35 m/s (prograde 0.006, normal 0.075, radial 0.34), node in 597 s |
 | 144,641 to 145,158 | 12:11:07 to 12:11:20 | 23 Dec 04:11:07 to 04:11:20 | Warp | 100 times, 13 s real, 8 min 38 s of game time |
 | 145,235 | 12:12:36 | 23 Dec 04:12:36 | Program ended | Correction done: 0.35 m/s, residual 0.002. Minmus periapsis 25 km, inclination 83.17 degrees |
 | 145,251 | 12:12:52 | 23 Dec 04:12:52 | Science | Send 1: Materials Study +21.9. First-time award for science at Minmus |
 | 145,254 | 12:12:56 | 23 Dec 04:12:56 | Science | Send 1: Temperature Scan +10.0 |
-| 145,376 | 12:14:58 | 23 Dec 04:14:58 | Program: execute manoeuvre node | Capture burn, 169.8 m/s retrograde, node in 8,307 s |
+| 145,376 | 12:14:58 | 23 Dec 04:14:58 | Program: execute maneuver node | Capture burn, 169.8 m/s retrograde, node in 8,307 s |
 | 145,381 to 153,607 | 12:15:03 to 12:15:38 | 23 Dec 04:15:03 to 04:15:38 | Warp | 1,000 times, 35 s real, 2 h 17 min of game time |
 | 153,684 | 12:16:55 | 23 Dec 04:16:55 | Situation | Captured: in orbit of Minmus. First-time award for the orbit of Minmus |
 | 153,690 | 12:17:01 | 23 Dec 04:17:01 | Program ended | Capture done: 169.8 m/s, residual 0.02. Orbit 25 by 25 km, inclination 83.17 degrees |
@@ -126,7 +126,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 
 After this flight, a re-send of the thermometer from the low orbit read a value of 0 (its recovered value was 16): a subject that has already been sent gives nothing more here, so it was not sent.
 
-### The server's funds record
+### Program funds, from the server's record
 
 Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (this orbiter stays at Minmus, so nothing comes back).
 

@@ -74,10 +74,10 @@ The name is up to you; the wiki uses `ksp`. Where the three facts go depends on 
 
 ## Step 3: check that it works
 
-1. Start the game and reach the space centre or the main menu. The AI Bridge panel is on screen.
+1. Start the game and reach the space center or the main menu. The AI Bridge panel is on screen.
 2. In the assistant, ask: "Call `ksp_status` and tell me the bridge release."
 3. It should answer with the game's version, the scene and the bridge release.
-4. The panel's heading and the toolbar's AI button show the connection: green means an assistant is connected, grey connected but quiet, red no assistant, orange paused by the player.
+4. The panel's heading and the toolbar's AI button show the connection: green means an assistant is connected, gray connected but quiet, red no assistant, orange paused by the player.
 
 If the tools do not appear, restart the assistant and look for a typo in the configuration. If it says the game was not found, set `KSP_DIR`. If it says Python was not found, install Python or give its full path. The wiki's Installing page has the full list.
 

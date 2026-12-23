@@ -18,13 +18,13 @@ Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such 
 
 ## Mission objective
 
-An uncrewed flyby of the Mun on a **[free return](https://en.wikipedia.org/wiki/Free-return_trajectory)**: the probe leaves [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin), passes the Mun, and the Mun's gravity throws it back so that it falls into Kerbin's atmosphere without another big burn. It takes two science readings "in space high over the Mun", and is recovered on Kerbin, so the readings pay in full.
+An uncrewed [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of the Mun on a **[free return](https://en.wikipedia.org/wiki/Free-return_trajectory)**: the probe leaves [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin), passes the Mun, and the Mun's gravity throws it back so that it falls into Kerbin's atmosphere without another big burn. It takes two science readings "in space high over the Mun", and is recovered on Kerbin, so the readings pay in full.
 
 No contract asked for this. A matching one ("Science data from space around the Mun", 70,550 funds in all) appeared only after the flight. The reward came from science and from three **first-time awards**: first flyby of the Mun, first escape from Kerbin, and first return from a flyby.
 
 ## The vehicle, and why
 
-**Mun Probe 1** (30 parts, 17.72 tonnes of the 18-tonne pad limit, 14,560 funds, about 5,150 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in vacuum), from the top:
+**Mun Probe 1** (30 parts, 17.72 metric tons of the 18-metric-ton pad limit, 14,560 funds, about 5,150 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in vacuum), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -40,9 +40,9 @@ No contract asked for this. A matching one ("Science data from space around the 
 | BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster), thrust limited to 85 % | The first stage |
 | 12 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | On the Thumper, the lowest tank and the Terrier tank, for stability at Mach 0.5 to 1.3 |
 
-Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the pod separates); the parachutes. Delta-v: Thumper 876, Swivel 1,621, Terrier 2,600 in the first practice run. No Pad 2 was needed (17.72 tonnes is under 18) and no VAB 2 (30 parts is exactly the limit).
+Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the pod separates); the parachutes. Delta-v: Thumper 876, Swivel 1,621, Terrier 2,600 in the first practice run. No Pad 2 was needed (17.72 metric tons is under 18) and no VAB 2 (30 parts is exactly the limit).
 
-**Built from the lessons of the day:** parachutes in a symmetric pair, never one off-centre; shield first at entry; the reaction wheel to point every burn; a limit on the Thumper's thrust, after a full-power Thumper tumbled at Mach 1 in earlier designs.
+**Built from the lessons of the day:** parachutes in a symmetric pair, never one off-center; shield first at entry; the reaction wheel to point every burn; a limit on the Thumper's thrust, after a full-power Thumper tumbled at Mach 1 in earlier designs.
 
 **Three simulator runs came first** (a separate save with every part unlocked and no server; it does not track science, so the values were read in the live flight):
 
@@ -77,7 +77,7 @@ Craft file: [Mun-Probe-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe
 | --- | --- |
 | Total cost | 14,560 funds, paid at roll-out; 4,452 comes back at recovery |
 | Research | 198 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20), Flight Control (45), Stability (18), and Advanced Rocketry (45; the LV-909 "Terrier" engine and the FL-T400 tank) |
-| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (17.72 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the transfer and the correction burns ([manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
+| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (17.72 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the transfer and the correction burns ([maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. No contract needed: the readings were taken for their science |
 
 ## Flight profile
@@ -109,19 +109,19 @@ Flight time is in seconds after lift-off; UTC is the clock time. This flight ran
 | 0 | 09:51:25 | 23 Dec 01:51:25 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off |
 | 49 | 09:52:15 | 23 Dec 01:52:15 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged |
 | 109 | 09:53:15 | 23 Dec 01:53:15 | Staging | The Swivel flamed out; stage 2 auto-staged |
-| 176 | 09:54:22 | 23 Dec 01:54:22 | Situation | Flying to sub-orbital |
+| 176 | 09:54:22 | 23 Dec 01:54:22 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
 | 262 | 09:55:48 | 23 Dec 01:55:48 | Situation | Sub-orbital to orbit |
 | 265 | 09:55:51 | 23 Dec 01:55:51 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees |
-| 273 | 09:55:59 | 23 Dec 01:55:59 | Program: execute manoeuvre node | Transfer burn, 856.9 m/s prograde, in 1,703 s |
+| 273 | 09:55:59 | 23 Dec 01:55:59 | Program: execute maneuver node | Transfer burn, 856.9 m/s prograde, in 1,703 s |
 | 275 to 301 | 09:56:01 to 09:56:27 | 23 Dec 01:56:01 to 01:56:27 | Warp | 100 times on rails, 26 s real, 27 minutes of game time; stopped early by the shared alarm 60 s before the node |
 | 410 | 09:58:16 | 23 Dec 01:58:16 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km |
-| 417 | 09:58:23 | 23 Dec 01:58:23 | Program: execute manoeuvre node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it |
+| 417 | 09:58:23 | 23 Dec 01:58:23 | Program: execute maneuver node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it |
 | 515 | 10:00:01 | 23 Dec 02:00:01 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km |
 | 524 to 527 | 10:00:09 to 10:00:12 | 23 Dec 02:00:09 to 02:00:12 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of game time |
 | 527 | 10:00:13 | 23 Dec 02:00:13 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin |
 | 539 to 543 | 10:00:25 to 10:00:29 | 23 Dec 02:00:25 to 02:00:29 | Warp | 1,000 times, 4 s real, 51 min of game time |
 | 544 | 10:00:30 | 23 Dec 02:00:30 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's |
-| 680 | 10:02:46 | 23 Dec 02:02:46 | Program: execute manoeuvre node | Entry trim, 24 m/s radial, in 193 s, after a short warp |
+| 680 | 10:02:46 | 23 Dec 02:02:46 | Program: execute maneuver node | Entry trim, 24 m/s radial, in 193 s, after a short warp |
 | 775 | 10:04:21 | 23 Dec 02:04:21 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km |
 | 788 to 828 | 10:04:34 to 10:05:13 | 23 Dec 02:04:34 to 02:05:13 | Warps | Two warps at 1,000 times: 8 h 31 min of game time in 32 s real |
 | 831 | 10:05:17 | 23 Dec 02:05:17 | Program: atmospheric landing | Started, with a short 50 times warp |
@@ -146,7 +146,7 @@ The readings, all recovered:
 
 **What was not met.** The entry periapsis, 41.9 km, was outside the 32 to 40 km corridor planned: a tight corridor and a tight aim could not both be had, so the corridor was widened to 44 km. The landing was outside the planned window (see the table). The two were accepted because every target that protects the craft held: heat, charge at the parachutes, symmetric parachutes, touchdown speed.
 
-### The server's funds record
+### Program funds, from the server's record
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
@@ -173,7 +173,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 - **A conflict of targets.** The periapsis corridor and the landing aim could not both be kept. The lesson is to decide in advance which one wins, and to stop and report when a target cannot be met.
 - **A wrong warp end time** was announced. We now use the tool's own end time.
 - **A contract appeared after the flight** ("Science data from space around the Mun"), when the readings in hand might have completed it. Offers are now read before a long warp.
-- **A contract accepted but not flown on this probe:** the TD-12 decoupler test, flown and completed afterwards on a separate sounding flight by Jack G.
+- **A contract accepted but not flown on this probe:** the TD-12 decoupler test, flown and completed afterwards on a separate [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) by Jack G.
 - No new numbered issue came from this step. R4-386 (a tool wait ended early on a server message) applied to every wait, and R4-387 and R4-388 shaped the craft (see [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
 
 ## Pictures

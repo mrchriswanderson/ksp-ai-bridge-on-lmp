@@ -24,7 +24,7 @@ The [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Compl
 
 ## The vehicle, and why
 
-**Crew Orbiter 1** (24 parts, 16.38 tonnes, 6,705 funds at roll-out; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,680 m/s in vacuum: [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) 970 and [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) 2,710; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.56; stages: Thumper; decoupler and Swivel; the pod's decoupler; the parachutes):
+**Crew Orbiter 1** (24 parts, 16.38 metric tons, 6,705 funds at roll-out; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,680 m/s in vacuum: [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) 970 and [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) 2,710; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.56; stages: Thumper; decoupler and Swivel; the pod's decoupler; the parachutes):
 
 | Part | Role |
 | --- | --- |
@@ -72,7 +72,7 @@ Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-O
 | --- | --- |
 | Total cost | 6,705 funds by the build tool, paid at roll-out; 6,740 with Jebediah Kerman aboard (35 more). 2,568 comes back at the uncrewed recovery, 2,599 at the crewed one |
 | Research | 153 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15; heat shield, Mk2-R parachutes), Basic Science (45; probe core, battery), General Rocketry (20; Thumper, FL-T200), Flight Control (45; reaction wheel), Stability (18; winglets) |
-| Buildings | Vehicle Assembly Building level 1 (24 of 30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (16.38 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the de-orbit correction ([manoeuvre nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)). The Astronaut Complex stays at level 1: no spacewalk is needed |
+| Buildings | Vehicle Assembly Building level 1 (24 of 30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (16.38 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the de-orbit correction ([maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)). The Astronaut Complex stays at level 1: no spacewalk is needed |
 | Also needed | A pilot (Jebediah Kerman), after the same craft has flown the whole trip uncrewed |
 
 ## Flight profile
@@ -93,7 +93,7 @@ The go rested on three points: the simulator landings of the same probe stage ha
 
 **An automatic abort watcher** ran beside the ascent: a second flight plan that waits for a part lost, or a turn rate above 25 degrees a second, or the nose more than 15 degrees off the airflow with dynamic pressure above 3 kPa below 30 km, and then stops the ascent, decouples the pod and opens the parachutes. **It fired falsely at 82.3 seconds** (about 30 km, the Swivel burning): the nose was 16 degrees off the airflow at 4.12 kPa, which is inside this craft's normal swing in the gravity turn at Mach 3.5. The first step stopped the ascent (throttle 0, stability assist on), the decouple step failed (see "Anomalies in the live flights, and lessons learned"), so nothing separated and Jebediah stayed at 0.03 g. Jack G restarted the ascent at once from 43 km ([apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 75.6 km), and dropped the watcher for the rest of the flight.
 
-1. Orbit **82.2 by 77.8 km**, inclination 0.59, 227 m/s left, 228 seconds after launch; ascent g sampled at 5.29 to 5.46, peaking at circularisation.
+1. Orbit **82.2 by 77.8 km**, inclination 0.59, 227 m/s left, 228 seconds after launch; ascent g sampled at 5.29 to 5.46, peaking at circularization.
 2. Coast in real time, no warp, with the stability assist on. The electric charge went from 160 to 131 in 17 minutes.
 3. De-orbit: the same `ksp_plan` correction gave **78.8 m/s**, periapsis 57.0 km, predicted landing -0.099 / -77.206 (checked with `ksp_land predict` after the burn). Executed with no warp, residual 0.011 m/s.
 4. Separate the pod about 100 seconds before the air, hold retrograde.
@@ -111,12 +111,12 @@ Flight time is in seconds after lift-off; UTC is the clock time. The uncrewed pr
 | 0 | 07:35:12 | 22 Dec 23:35:12 | `ksp_ascent` | Ascent to 80 km started; the Thumper lights (auto-staged). Lift-off |
 | 43 | 07:35:55 | 22 Dec 23:35:55 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper burns out; the next stage lights (auto-staged) |
 | 89 | 07:36:41 | 22 Dec 23:36:41 | Coast | The craft turns 24 degrees off the airflow with the engine off (Mach 3.6); steered with the engine gimbal at 20 % |
-| 149 | 07:37:41 | 22 Dec 23:37:41 | Situation | Flying to sub-orbital |
+| 149 | 07:37:41 | 22 Dec 23:37:41 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
 | 226 | 07:38:58 | 22 Dec 23:38:58 | Situation | In orbit |
 | 229 | 07:39:01 | 22 Dec 23:39:01 | Program ended | Ascent finished: 84.2 by 80 km, inclination 0.64 degrees. The stability assist cannot hold this craft and is left off |
 | 1,537 | 08:00:49 | 23 Dec 00:00:49 | `ksp_execute_node` | De-orbit burn, 89.4 m/s, in 26 s |
 | 1,569 | 08:01:21 | 23 Dec 00:01:21 | Program ended | Burn done: residual 0.014 m/s. Orbit 110 by 56.2 km |
-| 1,579 | 08:01:32 | 23 Dec 00:01:32 | `ksp_control` stage (1) | The pod separates: 11 parts off (decoupler, five tanks, four fins, the Swivel), 7 parts and 1.35 tonnes left |
+| 1,579 | 08:01:32 | 23 Dec 00:01:32 | `ksp_control` stage (1) | The pod separates: 11 parts off (decoupler, five tanks, four fins, the Swivel), 7 parts and 1.35 metric tons left |
 | 1,679 | 08:03:11 | 23 Dec 00:03:11 | Situation | Enters the atmosphere |
 | 2,233 | 08:12:25 | 23 Dec 00:12:25 | `ksp_control` stage (0) | The two parachutes at 253 m/s and 8,105 m |
 | 2,275 | 08:13:08 | 23 Dec 00:13:08 | Parachutes | Deployed at 111 m/s and 1,804 m |
@@ -141,7 +141,7 @@ At 08:17:56 (00:17:56 PST on 23 December) the craft was rolled out with Jebediah
 | 228 | 08:41:50 | 23 Dec 00:41:50 | Program ended | Ascent finished: 82.2 by 77.8 km, inclination 0.59 degrees |
 | 1,506 | 09:03:08 | 23 Dec 01:03:08 | `ksp_execute_node` | De-orbit burn, 78.8 m/s, in 28 s |
 | 1,539 | 09:03:42 | 23 Dec 01:03:42 | Program ended | Burn done: residual 0.011 m/s. Orbit 104.5 by 57 km |
-| 1,542 | 09:03:44 | 23 Dec 01:03:44 | `ksp_control` stage (1) | The pod separates: 11 parts off, 7 parts and 1.44 tonnes left |
+| 1,542 | 09:03:44 | 23 Dec 01:03:44 | `ksp_control` stage (1) | The pod separates: 11 parts off, 7 parts and 1.44 metric tons left |
 | 1,636 | 09:05:18 | 23 Dec 01:05:18 | Situation | Enters the atmosphere |
 | 2,219 | 09:15:01 | 23 Dec 01:15:01 | `ksp_control` stage (0) | The two parachutes at 259 m/s and 8,205 m (1 g) |
 | 2,259 | 09:15:41 | 23 Dec 01:15:41 | Parachutes | Deployed at 119 m/s and 1,811 m |
@@ -157,13 +157,13 @@ At 08:17:56 (00:17:56 PST on 23 December) the craft was rolled out with Jebediah
 | Landing | on land, 0.2 m/s, no part lost, pod hanging straight |
 | Heat and g | 57.4 % of the limit; 2.72 g sampled; the pilot's G budget used 6.9 % (limit we set 25 %) |
 | Jebediah Kerman | level 0, 1 experience before; **level 1, 2 experience** after (next level at 8) |
-| Funds, science, reputation | 310,754 / 16.1 / (about 109) before; 313,353 / 38.6 / 109 after |
+| Program totals: funds, science and reputation | 310,754 / 16.1 / (about 109) before; 313,353 / 38.6 / 109 after |
 
 The funds, science and reputation figures come from the game's read-outs before and after; the server's record of every change is below.
 
 The uncrewed proof also earned a first-time award, "return from orbit".
 
-### The server's funds record
+### Program funds, from the server's record
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 

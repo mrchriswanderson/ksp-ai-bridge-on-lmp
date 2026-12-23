@@ -4,7 +4,7 @@ title: "The people behind the names"
 permalink: /about/names/
 ---
 
-The control-room names used in this project honour people who made the Apollo flights possible with software and computing. Here is who they were, and what they did, in the words of public sources. It is a tribute, not a claim to be them.
+The control-room names used in this project honor people who made the Apollo flights possible with software and computing. Here is who they were, and what they did, in the words of public sources. It is a tribute, not a claim to be them.
 
 ## The Apollo program
 
@@ -18,7 +18,7 @@ Apollo was NASA's program that sent people to the Moon between 1968 and 1972. It
 
 Jack Garman was a NASA computer specialist. He joined NASA in 1966 and supervised the work at the MIT Instrumentation Laboratory on the Apollo Guidance Computer, the small computer on board the Command Module and the Lunar Module.
 
-He is best known for the **Apollo 11 landing** on 20 July 1969. As the lander came down, the computer raised unexpected alarms, numbered 1201 and 1202. Garman, in a support room, knew the software's behaviour and told the guidance officer, Steve Bales, that the alarms were acceptable unless they became continuous. Bales gave the flight director the "go", and the landing went on.
+He is best known for the **Apollo 11 landing** on 20 July 1969. As the lander came down, the computer raised unexpected alarms, numbered 1201 and 1202. Garman, in a support room, knew the software's behavior and told the guidance officer, Steve Bales, that the alarms were acceptable unless they became continuous. Bales gave the flight director the "go", and the landing went on.
 
 - [Jack Garman on Wikipedia](https://en.wikipedia.org/wiki/Jack_Garman)
 - [Steve Bales on Wikipedia](https://en.wikipedia.org/wiki/Steve_Bales)

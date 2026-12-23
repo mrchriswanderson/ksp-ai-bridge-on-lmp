@@ -18,10 +18,10 @@ Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/caree
 
 | Name | Role | Level | Flights | Status now | Where |
 | --- | --- | --- | --- | --- | --- |
-| Jebediah Kerman | pilot | 1 (2 experience; next level at 8) | 2 | available | Space Centre |
-| Valentina Kerman | pilot | 0 (1 experience; next level at 2) | 1 | available | Space Centre |
-| Bob Kerman | scientist | 0 | 0 | available | Space Centre |
-| Bill Kerman | engineer | 0 | 0 | available | Space Centre |
+| Jebediah Kerman | pilot | 1 (2 experience; next level at 8) | 2 | available | Space Center |
+| Valentina Kerman | pilot | 0 (1 experience; next level at 2) | 1 | available | Space Center |
+| Bob Kerman | scientist | 0 | 0 | available | Space Center |
+| Bill Kerman | engineer | 0 | 0 | available | Space Center |
 
 Two other kerbals were lost in the offline practice game while the Hammer hop was being designed. They were never on this roster: the practice game is a separate save.
 
@@ -34,7 +34,7 @@ Two other kerbals were lost in the offline practice game while the Hammer hop wa
 | Role | pilot (courage 0.5, stupidity 0.5; "badass", veteran) |
 | Hired or rescued | on the roster at the start of the career |
 | Level and experience now | level 1, 2 experience (next level at 8) |
-| Status now | available, at the Space Centre |
+| Status now | available, at the Space Center |
 
 | Flight | Game date | Craft (step page) | Where to | What they did | Experience gained | Level after |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Two other kerbals were lost in the offline practice game while the Hammer hop wa
 | Role | pilot (courage 0.55, stupidity 0.4; "badass", veteran) |
 | Hired or rescued | on the roster at the start of the career |
 | Level and experience now | level 0, 1 experience (next level at 2) |
-| Status now | available, at the Space Centre |
+| Status now | available, at the Space Center |
 
 | Flight | Game date | Craft (step page) | Where to | What they did | Experience gained | Level after |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ Two other kerbals were lost in the offline practice game while the Hammer hop wa
 | Role | scientist (courage 0.3, stupidity 0.1; veteran) |
 | Hired or rescued | on the roster at the start of the career |
 | Level and experience now | level 0, no experience |
-| Status now | available, at the Space Centre |
+| Status now | available, at the Space Center |
 
 No flights yet. After the first day, the flights have been uncrewed or flown by a pilot: a scientist is wanted for surface science.
 
@@ -72,6 +72,6 @@ No flights yet. After the first day, the flights have been uncrewed or flown by 
 | Role | engineer (courage 0.5, stupidity 0.8; veteran) |
 | Hired or rescued | on the roster at the start of the career |
 | Level and experience now | level 0, no experience |
-| Status now | available, at the Space Centre |
+| Status now | available, at the Space Center |
 
 No flights yet.

@@ -16,13 +16,13 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
 ## Mission objective
 
-Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler on a sub-orbital trajectory over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler between 140 and 150 km, on a sub-orbital path. It had been held since 04:10 UTC (20:10 PST on 22 December) because no craft type could do it. The reward: 49,500 funds, 10.9 reputation and 6 science.
+Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler on a sub-orbital trajectory over [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler between 140 and 150 km, on a [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) path. It had been held since 04:10 UTC (20:10 PST on 22 December) because no craft type could do it. The reward: 49,500 funds, 10.9 reputation and 6 science.
 
 ## The vehicle, and why
 
-**TD-12 Test Sounding** is Science Orbiter 1 of step 5 rebuilt as a sounding flight (30 parts, 16.105 tonnes, 14,455 funds; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,904 m/s; "barely stable"): probe core, reaction wheel, [Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), a **symmetric pair** of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes, a [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) battery, thermometer and [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), the [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29), then **the TD-12 that is under test** (it is the pod's decoupler), 5 [FL-T200](https://wiki.kerbalspaceprogram.com/wiki/FL-T200_Fuel_Tank) tanks, 6 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) and 2 fins, the [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine), a second TD-12, the [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) limited to 85 % with 4 winglets. It reuses a profile already proven in a live flight.
+**TD-12 Test Sounding** is Science Orbiter 1 of step 5 rebuilt as a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) (30 parts, 16.105 metric tons, 14,455 funds; [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) 3,904 m/s; "barely stable"): probe core, reaction wheel, [Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), a **symmetric pair** of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes, a [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) battery, thermometer and [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), the [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29), then **the TD-12 that is under test** (it is the pod's decoupler), 5 [FL-T200](https://wiki.kerbalspaceprogram.com/wiki/FL-T200_Fuel_Tank) tanks, 6 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) and 2 fins, the [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine), a second TD-12, the [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) limited to 85 % with 4 winglets. It reuses a profile already proven in a live flight.
 
-**Option dropped: the Thumper contract.** A second contract, to stage the Thumper at 80 to 90 km, was tried with a stack that carried the empty Thumper under the Swivel. It tumbled (the nose 93 degrees off the airflow at 80 seconds) and hit the ground at 137 seconds. A 1.5-tonne dead booster under the Swivel makes the stack unstable. That contract needs a craft of its own.
+**Option dropped: the Thumper contract.** A second contract, to stage the Thumper at 80 to 90 km, was tried with a stack that carried the empty Thumper under the Swivel. It tumbled (the nose 93 degrees off the airflow at 80 seconds) and hit the ground at 137 seconds. A 1.5-metric-ton dead booster under the Swivel makes the stack unstable. That contract needs a craft of its own.
 
 **A clip, avoided.** A Mystery Goo at height 0.1 clipped into the battery (73 % inside); it sits lower, with no clipping warning.
 
@@ -44,7 +44,7 @@ Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.cra
 | --- | --- |
 | Total cost | 14,455 funds by the build tool, paid at roll-out; 5,382 comes back at recovery |
 | Research | 153 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; BACC Thumper and FL-T200 tanks), Flight Control (45; reaction wheel), Stability (18; winglets) |
-| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (16.1 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the aiming burn (a [manoeuvre node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
+| Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) at level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (16.1 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the aiming burn (a [maneuver node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node)) |
 | Also needed | No crew. The TD-12 contract accepted before launch |
 
 ## Flight profile
@@ -63,9 +63,9 @@ Flight time is in seconds after lift-off; UTC is the clock time. Two flight plan
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
-| 0 | 10:21:44 | 23 Dec 02:21:44 | Ascent plan, steps 1 and 2 | Stage 3: the Thumper lights (30 parts, 16.1 tonnes); pitch 90, heading 270. Lift-off |
+| 0 | 10:21:44 | 23 Dec 02:21:44 | Ascent plan, steps 1 and 2 | Stage 3: the Thumper lights (30 parts, 16.1 metric tons); pitch 90, heading 270. Lift-off |
 | 12.6 | 10:21:57 | 23 Dec 02:21:57 | Steps 3 and 4 | An altitude above 400 m reached; pitch 89, heading 270 |
-| 49.5 | 10:22:34 | 23 Dec 02:22:34 | Steps 5 and 6 | The Thumper has burnt out; throttle 70 % and stage 2: six parts come off (decoupler, Thumper, four winglets) and the Swivel lights (24 parts, 8.26 tonnes) |
+| 49.5 | 10:22:34 | 23 Dec 02:22:34 | Steps 5 and 6 | The Thumper has burned out; throttle 70 % and stage 2: six parts come off (decoupler, Thumper, four winglets) and the Swivel lights (24 parts, 8.26 metric tons) |
 | 136.8 | 10:24:01 | 23 Dec 02:24:01 | Steps 7 and 8 | Apoapsis above 265,000 m; throttle 0. Plan done. Flying to sub-orbital |
 | 141 to 357 | 10:24:06 to 10:24:11 | 23 Dec 02:24:06 to 02:24:11 | Warp | 50 times on rails, 5 s real, 3 min 36 s of game time |
 | 388 to 394 | 10:24:17 to 10:24:22 | 23 Dec 02:24:17 to 02:24:22 | `ksp_node` | The aiming node is set (twice) |
@@ -87,11 +87,11 @@ Flight time is in seconds after lift-off; UTC is the clock time. Two flight plan
 - **Staged inside 140 to 150 km:** yes, at 146 km.
 - **Heat:** peak 77.8 %, the Mystery Goo at 23.7 km (limit we set 85 %). No part lost.
 - **Peak g:** 12.23 at entry (a probe's profile), maximum q 37.5 kPa.
-- **Funds, science, reputation:** 445,115 / 126.6 / 129 before; 499,998 / 132.8 / 139.9 after. No science experiment was run on the sounding flight.
+- **Program totals: funds, science and reputation:** 445,115 / 126.6 / 129 before; 499,998 / 132.8 / 139.9 after. No science experiment was run on the sounding flight.
 
 Only this live flight was under way: a flying player holds the other player's warp, and one flight at a time was run.
 
-### The server's funds record
+### Program funds, from the server's record
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 

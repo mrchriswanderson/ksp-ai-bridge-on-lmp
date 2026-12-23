@@ -34,7 +34,7 @@ It is done when the probe is recovered and the three part-test contracts in the 
 
 **What the mission needs.** The Hammer must be staged at about 32 km while still rising at a speed in the window, and the radial parachute at about 9 km on the way down. One Hammer cannot reach 30 km: the drag low in the air near Mach 1 takes the energy. So the craft is a stack of three Hammers, each dropped when it is spent, and the one under test is staged near the top of the climb. On top sits a light probe group that comes down alone under parachutes and is recovered.
 
-**Test Hop 1** (30 of the 30 parts the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) allows at level 1, 7.78 tonnes, 5,024 funds), from the top:
+**Test Hop 1** (30 of the 30 parts the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) allows at level 1, 7.78 metric tons, 5,024 funds), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -101,7 +101,7 @@ Craft files: [Test-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-
 | --- | --- | --- |
 | Total cost | 5,024 funds by the build tool, and 5,024 paid at each roll-out | 5,913 funds by the build tool and at roll-out; 3,867 comes back at recovery |
 | Research | 70 science: Engineering 101 (5; TD-12 decoupler), Basic Rocketry (5; Hammer), Survivability (15; Mk12-R drogue, Mk2-R parachute), Basic Science (45; Stayputnik probe core, Z-100 battery) | The same 70, and from them the [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.) (Basic Science) and the [PresMat Barometer](https://wiki.kerbalspaceprogram.com/wiki/PresMat_Barometer) (Survivability) |
-| Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (7.78 tonnes of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2, to hold the part-test contracts | Vehicle Assembly Building at 30 parts; Launch Pad (7.49 tonnes) |
+| Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (7.78 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2, to hold the part-test contracts | Vehicle Assembly Building at 30 parts; Launch Pad (7.49 metric tons) |
 | Also needed | No crew. The contracts accepted before launch (Hammer test, Mk2-R test, drogue test); the probe core set to hibernate while warping | No crew. The temperature-survey contract was accepted, but is not needed to build |
 
 ## Flight profile
@@ -126,7 +126,7 @@ In the live flights, in order:
 | Test Hop 1, flight 3 | 05:41 | 22 Dec 21:41 | The drogue contract, accepted before this flight. Drogue staged at 9,427 m and 253 m/s, radials at 8,766 m and 219 m/s. Apex 32,018 m. Landed at 0.4 m/s. Completed | 05:59 | 22 Dec 21:59 |
 | Science Hop 1 | 06:13 | 22 Dec 22:13 | The same stack with a Science Jr. instrument and a barometer on the probe and no Flea. See below | 06:36 | 22 Dec 22:36 |
 
-**Science Hop 1** (30 parts, 7.49 tonnes, 5,913 funds) is Test Hop 1 without the Flea, the Goo and the thermometer, with an SC-9001 Science Jr. under the probe core and a PresMat Barometer on the side. The main Hammer has 9 fins: with the fins lower on the stack, the decoupler destroyed three of eight in the practice run. It flew once in a live flight: apex 32,319 m; at the apex the Science Jr. and the barometer ran in the upper atmosphere ("Materials Study" 22.5 science if recovered, 7.9 if sent; "Atmospheric Pressure Scan" 10.8 if recovered, 5.4 if sent), and the Science Jr.'s door was closed before the fall. The drogue staged at 10,482 m and 205 m/s, the radials 2.4 seconds later at 10,000 m and 180 m/s, and the probe landed at 0.6 m/s.
+**Science Hop 1** (30 parts, 7.49 metric tons, 5,913 funds) is Test Hop 1 without the Flea, the Goo and the thermometer, with an SC-9001 Science Jr. under the probe core and a PresMat Barometer on the side. The main Hammer has 9 fins: with the fins lower on the stack, the decoupler destroyed three of eight in the practice run. It flew once in a live flight: apex 32,319 m; at the apex the Science Jr. and the barometer ran in the upper atmosphere ("Materials Study" 22.5 science if recovered, 7.9 if sent; "Atmospheric Pressure Scan" 10.8 if recovered, 5.4 if sent), and the Science Jr.'s door was closed before the fall. The drogue staged at 10,482 m and 205 m/s, the radials 2.4 seconds later at 10,000 m and 180 m/s, and the probe landed at 0.6 m/s.
 
 ## Flight log, command by command
 
@@ -136,11 +136,11 @@ Flight time is in seconds after lift-off; UTC is the clock time. These flights u
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
-| 0 | 04:57:37 | 22 Dec 20:57:37 | `ksp_control` stage (5) | Lift-off: the first Hammer lights (30 parts, 7.78 tonnes) |
+| 0 | 04:57:37 | 22 Dec 20:57:37 | `ksp_control` stage (5) | Lift-off: the first Hammer lights (30 parts, 7.78 metric tons) |
 | 1.4 | 04:57:39 | 22 Dec 20:57:39 | `ksp_control` stage (4) | **Staged 1.4 s after lift-off**, while the first Hammer still burned: the game warned it "would throw away a Hammer which has propellant". Six parts off; the second Hammer lights |
 | 25 | 04:58:03 | 22 Dec 20:58:03 | Flameout | The second Hammer burns out |
 | 113.5 | 04:59:31 | 22 Dec 20:59:31 | `ksp_control` stage (3) | After a 16.7 s pause to think: the third Hammer lights |
-| 125 | 04:59:43 | 22 Dec 20:59:43 | `ksp_control` stage (2) | Flea shroud jettisoned: 8 parts, 0.83 tonnes left |
+| 125 | 04:59:43 | 22 Dec 20:59:43 | `ksp_control` stage (2) | Flea shroud jettisoned: 8 parts, 0.83 metric tons left |
 | 127 | 04:59:44 | 22 Dec 20:59:44 | `ksp_control` stage (1) | The drogue is staged at 287 m/s and 4,250 m (8.5 g) |
 | 128.6 | 04:59:46 | 22 Dec 20:59:46 | `ksp_control` stage (0) | The two radial parachutes semi-deploy at 225 m/s and 3,868 m (5.7 g): outside the contract's altitude window |
 | 167 | 05:00:24 | 22 Dec 21:00:24 | Parachute | Open at 3.2 m/s |
@@ -183,10 +183,10 @@ Flight time is in seconds after lift-off; UTC is the clock time. These flights u
 
 | Flight time (s) | UTC | Los Angeles (PST) | Command | What happened |
 | --- | --- | --- | --- | --- |
-| 0 | 06:13:36 | 22 Dec 22:13:36 | `ksp_control` stage (5) | Lift-off (30 parts, 7.49 tonnes) |
+| 0 | 06:13:36 | 22 Dec 22:13:36 | `ksp_control` stage (5) | Lift-off (30 parts, 7.49 metric tons) |
 | 12.7 | 06:13:49 | 22 Dec 22:13:49 | `ksp_control` stage (4) | Six parts off, the second Hammer lights |
 | 102 | 06:15:18 | 22 Dec 22:15:18 | `ksp_control` stage (3) | The third Hammer lights (24 to 13 parts) |
-| 114 | 06:15:30 | 22 Dec 22:15:30 | `ksp_control` stage (2) | Six parts off (13 to 7 parts, 0.54 tonnes) |
+| 114 | 06:15:30 | 22 Dec 22:15:30 | `ksp_control` stage (2) | Six parts off (13 to 7 parts, 0.54 metric tons) |
 | 191.7 | 06:16:48 | 22 Dec 22:16:48 | `ksp_control` stage (1) | The drogue at 205 m/s and 10,482 m (1.3 g) |
 | 194.2 | 06:16:50 | 22 Dec 22:16:50 | `ksp_control` stage (0) | The two radial parachutes at 180 m/s and 10,000 m (2.5 g) |
 | 248 | 06:17:44 | 22 Dec 22:17:44 | Parachute | The drogue fully deployed at 65 m/s and 5,703 m |
@@ -211,7 +211,7 @@ A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (th
 
 **Research afterwards.** With 67.1 science, Jack G researched **Flight Control** (45 science): the [Small Inline Reaction Wheel](https://wiki.kerbalspaceprogram.com/wiki/Small_Inline_Reaction_Wheel), the KV-2 "Pea" reentry module and two [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet). The reaction wheel is the part the uncrewed stacks have been missing. 22.1 science is left; **Stability** (18) is next.
 
-### The server's funds record
+### Program funds, from the server's record
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
@@ -247,5 +247,5 @@ Every change of funds the server recorded for this step's flights, in order. The
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-drogue.png" alt="The probe group under its drogue and radial parachutes at 3.7 km, at night">
-  <figcaption>Flight 2: the probe under its parachutes at 3.7 km. It was night at the space centre.</figcaption>
+  <figcaption>Flight 2: the probe under its parachutes at 3.7 km. It was night at the space center.</figcaption>
 </figure>

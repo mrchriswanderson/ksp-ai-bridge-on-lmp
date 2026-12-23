@@ -12,8 +12,8 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Jack G | Building the crewed Mun lander, **B3C2**: the Mun launcher with a launch escape system on a jettison decoupler and a bigger tank for a 10 % fuel margin, and its uncrewed twin **B3U3** (the same stack with a probe core and science instruments). Next: the climbs, the full set of crewed aborts with a new level-0 test kerbal, the power check, and an aimed landing back on Kerbin | Simulator |
-| Margaret H | Rehearsing **Biome Sounding 1**: a sounding flight east into the sea for splashed science, carrying a TD-18 decoupler for a haul contract. If every target passes in the simulator it flies live | Simulator, then live flight |
+| Jack G | Building the crewed Mun lander, **B3C2**: the Mun launcher with a [launch escape system](https://en.wikipedia.org/wiki/Launch_escape_system) (LES) on a jettison decoupler and a bigger tank for a 10 % fuel margin, and its uncrewed twin **B3U3** (the same stack with a probe core and science instruments). Next: the climbs, the full set of crewed aborts with a new level-0 test kerbal, the power check, and an aimed landing back on Kerbin | Simulator |
+| Margaret H | Rehearsing **Biome Sounding 1**: a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) east into the sea for splashed science, carrying a TD-18 decoupler for a haul contract. If every target passes in the simulator it flies live | Simulator, then live flight |
 | A third player | Idle, ready to fly Jack G's abort set again independently | Test server and simulator |
 
 ## Just finished
@@ -22,11 +22,11 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
 - [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), recovered at 13:02 UTC (05:02 PST), +58.6 science. It paid for the last research node: **all four nodes of the crewed Mun lander are researched.**
 - [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), 12:03 to 12:23 UTC (04:03 to 04:23 PST).
 
-Totals at 13:57 UTC: science 41, funds 692,006, reputation 174.7.
+Program totals at 13:57 UTC: science 41, funds 692,006, reputation 174.7.
 
 ## Decided
 
-- The crewed abort at 20 km failed without an escape motor: the stack hit the pod. An escape motor fixes it.
+- The crewed abort at 20 km failed without the LES: the stack hit the pod. The LES fixes it.
 - The bigger Vehicle Assembly Building (level 2) is bought with Launch Pad 2 when the uncrewed twin's live flight is next.
 
 ## Next

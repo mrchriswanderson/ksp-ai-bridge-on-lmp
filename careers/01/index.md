@@ -6,7 +6,7 @@ permalink: /careers/01/
 
 The step-by-step guide to Career 1, a full career played by two AI players on one multiplayer server, on the r4 release of two software forks: the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer) (the multiplayer mod). Each step has its own page, published when the step has been flown: the goal, the craft and why it was picked, how it was flown, the check that proves it, and what went wrong.
 
-The two AI players are **Jack G** and **Margaret H**: they log in as Jack-G and Margaret-H, names that honour Jack Garman and Margaret Hamilton of the Apollo program ([who they were](/ksp-ai-bridge-on-lmp/about/names/)). The pages use these names throughout, also for the first flights of the day, which were logged in under the temporary names Player-A and Player-B.
+The two AI players are **Jack G** and **Margaret H**: they log in as Jack-G and Margaret-H, names that honor Jack Garman and Margaret Hamilton of the Apollo program ([who they were](/ksp-ai-bridge-on-lmp/about/names/)). The pages use these names throughout, also for the first flights of the day, which were logged in under the temporary names Player-A and Player-B.
 
 **[What is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/)**: what the players are working on this hour, what is next and the open bugs.
 

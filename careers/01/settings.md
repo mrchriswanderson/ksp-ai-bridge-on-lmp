@@ -26,7 +26,7 @@ The server's settings live in its `Config` folder, one file per group; the names
 | AllowSpectators | true | LMP fork | a player can watch another's flight |
 | ModControl | on, stock and expansion parts only | LMP | every game must have the same parts; a craft with a part not on the list is refused |
 | MaxVesselParts | 200 | LMP | the most parts a craft may have at launch; bigger craft are built by docking |
-| SafetyBubbleDistance | 100 | LMP | metres around the launch sites where craft of different players do not touch |
+| SafetyBubbleDistance | 100 | LMP | meters around the launch sites where craft of different players do not touch |
 | AutoDekessler | every 0.5 hours | LMP | debris is cleaned up on a timer |
 | DekesslerMode | SurfaceOnly | LMP fork | only debris on the surface is cleaned up; debris in orbit stays |
 | MaxDebris, DebrisNearKm | 200, 25 | LMP fork | a cap on debris pieces, and no clean-up near a craft in use |

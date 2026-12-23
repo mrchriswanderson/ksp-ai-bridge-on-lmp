@@ -37,7 +37,7 @@ Three craft were flown, each for a different reason:
 
 Flown in the simulator, the Hammer stack tumbled at Mach 1 and used all 30 parts on 13 small tanks. The Thumper design reached orbit as flown (79.7 by 75.5 km), and it leads on to Advanced Rocketry (the [Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine) engine). General Rocketry was chosen. A second variant could not send its [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) reading home for lack of electric charge, so the final one carries three [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries.
 
-**The craft** (30 of 30 parts, 15.51 tonnes of the 18-tonne pad limit, 7,365 funds, delta-v 4,270 m/s in vacuum: Thumper 1,040, Swivel 3,229; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.64), from the top:
+**The craft** (30 of 30 parts, 15.51 metric tons of the 18-metric-ton pad limit, 7,365 funds, delta-v 4,270 m/s in vacuum: Thumper 1,040, Swivel 3,229; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.64), from the top:
 
 | Part | Role |
 | --- | --- |
@@ -50,7 +50,7 @@ Flown in the simulator, the Hammer stack tumbled at Mach 1 and used all 30 parts
 | TD-12 decoupler, BACC Thumper | The first stage, fired alone |
 | 12 [Basic Fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) | Keep the long thin stack straight |
 
-**How it was flown.** `ksp_ascent` to 80 km (`max_q_kpa` 30, `turn_start_speed` 80, no warp). Every `ksp_wait` also carried a condition that a server message cannot satisfy (see [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)). The build tool called the stack aerodynamically unstable, and so it was: at Mach 1.28 it was 14 degrees off the airflow and recovered, and in the coast at 52 km it tumbled by 59 degrees. The circularisation burn turned the craft 134 degrees off for 5 seconds with the engine's steering, and still worked. No part was lost.
+**How it was flown.** `ksp_ascent` to 80 km (`max_q_kpa` 30, `turn_start_speed` 80, no warp). Every `ksp_wait` also carried a condition that a server message cannot satisfy (see [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)). The build tool called the stack aerodynamically unstable, and so it was: at Mach 1.28 it was 14 degrees off the airflow and recovered, and in the coast at 52 km it tumbled by 59 degrees. The circularization burn turned the craft 134 degrees off for 5 seconds with the engine's steering, and still worked. No part was lost.
 
 **Mission results.** Orbit **87.5 by 79.8 km**, inclination 6.06 degrees, 180 m/s left; peak g 7.22 (the Swivel starting after the tumble); the contract completed 264 seconds after launch (05:41 UTC, 21:41 PST on 22 December). The probe has no reaction wheel to point a de-orbit burn, so it **stays in orbit**.
 
@@ -58,36 +58,36 @@ Flown in the simulator, the Hammer stack tumbled at Mach 1 and used all 30 parts
 
 ## Orbiter 2: a round trip, and a loss
 
-**Why.** Before a crew rides a launcher, the whole trip down must be proven uncrewed. That needs a reaction wheel to point the de-orbit burn, which is the Small Inline Reaction Wheel of **Flight Control** (45 science, bought by Jack G at about 06:36 UTC, 22:36 PST on 22 December; science 67.1 to 22.1). Orbiter 2 is Orbiter 1 with the Goo replaced by the wheel (30 parts, 15.52 tonnes, 7,110 funds, lift-off thrust-to-weight 1.31) and with the Thumper's thrust limited to 80 %.
+**Why.** Before a crew rides a launcher, the whole trip down must be proven uncrewed. That needs a reaction wheel to point the de-orbit burn, which is the Small Inline Reaction Wheel of **Flight Control** (45 science, bought by Jack G at about 06:36 UTC, 22:36 PST on 22 December; science 67.1 to 22.1). Orbiter 2 is Orbiter 1 with the Goo replaced by the wheel (30 parts, 15.52 metric tons, 7,110 funds, lift-off thrust-to-weight 1.31) and with the Thumper's thrust limited to 80 %.
 
 **The simulator showed why the limit.** With the Thumper at full thrust, three runs tumbled at Mach 1.0 to 1.2, at 9 to 10 km, right after the Thumper was dropped, even with the wheel working. The 80 % limit is a patch; the real cure is the winglets of **Stability**. In two limited runs the craft reached orbit (80.0 by 78.5 km), de-orbited (42.7 m/s, the wheel pointing within 1 degree, [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 30 km), opened its parachute (fully open about 997 m above ground), and landed at 1.1 to 1.2 m/s. The only target missed was heat: a battery reached 95 % of its limit on the way up. Moving the battery, the thermometer and the antenna onto the wheel, clipped into the probe and the shield, passed every target (hottest kept part 68 %), and that is the design that flew.
 
 **Flown in the live flight** by Margaret H, launched at 06:59 UTC (22:59 PST on 22 December). Orbit 79.9 by 78.5 km, inclination 0.73. The de-orbit burn (42.7 m/s at game time 15,960) was pointed within 1 degree, the periapsis 31.1 km; the probe separated, entered shield first, and opened its parachute at 167 m/s and 8,996 m (fully open 652 m above the ground at 58 m/s).
 
-**The loss.** At 07:34:27 UTC (23:34:27 PST on 22 December), at 346 m above sea level and 4.3 m/s under a fully open parachute, the bridge reported "structural failure at Small Inline Reaction Wheel" and the game reported that the vessel "crashed through terrain". The probe core exploded and the mission was lost. The landing was also far from the intended place (about 700 km west of the space centre): a rule of thumb for where a burn lands, used instead of the planner's own prediction, was wrong for a burn at that point of the orbit.
+**The loss.** At 07:34:27 UTC (23:34:27 PST on 22 December), at 346 m above sea level and 4.3 m/s under a fully open parachute, the bridge reported "structural failure at Small Inline Reaction Wheel" and the game reported that the vessel "crashed through terrain". The probe core exploded and the mission was lost. The landing was also far from the intended place (about 700 km west of the space center): a rule of thumb for where a burn lands, used instead of the planner's own prediction, was wrong for a burn at that point of the orbit.
 
 **What we know about the cause:**
 
-- The flight recorder shows the probe hanging **about 32 degrees off vertical** under a single parachute mounted off the centre line, down to 2.7 m above the ground at 4.2 m/s.
+- The flight recorder shows the probe hanging **about 32 degrees off vertical** under a single parachute mounted off the center line, down to 2.7 m above the ground at 4.2 m/s.
 - The parts clipped into each other (battery, thermometer, antenna) are a suspect, but the same design had landed three times in the simulator, at 1.1 to 4.8 m/s.
 - The wheel is rated to survive 9 m/s, above the touchdown speed.
 - The flight was not warping, and the server's clock was steady to the last second.
 
 **Eight tries to repeat it, none broke:** the simulator (vertical set-downs from 500 m at 4.5 to 4.8 m/s, with parts clipped and not clipped, a spawn at 58 degrees pitch, a control with two chutes, the real craft as flown, probe stage only) and a run of the real craft on a second multiplayer server (hanging 57 degrees off vertical, landed intact at 4.6 to 4.7 m/s). The loss is filed as **R4-387**: an uncrewed probe was destroyed at a 4.3 m/s parachute touchdown, not reproduced in eight tries, cause not found. It is open for the next release, r5, and will be looked at again if a second landing is lost.
 
-**What we changed.** Returning craft now carry parachutes **in symmetric pairs, or one on the centre line**, never a single off-centre parachute, and no part is clipped into another (the build tool's warning is read). Landings are aimed with the planner's prediction at ground where earlier hops have landed, or at water. There is no Orbiter 3: the round trip is proven instead by the uncrewed proof flight of the crewed orbiter ([step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
+**What we changed.** Returning craft now carry parachutes **in symmetric pairs, or one on the center line**, never a single off-center parachute, and no part is clipped into another (the build tool's warning is read). Landings are aimed with the planner's prediction at ground where earlier hops have landed, or at water. There is no Orbiter 3: the round trip is proven instead by the uncrewed proof flight of the crewed orbiter ([step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
 
 Funds: 313,771 before launch, 300,011 after.
 
 ## Science Orbiter 1: a sounding flight for new science
 
-A sounding flight, as with a real sounding rocket, goes up to the edge of space on an arc with its instruments and comes back down without going into orbit.
+A [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket), as with a real sounding rocket, goes up to the edge of space on an arc with its instruments and comes back down without going into orbit.
 
-**Why a sounding flight and not an orbit.** The Orbiter 2 line with a science instrument and winglets would reach orbit with only 33 m/s left, too little for a higher [apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and a de-orbit burn. A straight sounding flight up to **265 km** needs less delta-v, passes through "space low" and "space high" (which pays more), and lands near the space centre by itself.
+**Why a sounding flight and not an orbit.** The Orbiter 2 line with a science instrument and winglets would reach orbit with only 33 m/s left, too little for a higher [apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and a de-orbit burn. A straight sounding flight up to **265 km** needs less delta-v, passes through "space low" and "space high" (which pays more), and lands near the space center by itself.
 
-**The craft** (30 parts, 16.1 tonnes, 14,455 funds, delta-v 3,904 m/s, lift-off thrust-to-weight 1.35; **Stability**, 18 science, bought for the winglets): Stayputnik, reaction wheel, an SC-9001 [Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), the heat shield, a decoupler, 5 FL-T200 tanks, the Swivel, a decoupler, the Thumper limited to 85 %, 12 winglets and fins, a **symmetric pair** of Mk2-R parachutes, a Z-100 battery, a thermometer and a Mystery Goo. With only basic fins instead of winglets the same craft tumbled at Mach 1.
+**The craft** (30 parts, 16.1 metric tons, 14,455 funds, delta-v 3,904 m/s, lift-off thrust-to-weight 1.35; **Stability**, 18 science, bought for the winglets): Stayputnik, reaction wheel, an SC-9001 [Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.), the heat shield, a decoupler, 5 FL-T200 tanks, the Swivel, a decoupler, the Thumper limited to 85 %, 12 winglets and fins, a **symmetric pair** of Mk2-R parachutes, a Z-100 battery, a thermometer and a Mystery Goo. With only basic fins instead of winglets the same craft tumbled at Mach 1.
 
-**The flight.** Thumper out at 49.5 s; the Swivel at 70 % throttle until the apoapsis reached 265,000 m (cut-off at 137 s, about 698 m/s left); a 240-second coast; at the top, run the science and close the instrument door and the Goo's cover; then a small prograde burn of 85 m/s placed 20 seconds ahead to aim the fall at the space centre (the tool `ksp_land` with `predict=true` shows where it lands; the planner's own correction refuses a steep sounding flight). `ksp_land` with `deorbit=false` and `stage=true` separates, holds the shield forward and opens the parachutes.
+**The flight.** Thumper out at 49.5 s; the Swivel at 70 % throttle until the apoapsis reached 265,000 m (cut-off at 137 s, about 698 m/s left); a 240-second coast; at the top, run the science and close the instrument door and the Goo's cover; then a small prograde burn of 85 m/s placed 20 seconds ahead to aim the fall at the space center (the tool `ksp_land` with `predict=true` shows where it lands; the planner's own correction refuses a steep sounding flight). `ksp_land` with `deorbit=false` and `stage=true` separates, holds the shield forward and opens the parachutes.
 
 | | Simulator run 1 | Simulator run 2 | Live flight |
 | --- | --- | --- | --- |
@@ -129,7 +129,7 @@ Science went from 16.1 to 81.9 (+65.8). Funds 326,579 to 317,494 (the craft cost
 
 Craft files: [Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-1.craft) (save it as `Orbiter 1.craft` in your save's `Ships/VAB` folder); [Orbiter-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-2.craft) (save it as `Orbiter 2.craft` in your save's `Ships/VAB` folder); [Science-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Orbiter-1.craft) (save it as `Science Orbiter 1.craft` in your save's `Ships/VAB` folder).
 
-### The server's funds record
+### Program funds, from the server's record
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the game's read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
@@ -159,8 +159,8 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 | 47 | 05:37:18 | 22 Dec 21:37:18 | Warning | Aerodynamically unstable at Mach 1.28; the ascent held below Mach 1.21 until the pressure dropped to 8.2 kPa |
 | 108 | 05:38:18 | 22 Dec 21:38:18 | Coast | 25 degrees off the airflow at Mach 4.3; steered back with the engine gimbal |
 | 130 | 05:38:40 | 22 Dec 21:38:40 | Coast | 59 degrees off the airflow for 3 s at 52 km; steered back |
-| 169 | 05:39:19 | 22 Dec 21:39:19 | Situation | Flying to sub-orbital |
-| 243 | 05:40:33 | 22 Dec 21:40:33 | Circularisation | The craft was 134 degrees off for 5 s, steering with the gimbal at a small throttle |
+| 169 | 05:39:19 | 22 Dec 21:39:19 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) |
+| 243 | 05:40:33 | 22 Dec 21:40:33 | Circularization | The craft was 134 degrees off for 5 s, steering with the gimbal at a small throttle |
 | 264 | 05:40:54 | 22 Dec 21:40:54 | Situation | In orbit. "Orbit Kerbin!" completes (31,200 funds); first-time award for the orbit of Kerbin |
 | 267 | 05:40:57 | 22 Dec 21:40:57 | Program ended | Ascent finished: 87.5 by 79.8 km, inclination 6.06 degrees. The stability assist cannot hold this craft |
 
@@ -174,9 +174,9 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 | 124 | 07:01:14 | 22 Dec 23:01:14 | Heat | A Basic Fin reached 80 % of its limit |
 | 292 | 07:04:01 | 22 Dec 23:04:01 | Situation | In orbit |
 | 294 | 07:04:03 | 22 Dec 23:04:03 | Program ended | Ascent finished: 79.9 by 78.5 km, inclination 0.73 degrees |
-| 371 | 07:05:20 | 22 Dec 23:05:20 | Program: execute [manoeuvre node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) | De-orbit burn, 42.7 m/s retrograde, in 855 s |
+| 371 | 07:05:20 | 22 Dec 23:05:20 | Program: execute [maneuver node](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) | De-orbit burn, 42.7 m/s retrograde, in 855 s |
 | 1,231 | 07:19:41 | 22 Dec 23:19:41 | Program ended | Burn done: 42.7 m/s, residual 0.018. Orbit 78.6 by 31.1 km |
-| 1,240 | 07:19:49 | 22 Dec 23:19:49 | Staging | Stage 1 fired: 17 parts came off (decoupler, five tanks, the Swivel, ten fins); 7 parts, 0.52 tonnes left |
+| 1,240 | 07:19:49 | 22 Dec 23:19:49 | Staging | Stage 1 fired: 17 parts came off (decoupler, five tanks, the Swivel, ten fins); 7 parts, 0.52 metric tons left |
 | 1,242 | 07:19:51 | 22 Dec 23:19:51 | Flight plan started | Step 1 (attitude retrograde) done; step 2 waits for an altitude below 60,000 m |
 | 1,473 | 07:23:42 | 22 Dec 23:23:42 | Situation | Entry: sub-orbital to flying |
 | 1,602 | 07:25:51 | 22 Dec 23:25:51 | Plan steps 2 to 4 | Altitude below 60,000 m reached; surface retrograde set; step 4 waits for an altitude below 9,000 m and a vertical speed below -20 m/s |
@@ -193,7 +193,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 | 50 | 08:23:09 | 23 Dec 00:23:09 | Plan steps 5 and 6 | Step 5 (wait for flameout) done. Step 6 (control): throttle 70 % and stage 2 fired; six parts came off (decoupler, the Thumper, four winglets) and the Swivel lit |
 | 137 | 08:24:36 | 23 Dec 00:24:36 | Plan done | Step 7 (wait for an apoapsis above 265,000 m) done; step 8 (throttle 0) done |
 | 137 | 08:24:37 | 23 Dec 00:24:37 | Situation | Flying to sub-orbital |
-| 383 | 08:28:43 | 23 Dec 00:28:43 | Program: execute manoeuvre node | The aiming burn, 85 m/s prograde, in 16 s |
+| 383 | 08:28:43 | 23 Dec 00:28:43 | Program: execute maneuver node | The aiming burn, 85 m/s prograde, in 16 s |
 | 405 | 08:29:04 | 23 Dec 00:29:04 | Program ended | Burn done: 85 m/s, residual 0.016. Orbit 266.3 km by minus 597 km (a sounding flight that falls into the atmosphere) |
 | 411 to 416 | 08:29:11 to 08:29:15 | 23 Dec 00:29:11 to 00:29:15 | Program: landing, with a warp | The landing program started; 100 times on rails, 3 s real, 3 min 33 s of game time |
 | 678 | 08:29:16 | 23 Dec 00:29:16 | Staging | Stage 1 fired before entry: the probe separates from what is below |
@@ -209,7 +209,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 | --- | --- | --- | --- |
 | Total cost | 7,365 funds, paid at roll-out | 7,055 funds paid at roll-out (the build tool said 7,110) | 14,455 funds paid at roll-out; 5,370 comes back at recovery |
 | Research | 90 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; Thumper, FL-T200) | 135: the same, and Flight Control (45; reaction wheel) | 153: the same, and Stability (18; winglets) |
-| Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (15.51 tonnes of 18) | The same (15.52 tonnes) | The same (16.1 tonnes). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the aiming burn |
+| Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 1 (15.51 metric tons of 18) | The same (15.52 metric tons) | The same (16.1 metric tons). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the aiming burn |
 | Also needed | No crew; the "Orbit Kerbin!" contract accepted before launch | No crew | No crew |
 
 ## What we learned in the simulator
@@ -219,7 +219,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Orbiter 1 ran t
 ## Anomalies in the live flights, and lessons learned
 
 - **The thermometer reading was sent for nothing**, and a reading was carried by a probe that cannot come home. New rule: read the recovered and sent values before taking or sending a reading.
-- **R4-387, Orbiter 2 lost at touchdown**, cause not found (above). We now fly returning craft with parachutes in symmetric pairs or one on the centre line.
+- **R4-387, Orbiter 2 lost at touchdown**, cause not found (above). We now fly returning craft with parachutes in symmetric pairs or one on the center line.
 - **The landing aim was wrong**: a rule of thumb was used in place of the planner's prediction. We now use the prediction.
 - **R4-386, a tool wait ended early on a server message**, and **R4-388** (part ids are new at every launch, not a fault: read them again after each roll-out), both found on other flights of the day.
 
