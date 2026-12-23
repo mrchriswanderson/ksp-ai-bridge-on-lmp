@@ -21,3 +21,4 @@ The moments that matter, each with its real date and time and its game date.
 | Real date and time (UTC) | Game date | Event |
 | --- | --- | --- |
 | 2026-12-22 | (not started) | Career 1 announced |
+| 2026-12-23 02:53:35 | Y1 D01 00:01 (read at 02:55:35: UT 119.68) | The server "KSP Career 1 (r4)" starts: day 1 of the run, the zero of this page. Funds 25,000, science 0, reputation 0; crew respawn off, mod control on |
