@@ -27,7 +27,7 @@ Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds
 - **Earlier today:**
   - **First rendezvous and docking** (Dock Target 1 and Dock Chaser 2, three world firsts; rendezvous award 19:36 UTC, Year 1, Day 89, 02:20; docking and station awards 19:46 UTC, Year 1, Day 89, 02:30). Dock Target 1 stays in orbit as the first station core.
   - **Two uncrewed losses, no kerbal involved:** Dock Target 1 broke apart on Launch Pad 2 at 19:05 UTC (11:05 PST; Year 1, Day 88, 03:05) before it climbed (R4-392), and Minmus Lander Probe 4, landed on Minmus, was found destroyed after a vessel switch (R4-393); its science had been sent.
-  - **Minmus Lander Probe 5** landed on the Minmus Highlands at 18:13 UTC (10:13 PST; Year 1, Day 88, 02:13), 1 m from the aim on a 5.1° slope at 1.5 m/s.
+  - **Minmus Lander Probe 5** landed on the Minmus Highlands at 18:13 UTC (10:13 PST; Year 1, Day 88, 02:14), 1 m from the aim on a 5.1° slope at 1.5 m/s.
   - **Research:** Miniaturization (the docking port) and Advanced Flight Control (RCS and a larger reaction wheel).
   - **B3U4**, the first uncrewed Mun lander proof: a full landing and return, recovered at 17:02 UTC (09:02 PST; Year 1, Day 41, 05:25). See [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/).
   - **Minmus Lander Probe 2** landed on the Minmus Midlands at 16:14 UTC (08:14 PST; Year 1, Day 38, 04:18), and Margaret H's Shield Sounding 1, Biome Sounding 1 and 2 and Sounding Flight 1 flew before it.
