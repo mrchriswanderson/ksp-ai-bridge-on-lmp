@@ -13,7 +13,7 @@ A step is **draft** until a player repeats it from its page alone, and then **pr
 | Step | Page | Status | Flown |
 | --- | --- | --- | --- |
 | 1 | [The Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/): one solid booster, one parachute, first contracts and first science | draft | 2026-12-23, Player A |
-| 2 | The second hop | being prepared | |
+| 2 and 3 | [The Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/): a crewed flight to 80 km on a bigger solid booster, which completes "Escape the atmosphere!" and the Mk16 parachute contract | draft | 2026-12-23, Player B |
 
 ## The career record
 

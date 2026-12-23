@@ -60,9 +60,9 @@ What the runs showed:
 
 ![Flea Hop 1 in the Vehicle Assembly Building: a Mk1 pod with three Goo units on a Flea booster](/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-editor.png)
 
-*Flea Hop 1 in the Vehicle Assembly Building. The panel on the right is the AI Bridge's own: it shows the player what the AI is doing.*
+*Flea Hop 1 in the Vehicle Assembly Building: the Mk1 pod with three Mystery Goo units, on the Flea booster.*
 
-Craft file: [Flea-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.
+The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.
 
 ## How it is flown
 
@@ -96,17 +96,17 @@ Read from the game, after the recovery:
 | Funds, science, reputation | before the flight 28,360 / 0 / 0; after recovery 109,644 / 29.5 / 19 |
 | New contracts | "Escape the atmosphere!" (advance 11,200; completed pays 64,000 funds in all, 8 science, 16 reputation) and "Orbit Kerbin!" (advance 16,800; 96,000 funds, 12 science, 20 reputation), accepted at the end of the step (2 of the 2 active slots) |
 
-The funds rose by 81,284 in this one flight, from 28,360 to 109,644. The server keeps a line for every change, so the sum can be shown exactly:
+The funds rose by 81,284 between the join and the recovery (the two new contracts' advances, 11,200 and 16,800, came later: 109,644 to 137,644). The server's record keeps a line for every change, with its reason:
 
 | What | Funds |
 | --- | --- |
-| Rolling the craft out to the pad | -3,657 |
-| Contract rewards: the two contracts and their objectives (3,200 + 2,080 + 6,400 + 4,160) | +15,840 |
-| First-time milestones, which the game calls "progression": at lift-off 1,600, then six records of 9,600 each in the first half minute of the climb, and after landing 1,600 + 1,600 + 3,200 | +65,600 |
-| Recovering the craft | +3,501 |
-| **Total** | **+81,284** |
+| Rollout: the craft goes to the pad | -3,657 |
+| Contract rewards: "Launch our first vessel!" (2,080 + 3,200 for its objective) and "Gather scientific data from Kerbin." (4,160 + 6,400) | +15,840 |
+| First-time milestones, called "progression" (first launch 1,600; six altitude, speed and distance record steps in the first 30 seconds, 9,600 each; first landing 1,600; two more firsts at the recovery, 1,600 and 3,200) | +65,600 |
+| Recovery of the craft | +3,500.57 |
+| Total | +81,283.57 |
 
-So most of the money of a first flight comes from the game's first-time milestones, not from the contracts. The advances of the two new contracts (11,200 and 16,800) came after this and took the funds to 137,644.
+Each first-time milestone also gave 2 reputation. Nothing is unexplained. The lesson: the first-time milestones of the first flight pay far more than the contracts do. The two new contracts' advances came after, and took the funds to 137,644.
 
 **Research.** The 29.5 science bought three nodes:
 
@@ -129,10 +129,10 @@ No rule was broken and no bug turned up in this step. What the practice flights 
 
 ## Pictures
 
-![Flea Hop 1 on the launch pad, Jebediah Kerman aboard](/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-pad.png)
+![Flea Hop 1 on the launch pad, with the pilot in the portrait](/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-pad.png)
 
-*On the pad, seconds before lift-off, with Jebediah Kerman aboard.*
+*On the launch pad, before lift-off, with the pilot in the portrait.*
 
-![Flea Hop 1 landed near the launch pad after ten minutes of flight](/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-landed.png)
+![Flea Hop 1 landed upright by the launch pad](/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-landed.png)
 
-*Landed after ten and a half minutes. The last Goo sample has just been taken, and the server tells both players that warping is allowed again.*
+*Landed upright beside the pad, about ten minutes after lift-off.*
