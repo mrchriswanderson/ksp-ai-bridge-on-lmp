@@ -122,6 +122,15 @@ Every change of funds the server recorded for this step's flights, in order. The
 | 08:36:22 | Recovering Science Orbiter 1 | +5,370 |
 | | **Net for the step** | **+98,895** |
 
+## What it takes to build each craft
+
+| | Orbiter 1 | Orbiter 2 | Science Orbiter 1 |
+| --- | --- | --- | --- |
+| Total cost (build tool) | 7,365 funds | 7,110 funds | 14,455 funds |
+| Research | 90 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; Thumper, FL-T200) | 135: the same, and Flight Control (45; reaction wheel) | 153: the same, and Stability (18; winglets) |
+| Buildings | Vehicle Assembly Building level 1 at its limit (30 parts); Launch Pad level 1 (15.51 tonnes of 18) | The same (15.52 tonnes) | The same (16.1 tonnes). Mission Control and Tracking Station level 2 for the aiming burn |
+| Also needed | No crew; the "Orbit Kerbin!" contract accepted before launch | No crew | No crew |
+
 ## What went wrong
 
 - **A tumble in the first Orbiter 1 design** (Hammer boosters): the stack could not pass Mach 1. Changed to the Thumper design.

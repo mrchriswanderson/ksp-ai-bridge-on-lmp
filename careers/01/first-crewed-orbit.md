@@ -49,6 +49,15 @@ What the runs taught: stage the parachutes near 8 km, not 15; the retrograde att
 
 Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Orbiter-1.craft) (save it as `Crew Orbiter 1.craft` in your save's `Ships/VAB` folder).
 
+## What it takes to build it
+
+| | Crew Orbiter 1 |
+| --- | --- |
+| Total cost | 6,705 funds by the build tool, paid at roll-out; 6,740 with Jebediah Kerman aboard (35 more). 2,568 comes back at the uncrewed recovery, 2,599 at the crewed one |
+| Research | 153 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15; heat shield, Mk2-R parachutes), Basic Science (45; probe core, battery), General Rocketry (20; Thumper, FL-T200), Flight Control (45; reaction wheel), Stability (18; winglets) |
+| Buildings | Vehicle Assembly Building level 1 (24 of 30 parts); Launch Pad level 1 (16.38 tonnes of 18). Mission Control and Tracking Station level 2 for the de-orbit correction (manoeuvre nodes). The Astronaut Complex stays at level 1: no spacewalk is needed |
+| Also needed | A pilot (Jebediah Kerman), after the same craft has flown the whole trip uncrewed |
+
 ## How it is flown
 
 ### The uncrewed proof (Player A, 07:35 to 08:16 UTC)

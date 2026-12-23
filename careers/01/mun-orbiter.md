@@ -39,6 +39,15 @@ It needs no new research and no new building: the Launch Pad at level 1 is enoug
 
 Craft file: [Mun-Orbiter-A.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orbiter-A.craft) (save it as `Mun Orbiter A.craft` in your save's `Ships/VAB` folder).
 
+## What it takes to build it
+
+| | Mun Orbiter A |
+| --- | --- |
+| Total cost | 14,360 funds by the build tool, paid at roll-out |
+| Research | 198 science: the same eight nodes as Mun Probe 1, including Advanced Rocketry (45; the Terrier) |
+| Buildings | Vehicle Assembly Building level 1 (28 of 30 parts); Launch Pad level 1 (17.23 tonnes of 18). Mission Control and Tracking Station level 2 for the transfer, the correction and the capture (manoeuvre nodes) |
+| Also needed | No crew. The contract "Science data from space around the Mun" accepted before launch |
+
 ## How it is flown
 
 On the Career 1 server, Player B alone, after Player A's flight of the same hour was recovered.

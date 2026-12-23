@@ -66,6 +66,15 @@ What the runs taught:
 
 Craft file: [Hammer-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-Hop-1.craft). Save it as `Hammer Hop 1.craft` in your save's `Ships/VAB` folder.
 
+## What it takes to build it
+
+| | Hammer Hop 1 |
+| --- | --- |
+| Total cost | 3,397 funds by the build tool; 3,432 paid at roll-out with Valentina Kerman aboard; 2,690.08 comes back at recovery |
+| Research | 10 science: Engineering 101 (5; the TD-12 decoupler and the 2HOT thermometer) and Basic Rocketry (5; the RT-10 Hammer). No funds: see "What it cost to unlock" above |
+| Buildings | Launch Pad and Vehicle Assembly Building at level 1 (the craft is 9 parts, 4.63 tonnes). Mission Control level 2 (75,000 funds) to hold the two contracts it completes |
+| Also needed | A pilot. In the editor: Hammer thrust 40 %. Before launch: accept "Escape the atmosphere!" and the Mk16 parachute contract |
+
 ## How it is flown
 
 On the Career 1 server, in order:

@@ -21,6 +21,15 @@ Complete the contract **Test TD-12 Decoupler on a sub-orbital trajectory over Ke
 
 Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.craft) (save it as `TD12 Lob.craft` in your save's `Ships/VAB` folder).
 
+## What it takes to build it
+
+| | TD12 Lob |
+| --- | --- |
+| Total cost | 14,455 funds by the build tool, paid at roll-out; 5,382 comes back at recovery |
+| Research | 153 science: Engineering 101 (5), Basic Rocketry (5), Survivability (15), Basic Science (45), General Rocketry (20; BACC Thumper and FL-T200 tanks), Flight Control (45; reaction wheel), Stability (18; winglets) |
+| Buildings | Vehicle Assembly Building at level 1 at its limit (30 parts); Launch Pad level 1 (16.1 tonnes of 18). Mission Control level 2 and Tracking Station level 2 for the aiming burn (a manoeuvre node) |
+| Also needed | No crew. The TD-12 contract accepted before launch |
+
 ## How it is flown
 
 1. The whole ascent is one flight plan: the Thumper out at 49.5 seconds; the Swivel at 70 % throttle until the apoapsis passes 265,000 m (cut-off at 136.8 seconds, apoapsis 265.3 km, 696 m/s left).

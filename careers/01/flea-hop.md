@@ -61,6 +61,15 @@ What the runs showed:
 
 The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.
 
+## What it takes to build it
+
+| | Flea Hop 1 |
+| --- | --- |
+| Total cost | 3,622 funds by the build tool; 3,657 paid at roll-out with Jebediah Kerman aboard (35 more than uncrewed); 3,500.57 comes back at recovery |
+| Research | None: every part is in the starting set (Mk1 Command Pod, Mk16 Parachute, RT-5 Flea, Mystery Goo) |
+| Buildings | Launch Pad and Vehicle Assembly Building at level 1 (30 parts, 18 tonnes; the craft is 6 parts, 2.59 tonnes) |
+| Also needed | A pilot, for the stability assist. In the editor: Flea thrust 40 %, parachute deploy altitude 5,000 m |
+
 ## How it is flown
 
 On the Career 1 server, in order:
