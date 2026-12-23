@@ -36,6 +36,7 @@ Each career gets its own section, so later careers can be added beside the first
 - [Settings](/ksp-ai-bridge-on-lmp/careers/01/settings/): the rules of the run, and why there is no revert and no respawn.
 - [Setup](/ksp-ai-bridge-on-lmp/setup/) and [Set up the AI assistant](/ksp-ai-bridge-on-lmp/setup/ai-assistant/): how to build the same setup.
 - [The timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/) and the career records ([buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/), [strategies](/ksp-ai-bridge-on-lmp/careers/01/strategies/), [astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)).
+- [The people behind the names](/ksp-ai-bridge-on-lmp/about/names/): who the control-room names honour.
 
 ### The software
 

@@ -2,6 +2,7 @@
 - section: Start here
   pages:
     - {url: /about/, title: "About", what: "What this site is, the two software forks, and how the run works"}
+    - {url: /about/names/, title: "The people behind the names", what: "Who the control-room names honour: the people behind Apollo's software"}
     - {url: /setup/, title: "Setup", what: "What to buy, what to download and the install order, to play the same way"}
     - {url: /setup/ai-assistant/, title: "Set up the AI assistant", what: "How to connect an AI assistant to the game's tools"}
 - section: "Career 1: the guide and its rules"
