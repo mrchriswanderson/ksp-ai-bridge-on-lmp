@@ -4,42 +4,43 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D274 04:52.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D276 03:43.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D274 04:52. In the last hour Jack G warped six times, 237,890.0 s in all, and Margaret H once, 2,317.7 s: together 240,207.7 s, about 11.1 Kerbin days. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D276 03:43. In the last hour there were 20 warps, 35,454.4 s in all, about 1.6 Kerbin days: Margaret H once, and Jack G nineteen times, fifteen of them small clock steps during the climb. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Flying **Dust Drone 3**, a small jet survey drone, on the career server for the contract "Conduct temperature surveys of Kerbin near Kerman's Dust" (mission 30). It rolled out on the runway at Y1 D274 03:48 (K$11,620) and is in the air; it flew the whole 843 km route in the simulator first. The flight is not finished | Live flight |
-| Jack G | Finished mission 29 ([B4J-D v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the first science kit on Minmus), then bought the Electronics research. Now rehearsing in the simulator a Mun flight with the same kind of science kit | Simulator |
-| Don E, Junior Flight Director | Finished the "v3" versions with the science kit boxes: B4J-D v3 has flown, and [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v3 passed its simulator checks for a later crewed Mun flight | Simulator |
+| Margaret H | Completed the temperature-survey contract near Kerman's Dust with two jet drones ([mission 30](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/) and [mission 31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/)), the career's first airplane missions, and accepted five new contracts, among them two part tests that splash down at Kerbin and a Mun satellite with three experiments aboard | Space Center |
+| Jack G | Directing mission 32: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v3, the three-seat Mun lander with the science kit, with Matgel Kerman in command, Nelfield Kerman and Lisa Kerman (on a first flight). It is in orbit of the Mun, 30.2 by 30.1 km. The plan is a landing at the Mun Highlands, where Nelfield Kerman sets out the second surface-deployed science kit and Lisa Kerman plants a flag | Live flight |
+| Don E, Junior Flight Director | No craft in test at the moment: the "v3" versions with the science kit boxes are finished, B4J-D v3 has flown and B5D2 v3 is flying now | Simulator |
 
 ## The astronauts now
 
-All ten kerbals are available at the Space Center; none is on a flight, and none is lost. Levels are the Flight Directors' reading.
+Seven kerbals are available at the Space Center. Matgel Kerman, Nelfield Kerman and Lisa Kerman are aboard B5D2 v3 in orbit of the Mun. None is lost. Levels are the Flight Directors' reading.
 
 | Astronaut | Role | Level | Flights | Where |
 | --- | --- | --- | --- | --- |
 | [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) | pilot | 2 | 5 | Space Center |
 | [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) | pilot | 2 | 3 | Space Center |
-| [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 1 | 1 | Space Center |
+| [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 1 | 1 | On a flight: B5D2 v3, in orbit of the Mun |
 | [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 0 | 0 | Space Center |
-| [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) | scientist | 0 | 0 | Space Center |
+| [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) | scientist | 0 | 0 | On a flight: B5D2 v3, in orbit of the Mun |
 | [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) | scientist | 1 | 2 | Space Center |
-| [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 1 | 1 | Space Center |
+| [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 1 | 1 | On a flight: B5D2 v3, in orbit of the Mun |
 | [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) | engineer | 1 | 1 | Space Center |
 | [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 1 | 1 | Space Center |
 | [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 1 | 1 | Space Center |
 
 ## The spacecraft now
 
-No crewed craft is in flight. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
+One crewed craft is in flight: B5D2 v3, with Matgel Kerman, Nelfield Kerman and Lisa Kerman. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
-| In Kerbin's air | Dust Drone 3 (uncrewed, in flight) | flying, no crew |
+| Around the Mun | [B5D2 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) (crewed) | 30.2 by 30.1 km, inclination 1.9 |
+| On Kerbin | Two Dust Drone 3 craft | parked near Kerman's Dust at latitude -51.65, longitude 0.87 (mission 30) and latitude -51.78, longitude 0.68 (mission 31) |
 | On Minmus | The science kit of mission 29: an experiment control station, a Mystery Goo monitor and two solar panels | four separate objects at latitude 10.00, longitude -170.00 |
 | Around Kerbin | [Sat Probe 14](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 3,100.5 by 2,627.7 km, inclination 2.1 |
 | Around Kerbin | [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | 87.5 by 79.8 km, inclination 6.1 |
@@ -70,6 +71,9 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 
 ## Just finished
 
+- **Mission 32 is under way: B5D2 v3 is in orbit of the Mun with Matgel Kerman, Nelfield Kerman and Lisa Kerman.** It rolled out at Y1 D275 00:07 (K$59,379); all six launch clamps let go at ignition and were recovered for K$1,200. It reached low Kerbin orbit at Y1 D275 00:28, made the transfer burn at Y1 D275 00:33 to 00:39 and a 5 s correction at Y1 D275 00:49, entered the Mun's sphere of influence at Y1 D276 02:09 and finished its capture burn at Y1 D276 03:43. Nothing about the landing is on the record yet.
+- **The temperature-survey contract near Kerman's Dust was completed by a second drone ([mission 31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/)).** The first Dust Drone 3 ([mission 30](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/)) rolled out at Y1 D274 03:48 (K$11,620), flew in the dark, landed on parachutes at Y1 D274 04:52 and was paid for two survey points (K$8,800 each). The second flew by day from Y1 D274 04:58, landed at Y1 D275 00:05 and was paid for the third point (K$8,800) and the contract (K$55,104). Net of both flights: +K$58,264, +9 science, +10.03 reputation. Both drones stay parked at the sites.
+- **Five contracts were accepted** at Y1 D275 00:06 and 00:08, with advances of K$9,000, K$5,400, K$5,400, K$15,300 and K$60,567: "Test RT-5 Flea" over Kerbin, "Test AE-FF2 fairing" and "Test TS-06 Stack Separator" (both splashed down at Kerbin), "Science data from space around the Mun", and a Mun satellite in a set orbit with three experiments aboard.
 - **Research was bought** at Y1 D274 03:45: Electronics (300 science), the relay and long-range antennas and deployable science parts such as a passive seismometer and a ground antenna. Science fell to 7.6.
 - **Mission 29 is done: the first science kit on Minmus ([mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/)).** B4J-D v3, the three-seat Minmus lander with a surface-deployed science kit, rolled out at Y1 D258 00:02 (K$55,810) and lifted off the same minute, held by six launch clamps. With Valentina Kerman in command, Robal Kerman and Bill Kerman (on a first flight) aboard, it reached Minmus at Y1 D263 00:51. At Y1 D263 00:52 Bill Kerman made the career's first spacewalk in orbit of Minmus: "Explore Minmus" paid K$48,000 and K$31,200 (K$96,000 in all with its advance) and the first-time award "Spacewalk (Minmus)" paid K$17,400. The lander touched down at Lesser Flats at Y1 D263 03:18, and Robal Kerman set out the career's first surface-deployed science kit, which sends its data home by itself, and took a surface sample and an EVA report. The pod came home on land at 3.6 m/s at Y1 D274 03:44; the recovery paid K$6,397 and 216 science. The net of the flight was +K$48,387. The kit contract "Gather Surface Deployed Mystery Goo Observations science from the surface of Minmus" has not paid yet: it completes by itself when the kit's monitor has gathered half its science, with no visit needed. The Flight Directors read Valentina Kerman at level 2, and Bill Kerman and Robal Kerman at level 1.
 - **Research was bought** at Y1 D257 05:30: Aerodynamics (90 science), the first jet engine and more wings and intakes.
@@ -81,7 +85,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 - **Sat Probe 15 completed the equatorial orbit of Minmus** at Y1 D239 01:55 (+K$102,500, +7.3 reputation).
 - **Earlier missions:** see [all missions](/ksp-ai-bridge-on-lmp/careers/01/).
 
-Program totals by the server's record at Y1 D274 04:52: funds K$3,643,514, science 7.6, reputation 564.2. At Y1 D263 03:08 they were funds K$3,648,737, science 69.0 and reputation 564.2.
+Program totals by the server's record at Y1 D276 03:43: funds K$3,750,886, science 16.6, reputation 574.2. At Y1 D274 04:52 they were funds K$3,643,514, science 7.6 and reputation 564.2.
 
 ## Decided (crew and craft safety)
 
@@ -95,9 +99,9 @@ Program totals by the server's record at Y1 D274 04:52: funds K$3,643,514, scien
 
 ## Next
 
-- The end of Dust Drone 3's survey flight near Kerman's Dust, and the research just bought (aviation, aerodynamics, electronics) put to use.
+- Mission 32's landing at the Mun Highlands, the second science kit, the flag and the way home.
 - The kit contract on Minmus, which completes by itself as Kerbin time passes.
-- A crewed Mun flight with the same kind of science kit, after its rehearsal in the simulator, and the Mun surface-science contract.
+- The five new contracts, among them the Mun satellite with three experiments and the two part tests that splash down at Kerbin, each rehearsed in the simulator first.
 - Probes for the contracts that still need new ones, each rehearsed in the simulator first, and the launch-clamp versions ("v2") of the rest of the program's craft.
 
 ## Open bugs found in the automated AI systems

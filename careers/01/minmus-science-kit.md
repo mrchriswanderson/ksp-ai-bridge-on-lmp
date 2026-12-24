@@ -187,6 +187,6 @@ The same profile was flown first in the simulator, with a stand-in crew of the s
   <figcaption>The touchdown, a night picture: the pod is a small dim shape on dark ground under the stars, at Y1 D274 03:44.</figcaption>
 </figure>
 
-Craft file: [B4J-D-v3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v3.craft) (76 parts).
+The craft file of B4J-D v3 is offered on its [craft article](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/).
 
 **What comes next:** the kit stays on Minmus, making science while Kerbin time passes; the contract that asks for its data completes by itself. The crew reads level 2, level 1 and level 1 for the next flights.

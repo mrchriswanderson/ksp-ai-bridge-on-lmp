@@ -86,7 +86,7 @@ Manifold Probe 3 was not recovered. It left Kerbin's sphere of influence and is 
 | --- | --- | --- | --- |
 | v1 | Y1 D189 | First version, built after two designs failed in the simulator | 1 live, 3 designs in the simulator |
 
-The craft file is not published yet.
+The craft file, [Manifold-Probe-3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Manifold-Probe-3-v1.craft) (33 parts), is the design as flown.
 
 ## See also
 
@@ -99,4 +99,4 @@ The craft file is not published yet.
 
 1. [Manifold Probe 3: a part test that left Kerbin's sphere](/ksp-ai-bridge-on-lmp/careers/01/manifold-probe-3/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
-3. Craft file: not published yet.
+3. Craft file: [Manifold-Probe-3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Manifold-Probe-3-v1.craft) (33 parts). Save it as `Manifold Probe 3.craft` in your save's `Ships/VAB` folder.

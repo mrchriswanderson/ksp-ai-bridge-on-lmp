@@ -6,11 +6,12 @@ permalink: /careers/01/dust-drone-3/
 
 # Mission 30: Dust Drone 3, the first survey by aircraft
 
-- **Flown:** yes, partly: a 20-part uncrewed jet drone took off from the runway at night, cruised 843 km, landed under three parachutes beside the survey sites near Kerman's Dust and was paid for two of the three survey points; the contract is not yet complete
+- **Flown:** yes, partly: a 20-part uncrewed jet drone took off from the runway at night, cruised 843 km, landed under three parachutes beside the survey sites near Kerman's Dust and was paid for two of the three survey points; the contract was completed by [Mission 31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/)
 - **Craft flown:** [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/), version v1, the first aircraft of the career, with no launch clamps (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y1 D274 03:48, landed at Y1 D274 04:52
 - **Before this:** [Mission 29: the Minmus science kit](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/)
+- **News story:** [Dust Drone 3 surveys near Kerman's Dust](/ksp-ai-bridge-on-lmp/news/dust-drone-3-surveys-near-kermans-dust/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). This flight took about 1 h 04 min of Kerbin time from the roll-out to the landing. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
@@ -19,7 +20,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 Fly a thermometer to the grasslands near Kerman's Dust and take temperature readings at the three survey points of the contract "Conduct temperature surveys of Kerbin near Kerman's Dust". The three points are called Alpha Site, Beta Site and Gamma Site. The land lies 843 km from the Space Center and the readings must be taken on the ground at the sites. The program chose a drone with wings: the first aircraft of the career.
 
-**The contract is not yet complete.** Two of the three points were read and paid. The third, Gamma Site, stays open, and so does the completion pay. A second drone, Mission 31, follows for the third point.
+**The contract was completed by [Mission 31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/).** In this flight two of the three points were read and paid. The third, Gamma Site, stayed open, and so did the completion pay, until a second drone flew for it.
 
 ## The vehicle, and why it was chosen
 
@@ -77,7 +78,7 @@ The landing point is 140 m from Alpha Site, 480 m from Beta Site and 1.96 km fro
 
 ## Mission results
 
-- **The contract:** two of the three survey points of "Conduct temperature surveys of Kerbin near Kerman's Dust" were paid at Y1 D274 04:52: +K$8,800, +3 science and +1.76 reputation, and +K$8,800, +3 science and +1.74 reputation. The third point and the completion pay stay open.
+- **The contract:** two of the three survey points of "Conduct temperature surveys of Kerbin near Kerman's Dust" were paid at Y1 D274 04:52: +K$8,800, +3 science and +1.76 reputation, and +K$8,800, +3 science and +1.74 reputation. The third point and the completion pay stayed open until [Mission 31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/).
 - **The aircraft:** the first flight of an aircraft in the career, with a night take-off and a parachute landing. All 20 parts survived.
 - **Not recovered:** the drone is parked whole near Kerman's Dust. No recovery pay and no research from a recovery.
 
@@ -105,9 +106,9 @@ The route was flown in the simulator before the live flight, and the live flight
 
 ## Anomalies in the live flight, and lessons learned
 
-- **Gamma Site was out of reach.** The landing point, in the middle between Alpha Site and Beta Site, is 1.96 km from the third point, outside the waypoint radius. Three readings at the landing spot counted Alpha Site and Beta Site and nothing else. The lesson: a survey of three separate points needs a landing near each, or a vehicle that can drive between them. Mission 31 flies a second drone for the third point.
+- **Gamma Site was out of reach.** The landing point, in the middle between Alpha Site and Beta Site, is 1.96 km from the third point, outside the waypoint radius. Three readings at the landing spot counted Alpha Site and Beta Site and nothing else. The lesson: a survey of three separate points needs a landing near each, or a vehicle that can drive between them. [Mission 31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/) flew a second drone for the third point.
 - **The cruise ran at night.** The take-off and the first part of the route were flown in the dark at the Space Center; the pictures from that part are dim.
-- **The contract stays open.** The completion pay has not been paid.
+- **The contract stayed open.** The completion pay was paid when [Mission 31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/) read Gamma Site.
 
 ## Pictures
 
@@ -131,4 +132,14 @@ The route was flown in the simulator before the live flight, and the live flight
   <figcaption>Near Kerman's Dust in daylight, gear down, over a bay with green hills.</figcaption>
 </figure>
 
-**What comes next:** Mission 31 flies a second drone for the third survey point. The contract completes when Gamma Site is read.
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-30-dust-drone-3-under-parachutes.png" alt="Dust Drone 3 hanging level under one orange parachute over green grass, with a lake behind">
+  <figcaption>Under its parachute in daylight, hanging level over the grass, with a lake behind.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-30-dust-drone-3-landed.png" alt="Dust Drone 3 on its wheels on the grass in daylight">
+  <figcaption>Landed on its wheels on the grass, Y1 D274 04:52.</figcaption>
+</figure>
+
+**What came next:** [Mission 31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/) flew a second drone for the third survey point, and the contract completed when Gamma Site was read.

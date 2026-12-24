@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 2 (so far) | 2026-12-24 (read at 22:08:30 UTC) | Y1 D274 04:52 (UT 5,914,326) | 1,642 h 52 min 6 s (5,914,326 s) | 43 h 14 min 55 s since the start (155,695 s) | 1,599 h 37 min 11 s since the start (5,758,631 s) warped | Four crewed Mun landings and two crewed Minmus landings done, sixteen satellites in orbit, launch clamps the standard, the first science kit set out on Minmus |
+| Run day 2 (so far) | 2026-12-24 (read at 23:08:30 UTC) | Y1 D276 03:43 (UT 5,953,381) | 1,653 h 43 min 1 s (5,953,381 s) | 44 h 14 min 55 s since the start (159,295 s) | 1,609 h 28 min 6 s since the start (5,794,086 s) warped | Four crewed Mun landings and two crewed Minmus landings done, sixteen satellites in orbit, launch clamps the standard, the first science kit set out on Minmus, the first airplane missions completed, a three-seat Mun lander with a second kit in orbit of the Mun |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
 
@@ -26,6 +26,8 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| The second Dust Drone 3 lands at dusk beside Gamma Site, the third survey point is paid and the contract completes, +K$55,104 (mission 31) | UTC 2026-12-24 22:39:32<br>PST 2026-12-24 14:39:32 | Y1 D275 00:05 |
+| The second Dust Drone 3 takes off in daylight, directed by Flight Director Margaret H (mission 31) | UTC 2026-12-24 22:14:58<br>PST 2026-12-24 14:14:58 | Y1 D274 04:58 |
 | Dust Drone 3 lands under three parachutes beside the survey sites near Kerman's Dust; two of the three survey points are paid (mission 30) | UTC 2026-12-24 22:09:13<br>PST 2026-12-24 14:09:13 | Y1 D274 04:52 |
 | Dust Drone 3 takes off, the first aircraft of the career, directed by Flight Director Margaret H (mission 30) | UTC 2026-12-24 21:43:22<br>PST 2026-12-24 13:43:22 | Y1 D274 03:48 |
 | B4J-D v3 touches down on land and is recovered with a crew of three, home from Minmus after the first science kit (mission 29) | UTC 2026-12-24 21:39:04<br>PST 2026-12-24 13:39:04 | Y1 D274 03:44 |
