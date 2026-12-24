@@ -7,7 +7,7 @@ permalink: /careers/01/minmus-lander-probes-4-5/
 # Step 18: two more Minmus landings (Minmus Lander Probes 4 and 5)
 
 - **Flown:** Y1 D41 05:41 to Y1 D88 02:18, success: two uncrewed landers rolled out for the new Launch Pad 2 and Vehicle Assembly Building 2. Probe 4 landed on the Greater Flats of Minmus 0 m from the aim at 1.5 m/s, with 255 m/s left, and sent two readings (+63.8 science). Probe 5 landed on the Minmus Highlands 1 m from the aim on a 5.1 degree slope at 1.5 m/s, with 272 m/s left, and sent two readings (+63.7 science). A science contract paid +K$89,125. Probe 4 was lost later, after a player switched to it and away within seconds while it still read sub-orbital (R4-393)
-- **Craft flown:** Minmus Lander Probe 4, v1 and Minmus Lander Probe 5, v1, the same design flown twice (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Minmus Lander Probe 4, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) and [Minmus Lander Probe 5, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), the same design flown twice (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in two live flights. Probe 4: rolled out Y1 D41 05:41, lift-off Y1 D41 05:41, landing Y1 D63 03:00. Probe 5: rolled out Y1 D63 03:03, lift-off Y1 D63 03:03, landing Y1 D88 02:14
 - **Before this:** [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)

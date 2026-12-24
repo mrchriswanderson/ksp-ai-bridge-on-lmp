@@ -46,7 +46,7 @@ permalink: /careers/01/crafts/minmus-lander-probes-4-5/
 
 ## Background
 
-Minmus Lander Probe 2 had landed on the Midlands of Minmus. The aim of this step was to land two more uncrewed probes, each in a Minmus biome that no lander had reached on the live career server, and to send two science readings home from the ground each time. A reading is worth about 64 science per biome (Materials Study 43.8 and Temperature Scan 20 when sent), the best science for the funds that the board offered: the craft cost about K$22,000.
+[Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) had landed on the Midlands of Minmus. The aim of this step was to land two more uncrewed probes, each in a Minmus biome that no lander had reached on the live career server, and to send two science readings home from the ground each time. A reading is worth about 64 science per biome (Materials Study 43.8 and Temperature Scan 20 when sent), the best science for the funds that the board offered: the craft cost about K$22,000.
 
 The new buildings were part of the aim. Launch Pad level 2 and Vehicle Assembly Building level 2 lift the limits that held Probe 2 to 30 parts and 18 metric tons, so the craft could carry more fuel and charge. Probe 4 was the first craft built for them. Probe 4 was aimed at the Greater Flats (latitude 0, longitude 0), which Probe 2 had been sent to in the plan but missed. Probe 5 was the same craft again, to a third biome chosen in orbit from three predicted spots.
 
@@ -125,7 +125,7 @@ Later versions will be listed here, each with its own craft file.
 
 - [Step 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/), the mission article, with the flight logs and the funds record
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- Minmus Lander Probe 2, the craft before these, flown in [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
+- [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/), the craft before these, flown in [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
 - [Lander](https://en.wikipedia.org/wiki/Lander_%28spacecraft%29) and [Space probe](https://en.wikipedia.org/wiki/Space_probe) on Wikipedia, for the kind of craft
 
 ## References

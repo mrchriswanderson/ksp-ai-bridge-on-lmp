@@ -25,10 +25,10 @@ The craft file for each craft is on its article page.
 | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | v1 | [Step 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) | `Mun Orbiter A.craft` |
 | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | v1 | [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) | `Minmus Orbiter M3.craft` |
 | [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) | v1 | [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | `Science Lob 2.craft` |
-| B3U4 | v1 | [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | `B3U4.craft` |
-| Minmus Lander Probe 2 | v1 | [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
-| Minmus Lander Probe 4 | v1 | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 4.craft` |
-| Minmus Lander Probe 5 | v1 | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 5.craft` |
+| [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | v1 | [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | `B3U4.craft` |
+| [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | v1 | [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
+| [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 4.craft` |
+| [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 5.craft` |
 
 ## Fate of each craft
 
@@ -49,9 +49,9 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | In orbit around the Mun |
 | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | In orbit around Minmus |
 | [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) | Recovered |
-| B3U4 | Recovered after a full Mun landing and return |
-| Minmus Lander Probe 2 | Landed on the Minmus Midlands; stays there |
-| Minmus Lander Probe 4 | Landed on the Greater Flats of Minmus; found destroyed later after a vessel switch (R4-393) |
-| Minmus Lander Probe 5 | Landed on the Minmus Highlands; stays there |
+| [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | Recovered after a full Mun landing and return |
+| [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | Landed on the Minmus Midlands; stays there |
+| [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | Landed on the Greater Flats of Minmus; found destroyed later after a vessel switch (R4-393) |
+| [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | Landed on the Minmus Highlands; stays there |
 
 Two craft kept their first names in the program's files and in their file names (TD12 Lob and Science Lob 2), from before we called these flights soundings.

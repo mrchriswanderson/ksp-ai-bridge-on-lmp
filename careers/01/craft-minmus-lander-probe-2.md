@@ -111,14 +111,14 @@ Minmus Lander Probe 2 stays on the Midlands of Minmus, at latitude 0, longitude 
 | --- | --- | --- | --- |
 | v1 | Y1 D14 | The design as flown: 30 parts, 10 AV-R8 winglets, 2 Z-100 batteries, 2 solar panels, 3 landing struts, one Science Jr., one thermometer | 1 live, 2 simulator climbs |
 
-Later versions will be listed here, each with its own craft file. The redesigned successors are Minmus Lander Probes 4 and 5.
+Later versions will be listed here, each with its own craft file. The redesigned successors are [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/).
 
 ## See also
 
 - [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/), the mission article, with the flight log and the funds record
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), the craft this design grew from, flown in [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
-- Minmus Lander Probes 4 and 5, the next Minmus landers, flown in [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)
+- [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), the next Minmus landers, flown in [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)
 - [Lander](https://en.wikipedia.org/wiki/Lander_%28spacecraft%29) and [Space probe](https://en.wikipedia.org/wiki/Space_probe) on Wikipedia, for the kind of craft
 
 ## References
