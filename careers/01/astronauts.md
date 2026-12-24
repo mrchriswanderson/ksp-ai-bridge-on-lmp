@@ -49,7 +49,7 @@ Two other kerbals were lost in the simulator while the Hammer hop was being desi
 | 1 | Y1 D01 01:00 | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) ([step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)) | straight up to 9.8 km, and back | Flew the hop; crew report and three goo samples; landed at 6.6 to 7 m/s; 7.3 % of his G budget used | 1 | 0 |
 | 2 | Y1 D01; recovered Y1 D02 00:29 | [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) ([step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)) | orbit, 82.2 by 77.8 km, and back | **The first crewed orbit.** De-orbited, landed at 0.2 m/s; 6.9 % of his G budget used | 1 | 1 |
 | 3 | Y1 D118 03:02; Mun landing Y1 D120 00:53; recovered Y1 D121 02:29 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) ([step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)) | the Mun, landing and return | **The first crewed Mun landing.** Landed, took the first step on the Mun (Y1 D120 00:54), planted the flag (Y1 D120 00:55), lifted off (Y1 D120 00:56) and came home; splashdown Y1 D121 02:28 | 5 (from 2 to 7) | 1 |
-| 4 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | B4J-D ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Pilot, with Robal Kerman and Gwenwise Kerman; landed on the Great Flats of Minmus, lifted off at Y1 D182 01:50 and came home; recovered Y1 D189 00:58. The crew file counts this flight as the fifth entry | not read | 2 |
+| 4 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Pilot, with Robal Kerman and Gwenwise Kerman; landed on the Great Flats of Minmus, lifted off at Y1 D182 01:50 and came home; recovered Y1 D189 00:58. The crew file counts this flight as the fifth entry | not read | 2 |
 
 ### Valentina Kerman
 
@@ -109,7 +109,7 @@ No flights yet.
 
 | Flight | Kerbin date | Craft (step page) | Where to | What they did | Experience gained | Level after |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | B4J-D ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Scientist. Went out on EVA at Y1 D182 01:42 (the first surface walk on Minmus) to Y1 D182 01:49: a Green Sandstone picked up, a surface sample and an EVA report; lifted off at Y1 D182 01:50 and came home | not read | 1 |
+| 1 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Scientist. Went out on EVA at Y1 D182 01:42 (the first surface walk on Minmus) to Y1 D182 01:49: a Green Sandstone picked up, a surface sample and an EVA report; lifted off at Y1 D182 01:50 and came home | not read | 1 |
 
 ### Gwenwise Kerman
 
@@ -122,7 +122,7 @@ No flights yet.
 
 | Flight | Kerbin date | Craft (step page) | Where to | What they did | Experience gained | Level after |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | B4J-D ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Engineer. Landed on the Great Flats of Minmus, lifted off at Y1 D182 01:50 and came home; recovered Y1 D189 00:58 | not read | 1 |
+| 1 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Engineer. Landed on the Great Flats of Minmus, lifted off at Y1 D182 01:50 and came home; recovered Y1 D189 00:58 | not read | 1 |
 
 ### Matgel Kerman
 
