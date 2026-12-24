@@ -10,10 +10,10 @@ permalink: /careers/01/kerbals/jebediah-kerman/
 | --- | --- |
 | Role | Pilot |
 | Traits (read at Y1 D06 02:21) | Courage 0.5, stupidity 0.5; "badass" flag set; veteran |
-| Experience (read at Y1 D06 02:21) | Level 1, 2 experience (next level at 8) |
-| Flights | 2 |
+| Experience (read at Y1 D121 02:29) | Level 1, 7 experience (next level at 8) |
+| Flights | 3 |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, as of Y1 D06 02:21 |
+| Status | Available at the Space Center, as of Y1 D121 02:29 |
 
 ## Contents
 
@@ -40,12 +40,13 @@ Jebediah Kerman was on the roster when Career 1 began, so there was no hire, no 
 | --- | --- | --- |
 | 1: [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), [step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | Apex 9,841 m, back by parachute at 6.6 to 7 m/s; 7.3 % of the pilot's g budget used; recovered at Y1 D01 01:11 | Launched Y1 D01 01:00 |
 | 2: [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | The first crewed orbit of the career, 82.2 by 77.8 km; de-orbited and landed at 0.2 m/s; 6.9 % of the g budget used | Y1 D01 05:48 to Y1 D02 00:29 |
+| 3: [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), [step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) | The first crewed Mun landing and return, flown by Jack G: landed at Y1 D120 00:53, first step on the Mun at Y1 D120 00:54, flag at Y1 D120 00:55, lift-off from the Mun at Y1 D120 00:56; splashdown Y1 D121 02:28, recovered Y1 D121 02:29; +344.8 science and +K$756 | Rolled out and lifted off Y1 D118 03:02 |
 
-The career log holds one more entry between the two: a roll-out to the pad aboard Crew Orbiter 1 at about Y1 D01 05:24 that was recovered from the pad at Y1 D01 05:26 without launching, during the wait for the go. It is not counted as a flight in the table. Flight 1 gave 1 experience point and flight 2 another, which took Jebediah Kerman from level 0 to level 1. Before flight 2, Crew Orbiter 1 had made the same trip uncrewed, as the career's rule requires.
+The career log holds one more entry between the two: a roll-out to the pad aboard Crew Orbiter 1 at about Y1 D01 05:24 that was recovered from the pad at Y1 D01 05:26 without launching, during the wait for the go. It is not counted as a flight in the table. Flight 1 gave 1 experience point and flight 2 another, which took Jebediah Kerman from level 0 to level 1. Flight 3 gave 5 more, for 7 in all, one short of level 2. Before flight 2, Crew Orbiter 1 had made the same trip uncrewed, as the career's rule requires.
 
 ## Career
 
-The career asked Jebediah Kerman for the first two things any program needs: a first launch, and the first orbit with a crew. Flight 1 completed the contracts "Launch our first vessel!" and "Gather scientific data from Kerbin". Flight 2 asked nothing from a contract; it was the step toward bigger crews and the first time a kerbal's life was at stake. As of Y1 D06 02:21 Jebediah Kerman is level 1 and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table. The other pilot on the roster is [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
+The career asked Jebediah Kerman for the first two things any program needs: a first launch, and the first orbit with a crew. Flight 1 completed the contracts "Launch our first vessel!" and "Gather scientific data from Kerbin". Flight 2 asked nothing from a contract; it was the step toward bigger crews and the first time a kerbal's life was at stake. Flight 3 was the first crewed landing on the Mun: Jebediah Kerman took the first step on the Mun and planted the flag there, and came home on Y1 D121. As of Y1 D121 02:29 Jebediah Kerman is level 1 and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table. The other pilot on the roster is [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
 
 ## Backstory (fiction)
 

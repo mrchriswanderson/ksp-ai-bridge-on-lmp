@@ -46,6 +46,11 @@ The moments that matter, each with its Earth time and its Kerbin date.
 | B3U12, the uncrewed proof of the crewed Mun lander, recovered | UTC 2026-12-24 00:02:36<br>PST 2026-12-23 16:02:36 | Y1 D114 04:27 |
 | Astronaut Complex and Research and Development raised to level 2; four astronauts hired | UTC 2026-12-24 00:43:53 to 00:44:07<br>PST 2026-12-23 16:43:53 to 16:44:07 | Y1 D118 02:56 |
 | B3C6 rolled out and lifted off with Jebediah Kerman: the first crewed Mun landing under way | UTC 2026-12-24 00:49:38 and 00:49:40<br>PST 2026-12-23 16:49:38 and 16:49:40 | Y1 D118 03:02 |
+| B3C6 lands on the Mun with Jebediah Kerman: the first crewed Mun landing | UTC 2026-12-24 01:16:48<br>PST 2026-12-23 17:16:48 | Y1 D120 00:53 |
+| The first surface walk on the Mun | UTC 2026-12-24 01:18:09<br>PST 2026-12-23 17:18:09 | Y1 D120 00:54 |
+| The first flag on the Mun | UTC 2026-12-24 01:18:33<br>PST 2026-12-23 17:18:33 | Y1 D120 00:55 |
+| B3C6 splashes down on Kerbin | UTC 2026-12-24 01:46:09<br>PST 2026-12-23 17:46:09 | Y1 D121 02:28 |
+| B3C6 recovered: Jebediah Kerman is home | UTC 2026-12-24 01:46:57<br>PST 2026-12-23 17:46:57 | Y1 D121 02:29 |
 
 ## Converting Earth time to a Kerbin date
 

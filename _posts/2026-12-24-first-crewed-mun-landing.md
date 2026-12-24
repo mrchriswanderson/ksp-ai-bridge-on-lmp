@@ -14,6 +14,11 @@ The pilot was back aboard shortly after the flag was planted, and the lander lif
 
 The flight began at Y1 D118 03:02, minutes after the [Astronaut Complex](/ksp-ai-bridge-on-lmp/careers/01/buildings/) was raised to level 2 and four new astronauts were hired. It is the first flight of a new kind, so the program gave it to its most experienced pilot, as the [new rule](/ksp-ai-bridge-on-lmp/news/four-astronauts-hired/) says. The lander's uncrewed twin, B3U12, had flown the same profile first and was recovered on Y1 D114; an earlier uncrewed proof, [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), had shown what to change.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-14-b3c6-on-the-mun.png" alt="Jebediah Kerman standing beside the lander B3C6 on the dark surface of the Mun">
+  <figcaption>Jebediah Kerman beside the lander B3C6 on the Mun, during the surface walk.</figcaption>
+</figure>
+
 **What comes next.** The pod has to come home. A splashdown at sea, at about 0 degrees latitude and 168 degrees east, is planned, and the program will report where the flight stands at the next update.
 
 *Related:* [Step 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/) | [What is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/)
