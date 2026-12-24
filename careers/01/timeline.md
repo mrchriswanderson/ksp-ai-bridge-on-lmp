@@ -12,57 +12,57 @@ Two clocks run through this career. **Earth time** is the calendar on the wall. 
 
 ## The days of the run
 
-Each row is one Earth day in UTC, read from the server at the end of the day (the last row is the day so far). The run began at 02:53:35 UTC on 23 December 2026 (18:53:35 PST on 22 December).
+Each row is one Earth day in UTC, read from the server at the end of the day (the first row is the day so far). The run began at 02:53:35 UTC on 23 December 2026 (18:53:35 PST on 22 December). The newest entry is at the top.
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
-| Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | Run day 2 (so far) | 2026-12-24 (read at 01:15:42 UTC) | Y1 D120 00:52 (UT 2,573,539) | 714 h 52 min 19 s (2,573,539 s) | 22 h 22 min 07 s since the start (80,527 s) | 693 h 10 min 12 s since the start (2,493,012 s) | Four astronauts hired, the corps of eight, the first crewed Mun landing under way |
+| Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
+| 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
 
 ## Events on both clocks
 
-The moments that matter, each with its Earth time and its Kerbin date.
+The moments that matter, each with its Earth time and its Kerbin date. The newest entry is at the top.
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
-| Career 1 announced | UTC 2026-12-22<br>PST 2026-12-22 | (not started) |
-| The server "KSP Career 1 (r4)" starts: the zero of this page. Funds K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), science 0, reputation 0; crew respawn off, mod control on | UTC 2026-12-23 02:53:35<br>PST 2026-12-22 18:53:35 | Y1 D01 00:00 (UT 0) |
-| The first flight: Flea Hop 1, Jebediah Kerman, 9.8 km | UTC 2026-12-23 03:54<br>PST 2026-12-22 19:54 | Y1 D01 01:00 |
-| Hammer Hop 1: [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) is the first kerbal in space | UTC 2026-12-23 04:34<br>PST 2026-12-22 20:34 | Y1 D01 01:40 |
-| Orbiter 1 reaches orbit: "Orbit Kerbin!" completed | UTC 2026-12-23 05:41<br>PST 2026-12-22 21:41 | Y1 D01 02:47 |
-| Orbiter 2, uncrewed, is destroyed at touchdown (R4-387) | UTC 2026-12-23 07:34:27<br>PST 2026-12-22 23:34:27 | Y1 D01 04:40 (UT about 16,852) |
-| Jebediah Kerman recovered after the first crewed orbit | UTC 2026-12-23 09:18<br>PST 2026-12-23 01:18 | Y1 D02 00:29 |
-| Mun Probe 1 recovered after a free-return flyby of the Mun: about 18 hours of Kerbin time in 24 Earth minutes | UTC 2026-12-23 10:14<br>PST 2026-12-23 02:14 | Y1 D05 01:31 (UT 91,898) |
-| Mun Orbiter A captured into orbit of the Mun, 40 km | UTC 2026-12-23 10:54<br>PST 2026-12-23 02:54 | Y1 D06 02:19 (UT about 116,360) |
-| Minmus Orbiter M3 enters Minmus's sphere of influence after one warp of 38 h 29 min of Kerbin time; the flyby award is paid twice (R4-391) | UTC 2026-12-23 12:10:55<br>PST 2026-12-23 04:10:55 | Y1 D13 01:39 (UT about 265,150) |
-| Minmus Orbiter M3 captured into orbit of Minmus, 25 km | UTC 2026-12-23 12:16:55<br>PST 2026-12-23 04:16:55 | Y1 D13 04:10 |
-| Science Sounding 2 recovered | UTC 2026-12-23 13:02:49<br>PST 2026-12-23 05:02:49 | Y1 D13 05:03 (UT 277,407) |
-| Minmus Lander Probe 2 lands on Minmus: the first landing there | UTC 2026-12-23 16:14:14<br>PST 2026-12-23 08:14:14 | Y1 D38 04:18 (UT 814,735) |
-| B3U4 recovered after the first uncrewed Mun landing and return | UTC 2026-12-23 17:02:54<br>PST 2026-12-23 09:02:54 | Y1 D41 05:25 |
-| Minmus Lander Probe 5 lands on the Minmus Highlands | UTC 2026-12-23 18:13:48<br>PST 2026-12-23 10:13:48 | Y1 D88 02:14 |
-| The first rendezvous (award) and the first docking and station (awards) | UTC 2026-12-23 19:36:25 and 19:46:19<br>PST 2026-12-23 11:36:25 and 11:46:19 | Y1 D89 02:20 and Y1 D89 02:30 |
-| The first satellite contract completed (Sat Probe 1) | UTC 2026-12-23 20:37:45<br>PST 2026-12-23 12:37:45 | Y1 D105 02:10 |
-| B3U12, the uncrewed proof of the crewed Mun lander, recovered | UTC 2026-12-24 00:02:36<br>PST 2026-12-23 16:02:36 | Y1 D114 04:27 |
-| Astronaut Complex and Research and Development raised to level 2; four astronauts hired | UTC 2026-12-24 00:43:53 to 00:44:07<br>PST 2026-12-23 16:43:53 to 16:44:07 | Y1 D118 02:56 |
-| B3C6 rolled out and lifted off with Jebediah Kerman: the first crewed Mun landing under way | UTC 2026-12-24 00:49:38 and 00:49:40<br>PST 2026-12-23 16:49:38 and 16:49:40 | Y1 D118 03:02 |
-| B3C6 lands on the Mun with Jebediah Kerman: the first crewed Mun landing | UTC 2026-12-24 01:16:48<br>PST 2026-12-23 17:16:48 | Y1 D120 00:53 |
-| The first surface walk on the Mun | UTC 2026-12-24 01:18:09<br>PST 2026-12-23 17:18:09 | Y1 D120 00:54 |
-| The first flag on the Mun | UTC 2026-12-24 01:18:33<br>PST 2026-12-23 17:18:33 | Y1 D120 00:55 |
-| B3C6 splashes down on Kerbin | UTC 2026-12-24 01:46:09<br>PST 2026-12-23 17:46:09 | Y1 D121 02:28 |
-| B3C6 recovered: Jebediah Kerman is home | UTC 2026-12-24 01:46:57<br>PST 2026-12-23 17:46:57 | Y1 D121 02:29 |
-| B3C6 lifts off for the second crewed Mun landing, directed by Jack G with Valentina Kerman | UTC 2026-12-24 04:51:53<br>PST 2026-12-23 20:51:53 | Y1 D135 05:08 |
-| B3C6 lands in East Farside Crater, on the far side of the Mun | UTC 2026-12-24 05:14:31<br>PST 2026-12-23 21:14:31 | Y1 D137 03:41 |
-| The flag contract "Plant flag on the Mun" is completed | UTC 2026-12-24 05:17:48<br>PST 2026-12-23 21:17:48 | Y1 D137 03:45 |
-| B3C6 recovered: Valentina Kerman is home | UTC 2026-12-24 05:38:09<br>PST 2026-12-23 21:38:09 | Y1 D138 05:10 |
-| B4J-UD lifts off for Minmus, directed by Jack G | UTC 2026-12-24 07:04:34<br>PST 2026-12-23 23:04:34 | Y1 D143 04:51 |
-| B4J-UD lands on the Lowlands of Minmus | UTC 2026-12-24 07:40:39<br>PST 2026-12-23 23:40:39 | Y1 D158 02:45 |
-| B4J-UD is recovered, the first return from Minmus | UTC 2026-12-24 08:07:35<br>PST 2026-12-24 00:07:35 | Y1 D166 02:56 |
-| B4J-D lifts off for Minmus with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, directed by Jack G | UTC 2026-12-24 08:28:18<br>PST 2026-12-24 00:28:18 | Y1 D166 03:32 |
-| B4J-D lands on the Great Flats of Minmus: the first crewed landing there | UTC 2026-12-24 09:21:55<br>PST 2026-12-24 01:21:55 | Y1 D182 01:40 |
-| The first surface walk on Minmus, by Robal Kerman | UTC 2026-12-24 09:23:12<br>PST 2026-12-24 01:23:12 | Y1 D182 01:42 |
-| B4J-D recovered: the first crewed Minmus landing is complete | UTC 2026-12-24 09:56:33<br>PST 2026-12-24 01:56:33 | Y1 D189 00:58 |
 | Two astronauts hired: Nelfield Kerman and Tangel Kerman; the corps is ten | UTC 2026-12-24 09:57:55 and 09:57:57<br>PST 2026-12-24 01:57:55 and 01:57:57 | Y1 D189 00:59 |
+| B4J-D recovered: the first crewed Minmus landing is complete | UTC 2026-12-24 09:56:33<br>PST 2026-12-24 01:56:33 | Y1 D189 00:58 |
+| The first surface walk on Minmus, by Robal Kerman | UTC 2026-12-24 09:23:12<br>PST 2026-12-24 01:23:12 | Y1 D182 01:42 |
+| B4J-D lands on the Great Flats of Minmus: the first crewed landing there | UTC 2026-12-24 09:21:55<br>PST 2026-12-24 01:21:55 | Y1 D182 01:40 |
+| B4J-D lifts off for Minmus with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, directed by Jack G | UTC 2026-12-24 08:28:18<br>PST 2026-12-24 00:28:18 | Y1 D166 03:32 |
+| B4J-UD is recovered, the first return from Minmus | UTC 2026-12-24 08:07:35<br>PST 2026-12-24 00:07:35 | Y1 D166 02:56 |
+| B4J-UD lands on the Lowlands of Minmus | UTC 2026-12-24 07:40:39<br>PST 2026-12-23 23:40:39 | Y1 D158 02:45 |
+| B4J-UD lifts off for Minmus, directed by Jack G | UTC 2026-12-24 07:04:34<br>PST 2026-12-23 23:04:34 | Y1 D143 04:51 |
+| B3C6 recovered: Valentina Kerman is home | UTC 2026-12-24 05:38:09<br>PST 2026-12-23 21:38:09 | Y1 D138 05:10 |
+| The flag contract "Plant flag on the Mun" is completed | UTC 2026-12-24 05:17:48<br>PST 2026-12-23 21:17:48 | Y1 D137 03:45 |
+| B3C6 lands in East Farside Crater, on the far side of the Mun | UTC 2026-12-24 05:14:31<br>PST 2026-12-23 21:14:31 | Y1 D137 03:41 |
+| B3C6 lifts off for the second crewed Mun landing, directed by Jack G with Valentina Kerman | UTC 2026-12-24 04:51:53<br>PST 2026-12-23 20:51:53 | Y1 D135 05:08 |
+| B3C6 recovered: Jebediah Kerman is home | UTC 2026-12-24 01:46:57<br>PST 2026-12-23 17:46:57 | Y1 D121 02:29 |
+| B3C6 splashes down on Kerbin | UTC 2026-12-24 01:46:09<br>PST 2026-12-23 17:46:09 | Y1 D121 02:28 |
+| The first flag on the Mun | UTC 2026-12-24 01:18:33<br>PST 2026-12-23 17:18:33 | Y1 D120 00:55 |
+| The first surface walk on the Mun | UTC 2026-12-24 01:18:09<br>PST 2026-12-23 17:18:09 | Y1 D120 00:54 |
+| B3C6 lands on the Mun with Jebediah Kerman: the first crewed Mun landing | UTC 2026-12-24 01:16:48<br>PST 2026-12-23 17:16:48 | Y1 D120 00:53 |
+| B3C6 rolled out and lifted off with Jebediah Kerman: the first crewed Mun landing under way | UTC 2026-12-24 00:49:38 and 00:49:40<br>PST 2026-12-23 16:49:38 and 16:49:40 | Y1 D118 03:02 |
+| Astronaut Complex and Research and Development raised to level 2; four astronauts hired | UTC 2026-12-24 00:43:53 to 00:44:07<br>PST 2026-12-23 16:43:53 to 16:44:07 | Y1 D118 02:56 |
+| B3U12, the uncrewed proof of the crewed Mun lander, recovered | UTC 2026-12-24 00:02:36<br>PST 2026-12-23 16:02:36 | Y1 D114 04:27 |
+| The first satellite contract completed (Sat Probe 1) | UTC 2026-12-23 20:37:45<br>PST 2026-12-23 12:37:45 | Y1 D105 02:10 |
+| The first rendezvous (award) and the first docking and station (awards) | UTC 2026-12-23 19:36:25 and 19:46:19<br>PST 2026-12-23 11:36:25 and 11:46:19 | Y1 D89 02:20 and Y1 D89 02:30 |
+| Minmus Lander Probe 5 lands on the Minmus Highlands | UTC 2026-12-23 18:13:48<br>PST 2026-12-23 10:13:48 | Y1 D88 02:14 |
+| B3U4 recovered after the first uncrewed Mun landing and return | UTC 2026-12-23 17:02:54<br>PST 2026-12-23 09:02:54 | Y1 D41 05:25 |
+| Minmus Lander Probe 2 lands on Minmus: the first landing there | UTC 2026-12-23 16:14:14<br>PST 2026-12-23 08:14:14 | Y1 D38 04:18 (UT 814,735) |
+| Science Sounding 2 recovered | UTC 2026-12-23 13:02:49<br>PST 2026-12-23 05:02:49 | Y1 D13 05:03 (UT 277,407) |
+| Minmus Orbiter M3 captured into orbit of Minmus, 25 km | UTC 2026-12-23 12:16:55<br>PST 2026-12-23 04:16:55 | Y1 D13 04:10 |
+| Minmus Orbiter M3 enters Minmus's sphere of influence after one warp of 38 h 29 min of Kerbin time; the flyby award is paid twice (R4-391) | UTC 2026-12-23 12:10:55<br>PST 2026-12-23 04:10:55 | Y1 D13 01:39 (UT about 265,150) |
+| Mun Orbiter A captured into orbit of the Mun, 40 km | UTC 2026-12-23 10:54<br>PST 2026-12-23 02:54 | Y1 D06 02:19 (UT about 116,360) |
+| Mun Probe 1 recovered after a free-return flyby of the Mun: about 18 hours of Kerbin time in 24 Earth minutes | UTC 2026-12-23 10:14<br>PST 2026-12-23 02:14 | Y1 D05 01:31 (UT 91,898) |
+| Jebediah Kerman recovered after the first crewed orbit | UTC 2026-12-23 09:18<br>PST 2026-12-23 01:18 | Y1 D02 00:29 |
+| Orbiter 2, uncrewed, is destroyed at touchdown (R4-387) | UTC 2026-12-23 07:34:27<br>PST 2026-12-22 23:34:27 | Y1 D01 04:40 (UT about 16,852) |
+| Orbiter 1 reaches orbit: "Orbit Kerbin!" completed | UTC 2026-12-23 05:41<br>PST 2026-12-22 21:41 | Y1 D01 02:47 |
+| Hammer Hop 1: [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) is the first kerbal in space | UTC 2026-12-23 04:34<br>PST 2026-12-22 20:34 | Y1 D01 01:40 |
+| The first flight: Flea Hop 1, Jebediah Kerman, 9.8 km | UTC 2026-12-23 03:54<br>PST 2026-12-22 19:54 | Y1 D01 01:00 |
+| The server "KSP Career 1 (r4)" starts: the zero of this page. Funds K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), science 0, reputation 0; crew respawn off, mod control on | UTC 2026-12-23 02:53:35<br>PST 2026-12-22 18:53:35 | Y1 D01 00:00 (UT 0) |
+| Career 1 announced | UTC 2026-12-22<br>PST 2026-12-22 | (not started) |
 
 ## Converting Earth time to a Kerbin date
 
