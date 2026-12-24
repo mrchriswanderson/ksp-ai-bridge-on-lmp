@@ -4,16 +4,16 @@ title: "Robal Kerman"
 permalink: /careers/01/kerbals/robal-kerman/
 ---
 
-**Robal Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Robal Kerman flew once, as the scientist on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the first crewed landing on Minmus, and walked on the surface there. As of Y1 D189 00:58 Robal Kerman is level 1 and available.
+**Robal Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Robal Kerman flew twice, as the scientist on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/): the first crewed landing on Minmus, with a walk on the surface, and the first science kit on Minmus, set out by Robal Kerman at Lesser Flats. As of Y1 D274 03:44 Robal Kerman is level 1 and available.
 
 | Robal Kerman | |
 | --- | --- |
 | Role | Scientist |
 | Traits (read at Y1 D118 02:59) | Courage 0.44, stupidity 0.70; "badass" flag not set; not a veteran |
-| Experience Level (the Flight Director's report, as of Y1 D189 00:58) | Level 1 |
-| Flights | 1 |
+| Experience Level (the Flight Directors' reading, as of Y1 D274 03:44) | Level 1 |
+| Flights | 2 |
 | Hired and cost | Y1 D118 02:56, K$71,031 |
-| Status | Available at the Space Center, as of Y1 D189 00:58 |
+| Status | Available at the Space Center, as of Y1 D274 03:44 |
 
 ## Contents
 
@@ -34,8 +34,9 @@ Robal Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprog
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
 | 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | The first crewed landing on Minmus, directed by Jack G with Jebediah Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer). Landed on the Great Flats of Minmus. Robal Kerman went out on EVA, picked up a Green Sandstone, took a surface sample and made an EVA report; the first surface walk on Minmus award paid +K$13,920, +1 science and +1.75 reputation. Recovered with the sandstone | Lift-off Y1 D166 03:32; landed Y1 D182 01:40; EVA Y1 D182 01:42 to 01:49; lift-off from Minmus Y1 D182 01:50; recovered Y1 D189 00:58 |
+| 2: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v3, [mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) | The first science kit on Minmus, directed by Jack G with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) aboard. Landed at Lesser Flats. Robal Kerman set out the career's first surface-deployed science kit (an experiment control station, a Mystery Goo monitor and two solar panels, all powered), took a surface sample and an EVA report, and was back aboard by jetpack. Touched down on land and recovered | Lift-off Y1 D258 00:02; landed Y1 D263 03:18; on the surface Y1 D263 03:18 to 03:21; lift-off from Minmus Y1 D263 03:22; recovered Y1 D274 03:44 |
 
-After the flight the Flight Director's report gives Robal Kerman level 1.
+After the first flight the Flight Director's report gives Robal Kerman level 1.
 
 ## Role in the program
 
@@ -43,7 +44,7 @@ A scientist is wanted for surface science and for the first science stations, wh
 
 ## Career
 
-Robal Kerman walked on the surface of Minmus at Y1 D182 01:42, the first surface walk there, and was outside for seven minutes. The flight took the career's first scientist from level 0 to level 1.
+Robal Kerman walked on the surface of Minmus at Y1 D182 01:42, the first surface walk there, and was outside for seven minutes. The flight took the career's first scientist from level 0 to level 1. At the second flight, Robal Kerman was out at Lesser Flats from Y1 D263 03:18 to Y1 D263 03:21 and set out the first science kit, which sends its data home by itself; the level stays 1 after the flight.
 
 ## Backstory (fiction)
 

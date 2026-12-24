@@ -10,10 +10,10 @@ permalink: /careers/01/kerbals/valentina-kerman/
 | --- | --- |
 | Role | Pilot |
 | Traits (read at Y1 D06 02:21) | Courage 0.55, stupidity 0.4; "badass" flag set; veteran |
-| Experience (as of Y1 D138 05:10) | Level 1 |
-| Flights | 2 |
+| Experience (the Flight Directors' reading, as of Y1 D274 03:44) | Level 2 |
+| Flights | 3 |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, as of Y1 D138 05:10 |
+| Status | Available at the Space Center, as of Y1 D274 03:44 |
 
 ## Contents
 
@@ -40,12 +40,13 @@ Valentina Kerman was on the roster when Career 1 began, so there was no hire, no
 | --- | --- | --- |
 | 1: [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), [mission 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | Apex 80.1 km, above the 70 km line; back by parachute at about 5.6 m/s; 0.9 % of the pilot's g budget used | Y1 D01 01:40 to Y1 D01 01:49 |
 | 2: [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), [mission 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/) | The second crewed Mun landing, directed by Senior Flight Director Jack G with Valentina Kerman aboard: landed in East Farside Crater on the far side of the Mun, 1 m from the aim at 1.5 m/s; jetpack descent, surface sample, EVA report and a flag; back by splashdown and recovered | Lift-off Y1 D135 05:08; landing Y1 D137 03:41; down and recovered Y1 D138 05:10 |
+| 3: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v3, [mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) | The first science kit on Minmus, directed by Senior Flight Director Jack G with Valentina Kerman in command, Robal Kerman and Bill Kerman aboard: landed at Lesser Flats on Minmus, 0 m from the aim at 1 m/s, and stayed aboard while Bill Kerman took the career's first spacewalk at Minmus and Robal Kerman set out the kit; back by a touchdown on land at 3.6 m/s and recovered | Lift-off Y1 D258 00:02; landing Y1 D263 03:18; down and recovered Y1 D274 03:44 |
 
-The flight gave 1 experience point. The crew report, a thermometer scan and a Mystery Goo sample were taken at 77.7 km.
+The first flight gave 1 experience point. The crew report, a thermometer scan and a Mystery Goo sample were taken at 77.7 km.
 
 ## Career
 
-Valentina Kerman's first flight was the second of the career and the first above 70 km. It completed two contracts at once, "Escape the atmosphere!" and the Mk16 parachute haul, which also made the planned mission 3 unnecessary. Before the second landing, as of Y1 D06 02:21, Valentina Kerman was level 0 with 1 experience. On the second crewed Mun landing ([mission 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)) Valentina Kerman landed B3C6 in East Farside Crater, on the far side of the Mun and a region not visited before, at Y1 D137 03:41, and planted the flag "Jack-G Farside Crater site"; after the flight Valentina Kerman is level 1 with 2 flights, and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table.
+Valentina Kerman's first flight was the second of the career and the first above 70 km. It completed two contracts at once, "Escape the atmosphere!" and the Mk16 parachute haul, which also made the planned mission 3 unnecessary. Before the second landing, as of Y1 D06 02:21, Valentina Kerman was level 0 with 1 experience. On the second crewed Mun landing ([mission 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)) Valentina Kerman landed B3C6 in East Farside Crater, on the far side of the Mun and a region not visited before, at Y1 D137 03:41, and planted the flag "Jack-G Farside Crater site"; after the flight Valentina Kerman is level 1 with 2 flights, and available. On the first science kit on Minmus ([mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/)) Valentina Kerman commanded B4J-D v3 to a landing at Lesser Flats at Y1 D263 03:18; after the flight the Flight Directors read Valentina Kerman as level 2 with 3 flights, and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table.
 
 ## Backstory (fiction)
 

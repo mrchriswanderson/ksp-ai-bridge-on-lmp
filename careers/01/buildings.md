@@ -16,7 +16,7 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 
 | Building | Level now | What it allows now | Next upgrade: cost | What the next upgrade unlocks |
 | --- | --- | --- | --- | --- |
-| Launch Pad | **2** | 140 metric tons | level 3: cost not read yet | not read yet |
+| Launch Pad | **3** | No mass limit | the highest level | |
 | Runway | 1 | 18 metric tons | K$75,000 | 140 metric tons |
 | Vehicle Assembly Building | **2** | 255 parts, stock action groups, fuel transfer | level 3: cost not read yet | not read yet |
 | Space Plane Hangar | 1 | 30 parts | K$225,000 | 255 parts |
@@ -39,3 +39,4 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 | Y1 D39 01:39, UT 826,783 | Vehicle Assembly Building | 1 | 2 | K$225,000 | 255 parts, stock action groups, fuel transfer | The lander stack passed the 30 parts of level 1 |
 | Y1 D118 02:56 | Astronaut Complex | 1 | 2 | K$75,000 | Spacewalks and flags beyond Kerbin; room for 12 kerbals | Bought before the first crewed Mun landing, for the spacewalk and the flag, and to hire four astronauts. Funds went from K$1,683,620 to K$1,608,620 |
 | Y1 D118 02:56 | Research and Development | 1 | 2 | K$451,000 | Surface samples; research nodes over 100 science | Bought three seconds after the Astronaut Complex. Funds went to K$1,157,620 |
+| Y1 D189 01:58 | Launch Pad | 2 | 3 | K$282,000 | No mass limit (the highest level) | Bought after the first crewed Minmus landing was recovered, together with three research nodes, ahead of the heavier three-seat landers |

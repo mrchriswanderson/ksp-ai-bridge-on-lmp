@@ -29,7 +29,7 @@ The craft file for each craft is on its article page.
 | [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | v1 | [Mission 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) | `B3U12.craft` |
 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | v2 (current, with launch clamps); v1 | [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), [Mission 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/) and [Mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/) (v1, 3 flights; v2 not yet flown live) | `B3C6-v2.craft` (v1: `B3C6-v1.craft`) |
 | [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | v1 | [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | `B4J-UD.craft` |
-| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v2 (current, with launch clamps); v1 as flown | [Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) (v1) | `B4J-D-v2.craft` (v1: `B4J-D-v1.craft`) |
+| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v3 (current, with launch clamps and a science kit in two cargo boxes, 76 parts); v2 (clamps); v1 as flown | [Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) (v1) and [Mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) (v3, flown once) | `B4J-D-v3.craft` (v2: `B4J-D-v2.craft`; v1: `B4J-D-v1.craft`) |
 | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | v1 | [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
 | [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 4.craft` |
 | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 5.craft` |
@@ -66,7 +66,7 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | Recovered after a full Mun landing and return |
 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | Recovered after the first crewed Mun landing and return, and again after each of two later flights |
 | [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | Recovered after the first return from Minmus |
-| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | Recovered after the first crewed Minmus landing |
+| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | Recovered after the first crewed Minmus landing, and again after the first science kit on Minmus (v3); the kit stays on Minmus |
 | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | Landed on the Minmus Midlands; stays there |
 | [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | Landed on the Greater Flats of Minmus; found destroyed later after a vessel switch (R4-393) |
 | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | Landed on the Minmus Highlands; stays there |

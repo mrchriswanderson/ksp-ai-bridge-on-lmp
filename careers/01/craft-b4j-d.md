@@ -4,25 +4,25 @@ title: "B4J-D"
 permalink: /careers/01/crafts/b4j-d/
 ---
 
-**B4J-D** was the crewed three-seat Minmus lander: a 68-part, multi-stage lander with the Mk1-3 command pod, flown once by Senior Flight Director Jack G with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D166 03:32 for K$51,810, it landed on the Great Flats of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) on Y1 D182 01:40 and was recovered on Y1 D189 00:58. The uncrewed twin [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) had proved the design first.
+**B4J-D** was the crewed three-seat Minmus lander: a 68-part, multi-stage lander with the Mk1-3 command pod, flown twice by Senior Flight Director Jack G, once as v1 and once as v3 with a science kit (see Versions). The first flight carried [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D166 03:32 for K$51,810, it landed on the Great Flats of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) on Y1 D182 01:40 and was recovered on Y1 D189 00:58. The uncrewed twin [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) had proved the design first.
 
 | B4J-D | |
 | --- | --- |
 | Function | Crewed three-seat Minmus lander: the whole profile from launch to recovery, with the Green Sandstone pickup |
-| Version | v2 (current; v1 is the design as flown) |
+| Version | v3 (current: v2 plus two cargo boxes with a science kit); v2 (clamps); v1 as first flown |
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | 128.92 metric tons, from the design as proved by the uncrewed twin; the mass at the crewed roll-out is not recorded |
 | Height | not recorded |
-| Parts | 68 in v1; 74 in v2, which adds six launch clamps |
+| Parts | 68 in v1; 74 in v2, which adds six launch clamps; 76 in v3, which adds two cargo boxes |
 | Cost | K$51,810, paid at roll-out |
 | Delta-v | Stage table of the uncrewed twin, from the build tool, in a vacuum: 1,432 m/s (Mainsail and boosters), 602 (Mainsail alone), 1,563 (Skipper), 1,775 (descent Terrier; 1,960 once read in orbit) and 602 (return stage); the total is not recorded |
 | Stages | 6 in the build tool's stage table of the twin |
 | Crew | 3: Jebediah Kerman, Robal Kerman and Gwenwise Kerman |
 | Launch site | Launch pad, Kerbal Space Center |
 | Built in | Vehicle Assembly Building (VAB) |
-| Launch history | 1 live flight (Y1 D166); the abort set, a crewed touchdown trial and the whole crewed Minmus mission were flown first in the simulator |
-| Outcome | Crewed landing on the Great Flats of Minmus on Y1 D182 01:40; craft recovered on Y1 D189 00:58 |
-| Flown in | [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) |
+| Launch history | 2 live flights (v1 at Y1 D166, v3 at Y1 D258); the abort set, a crewed touchdown trial and the whole crewed Minmus mission were flown first in the simulator |
+| Outcome | v1: crewed landing on the Great Flats of Minmus on Y1 D182 01:40; craft recovered on Y1 D189 00:58. v3: spacewalk in orbit, landing at Lesser Flats on Y1 D263 03:18 and the first science kit set out; touchdown on land and recovery on Y1 D274 03:44 |
+| Flown in | [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) (v1) and [Mission 29: the first science kit on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) (v3) |
 
 ## Contents
 
@@ -62,6 +62,13 @@ B4J-D v2 is the flown v1 with six launch clamps (TT18-A Launch Stability Enhance
   <figcaption>B4J-D v2 with its six launch clamps in the Vehicle Assembly Building, in the simulator.</figcaption>
 </figure>
 
+B4J-D v3 is v2 with two cargo boxes added low on the descent stage, 120 degrees apart, and nothing else changed: 76 parts, 129.74 metric tons, K$55,810 at roll-out. The boxes carry the first surface-deployed science kit: an experiment control station, a Mystery Goo monitor and two solar panels, which a kerbal on the ground sets out and powers. The stage figures in orbit read 1,903 m/s for the descent stage and 726 m/s for the return stage.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-29-b4j-d-v3-landed-on-minmus.png" alt="B4J-D v3 on its legs on the pale green flats of Minmus">
+  <figcaption>B4J-D v3 at Lesser Flats on Minmus, at Y1 D263 03:18.</figcaption>
+</figure>
+
 By the build tool the stack of the twin tips over only on a slope steeper than 48.9 degrees full and 41.6 degrees empty (bar: 25), and the Mainsail's bell is the lowest part, so the climb stands on the Mainsail on the pad.
 
 ## Testing and outcomes
@@ -84,9 +91,11 @@ Jack G launched B4J-D once, with Jebediah Kerman, Robal Kerman and Gwenwise Kerm
 
 The awards and the recovery payment are not recorded here; the mission page holds the funds record.
 
+Jack G launched B4J-D v3 a second time, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) aboard, rolled out on Y1 D258 00:02 for K$55,810. Bill Kerman took the career's first spacewalk at Minmus on Y1 D263 00:52. The craft landed at Lesser Flats on Y1 D263 03:18, 0 m from the aim at 1 m/s, and Robal Kerman set out the first science kit. The pod touched down on land at 3.6 m/s on Y1 D274 03:44 and was recovered. The flight log and the funds record are on the [mission page](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/): a net of +K$48,387.
+
 ## Fate
 
-Recovered on Y1 D189 00:58, with the crew of three. The craft file is kept as the record of the design.
+Recovered on Y1 D189 00:58, with the crew of three, after the first flight, and again on Y1 D274 03:44, after the flight of v3. The craft files are kept as the record of the design. The science kit stays on Minmus, as four separate landed objects at latitude 10.00, longitude -170.00.
 
 ## Versions
 
@@ -94,6 +103,7 @@ Recovered on Y1 D189 00:58, with the crew of three. The craft file is kept as th
 | --- | --- | --- | --- |
 | v1 | Y1 D166 | The design as flown: 68 parts, Mk1-3 command pod with three seats, six Mk2-R parachutes, Terrier return and descent stages, Skipper upper stage and Mainsail with six Thumper boosters for the climb. The same design as B4J-UD except for the probe core | 1 live |
 | v2 | Y1 D251 | The flown v1 with six launch clamps added and nothing else changed: 74 parts. Built and tested in the simulator: a climb to orbit and a pad abort with the clamps on | 0 live |
+| v3 | Y1 D258 | The v2 with two cargo boxes added low on the descent stage, carrying a surface-deployed science kit (an experiment control station, a Mystery Goo monitor and two solar panels): 76 parts. Flown once, at [mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) | 1 live |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b4j-d-v2-pad-simulator.png" alt="B4J-D v2 held on the launch pad by red-topped lattice clamp towers">
@@ -105,6 +115,7 @@ Later versions will be listed here, each with its own craft file.
 ## See also
 
 - [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article
+- [Mission 29: the first science kit on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/), the mission article of v3
 - [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), flown with the uncrewed twin
 - [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed twin
 - [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed Mun lander
@@ -116,4 +127,5 @@ Later versions will be listed here, each with its own craft file.
 
 1. [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article.
 2. [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the proof flight.
-3. Craft files: [B4J-D-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v1.craft), the version as flown, and [B4J-D-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v2.craft), the current version with six launch clamps. Save either as `B4J-D.craft` in your save's `Ships/VAB` folder.
+3. [Mission 29: the first science kit on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/), the flight of v3.
+4. Craft files: [B4J-D-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v1.craft), the version first flown, [B4J-D-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v2.craft), with six launch clamps, and [B4J-D-v3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v3.craft), the current version with the science kit (76 parts). Save any of them as `B4J-D.craft` in your save's `Ships/VAB` folder.

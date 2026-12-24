@@ -43,6 +43,7 @@
     - {url: /careers/01/b5d2-u-mun-proof/, title: "Mission 26: B5D2-U, the uncrewed proof of the three-seat Mun lander", what: "The three-seat Mun lander flies uncrewed to the Mun and back"}
     - {url: /careers/01/td-25-hop-1/, title: "Mission 27: TD-25 Hop 1, the first launch held by clamps", what: "A small probe carries a decoupler above Kerbin: the first career launch from launch clamps"}
     - {url: /careers/01/b5d2-v2-crewed-mun/, title: "Mission 28: B5D2 v2, the first crew of three on the Mun", what: "Three kerbals land at East Crater on the Mun, plant a flag and come home"}
+    - {url: /careers/01/minmus-science-kit/, title: "Mission 29: B4J-D v3, the first science kit on Minmus", what: "A spacewalk over Minmus, a landing at Lesser Flats and the first science kit set out on the ground"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}

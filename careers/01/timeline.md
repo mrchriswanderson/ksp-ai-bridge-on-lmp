@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 2 (so far) | 2026-12-24 (read at 21:08:30 UTC) | Y1 D263 03:08 (UT 5,670,518) | 1,575 h 8 min 38 s (5,670,518 s) | 42 h 14 min 55 s since the start (152,095 s) | 1,532 h 53 min 43 s since the start (5,518,423 s) | Four crewed Mun landings and one crewed Minmus landing done, sixteen satellites in orbit, launch clamps the standard, the first crew of three home from the Mun, the second crewed Minmus flight, with a science kit, at Minmus |
+| Run day 2 (so far) | 2026-12-24 (read at 22:08:30 UTC) | Y1 D274 04:52 (UT 5,914,326) | 1,642 h 52 min 6 s (5,914,326 s) | 43 h 14 min 55 s since the start (155,695 s) | 1,599 h 37 min 11 s since the start (5,758,631 s) warped | Four crewed Mun landings and two crewed Minmus landings done, sixteen satellites in orbit, launch clamps the standard, the first science kit set out on Minmus |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
 
@@ -26,6 +26,9 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| B4J-D v3 touches down on land and is recovered with a crew of three, home from Minmus after the first science kit (mission 29) | UTC 2026-12-24 21:39:04<br>PST 2026-12-24 13:39:04 | Y1 D274 03:44 |
+| B4J-D v3 lands at Lesser Flats on Minmus with Valentina Kerman, Robal Kerman and Bill Kerman, 0 m from the aim (mission 29) | UTC 2026-12-24 21:18:33<br>PST 2026-12-24 13:18:33 | Y1 D263 03:18 |
+| B4J-D v3 lifts off, the first flight of the science kit, held by six launch clamps and directed by Senior Flight Director Jack G (mission 29) | UTC 2026-12-24 20:47:35<br>PST 2026-12-24 12:47:35 | Y1 D258 00:02 |
 | B5D2 v2 splashes down at sea and is recovered with a crew of three, home from the Mun (mission 28) | UTC 2026-12-24 19:55:29<br>PST 2026-12-24 11:55:29 | Y1 D257 05:10 |
 | B5D2 v2 lands at East Crater on the Mun with Jebediah Kerman, Nelfield Kerman and Tangel Kerman, 0 m from the aim (mission 28) | UTC 2026-12-24 19:36:00<br>PST 2026-12-24 11:36:00 | Y1 D255 03:33 |
 | B5D2 v2 lifts off, the first crewed flight of the three-seat Mun lander, held by six launch clamps and directed by Senior Flight Director Jack G (mission 28) | UTC 2026-12-24 19:01:01<br>PST 2026-12-24 11:01:01 | Y1 D251 01:41 |
