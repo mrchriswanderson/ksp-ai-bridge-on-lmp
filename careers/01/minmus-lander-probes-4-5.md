@@ -9,13 +9,13 @@ permalink: /careers/01/minmus-lander-probes-4-5/
 - **Flown:** 2026-12-23, success: two uncrewed landers rolled out for the new Launch Pad 2 and Vehicle Assembly Building 2. Probe 4 landed on the Greater Flats of Minmus 0 m from the aim at 1.5 m/s, with 255 m/s left, and sent two readings (+63.8 science). Probe 5 landed on the Minmus Highlands 1 m from the aim on a 5.1 degree slope at 1.5 m/s, with 272 m/s left, and sent two readings (+63.7 science). A science contract paid +K$89,125. Probe 4 was lost later, after a player switched to it and away within seconds while it still read sub-orbital (R4-393)
 - **Craft flown:** [Minmus Lander Probe 4, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Lander-Probe-4-v1.craft) and [Minmus Lander Probe 5, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Lander-Probe-5-v1.craft), the same design flown twice (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in two live flights on 2026-12-23. Probe 4: rolled out 17:19:25 UTC (09:19:25 PST; Kerbin Year 1, Day 41, 05:41), lift-off 17:19:33 UTC (09:19:33 PST; Kerbin Year 1, Day 41, 05:41), landing 17:47:11 UTC (09:47:11 PST; Year 1, Day 63, 03:00). Probe 5: rolled out 17:49:46 UTC (09:49:46 PST; Year 1, Day 63, 03:03), lift-off 17:49:54 UTC (09:49:54 PST; Year 1, Day 63, 03:03), landing 18:13:48 UTC (10:13:48 PST; Year 1, Day 88, 02:14)
+- **Flown by:** Margaret H, in two live flights on 2026-12-23. Probe 4: rolled out 17:19:25 UTC (09:19:25 PST; Kerbin Y1 D41 05:41), lift-off 17:19:33 UTC (09:19:33 PST; Kerbin Y1 D41 05:41), landing 17:47:11 UTC (09:47:11 PST; Y1 D63 03:00). Probe 5: rolled out 17:49:46 UTC (09:49:46 PST; Y1 D63 03:03), lift-off 17:49:54 UTC (09:49:54 PST; Y1 D63 03:03), landing 18:13:48 UTC (10:13:48 PST; Y1 D88 02:14)
 - **Before this:** [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D41 05:41" means Year 1, Day 41, 05:41 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: Probe 4's flight took about 28 minutes of Earth time and 22 Kerbin days, and Probe 5's about 24 minutes and 25 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D41 05:41" means Year 1, Day 41, 05:41 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: Probe 4's flight took about 28 minutes of Earth time and 22 Kerbin days, and Probe 5's about 24 minutes and 25 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -123,7 +123,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Each flight ran
 
 ### Minmus Lander Probe 4
 
-| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
 | not recorded | Roll-out | The craft was paid for and rolled out to Launch Pad 2: -K$21,895 (funds K$645,129 to K$623,234) | UTC 17:19:25<br>PST 23 Dec 09:19:25<br>Y1 D41 05:41 |
 | 0 | Program: ascent to 80 km | Settled 5 s on the pad; stage 2 auto-staged; lift-off | UTC 17:19:33<br>PST 23 Dec 09:19:33<br>Y1 D41 05:41 |
@@ -156,7 +156,7 @@ Flight time is in seconds after lift-off; UTC is the clock time. Each flight ran
 
 ### Minmus Lander Probe 5
 
-| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
 | not recorded | Roll-out | The craft was paid for and rolled out to Launch Pad 2: -K$21,895 (funds K$623,234 to K$601,339) | UTC 17:49:46<br>PST 23 Dec 09:49:46<br>Y1 D63 03:03 |
 | 0 | Program: ascent to 80 km | Settled 6 s on the pad; stage 2 auto-staged; lift-off | UTC 17:49:54<br>PST 23 Dec 09:49:54<br>Y1 D63 03:03 |

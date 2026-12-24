@@ -6,10 +6,10 @@ permalink: /careers/01/science-lob-2/
 
 # Step 11: Science Sounding 2
 
-- **Flown:** 2026-12-23, success: recovered at 13:02:49 UTC (05:02:49 PST on 23 December; Kerbin Year 1, Day 13, 05:03) with +58.6 science; 2 contracts completed
+- **Flown:** 2026-12-23, success: recovered at 13:02:49 UTC (05:02:49 PST on 23 December; Kerbin Y1 D13 05:03) with +58.6 science; 2 contracts completed
 - **Craft flown:** [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 12:52 to 13:03 UTC (04:52 to 05:03 PST on 23 December); on the Kerbin calendar, lift-off at Year 1, Day 13, 04:46 and recovery at Year 1, Day 13, 05:03
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 12:52 to 13:03 UTC (04:52 to 05:03 PST on 23 December); on the Kerbin calendar, lift-off at Y1 D13 04:46 and recovery at Y1 D13 05:03
 - **Before this:** [Step 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -80,7 +80,7 @@ Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science
 
 Flight time is in seconds after lift-off; UTC is the clock time. One flight plan, `sci-lob-2-ascent-server`, flew the ascent. It had eight steps: (1) control: stage the Thumper; (2) attitude: pitch 90, heading 270; (3) wait for an altitude above 400 m; (4) attitude: pitch 89, heading 270; (5) wait for the Thumper to burn out (thrust below 5); (6) control: throttle 70 % and stage the Swivel; (7) wait for an apoapsis above 265,000 m; (8) control: throttle 0. Everything else was a tool call. The flight record keeps each step and its result; the plan text itself was not saved.
 
-| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
 | before lift-off | `ksp_part_action` Run Test (heat shield) | "Test Heat Shield (1.25m) at the Launch Site." completes: +K$4,725, +1 science, +0.9 reputation | UTC 12:52:48<br>PST 23 Dec 04:52:48<br>Y1 D13 04:46 |
 | 0 | Plan steps 1 and 2 | Stage 4: the Thumper lights (30 parts, 16.28 metric tons); pitch 90, heading 270. Lift-off | UTC 12:52:58<br>PST 23 Dec 04:52:58<br>Y1 D13 04:46 |

@@ -3,9 +3,10 @@ layout: post
 title: "Biome Sounding 1 makes the first splashdown on Kerbin and reads the sea"
 date: 2026-12-23 14:13:00 +0000
 categories: news
+kerbin_date: "Y1 D14 00:05"
 ---
 
-**KERBAL SPACE CENTER, 23 December 2026 (Career 1 News)** Biome Sounding 1, a sounding flight flown by Margaret H between 14:03 and 14:13 UTC (06:03 and 06:13 PST on 23 December; [Year 1, Day 14, 00:05 to 00:16](/ksp-ai-bridge-on-lmp/careers/01/timeline/) on Kerbin), came down in the sea east of the space center. It is the first splashdown on [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) of the career.
+**KERBAL SPACE CENTER, Y1 D14 (Career 1 News)** Biome Sounding 1, a sounding flight flown by Margaret H between [Y1 D14 00:05 and 00:16](/ksp-ai-bridge-on-lmp/careers/01/timeline/), came down in the sea east of the space center. It is the first splashdown on [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) of the career.
 
 Four readings were taken from the sea, worth +24 science. The flight also served the TD-18 haul contract.
 

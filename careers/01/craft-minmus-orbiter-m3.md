@@ -88,7 +88,7 @@ The simulator shows no science values, so those were read in the live flight bef
 
 ### Live flight
 
-Margaret H flew M3 alone on 23 December 2026. The craft was not in the career server's craft library, because the simulator keeps its own saves, so it was rebuilt in the server's Vehicle Assembly Building from the practice craft's part layout (11 build calls, about two minutes). It was rolled out at 12:03:43 UTC (04:03:43 PST; Kerbin Year 1, Day 6, 03:28) and lifted off at 12:03:50 UTC (04:03:50 PST; Y1 D6 03:28). The ascent program reached an orbit of 80.4 by 78.5 km at an inclination of 0.17 degrees, with 1,808 m/s left.
+Margaret H flew M3 alone on 23 December 2026. The craft was not in the career server's craft library, because the simulator keeps its own saves, so it was rebuilt in the server's Vehicle Assembly Building from the practice craft's part layout (11 build calls, about two minutes). It was rolled out at 12:03:43 UTC (04:03:43 PST; Kerbin Y1 D06 03:28) and lifted off at 12:03:50 UTC (04:03:50 PST; Y1 D06 03:28). The ascent program reached an orbit of 80.4 by 78.5 km at an inclination of 0.17 degrees, with 1,808 m/s left.
 
 The transfer burn of 921.8 m/s, aimed at a Minmus periapsis of 25 km, was followed by a warp of 38 hours 29 minutes of Kerbin time in 14 seconds. The probe entered Minmus's sphere of influence at 12:10:55 UTC (04:10:55 PST; Y1 D13 01:39), earning the first-time award for the flyby of Minmus. There the periapsis read 22.1 km, and a second correction of 0.35 m/s brought it to 25 km. The first set of science was sent from high above the Lowlands (about 2,007 to 2,040 km): Materials Study +21.9 and Temperature Scan +10.0 at 12:12:52 UTC (04:12:52 PST; Y1 D13 01:49), with the first-time award for science at Minmus.
 
@@ -106,7 +106,7 @@ A later re-send of the thermometer from the low orbit read a value of 0, because
 
 | What | Funds | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
-| Rolling the craft out to the pad | -K$15,520 | UTC 12:03:43<br>PST 23 Dec 04:03:43<br>Y1 D6 03:28 |
+| Rolling the craft out to the pad | -K$15,520 | UTC 12:03:43<br>PST 23 Dec 04:03:43<br>Y1 D06 03:28 |
 | First-time award (flyby of Minmus), from Margaret H's client | +K$29,000 | UTC 12:10:55<br>PST 23 Dec 04:10:55<br>Y1 D13 01:39 |
 | The same award a second time, from the server's own session (R4-391) | +K$29,000 | UTC 12:10:55<br>PST 23 Dec 04:10:55<br>Y1 D13 01:39 |
 | First-time award (science at Minmus) | +K$13,920 | UTC 12:12:52<br>PST 23 Dec 04:12:52<br>Y1 D13 01:49 |

@@ -10,7 +10,7 @@ Every event in this career happens on two clocks at once. This page says how we 
 
 **Earth time** is the calendar on the wall: UTC, with Los Angeles time (PST, UTC minus 8 hours) beside it.
 
-**Kerbin time** is the Kerbin calendar. A Kerbin day is 6 hours long and a Kerbin year has 426 days, so a date reads like "Year 1, Day 13, 05:03". The mission clock counts it in seconds since the start (UT), and we give that number too when the exact moment matters. We use the standard Kerbin calendar, as the Kerbal Space Program wiki defines it, and give it no name of our own.
+**Kerbin time** is the Kerbin calendar. A Kerbin day is 6 hours long and a Kerbin year has 426 days, so a date reads like "Y1 D13 05:03". The mission clock counts it in seconds since the start (UT), and we give that number too when the exact moment matters. We use the standard Kerbin calendar, as the Kerbal Space Program wiki defines it, and give it no name of our own.
 
 ## How the server's clock moves
 
@@ -55,4 +55,4 @@ So a mission to Duna that just misses its window waits about two Kerbin years fo
 - **Kerbin time now** is read from the server (its clock and the time warped so far), never estimated.
 - **Each day of the run** gets one row: the Earth date, the Kerbin date at the end of the day, Kerbin time since the start, how much of it was lived in real time and how much was warped.
 - **Each event** gets its Earth time (UTC and PST) and its Kerbin date; when a warp compressed it, the row says how much Kerbin time passed in how much of ours.
-- **Each update** carries both clocks read at the same moment, for example: Earth 23 Dec 2026, 13:02 UTC (05:02 PST) / Kerbin Year 1, Day 13, 05:03.
+- **Each update** carries both clocks read at the same moment, for example: Earth 23 Dec 2026, 13:02 UTC (05:02 PST) / Kerbin Y1 D13 05:03.

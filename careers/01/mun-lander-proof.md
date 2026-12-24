@@ -9,11 +9,11 @@ permalink: /careers/01/mun-lander-proof/
 - **Flown:** 2026-12-23, partly: the whole profile flew (Mun landing, return and splashdown) and the craft was recovered, but the descent stage ran dry and was dropped at about 3 km
 - **Craft flown:** [B3U4, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/B3U4-v1.craft) (save it as `B3U4.craft` in your save's `Ships/VAB` folder), the uncrewed twin of the crewed lander B3C3 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight, 2026-12-23, 16:29 to 17:03 UTC (08:29 to 09:03 PST); on the Kerbin calendar, rolled out at Year 1, Day 39, 01:40 and recovered at Year 1, Day 41, 05:25
+- **Flown by:** Jack G, in a live flight, 2026-12-23, 16:29 to 17:03 UTC (08:29 to 09:03 PST); on the Kerbin calendar, rolled out at Y1 D39 01:40 and recovered at Y1 D41 05:25
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) and [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the Kerbin clock in the flight record: "Y1 D39 01:40" means Year 1, Day 39, 01:40 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight: this flight took 33 minutes on the Earth clock and about 2 Kerbin days and 4 hours on the Kerbin clock. A Kerbin date in a flight log is the flying player's own clock.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the Kerbin clock in the flight record: "Y1 D39 01:40" means Year 1, Day 39, 01:40 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight: this flight took 33 minutes on the Earth clock and about 2 Kerbin days and 4 hours on the Kerbin clock. A Kerbin date in a flight log is the flying player's own clock. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -69,7 +69,7 @@ Jack G alone, one live flight. After the roll-out, a flight plan (one `ksp_fligh
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran 13 warps, one flight plan and no player takeover.
 
-| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
 | -7 | Roll-out | B3U4 rolled out to the pad (K$30,100) | UTC 16:29:13<br>PST 23 Dec 08:29:13<br>Y1 D39 01:40 |
 | 0 | `ksp_launch`, program: ascent to 80 km | Stage 6 auto-staged; lift-off | UTC 16:29:20<br>PST 23 Dec 08:29:20<br>Y1 D39 01:40 |

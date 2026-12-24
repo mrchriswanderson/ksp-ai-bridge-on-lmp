@@ -9,11 +9,11 @@ permalink: /careers/01/flea-hop/
 - **Flown:** 2026-12-23, success: recovered, 2 contracts completed
 - **Craft flown:** [Flea Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)
-- **Flown by:** Jack G, in a live flight, 2026-12-23, 03:54 to 04:05 UTC (19:54 to 20:05 PST on 22 December; Kerbin Y1 D1 01:00 to 01:11)
+- **Flown by:** Jack G, in a live flight, 2026-12-23, 03:54 to 04:05 UTC (19:54 to 20:05 PST on 22 December; Kerbin Y1 D01 01:00 to 01:11)
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D1 01:00 reads Year 1, Day 1, 01:00 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D1 00:00 was the start of the career's mission clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December). A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D01 01:00 reads Year 1, Day 1, 01:00 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D01 00:00 was the start of the career's mission clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December). A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -103,23 +103,23 @@ In the live flight, in order:
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Year 1, Day 1 (Y1 D1) and the hour and minute on Kerbin's clock. This flight used single calls and no flight plan.
+Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Y1 D01 (Y1 D01) and the hour and minute on Kerbin's clock. This flight used single calls and no flight plan.
 
-| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
-| 0 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here | 03:54:30<br>22 Dec 19:54:30<br>Y1 D1 01:00 |
-| 0 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 metric tons) | 03:54:31<br>22 Dec 19:54:31<br>Y1 D1 01:00 |
-| 1.1 | Contract | "Launch our first vessel!" completes (K$2,080); first-time award for the first launch | 03:54:32<br>22 Dec 19:54:32<br>Y1 D1 01:00 |
-| 1.5 to 30.1 | First-time awards | Six awards of K$9,600 each for the first records of altitude, speed and distance | 03:54:32 to 03:55:01<br>22 Dec 19:54:32 to 19:55:01<br>Y1 D1 01:00 to 01:01 |
-| 2 | Situation | On the pad to flying | 03:54:33<br>22 Dec 19:54:33<br>Y1 D1 01:00 |
-| 22.1 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it | 03:54:53<br>22 Dec 19:54:53<br>Y1 D1 01:01 |
-| 57.3 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s | 03:55:28<br>22 Dec 19:55:28<br>Y1 D1 01:01 |
-| 89.5 | Parachute | Fully deployed at 208 m/s and 5,057 m | 03:56:00<br>22 Dec 19:56:00<br>Y1 D1 01:02 |
-| 97.6 | Parachute | Open, 12 m/s | 03:56:08<br>22 Dec 19:56:08<br>Y1 D1 01:02 |
-| 634.5 | Landing | First-time award for the landing (K$1,600); the parachute is cut at 67 m | 04:05:05<br>22 Dec 20:05:05<br>Y1 D1 01:11 |
-| 637 | Situation | Flying to landed | 04:05:08<br>22 Dec 20:05:08<br>Y1 D1 01:11 |
-| 642 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +K$3,501 | 04:05:19<br>22 Dec 20:05:19<br>Y1 D1 01:11 |
-| after | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought | 04:05:30 to 04:05:41<br>22 Dec 20:05:30 to 20:05:41<br>Y1 D1 01:11 to 01:12 |
+| 0 | `ksp_flight_data` with `mark` | Peak g and dynamic pressure are counted from here | 03:54:30<br>22 Dec 19:54:30<br>Y1 D01 01:00 |
+| 0 | `ksp_control` stage | Lift-off: the Flea lights (6 parts, 2.59 metric tons) | 03:54:31<br>22 Dec 19:54:31<br>Y1 D01 01:00 |
+| 1.1 | Contract | "Launch our first vessel!" completes (K$2,080); first-time award for the first launch | 03:54:32<br>22 Dec 19:54:32<br>Y1 D01 01:00 |
+| 1.5 to 30.1 | First-time awards | Six awards of K$9,600 each for the first records of altitude, speed and distance | 03:54:32 to 03:55:01<br>22 Dec 19:54:32 to 19:55:01<br>Y1 D01 01:00 to 01:01 |
+| 2 | Situation | On the pad to flying | 03:54:33<br>22 Dec 19:54:33<br>Y1 D01 01:00 |
+| 22.1 | Flameout | The Flea burns out. The build tool's stability estimate warned the rocket was unstable here (Mach 1.23); the stability assist held it | 03:54:53<br>22 Dec 19:54:53<br>Y1 D01 01:01 |
+| 57.3 | `ksp_control` stage | The Mk16 parachute is staged at the apex (9,781 m): semi-deployed at 34 m/s | 03:55:28<br>22 Dec 19:55:28<br>Y1 D01 01:01 |
+| 89.5 | Parachute | Fully deployed at 208 m/s and 5,057 m | 03:56:00<br>22 Dec 19:56:00<br>Y1 D01 01:02 |
+| 97.6 | Parachute | Open, 12 m/s | 03:56:08<br>22 Dec 19:56:08<br>Y1 D01 01:02 |
+| 634.5 | Landing | First-time award for the landing (K$1,600); the parachute is cut at 67 m | 04:05:05<br>22 Dec 20:05:05<br>Y1 D01 01:11 |
+| 637 | Situation | Flying to landed | 04:05:08<br>22 Dec 20:05:08<br>Y1 D01 01:11 |
+| 642 | Recovery | "Gather scientific data from Kerbin." completes; recovered: +K$3,501 | 04:05:19<br>22 Dec 20:05:19<br>Y1 D01 01:11 |
+| after | Contracts and research | "Escape the atmosphere!" and "Orbit Kerbin!" accepted; three research nodes bought | 04:05:30 to 04:05:41<br>22 Dec 20:05:30 to 20:05:41<br>Y1 D01 01:11 to 01:12 |
 
 ## Mission results
 
@@ -127,7 +127,7 @@ Read from the flight data, after the recovery:
 
 | Item | Result |
 | --- | --- |
-| Launch | 2026-12-23 03:54 UTC (19:54 PST on 22 December; Kerbin Y1 D1 01:00), lift-off |
+| Launch | 2026-12-23 03:54 UTC (19:54 PST on 22 December; Kerbin Y1 D01 01:00), lift-off |
 | Apex | 9,841 m, 54 s after lift-off |
 | Touchdown | about 6.6 to 7 m/s, on land, upright (target: 8) |
 | G | per-frame peak 9.01 at the parachute's full opening; sampled about 3 on the way up, about 5.4 at the opening, about 3 at touchdown; pilot's G budget used 7.3 % (target: 25 %) |

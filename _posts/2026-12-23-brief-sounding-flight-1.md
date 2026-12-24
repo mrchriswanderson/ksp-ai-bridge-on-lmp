@@ -3,6 +3,7 @@ layout: post
 title: "Flight brief: Sounding Flight 1, Flea haul and shield test completed"
 date: 2026-12-23 13:39:00 +0000
 categories: brief
+kerbin_date: "Y1 D13 05:29"
 ---
 
 *Margaret H's Sounding Flight 1 climbed to 60 km, completed two contracts and recovered four new readings.*
@@ -12,8 +13,8 @@ categories: brief
 | Mission | Haul an RT-5 Flea above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds); test the 1.25 m heat shield landed |
 | Craft | Sounding Flight 1 (30 parts, 17.59 metric tons) |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 13:28 UTC (05:28 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 13, 05:29 |
-| Recovered | 13:39 UTC (05:39 PST on 23 December); Kerbin date Year 1, Day 13, 05:41 |
+| Launched | [Y1 D13 05:29](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
+| Recovered | Y1 D13 05:41 |
 | Apex | 60.03 km |
 | Result | Success: landed at -0.096 / -77.868, 3.2 m/s |
 | Program funds | K$679,663 before, K$692,006 after (readouts). K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |

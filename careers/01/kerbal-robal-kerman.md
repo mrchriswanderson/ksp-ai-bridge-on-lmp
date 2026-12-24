@@ -12,7 +12,7 @@ permalink: /careers/01/kerbals/robal-kerman/
 | Traits (read on 2026-12-24) | Courage 0.44, stupidity 0.70; "badass" flag not set; not a veteran |
 | Experience (read on 2026-12-24) | Level 0, no experience |
 | Flights | None yet |
-| Hired and cost | 00:44:02 UTC on 2026-12-24 (16:44:02 PST on 23 December; Kerbin Year 1, Day 118, 02:56), K$71,031 |
+| Hired and cost | 00:44:02 UTC on 2026-12-24 (16:44:02 PST on 23 December; Kerbin Y1 D118 02:56), K$71,031 |
 | Status | Available at the Space Center, as of 2026-12-24 00:47 UTC |
 
 ## Contents
@@ -25,7 +25,7 @@ permalink: /careers/01/kerbals/robal-kerman/
 
 ## Selection
 
-Robal Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at 00:44:02 UTC on 2026-12-24 (16:44:02 PST on 23 December; Kerbin Year 1, Day 118, 02:56) by Jack G, at a cost of K$71,031. K$ is the Kerbal dollar. The hire came seconds after the Astronaut Complex reached level 2 (bought at 00:43:53 UTC, 16:43:53 PST on 23 December, Kerbin Year 1, Day 118, 02:56, for K$75,000), with Research and Development also at level 2 (00:43:56 UTC, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
+Robal Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at 00:44:02 UTC on 2026-12-24 (16:44:02 PST on 23 December; Kerbin Y1 D118 02:56) by Jack G, at a cost of K$71,031. K$ is the Kerbal dollar. The hire came seconds after the Astronaut Complex reached level 2 (bought at 00:43:53 UTC, 16:43:53 PST on 23 December, Kerbin Y1 D118 02:56, for K$75,000), with Research and Development also at level 2 (00:43:56 UTC, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
 ## Role in the program
 
 A scientist is wanted for surface science and for the first science stations, which come later in the plan. The flights so far were uncrewed or needed a pilot, so no flight has yet used a scientist. [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) is the other scientist on the roster, and Robal Kerman is level 0 with no experience.

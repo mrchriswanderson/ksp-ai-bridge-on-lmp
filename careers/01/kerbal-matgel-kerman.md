@@ -12,7 +12,7 @@ permalink: /careers/01/kerbals/matgel-kerman/
 | Traits (read on 2026-12-24) | Courage 0.75, stupidity 0.87; "badass" flag not set; not a veteran |
 | Experience (read on 2026-12-24) | Level 0, no experience |
 | Flights | None yet |
-| Hired and cost | 00:44:07 UTC on 2026-12-24 (16:44:07 PST on 23 December; Kerbin Year 1, Day 118, 02:56), K$86,345 |
+| Hired and cost | 00:44:07 UTC on 2026-12-24 (16:44:07 PST on 23 December; Kerbin Y1 D118 02:56), K$86,345 |
 | Status | Available at the Space Center, as of 2026-12-24 00:47 UTC |
 
 ## Contents
@@ -25,7 +25,7 @@ permalink: /careers/01/kerbals/matgel-kerman/
 
 ## Selection
 
-Matgel Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at 00:44:07 UTC on 2026-12-24 (16:44:07 PST on 23 December; Kerbin Year 1, Day 118, 02:56) by Jack G, at a cost of K$86,345. K$ is the Kerbal dollar. The hire came seconds after the Astronaut Complex reached level 2 (bought at 00:43:53 UTC, 16:43:53 PST on 23 December, Kerbin Year 1, Day 118, 02:56, for K$75,000), with Research and Development also at level 2 (00:43:56 UTC, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
+Matgel Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at 00:44:07 UTC on 2026-12-24 (16:44:07 PST on 23 December; Kerbin Y1 D118 02:56) by Jack G, at a cost of K$86,345. K$ is the Kerbal dollar. The hire came seconds after the Astronaut Complex reached level 2 (bought at 00:43:53 UTC, 16:43:53 PST on 23 December, Kerbin Y1 D118 02:56, for K$75,000), with Research and Development also at level 2 (00:43:56 UTC, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
 ## Role in the program
 
 A pilot is wanted for crewed flights where the craft must be steered: the first hops relied on the pilot's stability assist, and the crewed orbiter needed a pilot for the entry. The pilots so far are [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) and [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/). Matgel Kerman is level 0 with no experience.

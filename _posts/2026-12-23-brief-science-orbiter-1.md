@@ -3,6 +3,7 @@ layout: post
 title: "Flight brief: Science Orbiter 1, +65.8 science from high space"
 date: 2026-12-23 08:36:00 +0000
 categories: brief
+kerbin_date: "Y1 D01 05:28"
 ---
 
 *Margaret H's [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) flew a sounding flight to 265 km and returned 65.8 new science.*
@@ -12,8 +13,8 @@ categories: brief
 | Mission | Step 5, new science from high above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) |
 | Craft | [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 08:22 UTC (00:22 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 1, 05:28 |
-| Recovered | 08:36 UTC (00:36 PST on 23 December); Kerbin date Year 1, Day 1, 05:47 |
+| Launched | [Y1 D01 05:28](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
+| Recovered | Y1 D01 05:47 |
 | Apex | Apoapsis 265.3 km |
 | Result | Success: landed at -0.378 / -78.192, about 1 km from the aim |
 | Program funds | Server record: -K$14,455 roll-out, +K$5,370 recovery. K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |

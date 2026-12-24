@@ -3,6 +3,7 @@ layout: post
 title: "Flight brief: Shield Sounding 1, 1.875 m shield splashdown test"
 date: 2026-12-23 15:10:00 +0000
 categories: brief
+kerbin_date: "Y1 D14 01:12"
 ---
 
 *Margaret H's Shield Sounding 1 splashed down a 1.875 m heat shield at 4.0 m/s and completed its contract.*
@@ -12,8 +13,8 @@ categories: brief
 | Mission | Test a 1.875 m heat shield splashed down at [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) |
 | Craft | Shield Sounding 1 (27 parts, 17.165 metric tons) |
 | Flown by | Margaret H, live sounding flight |
-| Launched | 15:01 UTC (07:01 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 14, 01:12 |
-| Recovered | 15:10 UTC (07:10 PST on 23 December), from the water; Kerbin date Year 1, Day 14, 01:23 |
+| Launched | [Y1 D14 01:12](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
+| Recovered | Y1 D14 01:23, from the water |
 | Apex | Cut-off apoapsis 60.8 km |
 | Result | Success: splashed down at -0.097 / -72.278 at 4.0 m/s |
 | Program funds | +K$14,175 contract; K$716,869 after recovery (readout). K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |

@@ -17,7 +17,7 @@ Each row is one day of the run, read from the server at the end of the day (real
 | Real date | Day of the run | Kerbin date at the end of the day | Kerbin time since the start | of it lived in real time | of it warped | Warped today | Biggest event |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-22 | 0 | (the server is not started yet) | 0 | 0 | 0 | 0 | Career 1 announced; site and plan up |
-| 2026-12-23 | 1 (read for 13:02:49 UTC, 05:02:49 PST on 23 December, when the last flight of the day was recovered) | Year 1, Day 13, 05:03 (UT 277,407) | 77 h 03 min 27 s (277,407 s) | 10 h 09 min 14 s (36,554 s) | 66 h 54 min 13 s (240,853 s) | 66 h 54 min 13 s | Sixteen flights: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby recovered, probes in orbit of the Mun and of Minmus; one uncrewed probe lost |
+| 2026-12-23 | 1 (read for 13:02:49 UTC, 05:02:49 PST on 23 December, when the last flight of the day was recovered) | Y1 D13 05:03 (UT 277,407) | 77 h 03 min 27 s (277,407 s) | 10 h 09 min 14 s (36,554 s) | 66 h 54 min 13 s (240,853 s) | 66 h 54 min 13 s | Sixteen flights: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby recovered, probes in orbit of the Mun and of Minmus; one uncrewed probe lost |
 
 ## Events on both clocks
 

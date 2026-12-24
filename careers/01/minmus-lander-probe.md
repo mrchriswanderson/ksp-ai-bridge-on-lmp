@@ -9,13 +9,13 @@ permalink: /careers/01/minmus-lander-probe/
 - **Flown:** 2026-12-23, success: landed on Minmus 1 m from the chosen spot at 1.5 m/s, two readings sent, two first-time awards (Suborbit and Landing of Minmus), +K$63,800, +9 reputation
 - **Craft flown:** [Minmus Lander Probe 2, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Lander-Probe-2-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 15:46 to 16:17 UTC (07:46 to 08:17 PST on 23 December); the flight itself: lift-off 15:47:21, 07:47:21 PST (Kerbin Year 1, Day 14, 02:00), landing 16:14:14, 08:14:14 PST (Kerbin Year 1, Day 38, 04:18)
+- **Flown by:** Margaret H, in a live flight, 2026-12-23, 15:46 to 16:17 UTC (07:46 to 08:17 PST on 23 December); the flight itself: lift-off 15:47:21, 07:47:21 PST (Kerbin Y1 D14 02:00), landing 16:14:14, 08:14:14 PST (Kerbin Y1 D38 04:18)
 - **Before this:** [Step 11: the second science sounding](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D14 02:00" means Year 1, Day 14, 02:00 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 30 minutes of Earth time and about 25 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
+Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D14 02:00" means Year 1, Day 14, 02:00 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 30 minutes of Earth time and about 25 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -76,7 +76,7 @@ Craft file: [Minmus-Lander-Probe-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/cr
 
 ## Flight profile
 
-In the live flight, Margaret H alone, on the career server. The craft was rolled out at 15:47:13 UTC (07:47:13 PST; Year 1, Day 14, 02:00) and the program flew it with single calls, announcing each warp in the multiplayer chat first.
+In the live flight, Margaret H alone, on the career server. The craft was rolled out at 15:47:13 UTC (07:47:13 PST; Y1 D14 02:00) and the program flew it with single calls, announcing each warp in the multiplayer chat first.
 
 | Phase | What happened |
 | --- | --- |
@@ -107,7 +107,7 @@ About fifteen more spots near the equator were probed with `ksp_terrain` and lef
 
 Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and eight warps (about 147 hours of Kerbin time in 3.5 minutes of real time; the whole flight took 30 minutes).
 
-| Flight time (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
 | --- | --- | --- | --- |
 | 0 | Program: ascent to 80 km | Settled 1 s on the pad; stage 2 auto-staged; lift-off | UTC 15:47:21<br>PST 23 Dec 07:47:21<br>Y1 D14 02:00 |
 | 49 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged | UTC 15:48:11<br>PST 23 Dec 07:48:11<br>Y1 D14 02:01 |

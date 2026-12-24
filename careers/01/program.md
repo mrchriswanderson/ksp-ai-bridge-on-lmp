@@ -13,8 +13,8 @@ permalink: /careers/01/program/
 | Rules | No reverts, no reloads, no crew respawn: a kerbal lost stays lost |
 | Status | Ongoing |
 | Announced | 22 December 2026 |
-| First flight | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 23 December 2026, 03:54 UTC (19:54 PST on 22 December); Kerbin Year 1, Day 1, 01:00 |
-| Live flights | 20 by 15:10 UTC (07:10 PST; Kerbin Year 1, Day 14, 01:23) on 23 December (3 crewed, 17 uncrewed) |
+| First flight | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 23 December 2026, 03:54 UTC (19:54 PST on 22 December); Kerbin Y1 D01 01:00 |
+| Live flights | 20 by 15:10 UTC (07:10 PST; Kerbin Y1 D14 01:23) on 23 December (3 crewed, 17 uncrewed) |
 | Craft lost | 1 uncrewed ([Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/)) |
 | Kerbals lost | None |
 | Launch site | Kerbal Space Center, Kerbin |
@@ -79,15 +79,15 @@ The landers phase has begun. A reworked uncrewed Mun lander proof comes next, an
 
 ## Milestones
 
-- **First launch:** [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 03:54 UTC on 23 December 2026 (19:54 PST on 22 December; Kerbin Year 1, Day 1, 01:00).
-- **First kerbal in space:** [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), 80.1 km, 04:34 UTC (20:34 PST on 22 December; Year 1, Day 1, 01:40).
-- **First orbit:** [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), 87.5 by 79.8 km, 05:41 UTC (21:41 PST on 22 December; Year 1, Day 1, 02:47).
-- **First crewed orbit:** [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), with the pilot [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), recovered 09:18 UTC (01:18 PST on 23 December; Year 1, Day 2, 00:29).
-- **First Mun flyby and return:** [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), recovered 10:14 UTC (02:14 PST; Year 1, Day 5, 01:31).
-- **First orbit of the Mun:** [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), 10:54 UTC (02:54 PST; Year 1, Day 6, 02:19).
-- **First orbit of Minmus:** [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), 12:16 UTC (04:16 PST; Year 1, Day 13, 04:10).
-- **First landing on Minmus:** Minmus Lander Probe 2, 16:14 UTC (08:14 PST; Year 1, Day 38, 04:18), described in [step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/).
-- **First landing on the Mun and return (uncrewed):** B3U4, recovered at 17:02 UTC (09:02 PST; Year 1, Day 41, 05:25), described in [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/).
+- **First launch:** [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 03:54 UTC on 23 December 2026 (19:54 PST on 22 December; Kerbin Y1 D01 01:00).
+- **First kerbal in space:** [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), 80.1 km, 04:34 UTC (20:34 PST on 22 December; Y1 D01 01:40).
+- **First orbit:** [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), 87.5 by 79.8 km, 05:41 UTC (21:41 PST on 22 December; Y1 D01 02:47).
+- **First crewed orbit:** [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), with the pilot [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), recovered 09:18 UTC (01:18 PST on 23 December; Y1 D02 00:29).
+- **First Mun flyby and return:** [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), recovered 10:14 UTC (02:14 PST; Y1 D05 01:31).
+- **First orbit of the Mun:** [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), 10:54 UTC (02:54 PST; Y1 D06 02:19).
+- **First orbit of Minmus:** [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), 12:16 UTC (04:16 PST; Y1 D13 04:10).
+- **First landing on Minmus:** Minmus Lander Probe 2, 16:14 UTC (08:14 PST; Y1 D38 04:18), described in [step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/).
+- **First landing on the Mun and return (uncrewed):** B3U4, recovered at 17:02 UTC (09:02 PST; Y1 D41 05:25), described in [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/).
 - **First splashdown on Kerbin:** Biome Sounding 1.
 
 ## Anomalies

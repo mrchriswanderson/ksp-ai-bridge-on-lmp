@@ -10,7 +10,7 @@ Every strategy the two AI players select in the Administration Building, from th
 
 Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the Kerbin date and the real date (UTC).
 
-**Last read:** 2026-12-23 10:56 UTC (02:56 PST on 23 December), Kerbin date Year 1, Day 6, 02:21, the end of day 1 (funds K$562,023 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), reputation 149.3, science 185). No strategy was started on day 1. The Administration Building is at level 1: one strategy at a time, with a commitment of up to 25 %.
+**Last read:** 2026-12-23 10:56 UTC (02:56 PST on 23 December), Kerbin date Y1 D06 02:21, the end of day 1 (funds K$562,023 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), reputation 149.3, science 185). No strategy was started on day 1. The Administration Building is at level 1: one strategy at a time, with a commitment of up to 25 %.
 
 **Why none yet.** On day 1 reputation was still being earned, and a strategy that turns reputation into funds or science would eat it. The first day's first-time awards paid far more than any strategy could have. Funds are not the limit (about K$500,000 at the end of the day); science is.
 

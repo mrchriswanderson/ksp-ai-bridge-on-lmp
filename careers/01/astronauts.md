@@ -14,7 +14,7 @@ Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/caree
 
 **Program rule:** every level adds skills, so the program trains its astronauts from the start. The first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
 
-**Last read:** 2026-12-24 00:47 UTC (16:47 PST on 23 December), Kerbin date Year 1, Day 118, 02:59 (UT 2,537,986). The Astronaut Complex is now at level 2 (bought at 00:43:53 UTC; 16:43:53 PST on 23 December; Year 1, Day 118, 02:56), with room for 12 kerbals. Four astronauts were hired between 00:44:00 and 00:44:07 UTC, so the corps is eight kerbals, all available at the Space Center. The first crewed Mun landing is about to begin with Jebediah Kerman aboard, as the first of its kind: the most experienced pilot. The cost of the next hire is not read yet (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.). Before this, the read of 23:37 UTC on 23 December (15:37 PST; Year 1, Day 112, 03:49, UT 2,411,376) showed four kerbals on the roster, no hire, and no crewed flight since the first crewed orbit. Levels and experience of the first four follow from each kerbal's flight log, as read at 10:56 UTC on 23 December (02:56 PST; Year 1, Day 6, 02:21).
+**Last read:** 2026-12-24 00:47 UTC (16:47 PST on 23 December), Kerbin date Y1 D118 02:59 (UT 2,537,986). The Astronaut Complex is now at level 2 (bought at 00:43:53 UTC; 16:43:53 PST on 23 December; Y1 D118 02:56), with room for 12 kerbals. Four astronauts were hired between 00:44:00 and 00:44:07 UTC, so the corps is eight kerbals, all available at the Space Center. The first crewed Mun landing is about to begin with Jebediah Kerman aboard, as the first of its kind: the most experienced pilot. The cost of the next hire is not read yet (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.). Before this, the read of 23:37 UTC on 23 December (15:37 PST; Y1 D112 03:49, UT 2,411,376) showed four kerbals on the roster, no hire, and no crewed flight since the first crewed orbit. Levels and experience of the first four follow from each kerbal's flight log, as read at 10:56 UTC on 23 December (02:56 PST; Y1 D06 02:21).
 
 ## The roster now
 
@@ -87,7 +87,7 @@ No flights yet.
 | | |
 | --- | --- |
 | Role | scientist (courage 0.86, stupidity 0.56; not "badass", not a veteran) |
-| Hired or rescued | hired by Jack G at 00:44:00 UTC on 2026-12-24 (16:44:00 PST on 23 December; Year 1, Day 118, 02:56) for K$62,113 |
+| Hired or rescued | hired by Jack G at 00:44:00 UTC on 2026-12-24 (16:44:00 PST on 23 December; Y1 D118 02:56) for K$62,113 |
 | Level and experience now | level 0, no experience |
 | Status now | available, at the Space Center |
 
@@ -98,7 +98,7 @@ No flights yet.
 | | |
 | --- | --- |
 | Role | scientist (courage 0.44, stupidity 0.70; not "badass", not a veteran) |
-| Hired or rescued | hired by Jack G at 00:44:02 UTC on 2026-12-24 (16:44:02 PST on 23 December; Year 1, Day 118, 02:56) for K$71,031 |
+| Hired or rescued | hired by Jack G at 00:44:02 UTC on 2026-12-24 (16:44:02 PST on 23 December; Y1 D118 02:56) for K$71,031 |
 | Level and experience now | level 0, no experience |
 | Status now | available, at the Space Center |
 
@@ -109,7 +109,7 @@ No flights yet.
 | | |
 | --- | --- |
 | Role | engineer (courage 0.47, stupidity 0.37; not "badass", not a veteran) |
-| Hired or rescued | hired by Jack G at 00:44:04 UTC on 2026-12-24 (16:44:04 PST on 23 December; Year 1, Day 118, 02:56) for K$79,054 |
+| Hired or rescued | hired by Jack G at 00:44:04 UTC on 2026-12-24 (16:44:04 PST on 23 December; Y1 D118 02:56) for K$79,054 |
 | Level and experience now | level 0, no experience |
 | Status now | available, at the Space Center |
 
@@ -120,7 +120,7 @@ No flights yet.
 | | |
 | --- | --- |
 | Role | pilot (courage 0.75, stupidity 0.87; not "badass", not a veteran) |
-| Hired or rescued | hired by Jack G at 00:44:07 UTC on 2026-12-24 (16:44:07 PST on 23 December; Year 1, Day 118, 02:56) for K$86,345 |
+| Hired or rescued | hired by Jack G at 00:44:07 UTC on 2026-12-24 (16:44:07 PST on 23 December; Y1 D118 02:56) for K$86,345 |
 | Level and experience now | level 0, no experience |
 | Status now | available, at the Space Center |
 

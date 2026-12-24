@@ -38,7 +38,7 @@ Valentina Kerman was on the roster when Career 1 began, so there was no hire, no
 
 | Flight and craft | Result | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
-| 1: [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), [step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | Apex 80.1 km, above the 70 km line; back by parachute at about 5.6 m/s; 0.9 % of the pilot's g budget used | 2026-12-23 04:34 to 04:43 UTC<br>20:34 to 20:43 PST on 22 December<br>Y1 D1 01:40 to 01:49 |
+| 1: [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), [step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | Apex 80.1 km, above the 70 km line; back by parachute at about 5.6 m/s; 0.9 % of the pilot's g budget used | 2026-12-23 04:34 to 04:43 UTC<br>20:34 to 20:43 PST on 22 December<br>Y1 D01 01:40 to 01:49 |
 
 The flight gave 1 experience point. The crew report, a thermometer scan and a Mystery Goo sample were taken at 77.7 km.
 

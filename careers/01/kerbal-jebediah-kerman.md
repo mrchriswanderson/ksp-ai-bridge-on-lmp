@@ -38,10 +38,10 @@ Jebediah Kerman was on the roster when Career 1 began, so there was no hire, no 
 
 | Flight and craft | Result | When (UTC / PST / Kerbin) |
 | --- | --- | --- |
-| 1: [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), [step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | Apex 9,841 m, back by parachute at 6.6 to 7 m/s; 7.3 % of the pilot's g budget used; recovered at 04:05 UTC | Launched 2026-12-23 03:54 UTC<br>19:54 PST on 22 December<br>Y1 D1 01:00 |
-| 2: [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | The first crewed orbit of the career, 82.2 by 77.8 km; de-orbited and landed at 0.2 m/s; 6.9 % of the g budget used | 2026-12-23 08:38 to 09:18 UTC<br>00:38 to 01:18 PST on 23 December<br>Y1 D1 05:48 to Y1 D2 00:29 |
+| 1: [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), [step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | Apex 9,841 m, back by parachute at 6.6 to 7 m/s; 7.3 % of the pilot's g budget used; recovered at 04:05 UTC | Launched 2026-12-23 03:54 UTC<br>19:54 PST on 22 December<br>Y1 D01 01:00 |
+| 2: [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), [step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | The first crewed orbit of the career, 82.2 by 77.8 km; de-orbited and landed at 0.2 m/s; 6.9 % of the g budget used | 2026-12-23 08:38 to 09:18 UTC<br>00:38 to 01:18 PST on 23 December<br>Y1 D01 05:48 to Y1 D02 00:29 |
 
-The career log holds one more entry between the two: a roll-out to the pad aboard Crew Orbiter 1 at about 08:18 UTC (00:18 PST; Year 1, Day 1, 05:24) that was recovered from the pad at 08:20 UTC (00:20 PST; Year 1, Day 1, 05:26) without launching, during the wait for the go. It is not counted as a flight in the table. Flight 1 gave 1 experience point and flight 2 another, which took Jebediah Kerman from level 0 to level 1. Before flight 2, Crew Orbiter 1 had made the same trip uncrewed, as the career's rule requires.
+The career log holds one more entry between the two: a roll-out to the pad aboard Crew Orbiter 1 at about 08:18 UTC (00:18 PST; Y1 D01 05:24) that was recovered from the pad at 08:20 UTC (00:20 PST; Y1 D01 05:26) without launching, during the wait for the go. It is not counted as a flight in the table. Flight 1 gave 1 experience point and flight 2 another, which took Jebediah Kerman from level 0 to level 1. Before flight 2, Crew Orbiter 1 had made the same trip uncrewed, as the career's rule requires.
 
 ## Career
 

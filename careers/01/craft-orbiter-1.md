@@ -48,7 +48,7 @@ permalink: /careers/01/crafts/orbiter-1/
 
 The mission needed about 4,200 m/s of delta-v to a low orbit, a control unit that needs no crew, and no more than the 30 parts that a level 1 Vehicle Assembly Building allows. The contract "Orbit Kerbin!" paid an advance of K$16,800 and, on completion, K$31,200, 10 reputation and 6 science.
 
-The newest research could buy only one of two nodes. Stability (18 science) gave winglets and a nose cone, to build the launcher from the Hammer boosters the career already had. General Rocketry (20 science) gave the Thumper, the FL-T200 tank and a Swivel engine. General Rocketry was bought at about 05:34 UTC (21:34 PST on 22 December; Kerbin Y1 D1 02:40), taking science from 32.7 to 12.7. It leads on to Advanced Rocketry (the Terrier engine).
+The newest research could buy only one of two nodes. Stability (18 science) gave winglets and a nose cone, to build the launcher from the Hammer boosters the career already had. General Rocketry (20 science) gave the Thumper, the FL-T200 tank and a Swivel engine. General Rocketry was bought at about 05:34 UTC (21:34 PST on 22 December; Kerbin Y1 D01 02:40), taking science from 32.7 to 12.7. It leads on to Advanced Rocketry (the Terrier engine).
 
 ## Design
 
@@ -79,9 +79,9 @@ In the simulator, the Hammer stack tumbled at Mach 1 and used all 30 parts on 13
 
 ### Live flight
 
-Margaret H launched at 05:36:29 UTC (21:36:29 PST on 22 December; Kerbin Y1 D1 02:42). The ascent program flew to 80 km with no flight plan. The Thumper flamed out at 42 seconds and the second stage was staged automatically. The build tool had called the stack aerodynamically unstable, and it was: at Mach 1.28 it was 14 degrees off the airflow and recovered, and in the coast at 52 km it tumbled by 59 degrees before being steered back. The circularization burn turned the craft 134 degrees off for 5 seconds, steering with the engine, and still worked. No part was lost.
+Margaret H launched at 05:36:29 UTC (21:36:29 PST on 22 December; Kerbin Y1 D01 02:42). The ascent program flew to 80 km with no flight plan. The Thumper flamed out at 42 seconds and the second stage was staged automatically. The build tool had called the stack aerodynamically unstable, and it was: at Mach 1.28 it was 14 degrees off the airflow and recovered, and in the coast at 52 km it tumbled by 59 degrees before being steered back. The circularization burn turned the craft 134 degrees off for 5 seconds, steering with the engine, and still worked. No part was lost.
 
-The contract "Orbit Kerbin!" completed 264 seconds after launch, at 05:40:54 UTC (21:40:54 PST on 22 December; Kerbin Y1 D1 02:47), paying K$31,200 along with first-time awards for the orbit of Kerbin. The final orbit was 87.5 by 79.8 km at an inclination of 6.06 degrees, with 180 m/s left. Peak g was 7.22, when the Swivel started after the tumble.
+The contract "Orbit Kerbin!" completed 264 seconds after launch, at 05:40:54 UTC (21:40:54 PST on 22 December; Kerbin Y1 D01 02:47), paying K$31,200 along with first-time awards for the orbit of Kerbin. The final orbit was 87.5 by 79.8 km at an inclination of 6.06 degrees, with 180 m/s left. Peak g was 7.22, when the Swivel started after the tumble.
 
 At 83 km the thermometer reading had a recovered value of 0 and a sent value of 0, yet it was sent, spending 48 units of charge for nothing. The Goo reading was worth 2.3 if recovered and nothing if sent, and the probe cannot come home. From then on the value of a reading is read before it is taken or sent, and only new subjects are taken. The command-by-command record is in the [flight log of Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/#flight-log-command-by-command).
 

@@ -3,6 +3,7 @@ layout: post
 title: "Flight brief: Crew Orbiter 1, uncrewed proof flight complete"
 date: 2026-12-23 08:16:00 +0000
 categories: brief
+kerbin_date: "Y1 D01 04:41"
 ---
 
 *Jack G flew [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) empty to orbit and home, proving the whole trip before a kerbal rode it.*
@@ -12,8 +13,8 @@ categories: brief
 | Mission | Step 6, the first crewed orbit (uncrewed proof) |
 | Craft | [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) |
 | Flown by | Jack G, live flight |
-| Launched | 07:35 UTC (23:35 PST on 22 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 1, 04:41 |
-| Recovered | 08:16 UTC (00:16 PST on 23 December); Kerbin date Year 1, Day 1, 05:22 |
+| Launched | [Y1 D01 04:41](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
+| Recovered | Y1 D01 05:22 |
 | Orbit | 84.2 by 80.0 km, inclination 0.64 |
 | Result | Success: landed at 0.3 m/s |
 | Program funds | Server record: -K$6,705 roll-out, +K$24,000 first-time award (return from orbit), +K$2,568 recovery. K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
@@ -31,6 +32,6 @@ categories: brief
 
 - Read the landing prediction after the burn, not before (R4-389).
 
-**Next**: the crewed flight with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) launched at 08:38 UTC (00:38 PST; Year 1, Day 1, 05:49).
+**Next**: the crewed flight with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) launched at Y1 D01 05:49.
 
 *Related:* [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

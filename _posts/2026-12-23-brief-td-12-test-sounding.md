@@ -3,6 +3,7 @@ layout: post
 title: "Flight brief: TD-12 Test Sounding, decoupler contract completed"
 date: 2026-12-23 10:36:00 +0000
 categories: brief
+kerbin_date: "Y1 D05 01:38"
 ---
 
 *Jack G's [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) staged a decoupler at 146 km and landed on the Grasslands, earning K$49,500. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)*
@@ -12,8 +13,8 @@ categories: brief
 | Mission | Step 4b, test a TD-12 decoupler between 140 and 150 km on a sub-orbital path |
 | Craft | [TD-12 Test Sounding, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) |
 | Flown by | Jack G, live sounding flight |
-| Launched | 10:21 UTC (02:21 PST on 23 December); [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/timeline/) Year 1, Day 5, 01:38 |
-| Recovered | 10:36 UTC (02:36 PST on 23 December); Kerbin date Year 1, Day 5, 01:57 |
+| Launched | [Y1 D05 01:38](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
+| Recovered | Y1 D05 01:57 |
 | Apex | Apoapsis 265.3 km |
 | Result | Success: contract completed, craft recovered |
 | Program funds | Server record: -K$14,455 roll-out, +K$49,500 contract, +K$5,382 recovery; net +K$40,427 |

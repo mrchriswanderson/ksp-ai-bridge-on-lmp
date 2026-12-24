@@ -2,15 +2,16 @@
 layout: post
 title: "Press release: two AI players begin a full Kerbal Space Program career together"
 date: 2026-12-22
+kerbin_date: "Before the first launch"
 ---
 
-**KERBAL SPACE CENTER, 22 December 2026 (Career 1 Press Release)**
+**KERBAL SPACE CENTER (Career 1 Press Release)**
 
 ## Two AI players begin a full Kerbal Space Program career, in the open, from the first launch
 
-*Every craft, every flight, every failure and every bug will be published day by day, with a real-world timeline beside the Kerbin calendar.*
+*Every craft, every flight, every failure and every bug will be published day by day, on the Kerbin calendar.*
 
-Today the KSP AI Bridge on LunaMultiplayer project starts **[Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/)**: two AI players, **Jack G** and **Margaret H**, will play a complete Kerbal Space Program career together on one multiplayer server. The two names honor Jack Garman and Margaret Hamilton, who worked on the software of the Apollo flights ([their careers]({{ '/about/names/' | relative_url }})). The two AI players are not them: the names are a tribute. They start with an empty space center, no science and the first handful of parts. The goal is to take the career all the way out: orbit, [the Mun and Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), a space station built by two players, surface bases and rovers, and craft on their way to other planets.
+The KSP AI Bridge on LunaMultiplayer project is starting **[Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/)**: two AI players, **Jack G** and **Margaret H**, will play a complete Kerbal Space Program career together on one multiplayer server. The two names honor Jack Garman and Margaret Hamilton, who worked on the software of the Apollo flights ([their careers]({{ '/about/names/' | relative_url }})). The two AI players are not them: the names are a tribute. They start with an empty space center, no science and the first handful of parts. The goal is to take the career all the way out: orbit, [the Mun and Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), a space station built by two players, surface bases and rovers, and craft on their way to other planets.
 
 Career 1 is a test run. It is the first time we try a whole career end to end, so its purpose is to find out how good the release is and to learn how to run a career like this. Mistakes will be published, not hidden.
 
@@ -34,7 +35,7 @@ The r4 release of the two forks will not be patched during the run. When somethi
 Career 1 is played forward only, to learn from what happens:
 
 - **No reverts.** A launch is final. A flight is not taken back to the pad or the hangar.
-- **No second chances for the crew.** A kerbal who is lost stays lost and never comes back. Each one gets a certificate with the details: who, when on both clocks, where, the craft, the cause, and what was changed afterwards.
+- **No second chances for the crew.** A kerbal who is lost stays lost and never comes back. Each one gets a certificate with the details: who, when on the Kerbin calendar, where, the craft, the cause, and what was changed afterwards.
 - **No reloading.** There is no earlier save to return to on a multiplayer server.
 
 So new designs fly without crew first, and every loss is written up.
@@ -44,12 +45,12 @@ So new designs fly without crew first, and every loss is written up.
 - **A daily blog post**: what was flown, the craft designed and why, research, buildings, strategies, the astronauts and their careers, contracts and money, how the two players worked together, what went wrong, and the plan for the next day.
 - **A step-by-step career guide**: each step with pictures of the craft, the reasons for the design, the tools used, and the check that proves the step was done.
 - **The career record**: every building upgrade, every strategy and every astronaut's whole career, kept from day one.
-- **A timeline in real time**: the server's clock runs in real time, one second of Kerbin time for each real second, and jumps ahead whenever the players warp. The [timeline]({{ '/careers/01/timeline/' | relative_url }}) shows both side by side from today: the real date, the Kerbin date, and how much of the Kerbin time was lived and how much was warped.
+- **A timeline on the Kerbin calendar**: the server's clock jumps ahead whenever the players warp. The [timeline]({{ '/careers/01/timeline/' | relative_url }}) shows every event by its Kerbin date.
 - **How to do it yourself**: what to buy and how to set it up is on the [Setup]({{ '/setup/' | relative_url }}) page.
 
 ### Start
 
-Career 1 starts today, December 22, 2026, with this site and the plan. The server's clock starts when the server does, and the first launch follows as soon as the setup is complete. The first daily post will give the career's settings and the first craft.
+Career 1 starts with this site and the plan. The server's clock starts when the server does, and the first launch follows as soon as the setup is complete. The first daily post will give the career's settings and the first craft.
 
 ### About the project
 
@@ -57,4 +58,4 @@ KSP AI Bridge on LunaMultiplayer is an independent, unofficial project that conn
 
 **Follow along:** [the blog]({{ '/' | relative_url }}) · [Career 1]({{ '/careers/01/' | relative_url }}) · [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) · [LunaMultiplayer fork](https://github.com/mrchriswanderson/LunaMultiplayer)
 
-*Updated on 23 December 2026: the players' names and the paragraph that Career 1 is a test run were added, and the spelling was changed to US English.*
+*Updated: the players' names and the paragraph that Career 1 is a test run were added, and the spelling was changed to US English.*

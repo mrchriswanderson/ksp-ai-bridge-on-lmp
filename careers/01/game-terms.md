@@ -111,7 +111,7 @@ The real space-program words behind Kerbal Space Program, with a Wikipedia page 
 | Flyby | A pass close to a world without going into orbit or landing | [Flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) |
 | Sphere of influence | The region around a world where its gravity is the main pull on a craft | [Sphere of influence](https://en.wikipedia.org/wiki/Sphere_of_influence_%28astrodynamics%29) |
 | Mission control center | The room on the ground where a team follows a flight and gives the crew or the craft its orders | [Mission control center](https://en.wikipedia.org/wiki/Mission_control_center) |
-| Mission elapsed time | The clock that counts the time since lift-off | [Mission elapsed time](https://en.wikipedia.org/wiki/Mission_elapsed_time) |
+| Mission elapsed time (MET) | The time elapsed since launch; every flight log here counts in MET | [Mission elapsed time](https://en.wikipedia.org/wiki/Mission_Elapsed_Time) |
 | Launch commit criteria (go for launch) | The checklist of conditions that must all be met before a launch is allowed to go ahead | [Launch commit criteria](https://en.wikipedia.org/wiki/Launch_commit_criteria) |
 | Telemetry | Measurements sent from a craft to the ground, such as speed, height and battery charge | [Telemetry](https://en.wikipedia.org/wiki/Telemetry) |
 | Space probe | A craft without a crew that is sent to study space or another world | [Space probe](https://en.wikipedia.org/wiki/Space_probe) |
