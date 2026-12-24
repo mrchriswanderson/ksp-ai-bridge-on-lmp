@@ -14,7 +14,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest 
 | --- | --- | --- |
 | Margaret H | Flew five contracts in the hour: a pad test of two decouplers, the satellites **Sat Probe 13** (Minmus) and **Sat Probe 14** (Kerbin), and a science reading from Sat Probe 13 (see below). Accepted new contracts | Live flights |
 | Jack G | Directing [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), the corps' least-experienced pilot, on a first flight to the Mun to bring a Mun stone home and plant a flag at a region not yet visited. B3C6 is in Kerbin orbit, with the transfer burn next | Live flight |
-| Don E, Junior Flight Director | The three-seat Mun lander **B5D2** (148.85 t, possible with Launch Pad 3) passed every crew check in the simulator, the worst at 4.3 % of the crew limit, and a whole crewed Mun mission with a Mun stone. Its probe-core version **B5D2-U** passed its climb. Both are frozen for an uncrewed flight on the career server next | Simulator |
+| Don E, Junior Flight Director | The three-seat Mun lander [**B5D2**](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) (148.85 t, possible with Launch Pad 3) passed every crew check in the simulator, the worst at 4.3 % of the crew limit, and a whole crewed Mun mission with a Mun stone. Its probe-core version **B5D2-U** passed its climb. Both are frozen for an uncrewed flight on the career server next | Simulator |
 
 ## The astronauts now
 
@@ -40,7 +40,7 @@ One crewed craft is in flight: B3C6, with Matgel Kerman. Orbits are given as hig
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
 | Around Kerbin | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) (crewed, with Matgel Kerman) | 80.0 by 78.5 km, inclination 0.1 |
-| Around Kerbin | Sat Probe 14 | 3,100.5 by 2,627.7 km, inclination 2.1 |
+| Around Kerbin | [Sat Probe 14](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 3,100.5 by 2,627.7 km, inclination 2.1 |
 | Around Kerbin | [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | 87.5 by 79.8 km, inclination 6.1 |
 | Around Kerbin | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) (the first station core) | 100.7 by 98.7 km, inclination 0.1 |
 | Around Kerbin | [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | 3,421.7 by 547.9 km, inclination 90.0 |
@@ -55,7 +55,7 @@ One crewed craft is in flight: B3C6, with Matgel Kerman. Orbits are given as hig
 | Around the Mun | [Sat Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 284.9 by 284.8 km, inclination 90.0 |
 | Around the Mun | [Sat Probe 10](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 487.5 by 399.5 km, inclination 25.6 |
 | Around the Mun | [Sat Probe 7](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 1,117.4 by 1,110.8 km, inclination 47.9 |
-| Around Minmus | Sat Probe 13 | 430.4 by 286.3 km, inclination 145.0 |
+| Around Minmus | [Sat Probe 13](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 430.4 by 286.3 km, inclination 145.0 |
 | Around Minmus | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | 25.0 by 25.0 km, inclination 83.2 |
 | Around Minmus | [Sat Probe 8](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 343.2 by 343.1 km, inclination 176.6 |
 | On Minmus | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | latitude 0, longitude 160 |

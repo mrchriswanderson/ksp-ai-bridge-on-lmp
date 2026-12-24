@@ -58,9 +58,10 @@
     - {url: /careers/01/crafts/b3c6/, title: "B3C6", what: "The crewed Mun lander, flown twice: with Jebediah Kerman and with Valentina Kerman"}
     - {url: /careers/01/crafts/b4j-ud/, title: "B4J-UD", what: "Uncrewed proof of the three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/b4j-d/, title: "B4J-D", what: "The crewed three-seat lander, flown once to Minmus and back"}
+    - {url: /careers/01/crafts/b5d2/, title: "B5D2", what: "The three-seat Mun lander, proven in the simulator, not yet flown live"}
     - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}
     - {url: /careers/01/crafts/sat-probe-3/, title: "Sat Probe 3", what: "An uncrewed satellite in a polar orbit of Kerbin"}
-    - {url: /careers/01/crafts/sat-probes-1-12/, title: "Sat Probes 1 to 12", what: "The twelve contract satellites around Kerbin, the Mun and Minmus"}
+    - {url: /careers/01/crafts/sat-probes-1-12/, title: "Sat Probes 1 to 14", what: "The contract satellites around Kerbin, the Mun and Minmus"}
     - {url: /careers/01/crafts/sounding-flight-1/, title: "Sounding Flight 1", what: "An uncrewed sounding craft, flown once and recovered"}
     - {url: /careers/01/crafts/shield-sounding-1/, title: "Shield Sounding 1", what: "An uncrewed sounding craft for a heat shield splashdown test"}
     - {url: /careers/01/crafts/dock-target-1/, title: "Dock Target 1", what: "The first station core, the target of the first docking"}

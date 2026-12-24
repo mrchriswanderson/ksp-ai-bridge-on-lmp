@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "Sat Probes 1 to 12"
+title: "Sat Probes 1 to 14"
 permalink: /careers/01/crafts/sat-probes-1-12/
 ---
-**Sat Probes 1 to 12** are the program's standard satellites: one 38-part uncrewed probe design with an OKTO probe core, an SC-9001 Science Jr., a Mystery Goo container and a Communotron 16 antenna, flown twelve times, each on its own rocket with no carrier craft. Directed by Flight Director Margaret H, the twelve flights placed probes in polar, circular, keosynchronous and retrograde orbits of Kerbin, the Mun and Minmus, and each completed at least one satellite contract.
+**Sat Probes 1 to 14** are the program's standard satellites, a series that grows: one probe is added for each new satellite contract. They share one 38-part uncrewed probe design with an OKTO probe core, an SC-9001 Science Jr., a Mystery Goo container and a Communotron 16 antenna, flown fourteen times so far, each on its own rocket with no carrier craft. Directed by Flight Director Margaret H, the fourteen flights placed probes in polar, circular, keosynchronous, synchronous and retrograde orbits of Kerbin, the Mun and Minmus, and each completed at least one satellite contract.
 
-| Sat Probes 1 to 12 | |
+| Sat Probes 1 to 14 | |
 | --- | --- |
 | Function | Uncrewed satellites for contracts; orbits of Kerbin, the Mun and Minmus |
 | Version | v1 |
@@ -19,15 +19,15 @@ permalink: /careers/01/crafts/sat-probes-1-12/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad); level not recorded |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building); level not recorded |
-| Launch history | 12 live flights (from Y1 D105) |
-| Outcome | All twelve probes reached their contract orbits and stay in orbit; see the table of the twelve probes |
+| Launch history | 14 live flights (from Y1 D105) |
+| Outcome | All fourteen probes reached their contract orbits and stay in orbit; see the table of the probes |
 | Flown in | [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) and the missions of the other probes |
 
 ## Contents
 
 1. [Background](#background)
 2. [Design](#design)
-3. [The twelve probes](#the-twelve-probes)
+3. [The probes](#the-probes)
 4. [Testing and outcomes](#testing-and-outcomes)
 5. [Fate](#fate)
 6. [Versions](#versions)
@@ -38,11 +38,11 @@ permalink: /careers/01/crafts/sat-probes-1-12/
 
 Satellite contracts ask for a probe in a stated orbit: polar, circular, keosynchronous (an orbit that keeps pace with the turning of the world below), retrograde, or an adjusted orbit of a probe already in space. They pay well against a cost of about K$21,000 for the craft, so the program settled on one design and flew it for each contract instead of designing a craft for each. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
-Sat Probe 1 flew first and completed the first satellite contract of the program on Y1 D105 02:10. Each later contract named a new orbit, so each needed a new probe, and Sat Probe 2 to Sat Probe 12 followed over the career.
+Sat Probe 1 flew first and completed the first satellite contract of the program on Y1 D105 02:10. Each later contract named a new orbit, so each needed a new probe, and Sat Probe 2 to Sat Probe 14 followed over the career. The series is open: a new satellite contract gets a new probe.
 
 ## Design
 
-Sat Probes 1 to 12 share one design and differ in their orbits. The detailed parts list of one probe is in [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/). From the top, the parts the mission pages name:
+Sat Probes 1 to 14 share one design and differ in their orbits. The detailed parts list of one probe is in [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/). From the top, the parts the mission pages name:
 
 - **Control:** an OKTO probe core.
 - **Science:** an [SC-9001 Science Jr.](https://wiki.kerbalspaceprogram.com/wiki/SC-9001_Science_Jr.) and a Mystery Goo container.
@@ -54,10 +54,11 @@ The tanks, engines, decouplers and the other parts that make up the 38 are not d
 - Sat Probe 10 also carried a thermometer and the Science Jr. instead of the goo.
 - Sat Probe 11 was launched southward, to reach the plane of a keosynchronous orbit of Kerbin, on the design of Sat Probe 7.
 - Sat Probe 12 was flown to a retrograde orbit of the Mun, around the world against its turning.
+- Sat Probe 13 (a synchronous orbit of Minmus) and Sat Probe 14 (a keosynchronous orbit of Kerbin) flew on the standard design; the craft file for Sat Probe 13 is named for the Sat Probe 7 design.
 
 Each flight is timed to a launch window, because a contract states where the orbit must cross the equator as well as its height.
 
-## The twelve probes
+## The probes
 
 Orbits are the latest on record, given as highest by lowest point above the surface, and their inclination (see [the now page](/ksp-ai-bridge-on-lmp/careers/01/now/)). Rewards are the funds paid when the contract completed. Margaret H directed every flight.
 
@@ -75,6 +76,8 @@ Orbits are the latest on record, given as highest by lowest point above the surf
 | Sat Probe 10 | Mun, 487.5 by 399.5 km, inclination 25.6 | Mun satellite, inclined orbit | 142,305 | Margaret H |
 | Sat Probe 11 | Kerbin, 3,936.1 by 1,790.5 km, inclination 20.0 | Keosynchronous orbit (completed Y1 D189 03:55; rolled out Y1 D189 01:36) | 156,627 | Margaret H |
 | Sat Probe 12 | Mun, 194.6 by 188.9 km, inclination 180.0 | Mun retrograde orbit | 89,519 | Margaret H |
+| Sat Probe 13 | Minmus, 430.4 by 286.3 km, inclination 145.0 | Synchronous orbit of Minmus (rolled out Y1 D201 03:12 for K$21,885; orbit Y1 D201 03:19; transfer burn of 46 s at Y1 D201 03:52; captured at Minmus Y1 D212 02:03; last burn Y1 D212 05:44; completed Y1 D212 05:45, +15 science, +10.04 reputation), and a reading of science from space around Minmus (Y1 D214 00:54, +3 science, +3.33 reputation) | 181,314 and 50,570 | Margaret H |
+| Sat Probe 14 | Kerbin, 3,100.5 by 2,627.7 km, inclination 2.1 | Keosynchronous orbit (rolled out Y1 D213 04:51 for K$21,885; orbit Y1 D213 04:58; burns at Y1 D213 05:20 and Y1 D214 00:51; completed Y1 D214 00:52, +8 science, +11.79 reputation) | 139,471 | Margaret H |
 
 The rewards of Sat Probes 1, 2, 4, 5, 6, 7, 8, 9, 10 and 12 are rounded from the logged amounts; the exact decimals are not recorded here. Orbit figures can lag a recent burn.
 
@@ -86,17 +89,17 @@ Sat Probe 1 was rehearsed in the simulator before its live flight. In the rehear
 
 ### Live flight
 
-Twelve live flights, one probe each, with no anomaly recorded in the satellite flights themselves. Each launch waited for a window, because the contracts name where the orbit crosses the equator. Longer coasts to the Mun and Minmus were warped with the probe core hibernating, which saves charge; Sat Probe 2 kept only about 94 units of charge and was not woken for long.
+Fourteen live flights, one probe each, with no anomaly recorded in the satellite flights themselves. Each launch waited for a window, because the contracts name where the orbit crosses the equator. Longer coasts to the Mun and Minmus were warped with the probe core hibernating, which saves charge; Sat Probe 2 kept only about 94 units of charge and was not woken for long.
 
 ## Fate
 
-All twelve probes stay in orbit and are parked: six around Kerbin (Sat Probes 1, 3, 4, 6, 9 and 11), five around the Mun (Sat Probes 2, 5, 7, 10 and 12) and one around Minmus (Sat Probe 8). The exact orbits are in the table above.
+All fourteen probes stay in orbit and are parked: seven around Kerbin (Sat Probes 1, 3, 4, 6, 9, 11 and 14), five around the Mun (Sat Probes 2, 5, 7, 10 and 12) and two around Minmus (Sat Probes 8 and 13). The exact orbits are in the table above.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y1 D105 onward | The standard satellite: 38 parts; variants with a thermometer in place of the goo | 12 live |
+| v1 | Y1 D105 onward | The standard satellite: 38 parts; variants with a thermometer in place of the goo | 14 live |
 
 Later versions will be listed here, each with its own craft file.
 
@@ -111,4 +114,4 @@ Later versions will be listed here, each with its own craft file.
 
 1. [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
-3. Craft files: Sat Probes 1 to 9 each have a file named Sat-Probe-N-v1.craft (N = 1 to 9) at /ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-N-v1.craft; Sat Probes 10 to 12 were built with the build tool and have no saved file.
+3. Craft files: Sat Probes 1 to 9 each have a file named Sat-Probe-N-v1.craft (N = 1 to 9) at /ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-N-v1.craft; Sat Probes 10 to 12 were built with the build tool and have no saved file. No craft file for Sat Probe 13 or Sat Probe 14 is published.
