@@ -23,7 +23,7 @@ Jack G chose the landing spot at latitude 0.98, longitude -30.36, about 8.1 km o
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted for this flight, and no world first was awarded: B3U4 had already earned the Mun firsts, so the funds below are the roll-out, the recovery and other Flight Directors' contracts that were paid while the flight ran.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **B3U12** (60 parts, 91.97 metric tons, K$37,816, paid at roll-out; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.74) is the crewed lander B3C6 (59 parts, 91.87 metric tons, K$37,401 at its own roll-out) with an OKTO probe core added so that it can fly with no one aboard. From the top:
 

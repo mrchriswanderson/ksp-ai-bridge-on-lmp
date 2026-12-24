@@ -30,7 +30,7 @@ First-time awards for Suborbit and Landing of Minmus had been paid to Probe 2, s
 
 No offered contract fitted a landing when Probe 4 rolled out (10 offers were read: satellite orbits, a splashdown test, surveys and part tests). After Probe 5 landed, Margaret H accepted the offer "Science data from surface of Minmus", with its advance paid at once and a reward when the data was sent (see the funds record).
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **Minmus Lander Probe 4 and Probe 5** (the same design: 41 parts, 19.77 metric tons, 20.5 m tall, K$21,895 each; lift-off thrust-to-weight 1.29; 1,599 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) left in the 80 km orbit of [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) for Probe 4 and 1,596 m/s for Probe 5), from the top:
 

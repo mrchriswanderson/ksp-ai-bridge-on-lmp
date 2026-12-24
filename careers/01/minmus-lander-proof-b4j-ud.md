@@ -23,7 +23,7 @@ The landing site was set by the standing rules for a site: a ground slope of at 
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted for this flight. Four first-time awards for Minmus were paid on the way, and other Flight Directors' contracts were paid while the flight ran; the funds are listed below.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **B4J-UD** (69 parts, 129.02 metric tons, K$52,155 paid at roll-out) is the crewed lander B4J-D (68 parts, 128.92 metric tons, K$51,705) with an OKTO probe core above the pod, so that it can fly with no one aboard. The craft file on the server was compared with the tested file part by part before the roll-out and matched line for line, once the numbers that the editor gives each part were set aside. From the top:
 

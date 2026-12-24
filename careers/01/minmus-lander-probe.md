@@ -27,7 +27,7 @@ The planned site was the Greater Flats of Minmus (latitude -32.58, longitude 19.
 
 No contract was offered for a landing, so none was accepted for this flight.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **Minmus Lander Probe 2** (30 parts, 17.96 metric tons, K$16,270; 5,323 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in a vacuum by the build tool's count, 1,417 m/s left in the 80 km orbit of [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)), from the top:
 

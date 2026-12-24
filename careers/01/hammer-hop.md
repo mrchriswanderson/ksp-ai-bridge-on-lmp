@@ -29,7 +29,7 @@ The plan said "mission 3" for the Escape contract. The hop at 40 % thrust reache
 
 **Why a crew, and not a probe?** No probe core is unlocked yet. The first one, the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), is in the Basic Science node (45 science), behind Engineering 101 and Survivability. An uncrewed hop could not stage its parachute without a probe core. So this one flight is crewed, the exception to the rule that a new rocket flies without crew first. From Basic Science on, new launchers fly uncrewed first.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **What the mission needs.** More than 70 km straight up with a crew that survives: far more energy than the [Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) gave (apex 9.8 km), so a bigger solid booster, and a way to throw the dead booster away. The pilot must come down under a parachute, and the g-forces must stay inside what a kerbal tolerates.
 

@@ -25,7 +25,7 @@ Jack G chose the landing spot at latitude 0.94, longitude -30.36, where the terr
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was completed by this flight: none of the offers on the board matched what it flew.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **B3C6** (59 parts, 91.87 metric tons, K$37,401 paid at roll-out; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.74) is the crewed twin of B3U12, the uncrewed lander proved in Mission 13. The design was reworked after the first uncrewed proof (B3U4, Mission 12) so that the landing stays on its legs with the descent stage attached. On the server it was checked part for part against the design that had been tested in the simulator: same 59 parts, names, counts, stage numbers, escape-system thrust, parachute and decoupler settings and action groups.
 

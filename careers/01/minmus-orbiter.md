@@ -23,7 +23,7 @@ Three first-time awards were in reach on the way: [Flyby](https://en.wikipedia.o
 
 It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/buildings/): the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 

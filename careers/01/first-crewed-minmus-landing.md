@@ -26,7 +26,7 @@ The landing site was set by the standing rules for a site: a ground slope of at 
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) One contract was open for this flight, "Bring Green Sandstone back", and it paid. The flight earned one first-time award, for the first surface walk on Minmus. The landing itself earned none: the first landing on Minmus was done at [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) (see also [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) and [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **B4J-D** (68 parts, 128.92 metric tons, K$51,810 paid at roll-out) is the crewed three-seat lander. It is [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) of [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) without the OKTO probe core above the pod: 69 parts there, 68 here. The craft file on the server was compared with the frozen design part by part before the roll-out and matched line for line, once the numbers that the editor gives each part were set aside. From the top:
 

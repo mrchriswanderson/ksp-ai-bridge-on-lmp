@@ -23,7 +23,7 @@ An uncrewed [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of th
 
 No contract asked for this. A matching one ("Science data from space around the Mun", K$70,550 in all) appeared only after the flight. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The reward came from science and from three **first-time awards**: first flyby of the Mun, first escape from Kerbin, and first return from a flyby.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **[Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/)** (30 parts, 17.72 metric tons of the 18-metric-ton pad limit, K$14,560, about 5,150 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) in vacuum), from the top:
 

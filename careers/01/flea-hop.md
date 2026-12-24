@@ -26,7 +26,7 @@ It is done when the craft is recovered, the two contracts above read "Completed"
 
 The career starts with K$25,000, no science and no reputation, a 30-part, 18-metric-ton craft limit (level 1 [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/)) and ten parts. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/), a separate save on the same Kerbal Space Program install that never touches the server.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **What the mission needs.** Contracts that ask only for a first launch and some science data from Kerbin need no orbit and no real altitude. They need a crewed pod that leaves the pad, something to measure with, and a safe landing, for as little money as possible. Ten start parts are available ([Mk1 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1_Command_Pod), KV-1 reentry module, [RT-5 Flea](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) booster, [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute), [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit), a [basic fin](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin), a girder segment, a jetpack, a personal parachute and the AI Bridge's own onboard computer). There is no decoupler, no thermometer and no probe core yet, so the choice is small.
 

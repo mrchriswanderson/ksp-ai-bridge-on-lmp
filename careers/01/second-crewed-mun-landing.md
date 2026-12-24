@@ -23,7 +23,7 @@ The landing site was East Farside Crater on the far side of the Mun, at latitude
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) Two contracts were open for this flight: "Plant flag on the Mun" and "Science data from surface of the Mun". Both paid, and no first-time award was earned: the first landing, the first surface walk and the first flag on the Mun were all done at mission 14.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **B3C6** (59 parts, 91.87 metric tons, K$37,401 paid at roll-out) is the same design as at mission 14: a Mk1 Command Pod with a launch escape system, a Terrier pod stage, a descent stage with five landing legs and three instruments, a transfer stage and the Skipper and booster stages below. The full parts list is on the [B3C6 page](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) and in [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/). The craft file on the server was read back before the roll-out and was equal to the one flown at mission 14.
 

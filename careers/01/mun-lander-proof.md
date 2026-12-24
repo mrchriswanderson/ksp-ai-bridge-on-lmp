@@ -21,7 +21,7 @@ Prove, with no one aboard, the whole profile that a crewed Mun lander will fly: 
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted: the contract "Explore the Mun" was no longer on offer, so the funds below come from the world firsts and from the recovery.
 
-## The vehicle, and why
+## The vehicle, and why it was chosen
 
 **B3U4** (36 parts, 53.83 metric tons, K$30,100, paid at roll-out; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.08 at 570 kN) is the crewed lander B3C3 with a probe core added so that it can fly with no one aboard. From the top:
 
