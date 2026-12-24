@@ -92,9 +92,9 @@ MET is in seconds after lift-off of B3C6. This flight ran 13 warps, one flight p
 | 610 | Program ended | Ascent finished: 79.9 by 78.5 km, inclination 0.1 degrees | Y1 D118 03:12 |
 | 624 | Program: execute maneuver node | Transfer node; per the workaround for R4-394 the node was set 5 min ahead and run with `execute_node warp=false` | Y1 D118 03:13 |
 | 1,019 | Program ended | Burn done: 857.5 m/s planned, 870.4 flown, residual 0.099 m/s | Y1 D118 03:19 |
-| 1,027 to 22,523 | Warp | 10,000 times on rails, 6 h 02 min of Kerbin time | Y1 D118 03:19 to Y1 D119 03:22 |
+| 1,027 to 22,523 | Warp | 10,000 times on rails; the shared clock moved forward by 26,745 s of Kerbin time, to the Mun's sphere of influence | Y1 D118 03:19 to Y1 D119 04:45 |
 | 27,765 | Situation | Enters the Mun's sphere of influence | Y1 D119 04:45 |
-| 27,782 to 32,574 | Warp | 1,000 times, 1 h 20 min of Kerbin time | Y1 D119 04:45 to Y1 D120 00:05 |
+| 27,782 to 32,574 | Warp | 1,000 times; the shared clock moved forward by 5,294 s of Kerbin time | Y1 D119 04:45 to Y1 D120 00:14 |
 | 33,085 | Program: execute maneuver node | Capture node, retrograde | Y1 D120 00:14 |
 | 33,409 | Program ended | Capture done: 274.6 m/s, residual 0.019. Orbit 30.0 by 29.9 km, inclination 2.31 degrees | Y1 D120 00:19 |
 | 33,426 | Program: `ksp_land` 0.94, -30.36 | Landing program started | Y1 D120 00:19 |
@@ -114,7 +114,7 @@ MET is in seconds after lift-off of B3C6. This flight ran 13 warps, one flight p
 | 50,227 | Situation | Enters Kerbin's sphere of influence; path home | Y1 D120 04:59 |
 | 50,239 to 50,838 | Program: execute maneuver node | Aim burn, 2.25 m/s, to the sea corridor at 38.2 km periapsis | Y1 D120 05:00 to Y1 D120 05:10 |
 | 50,847 | Program: atmospheric landing | Landing program started | Y1 D120 05:10 |
-| 50,849 to 61,680 | Warp | 1,000 times, 3 h 00 min of Kerbin time | Y1 D120 05:10 to Y1 D121 02:11 |
+| 50,849 to 61,680 | Warp | 1,000 times; the shared clock moved forward by 11,348 s of Kerbin time | Y1 D120 05:10 to Y1 D121 02:19 |
 | 62,209 | Staging | The landing program dropped what is below the parachutes, stage 1 (10 parts) | Y1 D121 02:19 |
 | 62,234 to 62,304 | Warp | 3x physics warp into the atmosphere, 1 min 09 s of Kerbin time | Y1 D121 02:19 to Y1 D121 02:21 |
 | 62,234 | Entry | Entered the atmosphere at 2,978 m/s, one pass | Y1 D121 02:19 |
