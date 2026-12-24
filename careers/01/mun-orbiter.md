@@ -9,11 +9,11 @@ permalink: /careers/01/mun-orbiter/
 - **Flown:** success: in orbit of the Mun, contract completed
 - **Craft flown:** [Mun Orbiter A, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Flight Director Margaret H, in a live flight; lift-off at Y1 D05 02:05 and the last read-out at Y1 D06 02:22
+- **Directed by:** Flight Director Margaret H, in a live flight; lift-off at Y1 D05 02:05 and the last read-out at Y1 D06 02:22
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -119,7 +119,7 @@ After the sends, the Science Jr. and the Goo are "inoperable (needs a scientist 
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |

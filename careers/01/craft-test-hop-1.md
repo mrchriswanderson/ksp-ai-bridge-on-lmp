@@ -4,7 +4,7 @@ title: "Test Hop 1"
 permalink: /careers/01/crafts/test-hop-1/
 ---
 
-**Test Hop 1** was the first uncrewed rocket of Career 1: a stack of three [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) boosters under a small probe group, built to complete part-test contracts. The Hammer was to be staged at about 32 km, then a radial parachute and a drogue chute staged on the way down, and the probe recovered. Flown by Senior Flight Director Jack G three times on Y1 D01, it was recovered each time. Flight 1 missed its tests; flights 2 and 3 completed the Hammer, Mk2-R and Mk12-R part tests. Funds on this page are in K$, the Kerbal dollar.
+**Test Hop 1** was the first uncrewed rocket of Career 1: a stack of three [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) boosters under a small probe group, built to complete part-test contracts. The Hammer was to be staged at about 32 km, then a radial parachute and a drogue chute staged on the way down, and the probe recovered. Directed by Senior Flight Director Jack G three times on Y1 D01, it was recovered each time. Flight 1 missed its tests; flights 2 and 3 completed the Hammer, Mk2-R and Mk12-R part tests. Funds on this page are in K$, the Kerbal dollar.
 
 | Test Hop 1 | |
 | --- | --- |
@@ -77,7 +77,7 @@ Research cost 70 science: Engineering 101 (5; TD-12), Basic Rocketry (5; Hammer)
 
 ### Simulator
 
-The craft was flown thirteen times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) before the live flights. The dates and the player of these runs are not recorded. The runs that decided the design:
+The craft was flown thirteen times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) before the live flights. The dates and the Flight Director of these runs are not recorded. The runs that decided the design:
 
 - Runs 1 to 3 found the stack: a Hammer of 150 units gave an apex of 9.4 km, a full Hammer about 30 km, and a third Hammer added to kick at lift-off gave 32.05 km, though the stage came a few seconds late.
 - Run 4 staged in the window, at 32,002 m and 211 m/s, but the test Hammer's burn then added 590 m/s and the apex was 71.7 km. The radial parachutes did not open above their safe speed, the probe crashed at 267 m/s, and the core's charge ran out in the long fall. A decoupler, the drogue and a battery were added.

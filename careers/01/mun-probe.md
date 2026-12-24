@@ -9,11 +9,11 @@ permalink: /careers/01/mun-probe/
 - **Flown:** success: the Mun flyby recovered, landed 28 km off the aim
 - **Craft flown:** [Mun Probe 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Flight Director Margaret H, in a live flight, Y1 D02 01:02 to Y1 D05 01:31
+- **Directed by:** Flight Director Margaret H, in a live flight, Y1 D02 01:02 to Y1 D05 01:31
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D02 01:02: year 1, day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D02 01:02: year 1, day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) first.
 
@@ -81,7 +81,7 @@ Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the
 
 ## Flight profile
 
-In the live flight, Margaret H alone (Senior Flight Director Jack G was working in the simulator). **Every warp was announced in the multiplayer chat with its end time**, and made only while the other player was not in an ascent, burn, entry or landing. Every wait carried the extra condition described in [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/).
+In the live flight, Margaret H alone (Senior Flight Director Jack G was working in the simulator). **Every warp was announced in the multiplayer chat with its end time**, and made only while the other Flight Director was not in an ascent, burn, entry or landing. Every wait carried the extra condition described in [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/).
 
 | Phase | What happened (Kerbin time UT in seconds; the Kerbin date is the same moment on the Kerbin clock) |
 | --- | --- |
@@ -147,7 +147,7 @@ The readings, all recovered:
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |

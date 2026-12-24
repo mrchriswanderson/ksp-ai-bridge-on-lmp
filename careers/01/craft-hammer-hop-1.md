@@ -4,7 +4,7 @@ title: "Hammer Hop 1"
 permalink: /careers/01/crafts/hammer-hop-1/
 ---
 
-**Hammer Hop 1** was the second rocket of Career 1: a nine-part, one-booster crewed vehicle built to cross the line into space at 70 km, come back by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) and complete two contracts, "Escape the atmosphere!" and the Mk16 parachute haul, in one flight. Flown by Flight Director Margaret H on Y1 D01, with the pilot [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard, it rose to 80.1 km on a single [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) solid booster, reached space 130 seconds after lift-off and landed under its parachute at about 5.6 m/s. Funds on this page are in K$, the Kerbal dollar.
+**Hammer Hop 1** was the second rocket of Career 1: a nine-part, one-booster crewed vehicle built to cross the line into space at 70 km, come back by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) and complete two contracts, "Escape the atmosphere!" and the Mk16 parachute haul, in one flight. Directed by Flight Director Margaret H on Y1 D01, with the pilot [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard, it rose to 80.1 km on a single [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) solid booster, reached space 130 seconds after lift-off and landed under its parachute at about 5.6 m/s. Funds on this page are in K$, the Kerbal dollar.
 
 | Hammer Hop 1 | |
 | --- | --- |
@@ -71,7 +71,7 @@ Research cost 10 science and no funds: Engineering 101 (5 science; the decoupler
 
 ### Simulator
 
-The craft was flown seven times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) before the live flight. The dates and the player of these runs are not recorded.
+The craft was flown seven times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) before the live flight. The dates and the Flight Director of these runs are not recorded.
 
 - **Run 1** had no decoupler. The spent Hammer stayed on and the craft fell at about 1,000 m/s, the flight plan's wait for a speed below 250 m/s never ended, and the pod hit the ground at 891 m/s. A kerbal in the simulator was lost. The TD-12 was added.
 - **Run 2** landed at 5.5 to 5.7 m/s. Apex 81.6 km. The one-frame peak at the parachute's opening was 7.02 g, with a sampled entry peak of 5.3 g.

@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D06 02:19"
 ---
 
-**KERBAL SPACE CENTER, Y1 D06 (Career 1 News)** [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), an uncrewed probe flown by Flight Director Margaret H, is in orbit of [the Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), the first craft of [Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/) to get there. The capture burn finished at [Y1 D06 02:19](/ksp-ai-bridge-on-lmp/careers/01/timeline/), leaving the probe in a polar orbit of 40.4 by 40.3 km.
+**KERBAL SPACE CENTER, Y1 D06 (Career 1 News)** [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), an uncrewed probe directed by Flight Director Margaret H, is in orbit of [the Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), the first craft of [Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/) to get there. The capture burn finished at [Y1 D06 02:19](/ksp-ai-bridge-on-lmp/careers/01/timeline/), leaving the probe in a polar orbit of 40.4 by 40.3 km.
 
 The first science the probe sent home completed the contract "Science data from space around the Mun". The first-time award for the orbit of the Mun came with it, and science rose by 52.2 in all.
 

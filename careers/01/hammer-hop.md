@@ -9,11 +9,11 @@ permalink: /careers/01/hammer-hop/
 - **Flown:** Y1 D01, success: 80.1 km, back safely, 2 contracts completed
 - **Craft flown:** [Hammer Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Flight Director Margaret H, in a live flight, Y1 D01 01:40 to Y1 D01 01:49
+- **Directed by:** Flight Director Margaret H, in a live flight, Y1 D01 01:40 to Y1 D01 01:49
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 ## Mission objective
 
 Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where Kerbin counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)):
@@ -96,7 +96,7 @@ In the live flight, in order:
 
 1. Join, check the status read-out, and build the craft in the Vehicle Assembly Building with `ksp_build` (9 parts, 4.63 metric tons, the pre-flight check passes).
 2. `ksp_multiplayer parts` on the craft: ok, no refused parts.
-3. Set the Hammer's thrust to 40 % in the editor. Tell the other player in the chat that a launch is coming and ask for no warps.
+3. Set the Hammer's thrust to 40 % in the editor. Tell the other Flight Director in the chat that a launch is coming and ask for no warps.
 4. `ksp_launch` with Valentina Kerman as the pilot, read back. Then `ksp_flight_plan` with the same plan as the last practice run: stability assist on up to burnout, off after the decoupler; stage the decoupler after burnout; stage the parachute at 6,000 m or 250 m/s, whichever comes first.
 5. Burn, burnout at 22 km. Space (70 km) is reached 130 seconds after lift-off, and "Escape the atmosphere!" completes.
 6. Take the science at the top of the arc, 77.7 km, 25 seconds before the apex at 80.1 km: crew report, thermometer scan and Mystery Goo. Close the goo's cover.

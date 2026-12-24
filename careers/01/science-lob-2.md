@@ -9,11 +9,11 @@ permalink: /careers/01/science-lob-2/
 - **Flown:** success: recovered at Y1 D13 05:03 with +58.6 science; 2 contracts completed
 - **Craft flown:** [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Flight Director Margaret H, in a live flight; lift-off at Y1 D13 04:46 and recovery at Y1 D13 05:03
+- **Directed by:** Flight Director Margaret H, in a live flight; lift-off at Y1 D13 04:46 and recovery at Y1 D13 05:03
 - **Before this:** [Step 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D13 04:46: year 1, day 13, 04:46 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D13 04:46: year 1, day 13, 04:46 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up.
 
 ## Mission objective
 
@@ -124,7 +124,7 @@ MET is in seconds after lift-off. One flight plan, `sci-lob-2-ascent-server`, fl
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this flight, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |

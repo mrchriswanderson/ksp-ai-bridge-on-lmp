@@ -9,11 +9,11 @@ permalink: /careers/01/td12-lob/
 - **Flown:** Y1 D05, success: contract completed, recovered
 - **Craft flown:** [TD-12 Test Sounding, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight, Y1 D05 01:38 to Y1 D05 01:57
+- **Directed by:** Senior Flight Director Jack G, in a live flight, Y1 D05 01:38 to Y1 D05 01:57
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) (the same sounding-flight profile)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. The Kerbin dates here are read from the flight record. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. The Kerbin dates here are read from the flight record. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -89,11 +89,11 @@ MET is in seconds after lift-off. Two flight plans flew this sounding flight. `l
 - **Peak g:** 12.23 at entry (a probe's profile), maximum q 37.5 kPa.
 - **Program totals: funds, science and reputation:** K$445,115 / 126.6 / 129 before; K$499,998 / 132.8 / 139.9 after. No science experiment was run on the sounding flight.
 
-Only this live flight was under way: a flying player holds the other player's warp, and one flight at a time was run.
+Only this live flight was under way: a flying Flight Director holds the other Flight Director's warp, and one flight at a time was run.
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |

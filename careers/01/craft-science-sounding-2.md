@@ -4,7 +4,7 @@ title: "Science Sounding 2"
 permalink: /careers/01/crafts/science-sounding-2/
 ---
 
-**Science Sounding 2** was an uncrewed, 30-part, two-stage probe for a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) that took four new science readings and finished two part-test contracts on the same flight. Flown by Flight Director Margaret H in a live flight on Y1 D13, it reached an apoapsis of 265.26 km, landed under two parachutes on the Grasslands at 3.6 m/s and was recovered, bringing +58.6 science. It is a change of [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/). (K$ is the Kerbal dollar.)
+**Science Sounding 2** was an uncrewed, 30-part, two-stage probe for a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) that took four new science readings and finished two part-test contracts on the same flight. Directed by Flight Director Margaret H in a live flight on Y1 D13, it reached an apoapsis of 265.26 km, landed under two parachutes on the Grasslands at 3.6 m/s and was recovered, bringing +58.6 science. It is a change of [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/). (K$ is the Kerbal dollar.)
 
 | Science Sounding 2 | |
 | --- | --- |
@@ -75,7 +75,7 @@ Run 2 also found R4-390: a flight plan step of type `science` only reads the sci
 
 ### Live flight
 
-Margaret H flew Science Sounding 2 alone on Y1 D13. The craft was rolled out at Y1 D13 04:45. Before lift-off, the heat shield was tested on the pad with the part action `Run Test`, and "Test Heat Shield (1.25m) at the Launch Site" completed at Y1 D13 04:46.
+Margaret H directed Science Sounding 2 alone on Y1 D13. The craft was rolled out at Y1 D13 04:45. Before lift-off, the heat shield was tested on the pad with the part action `Run Test`, and "Test Heat Shield (1.25m) at the Launch Site" completed at Y1 D13 04:46.
 
 Lift-off was at Y1 D13 04:46. The ascent was one flight plan: the Thumper burned out at 49.5 seconds, then the Swivel ran at 70 % throttle until the apoapsis passed 265,000 m. Cut-off came at 139.3 seconds, with an apoapsis of 265.26 km and 574 m/s left. Science Jr. A took the Materials Study in space near Kerbin at 100,039 m, on the way up. An aiming burn of 175 m/s prograde moved the landing to the Grasslands, where the prediction had put it. The pod decoupler fired before the entry. The craft entered the atmosphere at 1,551 m/s at Y1 D13 04:57 and the two parachutes opened at 11,137 m and 384 m/s (7.5 g). The hottest part was the 1.25 m heat shield during the entry, at about 1,499 °C (2,730 °F, 1,772 K), 53.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage. No part was lost. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage.)
 

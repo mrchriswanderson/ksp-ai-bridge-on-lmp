@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D121 02:29"
 ---
 
-**KERBAL SPACE CENTER, Y1 D121 (Career 1 News)** [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) is back on Kerbin. The lander B3C6, flown by Senior Flight Director Jack G, splashed down at sea at Y1 D121 02:28, and the capsule was recovered at Y1 D121 02:29. It is the end of Career 1's [first crewed landing on the Mun](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/).
+**KERBAL SPACE CENTER, Y1 D121 (Career 1 News)** [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) is back on Kerbin. The lander B3C6, directed by Senior Flight Director Jack G, splashed down at sea at Y1 D121 02:28, and the capsule was recovered at Y1 D121 02:29. It is the end of Career 1's [first crewed landing on the Mun](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/).
 
 The pod came down under its parachutes, which were out at 17.3 km and fully open at 995 m, and came down at 4.2 m/s on the open canopies and 3.9 m/s at the water. The pilot is available again.
 
@@ -14,6 +14,6 @@ The recovery paid K$756 and +344.8 science: the surface sample alone was worth 1
 
 The flight ran from Y1 D118 03:02 to Y1 D121 02:29, with 13 time warps along the way. The program's science now stands at 482.2, enough for the next research.
 
-**What comes next.** Flight Director Margaret H flies Sat Probe 8 for a retrograde satellite orbit of Minmus. The program will look at the crew's levels after the flight and choose the next research.
+**What comes next.** Flight Director Margaret H directs Sat Probe 8 for a retrograde satellite orbit of Minmus. The program will look at the crew's levels after the flight and choose the next research.
 
 *Related:* [The first crewed Mun landing](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/) | [Step 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)

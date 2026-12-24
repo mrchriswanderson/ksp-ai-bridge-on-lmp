@@ -12,7 +12,7 @@ kerbin_date: "Y1 D13 05:29"
 | --- | --- |
 | Mission | Haul an RT-5 Flea above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds); test the 1.25 m heat shield landed |
 | Craft | Sounding Flight 1 (30 parts, 17.59 metric tons) |
-| Flown by | Margaret H, live sounding flight |
+| Directed by | Margaret H, live sounding flight |
 | Launched | [Y1 D13 05:29](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
 | Recovered | Y1 D13 05:41 |
 | Apex | 60.03 km |

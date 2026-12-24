@@ -12,7 +12,7 @@ kerbin_date: "Y1 D13 04:46"
 | --- | --- |
 | Mission | Step 11, new science and two part-test contracts |
 | Craft | [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) |
-| Flown by | Margaret H, live sounding flight |
+| Directed by | Margaret H, live sounding flight |
 | Launched | [Y1 D13 04:46](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
 | Recovered | Y1 D13 05:03 |
 | Apex | Apoapsis 265.26 km |

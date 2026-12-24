@@ -9,7 +9,7 @@ permalink: /careers/01/second-crewed-mun-landing/
 - **Flown:** yes, in a live flight: the whole profile flew again (orbit, transfer, capture, landing in a new region of the Mun, a spacewalk by jetpack, a flag, lift-off, return and splashdown) and the crew and craft were recovered
 - **Craft flown:** [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the same design as in [Step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), rolled out again (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard; rolled out and lifted off at Y1 D135 05:08, splashed down at Y1 D138 05:10 and recovered at Y1 D138 05:10
+- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard; rolled out and lifted off at Y1 D135 05:08, splashed down at Y1 D138 05:10 and recovered at Y1 D138 05:10
 - **Before this:** [Step 14: the first crewed Mun landing (B3C6)](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -17,7 +17,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Fly the proven crewed Mun profile a second time, with a crew member who has never flown, and land in a region of the Mun that nobody has visited. Step 14 was a first, so it went to the most experienced pilot. The program rule is that every flight after a first goes to the least-experienced astronaut: Valentina Kerman, a pilot at level 0 when the craft lifted off, was the only astronaut assigned. Jack G flew the craft from the ground.
+Fly the proven crewed Mun profile a second time, with a crew member who has never flown, and land in a region of the Mun that nobody has visited. Step 14 was a first, so it went to the most experienced pilot. The program rule is that every flight after a first goes to the least-experienced astronaut: Valentina Kerman, a pilot at level 0 when the craft lifted off, was the only astronaut assigned. Jack G directed the craft from the ground.
 
 The landing site was East Farside Crater on the far side of the Mun, at latitude 0, longitude -140. The standing rules for a site were: a region not visited before, a ground slope of at most 7 degrees, the Sun up at the arrival, a touchdown of at most 2 m/s, and the craft standing for 60 seconds. The crater met them all (predicted slope 4.2 degrees, Sun 32.2 degrees above the horizon at the arrival). The site lies only about 0.1 km off the ground track of the Mun orbit, so the de-orbit burn was 17.1 m/s, against 48 m/s at step 14.
 
@@ -58,7 +58,7 @@ Jack G alone, one live flight. After the roll-out, a flight plan (one `ksp_fligh
 
 ## Flight log, command by command
 
-MET is in seconds after lift-off of B3C6. Jack G's warps in this flight (20 on the server's record) moved the shared clock forward by 62,150 s in all, about 2.9 Kerbin days; the table groups the warps by stretch. The program ran one flight plan and no player takeover. Long warps are given as Kerbin time.
+MET is in seconds after lift-off of B3C6. Jack G's warps in this flight (20 on the server's record) moved the shared clock forward by 62,150 s in all, about 2.9 Kerbin days; the table groups the warps by stretch. The program ran one flight plan and no manual takeover. Long warps are given as Kerbin time.
 
 | MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ MET is in seconds after lift-off of B3C6. Jack G's warps in this flight (20 on t
 ## Mission results
 
 - **The profile:** every phase flew: orbit, transfer, capture, a landing 1 m from the aim in a region of the Mun not visited before, a spacewalk down by jetpack, a flag, lift-off to a 15 km orbit, return, an aimed one-pass entry, splashdown at sea and recovery.
-- **Valentina Kerman afterward:** level 1 from the player's reading, available for another flight. Valentina Kerman was a level 0 pilot at lift-off, so this flight also shows what a level 0 pilot can do in a pod with no probe core (see the findings below). See [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
+- **Valentina Kerman afterward:** level 1 from the Flight Director's reading, available for another flight. Valentina Kerman was a level 0 pilot at lift-off, so this flight also shows what a level 0 pilot can do in a pod with no probe core (see the findings below). See [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
 - **No first-time awards:** the landing, the surface walk and the flag were all earned at step 14 (see [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
 - **Contracts:** "Plant flag on the Mun" completed at Y1 D137 03:45 (+K$182,596, +16.19 reputation); "Science data from surface of the Mun" completed at the recovery at Y1 D138 05:10 (+K$49,887, +3 science, +6.56 reputation).
 - **Science:** 99.65 at lift-off, 446.79 after the recovery: +344.14 at recovery for seven results, plus +3 from the second contract. The six main results are the surface sample (120), the materials study (100), Mystery Goo (40), the temperature scan (32), the EVA report (32) and the crew report taken at East Farside Crater (20); the seventh, the recovery of a craft that had stood on the Mun, added 0.14 (a repeat of the step 14 recovery).

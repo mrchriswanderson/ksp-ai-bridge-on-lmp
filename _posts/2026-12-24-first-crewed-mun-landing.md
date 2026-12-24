@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D120 00:54"
 ---
 
-**KERBAL SPACE CENTER, Y1 D120 (Career 1 News)** [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) has landed on the Mun, stepped onto its surface and planted the flag. It is the first crewed landing of Career 1, flown by Senior Flight Director Jack G in the lander B3C6.
+**KERBAL SPACE CENTER, Y1 D120 (Career 1 News)** [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) has landed on the Mun, stepped onto its surface and planted the flag. It is the first crewed landing of Career 1, directed by Senior Flight Director Jack G in the lander B3C6.
 
 The lander touched down at Y1 D120 00:53 at latitude 0.94, longitude -30.36, at an elevation of 4,069 m, on a 6.4° slope. It came to rest 1 m from the chosen spot after a final descent at 1.5 m/s. Jebediah Kerman took the first step onto the Mun at Y1 D120 00:54, the first surface walk on the Mun, and planted the flag at Y1 D120 00:55. The flag is named "Kerbin Space Program Career 1 first crewed Mun landing". Both are world firsts for the program, and by the server's record each paid K$12,480, 1 science and 1.9 reputation.
 

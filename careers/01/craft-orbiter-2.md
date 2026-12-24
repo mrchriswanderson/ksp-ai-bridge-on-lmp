@@ -4,7 +4,7 @@ title: "Orbiter 2"
 permalink: /careers/01/crafts/orbiter-2/
 ---
 
-**Orbiter 2** was [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) with a reaction wheel in place of the Mystery Goo, built to reach [orbit](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying), de-orbit and come back, so that a round trip could be proven with no crew before any kerbal rides the same launcher. Flown by Flight Director Margaret H on Y1 D01, it reached orbit, flew the de-orbit burn and entry, and opened its parachute, but was lost at touchdown at 4.3 m/s under a fully open parachute.
+**Orbiter 2** was [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) with a reaction wheel in place of the Mystery Goo, built to reach [orbit](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying), de-orbit and come back, so that a round trip could be proven with no crew before any kerbal rides the same launcher. Directed by Flight Director Margaret H on Y1 D01, it reached orbit, flew the de-orbit burn and entry, and opened its parachute, but was lost at touchdown at 4.3 m/s under a fully open parachute.
 
 | Orbiter 2 | |
 | --- | --- |

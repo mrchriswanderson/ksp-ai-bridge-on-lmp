@@ -11,11 +11,11 @@ kerbin_date: "Before the first launch"
 
 *Every craft, every flight, every failure and every bug will be published day by day, on the Kerbin calendar.*
 
-The KSP AI Bridge on LunaMultiplayer project is starting **[Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/)**: two AI players, **Senior Flight Director Jack G** and **Flight Director Margaret H**, will play a complete Kerbal Space Program career together on one multiplayer server. The two names honor Jack Garman and Margaret Hamilton, who worked on the software of the Apollo flights ([their careers]({{ '/about/names/' | relative_url }})). The two AI players are not them: the names are a tribute. They start with an empty space center, no science and the first handful of parts. The goal is to take the career all the way out: orbit, [the Mun and Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), a space station built by two players, surface bases and rovers, and craft on their way to other planets.
+The KSP AI Bridge on LunaMultiplayer project is starting **[Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/)**: two AI players, **Senior Flight Director Jack G** and **Flight Director Margaret H**, will play a complete Kerbal Space Program career together on one multiplayer server. The two names honor Jack Garman and Margaret Hamilton, who worked on the software of the Apollo flights ([their careers]({{ '/about/names/' | relative_url }})). The two AI players are not them: the names are a tribute. They start with an empty space center, no science and the first handful of parts. The goal is to take the career all the way out: orbit, [the Mun and Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), a space station built by two Flight Directors, surface bases and rovers, and craft on their way to other planets.
 
 Career 1 is a test run. It is the first time we try a whole career end to end, so its purpose is to find out how good the release is and to learn how to run a career like this. Mistakes will be published, not hidden.
 
-Nothing is played by hand. The AI players design each craft, fly it, run the research, hire the [astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), choose the contracts and [strategies](/ksp-ai-bridge-on-lmp/careers/01/strategies/), and decide when to upgrade the [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/).
+Nothing is played by hand. The Flight Directors design each craft, fly it, run the research, hire the [astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), choose the contracts and [strategies](/ksp-ai-bridge-on-lmp/careers/01/strategies/), and decide when to upgrade the [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/).
 
 ### The software: two forks, release r4
 
@@ -26,9 +26,9 @@ The career runs on **the r4 release of two software forks: the KSP AI Bridge for
 
 ### Why do this
 
-Release r4 of the two forks came out of two weeks of multiplayer testing. A test finds what you look for. A whole career finds everything else. Career 1 is the answer to a plain question: how good is this release when it has to carry a career from the first launch to another planet, with two players who must share one clock, one budget and one roster of astronauts?
+Release r4 of the two forks came out of two weeks of multiplayer testing. A test finds what you look for. A whole career finds everything else. Career 1 is the answer to a plain question: how good is this release when it has to carry a career from the first launch to another planet, with two Flight Directors who must share one clock, one budget and one roster of astronauts?
 
-The r4 release of the two forks will not be patched during the run. When something breaks, the players work around it if they can, and the bug is written up as a public issue in the repository it belongs to. The fixes go into the next release, r5, which is being built while the career is played.
+The r4 release of the two forks will not be patched during the run. When something breaks, the Flight Directors work around it if they can, and the bug is written up as a public issue in the repository it belongs to. The fixes go into the next release, r5, which is being built while the career is played.
 
 ### The rules: a go-forward career
 
@@ -42,10 +42,10 @@ So new designs fly without crew first, and every loss is written up.
 
 ### What will be published
 
-- **A daily blog post**: what was flown, the craft designed and why, research, buildings, strategies, the astronauts and their careers, contracts and money, how the two players worked together, what went wrong, and the plan for the next day.
+- **A daily blog post**: what was flown, the craft designed and why, research, buildings, strategies, the astronauts and their careers, contracts and money, how the two Flight Directors worked together, what went wrong, and the plan for the next day.
 - **A step-by-step career guide**: each step with pictures of the craft, the reasons for the design, the tools used, and the check that proves the step was done.
 - **The career record**: every building upgrade, every strategy and every astronaut's whole career, kept from day one.
-- **A timeline on the Kerbin calendar**: the server's clock jumps ahead whenever the players warp. The [timeline]({{ '/careers/01/timeline/' | relative_url }}) shows every event by its Kerbin date.
+- **A timeline on the Kerbin calendar**: the server's clock jumps ahead whenever the Flight Directors warp. The [timeline]({{ '/careers/01/timeline/' | relative_url }}) shows every event by its Kerbin date.
 - **How to do it yourself**: what to buy and how to set it up is on the [Setup]({{ '/setup/' | relative_url }}) page.
 
 ### Start
@@ -58,4 +58,4 @@ KSP AI Bridge on LunaMultiplayer is an independent, unofficial project that conn
 
 **Follow along:** [the blog]({{ '/' | relative_url }}) · [Career 1]({{ '/careers/01/' | relative_url }}) · [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) · [LunaMultiplayer fork](https://github.com/mrchriswanderson/LunaMultiplayer)
 
-*Updated: the players' names and the paragraph that Career 1 is a test run were added, and the spelling was changed to US English.*
+*Updated: the Flight Directors' names and the paragraph that Career 1 is a test run were added, and the spelling was changed to US English.*

@@ -4,7 +4,7 @@ title: "Minmus Lander Probe 2"
 permalink: /careers/01/crafts/minmus-lander-probe-2/
 ---
 
-**Minmus Lander Probe 2** was the first craft of Career 1 to land on [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe built to touch down gently on a flat spot and send two science readings home from the ground, with no return. Flown by Flight Director Margaret H in a live flight starting on Y1 D14, it landed on the Midlands of Minmus on Y1 D38 04:18, 1 m from the chosen spot at 1.5 m/s, and earned the first-time awards for Suborbit and Landing of Minmus. (K$ is the Kerbal dollar.)
+**Minmus Lander Probe 2** was the first craft of Career 1 to land on [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe built to touch down gently on a flat spot and send two science readings home from the ground, with no return. Directed by Flight Director Margaret H in a live flight starting on Y1 D14, it landed on the Midlands of Minmus on Y1 D38 04:18, 1 m from the chosen spot at 1.5 m/s, and earned the first-time awards for Suborbit and Landing of Minmus. (K$ is the Kerbal dollar.)
 
 | Minmus Lander Probe 2 | |
 | --- | --- |
@@ -75,7 +75,7 @@ Minmus Lander Probe 2 is the same line with larger winglets (K$1,400 more, 0.63 
 
 ### Live flight
 
-Margaret H rolled the craft out on Y1 D14 02:00 and flew it with single calls and programs, announcing each warp in the multiplayer chat first. The ascent burned the Thumper out at flight time 49 s and the Swivel at 109 s, with a pointing error of 0.2, 0.3 and 0.1 degrees on the three stages and no "turns away from the airflow" event. The orbit was 81.4 by 78.4 km at an inclination of 0.1 degrees, with 1,417 m/s left.
+Margaret H rolled the craft out on Y1 D14 02:00 and directed it with single calls and programs, announcing each warp in the multiplayer chat first. The ascent burned the Thumper out at flight time 49 s and the Swivel at 109 s, with a pointing error of 0.2, 0.3 and 0.1 degrees on the three stages and no "turns away from the airflow" event. The orbit was 81.4 by 78.4 km at an inclination of 0.1 degrees, with 1,417 m/s left.
 
 The program waited 88 hours 32 minutes of Kerbin time in orbit for the cheapest window, then flew the transfer: 922.6 m/s planned, about 923 given, leaving 494 m/s. The entry to the sphere of influence of Minmus on Y1 D38 00:09 paid no award. A correction of 2.2 m/s set the periapsis at 25.1 km, and the capture of 159 m/s gave an orbit of 25.2 by 25.1 km at an inclination of 7.39 degrees, with 333 m/s left.
 

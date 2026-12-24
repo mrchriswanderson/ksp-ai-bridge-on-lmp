@@ -4,7 +4,7 @@ title: "TD-12 Test Sounding"
 permalink: /careers/01/crafts/td12-test-sounding/
 ---
 
-**TD-12 Test Sounding** was an uncrewed, 30-part [sounding flight](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying) craft built to stage a [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) between 140 and 150 km on a sub-orbital path, for a contract. Flown by Senior Flight Director Jack G on Y1 D05, it staged the decoupler at 146 km, completed the contract, landed under a symmetric pair of parachutes at 3.2 m/s and was recovered. It reused a flight profile already proven in a live flight, with the decoupler under test placed as the probe's own decoupler.
+**TD-12 Test Sounding** was an uncrewed, 30-part [sounding flight](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying) craft built to stage a [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) between 140 and 150 km on a sub-orbital path, for a contract. Directed by Senior Flight Director Jack G on Y1 D05, it staged the decoupler at 146 km, completed the contract, landed under a symmetric pair of parachutes at 3.2 m/s and was recovered. It reused a flight profile already proven in a live flight, with the decoupler under test placed as the probe's own decoupler.
 
 | TD-12 Test Sounding | |
 | --- | --- |
@@ -79,7 +79,7 @@ The craft needs a level 1 Launch Pad and a level 1 Vehicle Assembly Building (30
 
 ### Simulator
 
-The same two-plan flight was first flown in the simulator, on a separate save. The TD-12 was staged at 146 km and the craft landed at 3.3 m/s. The date and the player of that run are not recorded. The stack that carried the empty Thumper under the Swivel (for the dropped Thumper contract) tumbled, with the nose 93 degrees off the airflow at 80 seconds, and hit the ground at 137 seconds. A 1.5-metric-ton dead booster under the Swivel makes the stack unstable.
+The same two-plan flight was first flown in the simulator, on a separate save. The TD-12 was staged at 146 km and the craft landed at 3.3 m/s. The date and the Flight Director of that run are not recorded. The stack that carried the empty Thumper under the Swivel (for the dropped Thumper contract) tumbled, with the nose 93 degrees off the airflow at 80 seconds, and hit the ground at 137 seconds. A 1.5-metric-ton dead booster under the Swivel makes the stack unstable.
 
 ### Live flight
 

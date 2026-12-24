@@ -4,7 +4,7 @@ title: "Minmus Orbiter M3"
 permalink: /careers/01/crafts/minmus-orbiter-m3/
 ---
 
-**Minmus Orbiter M3** was the first craft of Career 1 to orbit [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe that sent two sets of science home, one from high above Minmus and one from a low orbit. Flown by Flight Director Margaret H in a live flight starting on Y1 D06, it entered an orbit of 25.04 by 24.99 km with 716 m/s of delta-v left and earned three first-time awards (flyby, science and orbit of Minmus). It was chosen over the earlier designs M and M2, which are described on the step page. (K$ is the Kerbal dollar.)
+**Minmus Orbiter M3** was the first craft of Career 1 to orbit [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe that sent two sets of science home, one from high above Minmus and one from a low orbit. Directed by Flight Director Margaret H in a live flight starting on Y1 D06, it entered an orbit of 25.04 by 24.99 km with 716 m/s of delta-v left and earned three first-time awards (flyby, science and orbit of Minmus). It was chosen over the earlier designs M and M2, which are described on the step page. (K$ is the Kerbal dollar.)
 
 | Minmus Orbiter M3 | |
 | --- | --- |
@@ -88,7 +88,7 @@ The simulator shows no science values, so those were read in the live flight bef
 
 ### Live flight
 
-Margaret H flew M3 alone, starting on Y1 D06. The craft was not in the career server's craft library, because the simulator keeps its own saves, so it was rebuilt in the server's Vehicle Assembly Building from the practice craft's part layout (11 build calls, about two minutes). It was rolled out at Y1 D06 03:28 and lifted off at Y1 D06 03:28. The ascent program reached an orbit of 80.4 by 78.5 km at an inclination of 0.17 degrees, with 1,808 m/s left.
+Margaret H directed M3 alone, starting on Y1 D06. The craft was not in the career server's craft library, because the simulator keeps its own saves, so it was rebuilt in the server's Vehicle Assembly Building from the practice craft's part layout (11 build calls, about two minutes). It was rolled out at Y1 D06 03:28 and lifted off at Y1 D06 03:28. The ascent program reached an orbit of 80.4 by 78.5 km at an inclination of 0.17 degrees, with 1,808 m/s left.
 
 The transfer burn of 921.8 m/s, aimed at a Minmus periapsis of 25 km, was followed by a warp of 38 hours 29 minutes of Kerbin time in 14 seconds. The probe entered Minmus's sphere of influence at Y1 D13 01:39, earning the first-time award for the flyby of Minmus. There the periapsis read 22.1 km, and a second correction of 0.35 m/s brought it to 25 km. The first set of science was sent from high above the Lowlands (about 2,007 to 2,040 km): Materials Study +21.9 and Temperature Scan +10.0 at Y1 D13 01:49, with the first-time award for science at Minmus.
 

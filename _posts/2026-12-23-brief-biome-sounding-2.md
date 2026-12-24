@@ -12,7 +12,7 @@ kerbin_date: "Y1 D14 00:42"
 | --- | --- |
 | Mission | Land on the Highlands for new readings |
 | Craft | Biome Sounding 2 (30 parts, 16.095 metric tons) |
-| Flown by | Margaret H, live sounding flight |
+| Directed by | Margaret H, live sounding flight |
 | Launched | [Y1 D14 00:42](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
 | Recovered | Y1 D14 01:00 |
 | Apex | Not recorded; the plan cut off above 265,000 m |

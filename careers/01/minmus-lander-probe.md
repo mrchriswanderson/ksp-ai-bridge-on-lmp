@@ -9,13 +9,13 @@ permalink: /careers/01/minmus-lander-probe/
 - **Flown:** Y1 D38 04:18, success: landed on Minmus 1 m from the chosen spot at 1.5 m/s, two readings sent, two first-time awards (Suborbit and Landing of Minmus), +K$63,800, +9 reputation
 - **Craft flown:** [Minmus Lander Probe 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Flight Director Margaret H, in a live flight, Y1 D14 02:00 to Y1 D39 01:29; the flight itself: lift-off Y1 D14 02:00, landing Y1 D38 04:18
+- **Directed by:** Flight Director Margaret H, in a live flight, Y1 D14 02:00 to Y1 D39 01:29; the flight itself: lift-off Y1 D14 02:00, landing Y1 D38 04:18
 - **Before this:** [Step 11: the second science sounding](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are read from the mission clock in the flight record. A warp moves the Kerbin clock far faster: this flight took about 25 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are read from the mission clock in the flight record. A warp moves the Kerbin clock far faster: this flight took about 25 Kerbin days. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -153,7 +153,7 @@ MET is in seconds after lift-off. This flight ran programs and single calls, wit
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (this probe stays on Minmus, so nothing comes back).
+Every change of funds the server recorded for this flight, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (this probe stays on Minmus, so nothing comes back).
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
@@ -177,7 +177,7 @@ Both awards were paid once.
 
 - **The rehearsed site was out of reach.** The cheapest transfer window gives an equatorial orbit at Minmus, and the Greater Flats lie at latitude -32.6, away from the track: the plane turn alone cost 56 m/s. The gate caught it before any fuel was spent on the descent. The lesson: rehearse the landing in the same transfer window as the live flight, or choose the site under the track.
 - **A daylight landing is not a clear link.** `can_transmit` was false at touchdown: Kerbin was below the horizon at longitude 160. The view of Kerbin comes round with Minmus's rotation (about 11 hours); two warps of 3,100 and 7,100 seconds of Kerbin time brought it. Read `ksp_comms` before planning the sends, or choose a spot under Kerbin.
-- **One rule was broken: the charge floor.** The program asks for at least 20 units of charge at the end. Margaret H did not read the charge cost of each send first. The Materials Study cost about 60 units and the Temperature Scan about 146 (149.3 to 3.4), far more than expected. Nothing failed: the probe sits at rest on the ground, in night, and recharges by its panels at sunrise (about 12,500 s of Kerbin time). The player reported the breach. The lesson: ask the tool what a send costs (the "needs about N units" reply) and send one reading per sunrise if the charge is short.
+- **One rule was broken: the charge floor.** The program asks for at least 20 units of charge at the end. Margaret H did not read the charge cost of each send first. The Materials Study cost about 60 units and the Temperature Scan about 146 (149.3 to 3.4), far more than expected. Nothing failed: the probe sits at rest on the ground, in night, and recharges by its panels at sunrise (about 12,500 s of Kerbin time). The Flight Director reported the breach. The lesson: ask the tool what a send costs (the "needs about N units" reply) and send one reading per sunrise if the charge is short.
 - **The situation flickered after each warp on the ground.** Right after a warp the readout showed "sub-orbital" for 1 to 3 seconds, then "landed" again. It paid no second Suborbit award: no funds, science or reputation changed.
 - **Every warp stops 60 seconds before a shared alarm.** Each `ksp_execute_node` with warp therefore needs a short wait more. Alarms were set before each burn on the career server's shared clock.
 - **[R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) did not recur.** In step 10b the flyby award was paid twice. Here the two first-time awards were each paid once, as the server's record shows.

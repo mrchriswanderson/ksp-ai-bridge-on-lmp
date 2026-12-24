@@ -4,7 +4,7 @@ title: "Science Hop 1"
 permalink: /careers/01/crafts/science-hop-1/
 ---
 
-**Science Hop 1** was the first science rocket of Career 1: [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) changed to carry a science instrument. An uncrewed three-booster stack, it climbed to 32,319 meters, took readings in the upper atmosphere and brought the probe home to be recovered with the data. Flown by Senior Flight Director Jack G on Y1 D01, it landed at 0.6 m/s and brought in 33.3 science from the recovered readings. Funds on this page are in K$, the Kerbal dollar.
+**Science Hop 1** was the first science rocket of Career 1: [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) changed to carry a science instrument. An uncrewed three-booster stack, it climbed to 32,319 meters, took readings in the upper atmosphere and brought the probe home to be recovered with the data. Directed by Senior Flight Director Jack G on Y1 D01, it landed at 0.6 m/s and brought in 33.3 science from the recovered readings. Funds on this page are in K$, the Kerbal dollar.
 
 | Science Hop 1 | |
 | --- | --- |
@@ -66,7 +66,7 @@ That makes 30 parts and 7.49 metric tons. The main Hammer carries 9 fins instead
 
 ### Simulator
 
-A practice run in the simulator, whose date, player and number of runs are not recorded, showed that the decoupler destroyed three of the eight fins on the main Hammer, so the fin count was raised to 9.
+A practice run in the simulator, whose date, Flight Director and number of runs are not recorded, showed that the decoupler destroyed three of the eight fins on the main Hammer, so the fin count was raised to 9.
 
 ### Live flight
 

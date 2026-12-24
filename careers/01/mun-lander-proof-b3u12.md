@@ -9,11 +9,11 @@ permalink: /careers/01/mun-lander-proof-b3u12/
 - **Flown:** yes, success: the whole profile flew (Mun landing on a 7.6 degree slope, lift-off, return and an aimed splashdown at sea) with every bar met, and the craft was recovered
 - **Craft flown:** [B3U12, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/), the uncrewed twin of the crewed lander B3C6 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight; rolled out at Y1 D109 01:54 and recovered at Y1 D114 04:27
+- **Directed by:** Senior Flight Director Jack G, in a live flight; rolled out at Y1 D109 01:54 and recovered at Y1 D114 04:27
 - **Before this:** [Step 12: the uncrewed Mun lander proof (B3U4)](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/), the first uncrewed proof, after which the lander was redesigned
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D109 01:54: year 1, day 109, 01:54 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). This flight took about 5 Kerbin days and 2 hours 30 minutes on the Kerbin clock, most of it warping and waiting on the shared clock. A Kerbin date in a flight log is the flying player's own clock. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs. Because the shared clock was moved forward and the craft was warped, MET runs far beyond the 637 seconds of the climb.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D109 01:54: year 1, day 109, 01:54 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). This flight took about 5 Kerbin days and 2 hours 30 minutes on the Kerbin clock, most of it warping and waiting on the shared clock. A Kerbin date in a flight log is the directing Flight Director's own clock. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs. Because the shared clock was moved forward and the craft was warped, MET runs far beyond the 637 seconds of the climb.
 
 ## Mission objective
 
@@ -21,7 +21,7 @@ Prove again, with no one aboard, the whole profile that the crewed Mun lander B3
 
 Jack G chose the landing spot at latitude 0.98, longitude -30.36, about 8.1 km off the orbit's ground track, where the terrain tool and the landing read a slope of 7.5 and 7.6 degrees. A slope between 5 and 8 degrees was wanted, steep enough to test the new legs.
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted for this flight, and no world first was awarded: B3U4 had already earned the Mun firsts, so the funds below are the roll-out, the recovery and other players' contracts that were paid while the flight ran.
+(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted for this flight, and no world first was awarded: B3U4 had already earned the Mun firsts, so the funds below are the roll-out, the recovery and other Flight Directors' contracts that were paid while the flight ran.
 
 ## The vehicle, and why
 
@@ -56,14 +56,14 @@ The probe core is the OKTO, as in step 12: it was set to hibernate before every 
 
 ## Flight profile
 
-Jack G alone, one live flight. After the roll-out, a flight plan (one `ksp_flight_plan`, four steps) handled the launch escape system; everything else was flown by the bridge's programs and single tool calls. Before the launch the pad check read the clock as in step with the other players and the last clock jump 40 s old.
+Jack G alone, one live flight. After the roll-out, a flight plan (one `ksp_flight_plan`, four steps) handled the launch escape system; everything else was flown by the bridge's programs and single tool calls. Before the launch the pad check read the clock as in step with the other Flight Directors and the last clock jump 40 s old.
 
 | Phase | What happened |
 | --- | --- |
 | Launch | `ksp_launch` uncrewed, with the ascent program to 80 km. Lift-off thrust-to-weight 1.74. Escape-system limiter set to 65 % at 200 m (flight time 5.2 s), read back as 65 |
 | Climb | Nose off the airflow at most 9.6 degrees, no tumble. [Heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature): 64.0 % of the limit of the hottest part (from the percentage; the part's temperature was not recorded), under the 85 % bar. The four Thumpers burned out at 42 s and were dropped by the ascent program. Escape system jettisoned at 30 km (flight time 134 s) by the plan, and the ascent kept running |
 | Orbit | 79.8 by 78.5 km, inclination 0.09 degrees, 4,038 m/s left (bar 3,177) |
-| Wait | The craft stayed in this orbit while another player's satellite flew its own burns; the shared clock was moved forward six times in all (see the log) |
+| Wait | The craft stayed in this orbit while another Flight Director's satellite flew its own burns; the shared clock was moved forward six times in all (see the log) |
 | Transfer | Node of 857.5 m/s (870.3 flown), then a warp to the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). Planned Mun periapsis 20.1 km, 42.9 km on arrival (bar: at least 10) |
 | Capture | 270.1 m/s into a Mun orbit of 42.9 by 42.8 km, inclination 2.19 degrees |
 | Gate | 2,897 m/s left against a bar of 2,062 (1.15 times the 774 m/s landing need, the 677 m/s ascent and the 342 m/s return): passed |
@@ -75,7 +75,7 @@ Jack G alone, one live flight. After the roll-out, a flight plan (one `ksp_fligh
 
 ## Flight log, command by command
 
-MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and no player takeover.
+MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and no manual takeover.
 
 | MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
@@ -90,10 +90,10 @@ MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and 
 | 296 to 585 | Warps | 3 times (physics) twice, then 50 times: about 5 min of Kerbin time | Y1 D109 01:59 to Y1 D109 02:04 |
 | 637 | Program ended | Ascent finished: 79.8 by 78.5 km, inclination 0.09 degrees | Y1 D109 02:05 |
 | 5,854 | Shared clock | Moved forward 5,062 s to the newest time | Y1 D109 03:32 |
-| 7,522 | Shared clock | Moved forward 1,470 s (the other player warped); then 313 s at MET 7,839 | Y1 D109 04:00 |
-| 28,449 | Shared clock | Moved forward 20,587 s (the other player warped) | Y1 D110 03:49 |
-| 33,989 | Shared clock | Moved forward 5,524 s (the other player warped) | Y1 D110 05:21 |
-| 34,653 | Program: execute maneuver node | Transfer node of 857.5 m/s, 1,900 s ahead; no warp (the other player's flights held the shared warp) | Y1 D110 05:32 |
+| 7,522 | Shared clock | Moved forward 1,470 s (the other Flight Director warped); then 313 s at MET 7,839 | Y1 D109 04:00 |
+| 28,449 | Shared clock | Moved forward 20,587 s (the other Flight Director warped) | Y1 D110 03:49 |
+| 33,989 | Shared clock | Moved forward 5,524 s (the other Flight Director warped) | Y1 D110 05:21 |
+| 34,653 | Program: execute maneuver node | Transfer node of 857.5 m/s, 1,900 s ahead; no warp (the other Flight Director's flights held the shared warp) | Y1 D110 05:32 |
 | 36,458 to 36,643 | Burn | Long burn of about 180 s. Done: 870.3 m/s given, 0.099 m/s residual. Orbit 11,390 by 79.5 km, inclination 0.09 degrees | Y1 D111 00:02 to Y1 D111 00:05 |
 | 37,976 | Shared clock | Moved forward 1,332 s | Y1 D111 00:27 |
 | 37,985 to 63,401 | Warp | 10,000 times, about 25,400 s (1 day 1 h 4 min) of Kerbin time | Y1 D111 00:28 to Y1 D112 01:31 |
@@ -133,8 +133,8 @@ MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and 
 
 - **The profile:** every phase flew: orbit, transfer, capture, Mun landing 1 m from the aim, lift-off to a 15 km orbit, return, aimed splashdown at sea and recovery.
 - **World firsts:** none. The landing and the return were paid to B3U4 in step 12; see [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds).
-- **Science:** 85.3 at the roll-out, 114.3 after the recovery: +5 at recovery and +24 from other players' contracts (+9, +6 and +3 at Y1 D110 05:26, then +6 at Y1 D114 04:21).
-- **Reputation:** 289.2 before, 319.1 after (+29.9), all of it from other players' contracts (+9.1, +4.9 and +15.9); the flight earned none of its own.
+- **Science:** 85.3 at the roll-out, 114.3 after the recovery: +5 at recovery and +24 from other Flight Directors' contracts (+9, +6 and +3 at Y1 D110 05:26, then +6 at Y1 D114 04:21).
+- **Reputation:** 289.2 before, 319.1 after (+29.9), all of it from other Flight Directors' contracts (+9.1, +4.9 and +15.9); the flight earned none of its own.
 - **Delta-v left:** 2,088 m/s after the landing, 975 m/s after the ascent, 650 m/s before the entry (22 % of the 2,888 m/s need; bar: at least 10 %).
 - **Electric charge:** the pod and the OKTO read 50 and 10 units (full) at the stand; the pod held 33.7 of 60 units at splashdown, so control lasted to the end.
 - **Heat at entry:** the hottest reading was the heat shield skin at 62.6 % of its 3,300 K limit: 2,066 K = 1,793 °C = 3,259 °F, a direct reading. The limit is 3,300 K = 3,027 °C = 5,480 °F. The ablator was 156.6 of 200 units at the end. The OKTO read 25.7 % of its limit later in the entry (from the percentage). No part that stayed with the craft passed 80 %, under the 85 % bar.
@@ -143,20 +143,20 @@ MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and 
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The lines marked "other player" were paid to the shared program by the other player's contracts or changes while this flight ran; they are not earnings of this flight.
+Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The lines marked "other Flight Director" were paid to the shared program by the other Flight Director's contracts or changes while this flight ran; they are not earnings of this flight.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Rolling B3U12 out to the pad | -K$37,816 | Y1 D109 01:54 |
-| Other player: contract "Position satellite in a specific orbit of Kerbin" accepted | +K$44,100 | Y1 D109 03:35 |
-| Other player: contract "Position satellite in a specific orbit of The Mun" accepted | +K$55,566 | Y1 D109 03:35 |
-| Other player: contract "Position satellite in a polar orbit of The Mun" completed | +K$94,048 | Y1 D110 05:26 |
-| Other player: contract "Science data from space around The Mun" completed | +K$37,400 | Y1 D110 05:26 |
-| Other player: Sat Probe 6 rolled out to the pad | -K$20,985 | Y1 D110 05:28 |
-| Other player: contract "Position satellite in a specific orbit of Kerbin" completed | +K$124,307 | Y1 D114 04:21 |
+| Other Flight Director: contract "Position satellite in a specific orbit of Kerbin" accepted | +K$44,100 | Y1 D109 03:35 |
+| Other Flight Director: contract "Position satellite in a specific orbit of The Mun" accepted | +K$55,566 | Y1 D109 03:35 |
+| Other Flight Director: contract "Position satellite in a polar orbit of The Mun" completed | +K$94,048 | Y1 D110 05:26 |
+| Other Flight Director: contract "Science data from space around The Mun" completed | +K$37,400 | Y1 D110 05:26 |
+| Other Flight Director: Sat Probe 6 rolled out to the pad | -K$20,985 | Y1 D110 05:28 |
+| Other Flight Director: contract "Position satellite in a specific orbit of Kerbin" completed | +K$124,307 | Y1 D114 04:21 |
 | Recovery of B3U12 | +K$1,684 | Y1 D114 04:27 |
 | **Net of this flight (roll-out and recovery)** | **-K$36,132** | |
-| **Net of the other player's lines** | **+K$334,436** | |
+| **Net of the other Flight Director's lines** | **+K$334,436** | |
 
 Funds were K$1,195,054 before the roll-out, K$1,157,238 after it and K$1,493,358 after the recovery. The warps changed nothing by themselves: every change above arrived with a contract or the recovery.
 
@@ -171,7 +171,7 @@ The simulator also corrected an earlier habit. Entry tests that were started on 
 - **The fix held.** The descent stage stayed attached all the way down, the landing was 1 m from the aim at 1.5 m/s on a steeper slope than B3U4's 2 degrees, the first contact was a leg and not the engine bell, and the craft stood for 60 s with all 33 parts. The stage was then released by one `ksp_control stage`, as designed: 22 parts stayed on the Mun and the return stage reached a 15.6 by 14.0 km orbit with 975 m/s left.
 - **The craft was never near the Mun at the planned periapsis.** The planned periapsis was 20.1 km and the craft arrived at 42.9 km, so the capture orbit was 42.9 by 42.8 km instead of the 26 to 30 km of the simulator runs. The bar (at least 10 km) was met and the gate had 2,897 m/s against 2,062, so the landing took 760 m/s instead of about 745; the cause of the higher arrival was not read in the records.
 - **The transfer burn gave more than planned.** The node was 857.5 m/s and the burn gave 870.3, because the long burn (about 180 s) also ends when the orbit reaches the planned energy; the 0.099 m/s residual shows the program stopped on its target.
-- **The shared clock was moved forward six times,** by 5,062, 1,470, 313, 20,587, 5,524 and 1,332 s (34,288 s in all, 1 Kerbin day 3 h 31 min), mostly by the other player's warps while the craft waited in orbit. Each time the flight record said to re-read the craft, targets and plans; the transfer node, the capture and the later nodes were re-read and flown as planned. Waiting for the other player's flights to clear the warp is why the transfer was flown without a warp.
+- **The shared clock was moved forward six times,** by 5,062, 1,470, 313, 20,587, 5,524 and 1,332 s (34,288 s in all, 1 Kerbin day 3 h 31 min), mostly by the other Flight Director's warps while the craft waited in orbit. Each time the flight record said to re-read the craft, targets and plans; the transfer node, the capture and the later nodes were re-read and flown as planned. Waiting for the other Flight Director's flights to clear the warp is why the transfer was flown without a warp.
 - **Alarms and warp turns worked for Jack G.** The shared clock named Jack G in each warp turn, the alarm "B3U12 burn" was set before every burn, and each warp stopped 60 s before an alarm.
 - **Five booster pieces were destroyed** shortly after the Thumpers were dropped (51 to 71 m from the craft, 1.2 to 1.5 s after the staging); the flight data gave no cause. The climb was not affected: nose-off at most 9.6 degrees.
 - **A steering note in the climb.** The flight data put the air's push 2.89 m ahead of the center of mass at Mach 0.76 (the craft is unstable there), against 2.65 m in the build estimate. The ascent held within 9.6 degrees, with no tumble.

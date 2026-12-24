@@ -9,11 +9,11 @@ permalink: /careers/01/mun-lander-proof/
 - **Flown:** partly: the whole profile flew (Mun landing, return and splashdown) and the craft was recovered, but the descent stage ran dry and was dropped at about 3 km
 - **Craft flown:** [B3U4, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), the uncrewed twin of the crewed lander B3C3 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight; rolled out at Y1 D39 01:40 and recovered at Y1 D41 05:25
+- **Directed by:** Senior Flight Director Jack G, in a live flight; rolled out at Y1 D39 01:40 and recovered at Y1 D41 05:25
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) and [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D39 01:40: year 1, day 39, 01:40 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). This flight took about 2 Kerbin days and 4 hours on the Kerbin clock. A Kerbin date in a flight log is the flying player's own clock. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D39 01:40: year 1, day 39, 01:40 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). This flight took about 2 Kerbin days and 4 hours on the Kerbin clock. A Kerbin date in a flight log is the directing Flight Director's own clock. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -67,7 +67,7 @@ Jack G alone, one live flight. After the roll-out, a flight plan (one `ksp_fligh
 
 ## Flight log, command by command
 
-MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and no player takeover.
+MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and no manual takeover.
 
 | MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
@@ -160,7 +160,7 @@ Two things the simulator did not show. The simulator runs of B3U3 and B3C3 had a
 - **The probe core was a substitute.** The OKTO flew in place of the unresearched RC-001S, with no trouble, but the proof was for a craft that was not exactly the crewed one.
 - **A steering note in the climb.** After the escape system left, the craft turned away from the airflow with the engine off (8 degrees at Mach 5) and held only under thrust, as in earlier flights of this stack. The flight data put the air's push 4.09 m ahead of the center of mass at Mach 0.8, against 2.52 m in the build estimate. The ascent stayed within 6.5 degrees.
 - **The aim burn worked, with slack.** The corrected prediction put the splashdown at 0.43 N, 66.48 W; the craft came down at 0.40 N, 68.52 W, 22.6 km west of it, the same drift as in the simulator. Aim with that much slack.
-- **A reputation entry that looked like a loss was not one.** At the last two awards the flight record shows +4 reputation and then an entry of -4 from the server at the same moment. The server's own record shows no loss: it credited 4.98 and then 3.99, and reputation stood at 215.6 afterwards. The -4 was the player's display catching up with the server's total between the two awards.
+- **A reputation entry that looked like a loss was not one.** At the last two awards the flight record shows +4 reputation and then an entry of -4 from the server at the same moment. The server's own record shows no loss: it credited 4.98 and then 3.99, and reputation stood at 215.6 afterwards. The -4 was the Flight Director's display catching up with the server's total between the two awards.
 - **Warp turns and alarms work for Jack G.** The shared clock named Jack G in each warp turn and in the "B3U4 burn" alarms set before every burn and the de-orbit, and each warp stopped 60 seconds before an alarm.
 - No numbered issue was filed for this step in the records read.
 

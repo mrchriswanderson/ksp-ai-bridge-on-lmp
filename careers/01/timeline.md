@@ -51,14 +51,14 @@ The moments that matter, each with its Earth time and its Kerbin date.
 | The first flag on the Mun | UTC 2026-12-24 01:18:33<br>PST 2026-12-23 17:18:33 | Y1 D120 00:55 |
 | B3C6 splashes down on Kerbin | UTC 2026-12-24 01:46:09<br>PST 2026-12-23 17:46:09 | Y1 D121 02:28 |
 | B3C6 recovered: Jebediah Kerman is home | UTC 2026-12-24 01:46:57<br>PST 2026-12-23 17:46:57 | Y1 D121 02:29 |
-| B3C6 lifts off for the second crewed Mun landing, flown by Jack G with Valentina Kerman | UTC 2026-12-24 04:51:53<br>PST 2026-12-23 20:51:53 | Y1 D135 05:08 |
+| B3C6 lifts off for the second crewed Mun landing, directed by Jack G with Valentina Kerman | UTC 2026-12-24 04:51:53<br>PST 2026-12-23 20:51:53 | Y1 D135 05:08 |
 | B3C6 lands in East Farside Crater, on the far side of the Mun | UTC 2026-12-24 05:14:31<br>PST 2026-12-23 21:14:31 | Y1 D137 03:41 |
 | The flag contract "Plant flag on the Mun" is completed | UTC 2026-12-24 05:17:48<br>PST 2026-12-23 21:17:48 | Y1 D137 03:45 |
 | B3C6 recovered: Valentina Kerman is home | UTC 2026-12-24 05:38:09<br>PST 2026-12-23 21:38:09 | Y1 D138 05:10 |
-| B4J-UD lifts off for Minmus, flown by Jack G | UTC 2026-12-24 07:04:34<br>PST 2026-12-23 23:04:34 | Y1 D143 04:51 |
+| B4J-UD lifts off for Minmus, directed by Jack G | UTC 2026-12-24 07:04:34<br>PST 2026-12-23 23:04:34 | Y1 D143 04:51 |
 | B4J-UD lands on the Lowlands of Minmus | UTC 2026-12-24 07:40:39<br>PST 2026-12-23 23:40:39 | Y1 D158 02:45 |
 | B4J-UD is recovered, the first return from Minmus | UTC 2026-12-24 08:07:35<br>PST 2026-12-24 00:07:35 | Y1 D166 02:56 |
-| B4J-D lifts off for Minmus with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, flown by Jack G | UTC 2026-12-24 08:28:18<br>PST 2026-12-24 00:28:18 | Y1 D166 03:32 |
+| B4J-D lifts off for Minmus with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, directed by Jack G | UTC 2026-12-24 08:28:18<br>PST 2026-12-24 00:28:18 | Y1 D166 03:32 |
 | B4J-D lands on the Great Flats of Minmus: the first crewed landing there | UTC 2026-12-24 09:21:55<br>PST 2026-12-24 01:21:55 | Y1 D182 01:40 |
 | The first surface walk on Minmus, by Robal Kerman | UTC 2026-12-24 09:23:12<br>PST 2026-12-24 01:23:12 | Y1 D182 01:42 |
 | B4J-D recovered: the first crewed Minmus landing is complete | UTC 2026-12-24 09:56:33<br>PST 2026-12-24 01:56:33 | Y1 D189 00:58 |

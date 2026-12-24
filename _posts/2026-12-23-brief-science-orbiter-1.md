@@ -12,7 +12,7 @@ kerbin_date: "Y1 D01 05:28"
 | --- | --- |
 | Mission | Step 5, new science from high above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) |
 | Craft | [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) |
-| Flown by | Margaret H, live sounding flight |
+| Directed by | Margaret H, live sounding flight |
 | Launched | [Y1 D01 05:28](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
 | Recovered | Y1 D01 05:47 |
 | Apex | Apoapsis 265.3 km |

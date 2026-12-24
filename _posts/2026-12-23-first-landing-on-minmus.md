@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D38 04:18"
 ---
 
-**KERBAL SPACE CENTER, Y1 D38 (Career 1 News)** Minmus Lander Probe 2, an uncrewed probe flown by Flight Director Margaret H, landed on [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at [Y1 D38 04:18](/ksp-ai-bridge-on-lmp/careers/01/timeline/), the [first landing on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) in [Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/). It touched down on the Midlands at latitude 0, longitude 160, at 1.5 m/s and 1 m from the chosen spot.
+**KERBAL SPACE CENTER, Y1 D38 (Career 1 News)** Minmus Lander Probe 2, an uncrewed probe directed by Flight Director Margaret H, landed on [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at [Y1 D38 04:18](/ksp-ai-bridge-on-lmp/careers/01/timeline/), the [first landing on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) in [Career 1](/ksp-ai-bridge-on-lmp/careers/01/program/). It touched down on the Midlands at latitude 0, longitude 160, at 1.5 m/s and 1 m from the chosen spot.
 
 The probe had launched at Y1 D14 02:00 and first entered a 25.1 km polar orbit of Minmus. It landed with 96 m/s of delta-v left.
 

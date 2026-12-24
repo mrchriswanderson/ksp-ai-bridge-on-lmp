@@ -9,11 +9,11 @@ permalink: /careers/01/flea-hop/
 - **Flown:** Y1 D01, success: recovered, 2 contracts completed
 - **Craft flown:** [Flea Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)
-- **Flown by:** Senior Flight Director Jack G, in a live flight, Y1 D01 01:00 to Y1 D01 01:11
+- **Directed by:** Senior Flight Director Jack G, in a live flight, Y1 D01 01:00 to Y1 D01 01:11
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -87,16 +87,16 @@ The table above is the whole craft: six parts.
 
 In the live flight, in order:
 
-1. Join. The status read-out gave: bridge r4 (d40ce28), tools 4ed3bd4379fa, LMP client and server both 0.30.0r4, no version warning, mod control on with 548 allowed parts, crew respawn off. Funds K$28,360 (K$25,000 plus the K$3,360 the other player's two contract advances paid), science 0, reputation 0. The two contracts were already accepted.
+1. Join. The status read-out gave: bridge r4 (d40ce28), tools 4ed3bd4379fa, LMP client and server both 0.30.0r4, no version warning, mod control on with 548 allowed parts, crew respawn off. Funds K$28,360 (K$25,000 plus the K$3,360 the other Flight Director's two contract advances paid), science 0, reputation 0. The two contracts were already accepted.
 2. `ksp_multiplayer parts` on the craft: ok, no refused parts. Mod control is on, so a craft with a part the server does not allow cannot launch.
 3. Build the craft in the Vehicle Assembly Building with `ksp_build`. The check before launch passed (6 parts against a limit of 30, 2.59 metric tons against 18).
 4. Set the Flea thrust to 40 % and the parachute deploy altitude to 5,000 m in the editor. Read both back on the pad: the parachute reads "Safe".
-5. Tell the other player in the multiplayer chat that a launch is coming and ask for no warps.
+5. Tell the other Flight Director in the multiplayer chat that a launch is coming and ask for no warps.
 6. `ksp_launch` with the pilot Jebediah (a pilot, because the stability assist needs one).
 7. Run the science on the pad: Crew Report and one Goo sample. Stage the Flea. The contract "Launch our first vessel!" completes at lift-off.
 8. The burn lasts 22 seconds, the climb is held straight by the stability assist, and the apex is 9,841 m at 54 seconds. Run the third Goo "while flying" at the apex.
 9. Stage the parachute at the apex (the half-open parachute is at 34 m/s). It opens fully at 5,057 m at 208 m/s, and is fully open at about 4,000 m above ground.
-10. Land (about 6.6 to 7 m/s) on land by the launch pad. Run the last Goo sample "landed" (Kerbin's Shores). The descent takes 10 minutes, because a server does not allow warping to be used to skip it, so the other player stays still meanwhile.
+10. Land (about 6.6 to 7 m/s) on land by the launch pad. Run the last Goo sample "landed" (Kerbin's Shores). The descent takes 10 minutes, because a server does not allow warping to be used to skip it, so the other Flight Director stays still meanwhile.
 11. `ksp_flight_save` with the recover action. The pilot is back at the Space Center, and the second contract completes.
 12. Research: spend the science, see "Mission results" below.
 

@@ -9,7 +9,7 @@ permalink: /careers/01/first-crewed-mun-landing/
 - **Flown:** yes, in a live flight: the whole profile flew (orbit, transfer, capture, landing, surface walk, flag, lift-off, return and splashdown) and the crew and craft were recovered
 - **Craft flown:** [B3C6, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed twin of the uncrewed lander B3U12, proved in [Step 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard; rolled out and lifted off at Y1 D118 03:02, splashed down at Y1 D121 02:28 and recovered at Y1 D121 02:29
+- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard; rolled out and lifted off at Y1 D118 03:02, splashed down at Y1 D121 02:28 and recovered at Y1 D121 02:29
 - **Before this:** [Step 13: the second uncrewed Mun lander proof (B3U12)](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -17,7 +17,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Put a crew on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) and bring it home: climb to orbit, transfer, capture, land on a checked spot, step out, plant a flag, bring the science home, lift off, return and land at sea under parachutes. The program rule is that a first of its kind goes to the most experienced pilot, so Jack G flew with Jebediah Kerman aboard.
+Put a crew on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) and bring it home: climb to orbit, transfer, capture, land on a checked spot, step out, plant a flag, bring the science home, lift off, return and land at sea under parachutes. The program rule is that a first of its kind goes to the most experienced pilot, so Jack G directed the flight with Jebediah Kerman aboard.
 
 Before the build, the [Astronaut Complex](/ksp-ai-bridge-on-lmp/careers/01/buildings/) and Research and Development were raised to level 2 (spacewalks and flags away from Kerbin need the first; surface samples need the second) and four astronauts were hired. See [the four astronauts hired](/ksp-ai-bridge-on-lmp/news/four-astronauts-hired/) and [all astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/).
 
@@ -41,7 +41,7 @@ By the craft file the 59 parts are:
 | Two Rockomax X200-32 tanks, two RE-I5 "Skipper" engines, two adapters, a TD-25 decoupler | The first climb stages |
 | Four BACC "Thumper" boosters on radial decouplers, eight Basic Fins, ten truss pieces | The boosters and the structure around the stack |
 
-**Why this craft.** B3C6 is what the simulator and the uncrewed proof left standing. The uncrewed run had dropped its descent stage early because the fuel was split badly between the stages; B3C6 has a larger descent stage with the Terrier straight on the X200-16 tank (no adapter between them), and the batteries sit on the pod-stage tank. It has no probe core: the pod flies it. Jack G flew it uncrewed on the server first, as the twin B3U12 (the same stack plus a probe core), and every bar was met there before any crew flew. Before this flight, B3C6 passed six of six abort tests at the launch pad (three by Jack G, three by Junior Flight Director Don E) and aborts on the climb at 35 and 50 km, in the simulator, with a crew G budget under the bar of 51,000 each time (see below).
+**Why this craft.** B3C6 is what the simulator and the uncrewed proof left standing. The uncrewed run had dropped its descent stage early because the fuel was split badly between the stages; B3C6 has a larger descent stage with the Terrier straight on the X200-16 tank (no adapter between them), and the batteries sit on the pod-stage tank. It has no probe core: the pod flies it. Jack G directed it uncrewed on the server first, as the twin B3U12 (the same stack plus a probe core), and every bar was met there before any crew flew. Before this flight, B3C6 passed six of six abort tests at the launch pad (three by Jack G, three by Junior Flight Director Don E) and aborts on the climb at 35 and 50 km, in the simulator, with a crew G budget under the bar of 51,000 each time (see below).
 
 ## What it takes to build it
 
@@ -72,7 +72,7 @@ Jack G alone, one live flight, with Jebediah Kerman flying the surface walk. Aft
 
 ## Flight log, command by command
 
-MET is in seconds after lift-off of B3C6. This flight ran 13 warps, one flight plan and no player takeover. Long warps are summed as Kerbin time.
+MET is in seconds after lift-off of B3C6. This flight ran 13 warps, one flight plan and no manual takeover. Long warps are summed as Kerbin time.
 
 | MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |

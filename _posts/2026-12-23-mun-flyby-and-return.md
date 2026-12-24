@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D05 01:31"
 ---
 
-**KERBAL SPACE CENTER, Y1 D05 (Career 1 News)** [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), an uncrewed probe flown by Flight Director Margaret H, flew past [the Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) on a free-return path and came home, landing on Kerbin at [Y1 D05 01:31](/ksp-ai-bridge-on-lmp/careers/01/timeline/) and being recovered minutes later.
+**KERBAL SPACE CENTER, Y1 D05 (Career 1 News)** [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), an uncrewed probe directed by Flight Director Margaret H, flew past [the Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) on a free-return path and came home, landing on Kerbin at [Y1 D05 01:31](/ksp-ai-bridge-on-lmp/careers/01/timeline/) and being recovered minutes later.
 
 The flight began at Y1 D02 01:02, and four warps carried it through 18 hours 29 minutes of Kerbin time. The Mun's gravity bent the probe's path back toward Kerbin, and the recovered probe brought science up by 79.0. Three first-time awards were paid along the way: the Mun flyby, the escape from Kerbin and the return from a flyby.
 

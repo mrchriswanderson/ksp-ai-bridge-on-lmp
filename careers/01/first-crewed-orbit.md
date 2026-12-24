@@ -9,11 +9,11 @@ permalink: /careers/01/first-crewed-orbit/
 - **Flown:** Y1 D01 to Y1 D02, success: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in orbit and home safely
 - **Craft flown:** [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight: the uncrewed proof Y1 D01 04:41 to Y1 D01 05:22, the crewed flight Y1 D01 05:49 to Y1 D02 00:29
+- **Directed by:** Senior Flight Director Jack G, in a live flight: the uncrewed proof Y1 D01 04:41 to Y1 D01 05:22, the crewed flight Y1 D01 05:49 to Y1 D02 00:29
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -78,7 +78,7 @@ What the runs taught: stage the parachutes near 8 km, not 15; the retrograde att
 
 ### The uncrewed proof, Jack G, Y1 D01 04:41 to Y1 D01 05:22
 
-1. Roll the craft out with no crew (`crew` read back as 0), tell the other player in the chat, `ksp_ascent` to 80 km with no warp.
+1. Roll the craft out with no crew (`crew` read back as 0), tell the other Flight Director in the chat, `ksp_ascent` to 80 km with no warp.
 2. Orbit **84.2 by 80.0 km**, inclination 0.64, 275 m/s left, 229 seconds after launch.
 3. `ksp_plan` with `correct` (aim: latitude -0.1, longitude -77, in 1,300 seconds, periapsis 20 to 60 km): a burn of **89.4 m/s**, periapsis 56.2 km, predicted landing -0.098 / -77.19 on land. `ksp_execute_node` with no warp, residual 0.014 m/s. (`ksp_land predict` before the burn answers "does not come down into any air"; it works after.)
 4. Separate the pod at Y1 D01 05:08, about 100 seconds before the air, then `ksp_attitude` retrograde.
@@ -164,7 +164,7 @@ The uncrewed proof also earned a first-time award, "return from orbit".
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |

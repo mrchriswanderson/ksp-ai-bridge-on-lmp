@@ -4,7 +4,7 @@ title: "Minmus Lander Probes 4 and 5"
 permalink: /careers/01/crafts/minmus-lander-probes-4-5/
 ---
 
-**Minmus Lander Probes 4 and 5** are one design flown twice: a 41-part, three-stage uncrewed Minmus lander, 19.77 metric tons and 20.5 m tall, built for the new Launch Pad level 2 and Vehicle Assembly Building level 2. Flown by Flight Director Margaret H in two live flights, Probe 4 landed on the Greater Flats of Minmus on Y1 D63 03:00 and Probe 5 on the Highlands of Minmus on Y1 D88 02:14, each at 1.5 m/s and within 1 m of the aim, and each sent two readings home. Probe 4 was later found destroyed after a vessel switch (R4-393); Probe 5 stays on the Highlands. (K$ is the Kerbal dollar.)
+**Minmus Lander Probes 4 and 5** are one design flown twice: a 41-part, three-stage uncrewed Minmus lander, 19.77 metric tons and 20.5 m tall, built for the new Launch Pad level 2 and Vehicle Assembly Building level 2. Directed by Flight Director Margaret H in two live flights, Probe 4 landed on the Greater Flats of Minmus on Y1 D63 03:00 and Probe 5 on the Highlands of Minmus on Y1 D88 02:14, each at 1.5 m/s and within 1 m of the aim, and each sent two readings home. Probe 4 was later found destroyed after a vessel switch (R4-393); Probe 5 stays on the Highlands. (K$ is the Kerbal dollar.)
 
 | Minmus Lander Probes 4 and 5 | |
 | --- | --- |
@@ -84,7 +84,7 @@ The big tank was the wrong answer: a bigger Terrier tank made the upper stage so
 
 ### Live flight
 
-Both craft were flown by Margaret H alone with single calls and programs, announcing each warp in the multiplayer chat first.
+Both craft were directed by Margaret H alone with single calls and programs, announcing each warp in the multiplayer chat first.
 
 **Probe 4** was rolled out and lifted off on Y1 D41 05:41. The Thumper burned out at flight time 42 s and the Swivel at 101 s, the orbit was 80 by 78.5 km at an inclination of 0.09 degrees with 1,599 m/s left, and the pointing error was at most 0.3 degrees. The hottest part was the Stayputnik: skin peak 72.7 percent of its 1,800 K limit (1,309 K = 1,036 °C = 1,897 °F; limit 1,527 °C = 2,780 °F), against a bar of 85 percent. The transfer was 921.6 m/s planned, about 922.2 given, leaving 677 m/s. The warp to Minmus took 51 hours 56 minutes of Kerbin time, the entry to the sphere of influence on Y1 D62 05:33 paid no award, and the capture of 159.1 m/s gave an orbit of 25.1 by 25.0 km at an inclination of 10.09 degrees, with 518 m/s left. The spot, latitude 0, longitude 0 on the Greater Flats, lay 2 km off the track; the de-orbit was priced at 24 m/s and the landing at 275 m/s, and 518 m/s passed the gate (the bar was 397 m/s). Probe 4 touched down on Y1 D63 03:00 at 1.5 m/s, 0 m from the spot, slope 0, all four legs on the ground, with 255 m/s left. The Materials Study (+43.8) and the Temperature Scan (+20.0) were sent, and the charge went from 610 to 414.
 

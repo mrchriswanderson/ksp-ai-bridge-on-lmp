@@ -4,7 +4,7 @@ title: "Mun Probe 1"
 permalink: /careers/01/crafts/mun-probe-1/
 ---
 
-**Mun Probe 1** was the uncrewed probe of Career 1 that flew past the Mun on a free return and came home to deliver two science readings taken in space high over the Mun. A 30-part, three-stage vehicle with a vacuum engine on its third stage, it was flown by Flight Director Margaret H, launching on Y1 D02. It left [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), passed the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), returned to Kerbin's atmosphere, landed upright at 3.3 m/s about 28 km west of the prediction and was recovered.
+**Mun Probe 1** was the uncrewed probe of Career 1 that flew past the Mun on a free return and came home to deliver two science readings taken in space high over the Mun. A 30-part, three-stage vehicle with a vacuum engine on its third stage, it was directed by Flight Director Margaret H, launching on Y1 D02. It left [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), passed the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), returned to Kerbin's atmosphere, landed upright at 3.3 m/s about 28 km west of the prediction and was recovered.
 
 | Mun Probe 1 | |
 | --- | --- |
@@ -77,7 +77,7 @@ Three runs were flown in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offlin
 
 ### Live flight
 
-Margaret H launched at Y1 D02 01:02, with Jack G working in the simulator. Every warp was announced in the multiplayer chat first and made only while the other player was not in an ascent, burn, entry or landing.
+Margaret H launched at Y1 D02 01:02, with Jack G working in the simulator. Every warp was announced in the multiplayer chat first and made only while the other Flight Director was not in an ascent, burn, entry or landing.
 
 The orbit was 79.7 by 78.5 km, with 1,139 m/s left; the ascent heat peaked at 128 °C (262 °F, 401 K), 33.4 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the Science Jr. A transfer burn of 856.9 m/s and a free-return correction of 22 m/s sent the probe to the Mun at a pass of 2,148 to 2,151 km, with an exit periapsis of 66 km. In space high over the Mun, both readings were taken and the instrument door was closed. The probe entered the Mun's sphere of influence at Y1 D03 03:25 and left it at Y1 D03 04:23. A radial entry trim of 24 m/s set the periapsis to 41.9 km, outside the planned corridor of 32 to 40 km: a tight corridor and a tight aim could not both be had, so the corridor had been widened to 44 km.
 

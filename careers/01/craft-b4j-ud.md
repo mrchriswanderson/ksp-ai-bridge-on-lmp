@@ -76,7 +76,7 @@ The first transfer window passed 2,432 km from the center of the Mun, only 2 km 
 
 The landing program aimed at latitude -16, longitude -166. B4J-UD landed at Y1 D158 02:45, 1 m from the aim at 1.5 m/s down and 0 m/s sideways, with an LT-2 landing strut as the first contact, on a 2.3 degree slope at 2,841 m above sea level. The descent used about 259 m/s (estimate 247), leaving 507 m/s in the descent stage. The craft stood more than 55 s with 42 parts and no part lost. No radio signal reached the site, and the programs flew on partial control. The descent stage was then released (parts 42 to 16), and the ascent program reached an orbit of 15.2 by 14.3 km at an inclination of 16 degrees.
 
-The return node was 197.9 m/s, flown as 197.9, with 329 m/s left. Two small trims followed (0.41 m/s far out and 6.5 m/s close in) and predicted a splashdown on water. Entry was at 3,209 m/s in one pass. The six parachutes came out at 17,570 m and 493 m/s (2.6 g) and were fully deployed at 99 m/s and 994 m, with 3.6 m/s on the open canopies. B4J-UD splashed down at latitude 19.852, longitude 10.448 at 3.5 m/s (bar 5), peak 8 g per frame, on Y1 D166 02:55. That is about 3.5 degrees of latitude south of the prediction, with little error in longitude. The hottest part at entry was about 70 % of its limit, from the percentage only. The flight took 17 warps, two flight plans, no hold and no player takeover. The step page holds the flight log, command by command.
+The return node was 197.9 m/s, flown as 197.9, with 329 m/s left. Two small trims followed (0.41 m/s far out and 6.5 m/s close in) and predicted a splashdown on water. Entry was at 3,209 m/s in one pass. The six parachutes came out at 17,570 m and 493 m/s (2.6 g) and were fully deployed at 99 m/s and 994 m, with 3.6 m/s on the open canopies. B4J-UD splashed down at latitude 19.852, longitude 10.448 at 3.5 m/s (bar 5), peak 8 g per frame, on Y1 D166 02:55. That is about 3.5 degrees of latitude south of the prediction, with little error in longitude. The hottest part at entry was about 70 % of its limit, from the percentage only. The flight took 17 warps, two flight plans, no hold and no manual takeover. The step page holds the flight log, command by command.
 
 Four first-time awards for Minmus were paid on the way (the first escape from Minmus, and the first return to Kerbin from a fly-by, from an orbit and from the surface of Minmus), K$112,520 in all, and the craft was recovered for K$4,090 and 37.5 science. The landing itself earned no award.
 
@@ -90,7 +90,7 @@ Four first-time awards for Minmus were paid on the way (the first escape from Mi
 | Recovery of B4J-UD | +K$4,090 | Y1 D166 02:56 |
 | **Net for the flight (roll-out, awards and recovery)** | **+K$64,455** | |
 
-Contract payments made to other players while the flight ran are not part of this table.
+Contract payments made to the other Flight Director while the flight ran are not part of this table.
 
 ## Fate
 

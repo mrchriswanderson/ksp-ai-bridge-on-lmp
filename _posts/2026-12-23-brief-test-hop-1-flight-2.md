@@ -12,7 +12,7 @@ kerbin_date: "Y1 D01 02:20"
 | --- | --- |
 | Mission | Step 4, the uncrewed test hops (flight 2 of 3) |
 | Craft | [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) |
-| Flown by | Jack G, live flight |
+| Directed by | Jack G, live flight |
 | Launched | [Y1 D01 02:20](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
 | Recovered | Y1 D01 02:39 |
 | Apex | About 32.3 km |

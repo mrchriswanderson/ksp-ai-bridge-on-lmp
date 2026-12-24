@@ -4,7 +4,7 @@ title: "B3U12"
 permalink: /careers/01/crafts/b3u12/
 ---
 
-**B3U12** was the uncrewed twin of the crewed Mun lander B3C6: a 60-part, multi-stage lander with a probe core in place of the crew, built to prove with no one aboard, after a redesign, the whole profile that a crewed lander will fly. Flown by Senior Flight Director Jack G in a live flight, rolled out on Y1 D109 01:54 and recovered on Y1 D114 04:27, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot on a 7.6 degree slope, stood on its legs with the descent stage still attached, lifted off to a low orbit, came home and splashed down at sea under parachutes. Every bar was met. (K$ is the Kerbal dollar.)
+**B3U12** was the uncrewed twin of the crewed Mun lander B3C6: a 60-part, multi-stage lander with a probe core in place of the crew, built to prove with no one aboard, after a redesign, the whole profile that a crewed lander will fly. Directed by Senior Flight Director Jack G in a live flight, rolled out on Y1 D109 01:54 and recovered on Y1 D114 04:27, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot on a 7.6 degree slope, stood on its legs with the descent stage still attached, lifted off to a low orbit, came home and splashed down at sea under parachutes. Every bar was met. (K$ is the Kerbal dollar.)
 
 | B3U12 | |
 | --- | --- |
@@ -75,17 +75,17 @@ Entry tests that were started on a copy of the craft kept the escape system and 
 
 Jack G launched B3U12 alone, rolled out on Y1 D109 01:54, with the ascent program to 80 km. A flight plan handled the launch escape system: the limiter was set to 65 % at 200 m (flight time 5.2 s) and the escape system was jettisoned at 30 km (flight time 134 s). The nose stayed within 9.6 degrees of the airflow, with no tumble. The hottest part during the climb reached 64.0 % of its limit (from the percentage; the part's temperature was not recorded), under the 85 % bar. The four Thumpers burned out at 42 s and were dropped. The orbit was 79.8 by 78.5 km at an inclination of 0.09 degrees, with 4,038 m/s left (bar 3,177).
 
-The craft stayed in this orbit while another player's satellite flew its own burns; the shared clock was moved forward six times in all, by 34,288 s together. The transfer node was 857.5 m/s (870.3 flown). The craft entered the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) on Y1 D112 01:31 at a periapsis of 42.9 km (planned 20.1 km; bar: at least 10), and the capture burn of 270.1 m/s gave an orbit of 42.9 by 42.8 km at an inclination of 2.19 degrees. The gate had 2,897 m/s left against a bar of 2,062, and passed. The cause of the higher arrival was not recorded.
+The craft stayed in this orbit while another Flight Director's satellite flew its own burns; the shared clock was moved forward six times in all, by 34,288 s together. The transfer node was 857.5 m/s (870.3 flown). The craft entered the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) on Y1 D112 01:31 at a periapsis of 42.9 km (planned 20.1 km; bar: at least 10), and the capture burn of 270.1 m/s gave an orbit of 42.9 by 42.8 km at an inclination of 2.19 degrees. The gate had 2,897 m/s left against a bar of 2,062, and passed. The cause of the higher arrival was not recorded.
 
 The landing program aimed at latitude 0.98, longitude -30.36: a de-orbit burn of 49.1 m/s (26 m/s of it a plane change), then a braking burn from 38.3 km away at 565 m/s. The craft stopped 9 m from the aim at 3,886 m up, then descended with the thrust limited to 86 % for the last part. It landed on Y1 D112 03:42, 1 m from the aim at 1.5 m/s down and 0 m/s sideways, on a 7.6 degree slope, with an LT-1 landing leg as the first contact, at 4,057 m above sea level. The descent used about 760 m/s, leaving 2,088 m/s. The craft then stood 60 s at rest with the stability assist off: pitch 81.7 degrees, speed 0, all 33 parts present.
 
 One stage command released the descent stage as designed (33 parts down to 11; 22 parts, with the legs and the instruments, stayed on the Mun). The ascent program reached an orbit of 15.6 by 14.0 km at an inclination of 1.15 degrees, with 975 m/s left. The return node was 322.6 m/s (322.6 flown); the first window already landed in water. An aim burn of 2.57 m/s (2.56 flown) set the aim to 3.2 N, 21.0 W, predicted 2.90 N, 21.51 W, in water, with 650 m/s left (22 % of the 2,888 m/s need; bar: at least 10 %).
 
-The landing program dropped the stack below the parachutes (both batteries and the pod stage) before the entry. Entry was at 2,980 m/s in one pass. The parachutes came out at 17.57 km and 343 m/s (2.3 g) and were fully open at 99 m/s and 994 m, with 4.2 m/s on the open canopies. B3U12 splashed down at 2.83 N, 22.16 W at 4.0 m/s, peak 7.5 g, on Y1 D114 04:25, and was recovered on Y1 D114 04:27 for K$1,684 and 5 science. The hottest reading at entry was the heat shield skin at 62.6 % of its 3,300 K limit: 2,066 K = 1,793 °C = 3,259 °F, a direct reading (the limit is 3,300 K = 3,027 °C = 5,480 °F). No part that stayed with the craft passed 80 %. The pod held 33.7 of 60 units of electric charge at splashdown, so control lasted to the end. The flight ran 13 warps, one flight plan and no player takeover. The step page holds the flight log, command by command.
+The landing program dropped the stack below the parachutes (both batteries and the pod stage) before the entry. Entry was at 2,980 m/s in one pass. The parachutes came out at 17.57 km and 343 m/s (2.3 g) and were fully open at 99 m/s and 994 m, with 4.2 m/s on the open canopies. B3U12 splashed down at 2.83 N, 22.16 W at 4.0 m/s, peak 7.5 g, on Y1 D114 04:25, and was recovered on Y1 D114 04:27 for K$1,684 and 5 science. The hottest reading at entry was the heat shield skin at 62.6 % of its 3,300 K limit: 2,066 K = 1,793 °C = 3,259 °F, a direct reading (the limit is 3,300 K = 3,027 °C = 5,480 °F). No part that stayed with the craft passed 80 %. The pod held 33.7 of 60 units of electric charge at splashdown, so control lasted to the end. The flight ran 13 warps, one flight plan and no manual takeover. The step page holds the flight log, command by command.
 
 The splashdown came down about 7 km west of the corrected prediction (2.83 N, 22.16 W against 2.90 N, 21.51 W), the same parachute drift as in earlier flights. Five booster pieces were destroyed shortly after the Thumpers were dropped; the flight data gave no cause, and the climb was not affected.
 
-No experiment was run, and the instruments stayed on the Mun with the descent stage, so only the 5 science of the recovery came home. Science rose from 85.3 to 114.3 over the flight (+5 at recovery and +24 from other players' contracts).
+No experiment was run, and the instruments stayed on the Mun with the descent stage, so only the 5 science of the recovery came home. Science rose from 85.3 to 114.3 over the flight (+5 at recovery and +24 from the other Flight Director's contracts).
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ No experiment was run, and the instruments stayed on the Mun with the descent st
 | Recovery of B3U12 | +K$1,684 | Y1 D114 04:27 |
 | **Net of this flight (roll-out and recovery)** | **-K$36,132** | |
 
-Other changes of funds arrived during the flight from other players' contracts; they are not earnings of this flight and are listed on the step page.
+Other changes of funds arrived during the flight from the other Flight Director's contracts; they are not earnings of this flight and are listed on the step page.
 
 ## Fate
 

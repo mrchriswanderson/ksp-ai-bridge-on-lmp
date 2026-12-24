@@ -9,7 +9,7 @@ permalink: /careers/01/minmus-lander-proof-b4j-ud/
 - **Flown:** yes, success: the whole profile flew (orbit, transfer, correction, capture at Minmus, a landing 1 m from the aim in a Green Sandstone region, lift-off, return and an aimed splashdown at sea) with every bar met, and the craft was recovered
 - **Craft flown:** [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed version of the three-seat lander B4J-D (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight with no one aboard; rolled out at Y1 D143 04:50, lift-off at Y1 D143 04:51, splashed down at Y1 D166 02:55 and recovered at Y1 D166 02:56
+- **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; rolled out at Y1 D143 04:50, lift-off at Y1 D143 04:51, splashed down at Y1 D166 02:55 and recovered at Y1 D166 02:56
 - **Before this:** [Step 15: the second crewed Mun landing (B3C6 again)](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -21,7 +21,7 @@ Prove again, with no one aboard, the whole profile that the three-seat crewed la
 
 The landing site was set by the standing rules for a site: a ground slope of at most 7 degrees, the Sun at least 20 degrees above the horizon at the arrival, a touchdown of at most 2 m/s and the craft standing for 60 seconds. Three regions were read at the arrival. Great Flats had the Sun only 14.2 degrees up, so it was turned down; Greater Flats was in darkness; the Lowlands of Minmus (latitude -16, longitude -166) had the Sun 73.6 degrees up and a predicted slope of 2.1 degrees, and were approved before the de-orbit burn.
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted for this flight. Four first-time awards for Minmus were paid on the way, and other players' contracts were paid while the flight ran; the funds are listed below.
+(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted for this flight. Four first-time awards for Minmus were paid on the way, and other Flight Directors' contracts were paid while the flight ran; the funds are listed below.
 
 ## The vehicle, and why
 
@@ -54,7 +54,7 @@ The chutes were the open question. With four Mk2-R parachutes the crewed craft w
 
 ## Flight profile
 
-Jack G alone, one live flight. After the roll-out, one flight plan handled the launch escape system and a second set Minmus as the target; everything else was flown by the bridge's programs and single tool calls. The flight took no player takeover and no hold.
+Jack G alone, one live flight. After the roll-out, one flight plan handled the launch escape system and a second set Minmus as the target; everything else was flown by the bridge's programs and single tool calls. The flight took no manual takeover and no hold.
 
 | Phase | What happened |
 | --- | --- |
@@ -73,7 +73,7 @@ Jack G alone, one live flight. After the roll-out, one flight plan handled the l
 
 ## Flight log, command by command
 
-MET is in seconds after lift-off of B4J-UD. The flight record shows 17 warps by Jack G, two flight plans, no hold and no player takeover. Every burn had a shared alarm set before it, and each warp stopped 60 s before an alarm. Long warps are given as Kerbin time.
+MET is in seconds after lift-off of B4J-UD. The flight record shows 17 warps by Jack G, two flight plans, no hold and no manual takeover. Every burn had a shared alarm set before it, and each warp stopped 60 s before an alarm. Long warps are given as Kerbin time.
 
 | MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ MET is in seconds after lift-off of B4J-UD. The flight record shows 17 warps by 
 | 5,787 to 45,735 | Warp | 10,000 times, 1 day 5 h 6 min of Kerbin time | Y1 D144 00:27 to Y1 D145 05:33 |
 | 47,284 to 47,351 | Program: execute maneuver node | Correction, 16.5 m/s; done: 16.5 m/s given, residual 0.02. Orbit 51,031 by 131.7 km | Y1 D146 00:00 |
 | 47,420 to 66,968 | Warp | 1,000 times, 5 h 25 min of Kerbin time | Y1 D146 00:01 to Y1 D146 05:27 |
-| 67,122 to 67,436 | Shared clock | Another player's burn alarm was 299 s ahead, so this flight waited without a warp until it had passed. That player's contract "Position Sat Probe 1 in an adjusted orbit of Kerbin" paid +K$16,400 | Y1 D146 05:29 to Y1 D146 05:35 |
+| 67,122 to 67,436 | Shared clock | Another Flight Director's burn alarm was 299 s ahead, so this flight waited without a warp until it had passed. That Flight Director's contract "Position Sat Probe 1 in an adjusted orbit of Kerbin" paid +K$16,400 | Y1 D146 05:29 to Y1 D146 05:35 |
 | 67,600 to 298,304 | Warp | 10,000 times, 10 days 4 h 9 min of Kerbin time | Y1 D146 05:37 to Y1 D157 03:47 |
 | 303,464 | Situation | Enters Minmus's sphere of influence; periapsis 27.7 km | Y1 D157 05:08 |
 | 303,544 to 311,436 | Warp | 1,000 times, 2 h 12 min of Kerbin time | Y1 D157 05:10 to Y1 D158 01:22 |
@@ -133,8 +133,8 @@ MET is in seconds after lift-off of B4J-UD. The flight record shows 17 warps by 
 
 - **The profile:** every phase flew: orbit, transfer, correction, capture, a landing 1 m from the aim at 1.5 m/s on a 2.3 degree slope in a Green Sandstone region, lift-off to a 15 km orbit, return, an aimed one-pass entry, splashdown at sea and recovery. All bars were met: the touchdown at most 2 m/s (1.5), the slope at most 7 degrees (2.3), the Sun at least 20 degrees up (73.6), the splashdown at most 5 m/s (3.5), the climb's nose off the airflow at most 15 degrees (13.7) and heat at most 85 % (43.2 %).
 - **First-time awards:** four, all for Minmus. For the first escape from Minmus: +K$20,880, +1 science and +2.72 reputation at Y1 D159 00:31. Then, for the first return to Kerbin from a fly-by, from an orbit and from the surface of Minmus (the server's lines do not say which amount belongs to which): +K$34,800, +2 science and +4.51 reputation, +K$29,000, +2 and +3.59, and +K$27,840, +2 and +3.57 at Y1 D166 02:55. In all +K$112,520, +7 science and +14.39 reputation. The landing itself earned no award: the first landing on Minmus was done at [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) (see also [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) and [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
-- **Science:** 50.8 at lift-off, 162 after the recovery: +37.5 at recovery, +7 from the awards, and +66.8 from other players' contracts and readings (+43.8, +3 and +20).
-- **Reputation:** 406.7 at lift-off, 428.8 after the recovery: +14.39 from the awards and +7.7 from other players' contracts (+5.9 and +1.8).
+- **Science:** 50.8 at lift-off, 162 after the recovery: +37.5 at recovery, +7 from the awards, and +66.8 from other Flight Directors' contracts and readings (+43.8, +3 and +20).
+- **Reputation:** 406.7 at lift-off, 428.8 after the recovery: +14.39 from the awards and +7.7 from other Flight Directors' contracts (+5.9 and +1.8).
 - **Delta-v left:** 1,256 m/s after the landing (507 in the descent stage, 749 in the return stage); 329 m/s after the return burn.
 - **Heat at entry:** about 70 % of the limit of the hottest part, from the percentage only; the heat shield's ablator was 343.7 of 500 at the end.
 - **G at entry:** peak 8 g per frame (7.98), the highest of the flight.
@@ -143,20 +143,20 @@ MET is in seconds after lift-off of B4J-UD. The flight record shows 17 warps by 
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The lines marked "other player" were paid to the shared program by the other player's contracts while this flight ran; they are not earnings of this flight.
+Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The lines marked "other Flight Director" were paid to the shared program by the other Flight Director's contracts while this flight ran; they are not earnings of this flight.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Rolling B4J-UD out to the pad | -K$52,155 | Y1 D143 04:50 |
-| Other player: contract "Science data from surface of Minmus" completed | +K$66,413 | Y1 D144 00:22 |
-| Other player: contract "Position Sat Probe 1 in an adjusted orbit of Kerbin" completed | +K$16,400 | Y1 D146 05:35 |
+| Other Flight Director: contract "Science data from surface of Minmus" completed | +K$66,413 | Y1 D144 00:22 |
+| Other Flight Director: contract "Position Sat Probe 1 in an adjusted orbit of Kerbin" completed | +K$16,400 | Y1 D146 05:35 |
 | First-time award: first escape from Minmus | +K$20,880 | Y1 D159 00:31 |
 | First-time award: first return from Minmus (fly-by, orbit or surface) | +K$34,800 | Y1 D166 02:55 |
 | First-time award: first return from Minmus (fly-by, orbit or surface) | +K$29,000 | Y1 D166 02:55 |
 | First-time award: first return from Minmus (fly-by, orbit or surface) | +K$27,840 | Y1 D166 02:55 |
 | Recovery of B4J-UD | +K$4,090 | Y1 D166 02:56 |
 | **Net of this flight (roll-out, awards and recovery)** | **+K$64,455** | |
-| **Net of the other player's lines** | **+K$82,813** | |
+| **Net of the other Flight Director's lines** | **+K$82,813** | |
 
 Funds were K$1,838,412 at lift-off, after the roll-out, and K$2,037,835 after the recovery. The warps, the capture and the landing changed nothing by themselves: every change above arrived with a contract, an award or the recovery.
 
@@ -190,8 +190,8 @@ The simulator flew a different Minmus site (Great Flats) and a different encount
 - **One site was turned down for the Sun.** Great Flats had the Sun 14.2 degrees up at the arrival, under the bar of 20, and Greater Flats was in darkness. The Lowlands were chosen because the bar is checked at the time of arrival, not by the map.
 - **No radio signal at the landing site.** The programs flew the descent and the lift-off on partial control, as in the simulator.
 - **The aimed splashdown fell about 3.5 degrees of latitude south of the prediction** (latitude 19.852, longitude 10.448 against 23.4, 10.7) with little error in longitude. The aim 5 degrees east of the wanted spot was about right for the longitude. The sideways drift of aimed entries is filed as R4-396 (low).
-- **The warps were cut 60 s before every alarm and went on by themselves.** No extra command was needed after an alarm. The flight also waited without a warp while another player's burn alarm came up, so that player's burn was not disturbed.
-- **Three awards showed twice on the player's side at the splashdown.** The player's flight record shows the three later first-time awards twice, with a correction of -K$56,840 between them. The server recorded each award once, and the totals in this page are the server's.
+- **The warps were cut 60 s before every alarm and went on by themselves.** No extra command was needed after an alarm. The flight also waited without a warp while another Flight Director's burn alarm came up, so that Flight Director's burn was not disturbed.
+- **Three awards showed twice on the Flight Director's side at the splashdown.** The Flight Director's flight record shows the three later first-time awards twice, with a correction of -K$56,840 between them. The server recorded each award once, and the totals in this page are the server's.
 - **The craft was recovered 24 s of Kerbin time after the splashdown** and paid K$4,090 and 37.5 science.
 - No numbered issue was filed for this step in the records read, apart from the drift noted above (R4-396).
 

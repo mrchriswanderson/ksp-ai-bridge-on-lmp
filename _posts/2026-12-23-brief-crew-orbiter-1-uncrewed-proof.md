@@ -6,13 +6,13 @@ categories: brief
 kerbin_date: "Y1 D01 04:41"
 ---
 
-*Senior Flight Director Jack G flew [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) empty to orbit and home, proving the whole trip before a kerbal rode it.*
+*Senior Flight Director Jack G directed [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) empty to orbit and home, proving the whole trip before a kerbal rode it.*
 
 | | |
 | --- | --- |
 | Mission | Step 6, the first crewed orbit (uncrewed proof) |
 | Craft | [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) |
-| Flown by | Jack G, live flight |
+| Directed by | Jack G, live flight |
 | Launched | [Y1 D01 04:41](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
 | Recovered | Y1 D01 05:22 |
 | Orbit | 84.2 by 80.0 km, inclination 0.64 |

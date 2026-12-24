@@ -10,7 +10,7 @@ permalink: /careers/01/kerbals/gwenwise-kerman/
 | --- | --- |
 | Role | Engineer |
 | Traits (read at Y1 D118 02:59) | Courage 0.47, stupidity 0.37; "badass" flag not set; not a veteran |
-| Experience Level (the player's report, as of Y1 D189 00:58) | Level 1 |
+| Experience Level (the Flight Director's report, as of Y1 D189 00:58) | Level 1 |
 | Flights | 1 |
 | Hired and cost | Y1 D118 02:56, K$79,054 |
 | Status | Available at the Space Center, as of Y1 D189 00:58 |
@@ -33,9 +33,9 @@ Gwenwise Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspacep
 
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
-| 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), [step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | The first crewed landing on Minmus, flown by Jack G with Jebediah Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer). Landed on the Great Flats of Minmus and recovered | Lift-off Y1 D166 03:32; landed Y1 D182 01:40; lift-off from Minmus Y1 D182 01:50; recovered Y1 D189 00:58 |
+| 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), [step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | The first crewed landing on Minmus, directed by Jack G with Jebediah Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer). Landed on the Great Flats of Minmus and recovered | Lift-off Y1 D166 03:32; landed Y1 D182 01:40; lift-off from Minmus Y1 D182 01:50; recovered Y1 D189 00:58 |
 
-After the flight the player's report gives Gwenwise Kerman level 1.
+After the flight the Flight Director's report gives Gwenwise Kerman level 1.
 
 ## Role in the program
 

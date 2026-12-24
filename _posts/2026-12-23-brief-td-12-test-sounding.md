@@ -12,7 +12,7 @@ kerbin_date: "Y1 D05 01:38"
 | --- | --- |
 | Mission | Step 4b, test a TD-12 decoupler between 140 and 150 km on a sub-orbital path |
 | Craft | [TD-12 Test Sounding, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) |
-| Flown by | Jack G, live sounding flight |
+| Directed by | Jack G, live sounding flight |
 | Launched | [Y1 D05 01:38](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
 | Recovered | Y1 D05 01:57 |
 | Apex | Apoapsis 265.3 km |

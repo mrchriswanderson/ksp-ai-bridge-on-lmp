@@ -9,11 +9,11 @@ permalink: /careers/01/test-hops/
 - **Flown:** Y1 D01, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown
 - **Craft flown:** [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/); [Science Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight, Y1 D01 02:04 to Y1 D01 03:43
+- **Directed by:** Senior Flight Director Jack G, in a live flight, Y1 D01 02:04 to Y1 D01 03:43
 - **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -107,7 +107,7 @@ What the runs taught:
 
 In the live flights, in order:
 
-1. Join and read the status. `ksp_multiplayer parts` on the craft: ok, no refused part. Tell the other player in the chat that a launch is coming and ask for no warps.
+1. Join and read the status. `ksp_multiplayer parts` on the craft: ok, no refused part. Tell the other Flight Director in the chat that a launch is coming and ask for no warps.
 2. `ksp_launch` uncrewed. The launch is a flight plan of single steps. **Each wait carries a condition that a server message cannot satisfy** (see "Anomalies in the live flights, and lessons learned"), and each stage call is sent only after the wait's reply says its condition is met, one call per step.
 3. The kick Hammer burns for 9.4 seconds. Stage the decoupler and the main Hammer at 11.5 seconds. The main Hammer burns out at 35 seconds.
 4. Wait until the altitude is above 32,250 m (reached in about 2 seconds at 147.9 m/s, apex 32,263 m). Stage the decoupler and the test Hammer, at 104.4 seconds into the flight. The Hammer contract completes.
@@ -204,7 +204,7 @@ Read from the flight data after each recovery:
 | Flight 2, recovered Y1 D01 02:39 | K$141,539 | 32.7 | 69 |
 | Science Hop 1, recovered Y1 D01 03:43 | K$313,771 | 67.1 | 104 |
 
-The jumps include what the other player earned in the same hours, and the two contract advances accepted in between. Contracts completed: the Hammer test (K$22,500, 6 reputation, 3 science) and the Mk2-R test (K$28,125, 8, 4) on flight 2, the drogue test (K$22,500, 6, 3) on flight 3. Science Hop 1 added 33.3 science (22.5 + 10.8) for the recovered readings, from the first time any craft took readings in the upper atmosphere over Grasslands.
+The jumps include what the other Flight Director earned in the same hours, and the two contract advances accepted in between. Contracts completed: the Hammer test (K$22,500, 6 reputation, 3 science) and the Mk2-R test (K$28,125, 8, 4) on flight 2, the drogue test (K$22,500, 6, 3) on flight 3. Science Hop 1 added 33.3 science (22.5 + 10.8) for the recovered readings, from the first time any craft took readings in the upper atmosphere over Grasslands.
 
 A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (three landed thermometer readings about 850 km from the pad; K$29,706 in advance, K$111,210 in all, 9 science), was accepted before Science Hop 1 and held for a probe that can land.
 
@@ -212,7 +212,7 @@ A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (th
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |

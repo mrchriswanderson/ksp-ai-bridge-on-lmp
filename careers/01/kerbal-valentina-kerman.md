@@ -39,7 +39,7 @@ Valentina Kerman was on the roster when Career 1 began, so there was no hire, no
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
 | 1: [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), [step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | Apex 80.1 km, above the 70 km line; back by parachute at about 5.6 m/s; 0.9 % of the pilot's g budget used | Y1 D01 01:40 to Y1 D01 01:49 |
-| 2: [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), [step 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/) | The second crewed Mun landing, flown by Senior Flight Director Jack G with Valentina Kerman aboard: landed in East Farside Crater on the far side of the Mun, 1 m from the aim at 1.5 m/s; jetpack descent, surface sample, EVA report and a flag; back by splashdown and recovered | Lift-off Y1 D135 05:08; landing Y1 D137 03:41; down and recovered Y1 D138 05:10 |
+| 2: [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), [step 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/) | The second crewed Mun landing, directed by Senior Flight Director Jack G with Valentina Kerman aboard: landed in East Farside Crater on the far side of the Mun, 1 m from the aim at 1.5 m/s; jetpack descent, surface sample, EVA report and a flag; back by splashdown and recovered | Lift-off Y1 D135 05:08; landing Y1 D137 03:41; down and recovered Y1 D138 05:10 |
 
 The flight gave 1 experience point. The crew report, a thermometer scan and a Mystery Goo sample were taken at 77.7 km.
 

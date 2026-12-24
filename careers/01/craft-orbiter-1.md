@@ -4,7 +4,7 @@ title: "Orbiter 1"
 permalink: /careers/01/crafts/orbiter-1/
 ---
 
-**Orbiter 1** was the first craft of Career 1 to reach [orbit](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying) around [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): an uncrewed, 30-part probe launcher built to complete the contract "Orbit Kerbin!". Flown by Flight Director Margaret H on Y1 D01, it reached an orbit of 87.5 by 79.8 km, 264 seconds after launch. The probe has no reaction wheel to point a de-orbit burn, so it stays in orbit.
+**Orbiter 1** was the first craft of Career 1 to reach [orbit](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying) around [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): an uncrewed, 30-part probe launcher built to complete the contract "Orbit Kerbin!". Directed by Flight Director Margaret H on Y1 D01, it reached an orbit of 87.5 by 79.8 km, 264 seconds after launch. The probe has no reaction wheel to point a de-orbit burn, so it stays in orbit.
 
 | Orbiter 1 | |
 | --- | --- |

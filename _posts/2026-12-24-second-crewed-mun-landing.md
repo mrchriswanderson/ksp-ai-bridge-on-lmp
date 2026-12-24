@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D138 05:10"
 ---
 
-**KERBAL SPACE CENTER, Y1 D138 (Career 1 News)** [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) has flown Career 1's second crewed Mun landing and is home. Flown by Senior Flight Director Jack G in the lander B3C6, it was the first landing on the Mun's far side: East Farside Crater, a region the program had not visited.
+**KERBAL SPACE CENTER, Y1 D138 (Career 1 News)** [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) has flown Career 1's second crewed Mun landing and is home. Directed by Senior Flight Director Jack G in the lander B3C6, it was the first landing on the Mun's far side: East Farside Crater, a region the program had not visited.
 
 The lander lifted off at Y1 D135 05:08 and touched down at Y1 D137 03:41, 1 m from the chosen spot at 1.5 m/s. On the surface the pilot made a spacewalk with a jetpack descent and no fall, took a surface sample, filed an EVA report and planted a flag named "Jack-G Farside Crater site". The contract "Plant flag on the Mun" completed at Y1 D137 03:45 and paid K$182,596 and 16.19 reputation. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 

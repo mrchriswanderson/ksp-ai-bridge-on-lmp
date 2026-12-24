@@ -6,16 +6,16 @@ permalink: /careers/01/minmus-lander-probes-4-5/
 
 # Step 18: two more Minmus landings (Minmus Lander Probes 4 and 5)
 
-- **Flown:** Y1 D41 05:41 to Y1 D88 02:18, success: two uncrewed landers rolled out for the new Launch Pad 2 and Vehicle Assembly Building 2. Probe 4 landed on the Greater Flats of Minmus 0 m from the aim at 1.5 m/s, with 255 m/s left, and sent two readings (+63.8 science). Probe 5 landed on the Minmus Highlands 1 m from the aim on a 5.1 degree slope at 1.5 m/s, with 272 m/s left, and sent two readings (+63.7 science). A science contract paid +K$89,125. Probe 4 was lost later, after a player switched to it and away within seconds while it still read sub-orbital (R4-393)
+- **Flown:** Y1 D41 05:41 to Y1 D88 02:18, success: two uncrewed landers rolled out for the new Launch Pad 2 and Vehicle Assembly Building 2. Probe 4 landed on the Greater Flats of Minmus 0 m from the aim at 1.5 m/s, with 255 m/s left, and sent two readings (+63.8 science). Probe 5 landed on the Minmus Highlands 1 m from the aim on a 5.1 degree slope at 1.5 m/s, with 272 m/s left, and sent two readings (+63.7 science). A science contract paid +K$89,125. Probe 4 was lost later, after a Flight Director switched to it and away within seconds while it still read sub-orbital (R4-393)
 - **Craft flown:** [Minmus Lander Probe 4, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) and [Minmus Lander Probe 5, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), the same design flown twice (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Flight Director Margaret H, in two live flights. Probe 4: rolled out Y1 D41 05:41, lift-off Y1 D41 05:41, landing Y1 D63 03:00. Probe 5: rolled out Y1 D63 03:03, lift-off Y1 D63 03:03, landing Y1 D88 02:14
+- **Directed by:** Flight Director Margaret H, in two live flights. Probe 4: rolled out Y1 D41 05:41, lift-off Y1 D41 05:41, landing Y1 D63 03:00. Probe 5: rolled out Y1 D63 03:03, lift-off Y1 D63 03:03, landing Y1 D88 02:14
 - **Before this:** [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are read from the mission clock in the flight record. A warp moves the Kerbin clock far faster: Probe 4's flight took about 22 Kerbin days, and Probe 5's about 25 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are read from the mission clock in the flight record. A warp moves the Kerbin clock far faster: Probe 4's flight took about 22 Kerbin days, and Probe 5's about 25 Kerbin days. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -200,7 +200,7 @@ MET is in seconds after lift-off. Each flight ran programs and single calls, and
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for these two flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (these probes stay on Minmus, so nothing comes back).
+Every change of funds the server recorded for these two flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (these probes stay on Minmus, so nothing comes back).
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |

@@ -9,7 +9,7 @@ permalink: /careers/01/first-crewed-minmus-landing/
 - **Flown:** yes, success: the whole profile flew with a crew of three (orbit, transfer, correction, capture at Minmus, a landing 1 m from the aim on the Great Flats, a spacewalk to a Green Sandstone, lift-off, return and an aimed splashdown at sea), and the crew and craft were recovered
 - **Craft flown:** [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the crewed three-seat lander, whose uncrewed twin [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) proved the profile at step 16 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) (pilot), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) (scientist) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) (engineer) aboard; rolled out and lifted off at Y1 D166 03:32, touched down on Minmus at Y1 D182 01:40, splashed down at Y1 D189 00:57 and recovered at Y1 D189 00:58
+- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) (pilot), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) (scientist) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) (engineer) aboard; rolled out and lifted off at Y1 D166 03:32, touched down on Minmus at Y1 D182 01:40, splashed down at Y1 D189 00:57 and recovered at Y1 D189 00:58
 - **Before this:** [Step 16: the uncrewed proof of the three-seat lander (B4J-UD)](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)
 - **News story:** [the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/news/first-crewed-minmus-landing/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -20,7 +20,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 Land a crew on [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) for the first time, bring a Green Sandstone home, and bring the crew home. The contract "Bring Green Sandstone back" asked for a kerbal on a spacewalk to pick up a Green Sandstone on Minmus (in the Lowlands, the Greater Flats or the Great Flats) and for the craft to come home. It had been accepted earlier and paid an advance then.
 
-The crew came from the program rule for a first of its kind: the most experienced pilot flies a first. [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), a pilot at level 1 with experience 7, was assigned. The other two seats went to the least experienced scientist and the least experienced engineer on the roster, read before the roll-out: [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/), a scientist at level 0, and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/), an engineer at level 0. Robal Kerman and Gwenwise Kerman had never flown. All three read "Assigned" at the roll-out (see [the astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)). Jack G flew the craft from the ground.
+The crew came from the program rule for a first of its kind: the most experienced pilot flies a first. [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), a pilot at level 1 with experience 7, was assigned. The other two seats went to the least experienced scientist and the least experienced engineer on the roster, read before the roll-out: [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/), a scientist at level 0, and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/), an engineer at level 0. Robal Kerman and Gwenwise Kerman had never flown. All three read "Assigned" at the roll-out (see [the astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)). Jack G directed the craft from the ground.
 
 The landing site was set by the standing rules for a site: a ground slope of at most 7 degrees, the Sun at least 20 degrees above the horizon at the arrival, a touchdown of at most 2 m/s and the craft standing for 60 seconds. At the first reading the Sun was under 5 degrees at all three Green Sandstone regions, and at the Lowlands it was setting (the Sun would be 27.8 degrees below the horizon at the arrival). The craft waited in Minmus orbit for daylight, in three warps. The Great Flats (latitude -17.88, longitude -79.91) then read a ground slope of 0 and the Sun 52.7 degrees above the horizon at the arrival, and were approved before the de-orbit burn.
 
@@ -54,7 +54,7 @@ The build tool on the server gave a tip-over slope of 49.2 degrees full and 42.0
 
 ## Flight profile
 
-Jack G alone, one live flight. After the roll-out, a flight plan set the escape-system limiter and jettisoned the escape system; the rest was flown by the bridge's programs and single tool calls. The flight took no player takeover and no hold. Another player's burns during the coast to Minmus were never crossed: every warp stopped before that player's alarm, and this flight waited until the burn was done.
+Jack G alone, one live flight. After the roll-out, a flight plan set the escape-system limiter and jettisoned the escape system; the rest was flown by the bridge's programs and single tool calls. The flight took no manual takeover and no hold. Another Flight Director's burns during the coast to Minmus were never crossed: every warp stopped before that Flight Director's alarm, and this flight waited until the burn was done.
 
 | Phase | What happened |
 | --- | --- |
@@ -74,7 +74,7 @@ Jack G alone, one live flight. After the roll-out, a flight plan set the escape-
 
 ## Flight log, command by command
 
-MET is in seconds after lift-off of B4J-D. The server's record shows 22 warps by Jack G, one flight plan (the escape-system limiter and jettison), no hold and no player takeover. Together the warps moved the shared clock forward by 482,220 s, about 22.3 Kerbin days; the rest of the clock is the climb, the burns, the landing and the spacewalk. Every warp stopped 60 s before a shared alarm. Long warps are given as Kerbin time.
+MET is in seconds after lift-off of B4J-D. The server's record shows 22 warps by Jack G, one flight plan (the escape-system limiter and jettison), no hold and no manual takeover. Together the warps moved the shared clock forward by 482,220 s, about 22.3 Kerbin days; the rest of the clock is the climb, the burns, the landing and the spacewalk. Every warp stopped 60 s before a shared alarm. Long warps are given as Kerbin time.
 
 | MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
@@ -87,12 +87,12 @@ MET is in seconds after lift-off of B4J-D. The server's record shows 22 warps by
 | 65 to 66 | Staging | The Mainsail flamed out; stage 4 auto-staged | Y1 D166 03:34 |
 | 79.5 | Flight plan: `control` action group 1 | Escape system jettisoned at 30 km; the ascent kept running | Y1 D166 03:34 |
 | 277 | Program ended | Ascent finished: 81.3 by 78.3 km, inclination 0.11 degrees | Y1 D166 03:37 |
-| 302 to 587 | Warps | 100 times, then 50 times: 4 min 43 s of Kerbin time in all, stopped 60 s before the other player's burn alarm; this flight waited with no warp until that burn was done | Y1 D166 03:37 to Y1 D166 03:43 |
+| 302 to 587 | Warps | 100 times, then 50 times: 4 min 43 s of Kerbin time in all, stopped 60 s before the other Flight Director's burn alarm; this flight waited with no warp until that burn was done | Y1 D166 03:37 to Y1 D166 03:43 |
 | 942 to 2,521 | Warp | 100 times on rails, 26 min of Kerbin time, to the transfer window | Y1 D166 03:48 to Y1 D166 04:14 |
 | 2,577 | Program: execute maneuver node | Transfer node, 923.5 m/s, with the 21.1 m/s correction node listed after it | Y1 D166 04:15 |
 | 2,873 to 3,120 | Burn | Long burn of 247 s, the Skipper flamed out and stage 3 auto-staged: 923.5 m/s planned, about 949.8 given, residual 0.252 m/s. Orbit 51,297 km by 80.2 km | Y1 D166 04:20 to Y1 D166 04:25 |
 | 3,135 to 33,815 | Warp | 10,000 times on rails; the shared clock moved forward by 1 day 2 h 31 min of Kerbin time | Y1 D166 04:25 to Y1 D168 00:56 |
-| 34,359 to 36,771 | Warps | After the other player's capture burn at the Mun was done, 1,000 times for 40 min of Kerbin time. That player's contract "Position satellite in an equatorial orbit of The Mun" paid +K$89,519 and +9 science on the way | Y1 D168 01:05 to Y1 D168 01:45 |
+| 34,359 to 36,771 | Warps | After the other Flight Director's capture burn at the Mun was done, 1,000 times for 40 min of Kerbin time. That Flight Director's contract "Position satellite in an equatorial orbit of The Mun" paid +K$89,519 and +9 science on the way | Y1 D168 01:05 to Y1 D168 01:45 |
 | 36,793 to 44,906 | Warp | 1,000 times, 2 h 16 min of Kerbin time | Y1 D168 01:46 to Y1 D168 04:01 |
 | 45,427 to 45,794 | Program: execute maneuver node | Correction, 21.1 m/s; done: 21.1 m/s given, residual 0.019. Orbit 51,395 by 156.3 km, inclination 13.95 degrees | Y1 D168 04:10 to Y1 D168 04:16 |
 | 45,803 to 302,099 | Warp | 10,000 times, 11 days 5 h 16 min of Kerbin time | Y1 D168 04:16 to Y1 D180 03:32 |
@@ -142,28 +142,28 @@ MET is in seconds after lift-off of B4J-D. The server's record shows 22 warps by
 - **The first Minmus surface walk:** Robal Kerman, outside from Y1 D182 01:42 to Y1 D182 01:49 (the record shows two stretches, 01:42 to 01:45 and 01:46 to 01:49, with the pickup between them), walked about 175 to 177 m to a Green Sandstone and back. The pickup button appeared only with the jetpack off and the kerbal facing the rock. Award: +K$13,920, +1 science and +1.75 reputation at Y1 D182 01:42.
 - **No other awards:** the landing, a flag and the return earned nothing. No flag was planted at this landing, and the first returns from Minmus were paid at step 16.
 - **The contract:** "Bring Green Sandstone back" completed at the recovery at Y1 D189 00:58: +K$150,938 and +2.14 reputation.
-- **Science:** 172.04 on the surface, 543.29 after the recovery: +371.25 for five results, which are the crew report (+25), the surface sample (+150), the EVA report (+40), the Green Sandstone (+150) and the recovery of a craft returned from the surface of Minmus (+6.25). Earlier in the flight, another player's contract and the surface-walk award added +9 and +1, from 162 at lift-off.
+- **Science:** 172.04 on the surface, 543.29 after the recovery: +371.25 for five results, which are the crew report (+25), the surface sample (+150), the EVA report (+40), the Green Sandstone (+150) and the recovery of a craft returned from the surface of Minmus (+6.25). Earlier in the flight, another Flight Director's contract and the surface-walk award added +9 and +1, from 162 at lift-off.
 - **Reputation:** 428.8 at lift-off, 441.2 after the recovery.
 - **Delta-v left:** 1,223 m/s after the landing (497 in the descent stage, 726 in the return stage); 489 m/s in the 15 km orbit; 286 m/s after the return burn.
 - **Crew G budget:** 2,709 on the entry (4.5 % of the 60,000 limit; bar 51,000), the same for all three. Peak 8.66 g per frame, at the opening of the canopies. Climb: budget 0, peak 3.35 g.
 - **Heat at entry:** the hottest reading was 71.9 % of the limit at 39.5 km (from the percentage; the part's temperature was not recorded). The heat shield's ablator was 318 of 500 at the end.
 - **Electric charge:** 349.9 of 350 in orbit, 341 at the capture, 306.7 on the surface and before the entry, and 145 of 150 at splashdown, so control lasted to the end.
-- **The crew afterward** (from the player's report): Jebediah Kerman level 2 (experience 12.8, next level at 16, from level 1 with 7), Robal Kerman level 1 (7.8) and Gwenwise Kerman level 1 (7.8), all three available for another flight. See [the astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/).
+- **The crew afterward** (from the Flight Director's report): Jebediah Kerman level 2 (experience 12.8, next level at 16, from level 1 with 7), Robal Kerman level 1 (7.8) and Gwenwise Kerman level 1 (7.8), all three available for another flight. See [the astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/).
 - **Warps:** 22 warps on the server's record moved the shared clock forward by 482,220 s in all, about 22.3 Kerbin days.
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The line marked "other player" was paid to the shared program by the other player's contract while this flight ran; it is not an earning of this flight.
+Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The line marked "other Flight Director" was paid to the shared program by the other Flight Director's contract while this flight ran; it is not an earning of this flight.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Rolling B4J-D out to the pad | -K$51,810 | Y1 D166 03:32 |
-| Other player: contract "Position satellite in an equatorial orbit of The Mun" completed | +K$89,519 | Y1 D168 01:05 |
+| Other Flight Director: contract "Position satellite in an equatorial orbit of The Mun" completed | +K$89,519 | Y1 D168 01:05 |
 | First-time award: first surface walk on Minmus | +K$13,920 | Y1 D182 01:42 |
 | Contract "Bring Green Sandstone back" | +K$150,938 | Y1 D189 00:58 |
 | Recovery of B4J-D | +K$5,888 | Y1 D189 00:58 |
 | **Net of this flight (roll-out, award, contract and recovery)** | **+K$118,935** | |
-| **Net of the other player's line** | **+K$89,519** | |
+| **Net of the other Flight Director's line** | **+K$89,519** | |
 
 Funds were K$1,964,140 at lift-off, after the roll-out, K$2,067,579 after the surface-walk award, K$2,218,516 after the contract and K$2,224,404 after the recovery. The warps, the capture and the landing changed nothing by themselves: every change above arrived with a contract, an award or the recovery.
 
@@ -197,7 +197,7 @@ The simulator flew a different site, a different encounter and a different retur
 
 - **The roll-out check passed again (R4-392).** The check added at step 15 (the structure read "sound" and all parts present right after the launch call) read "sound", worst part 2.5 percent, 68 of 68 parts, three crew aboard, with the last clock jump 94 s before. B4J-D stands on the Mainsail's bell, the lowest part, as the layout rule asks.
 - **The pickup needed the jetpack off.** With the jetpack on, no "Pickup" button appeared at 0.4 to 1.2 m from the Green Sandstone and facing away. With the jetpack off, a new walk to 0.3 m with the kerbal facing the rock brought the button, and the sample read "holding data" after 9 s. The same recipe holds for the next Green Sandstone.
-- **Another player's burns shaped the warps.** Two burns by another player fell inside the coast to Minmus. Every warp stopped before that player's alarm, and this flight waited with no warp until each burn was done, so no burn was disturbed.
+- **Another Flight Director's burns shaped the warps.** Two burns by another Flight Director fell inside the coast to Minmus. Every warp stopped before that Flight Director's alarm, and this flight waited with no warp until each burn was done, so no burn was disturbed.
 - **The wait for daylight.** The Sun was under 5 degrees at all three Green Sandstone regions at the first reading, so the craft waited in Minmus orbit for three warps, about 4 h 32 min of Kerbin time, and the site was approved once the Sun read 52.7 degrees at the arrival.
 - **The landing needed more than the program's estimate.** The descent used about 279 m/s against an estimate of 251, a difference of 28 m/s; it left 497 m/s in the descent stage.
 - **The splashdown fell north and west of the prediction.** The close-in check predicted latitude -32.8, longitude -66.8 on water; the craft came down at latitude -25.968, longitude -69.939, about 6.8 degrees north and 3.1 degrees west of that point, on water. The close-in check asked for no trim, so the aim was left as the far-out trim set it (about 4 degrees north and 5 degrees east of the first prediction). The cause of the drift of aimed entries is not found; it is filed as R4-396 (low).
