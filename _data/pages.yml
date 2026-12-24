@@ -41,6 +41,7 @@
     - {url: /careers/01/first-docking/, title: "Mission 24: the first docking, Dock Target 1 and Dock Chaser 2", what: "Two uncrewed craft rendezvous and dock in orbit, after the first target broke apart on the pad"}
     - {url: /careers/01/mun-stone-flight/, title: "Mission 25: Matgel Kerman's first flight, the Mun stone", what: "A first-flight pilot lands on the Mun's Lowlands, plants a flag and brings home a Mun stone"}
     - {url: /careers/01/b5d2-u-mun-proof/, title: "Mission 26: B5D2-U, the uncrewed proof of the three-seat Mun lander", what: "The three-seat Mun lander flies uncrewed to the Mun and back"}
+    - {url: /careers/01/td-25-hop-1/, title: "Mission 27: TD-25 Hop 1, the first launch held by clamps", what: "A small probe carries a decoupler above Kerbin: the first career launch from launch clamps"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}
@@ -61,6 +62,7 @@
     - {url: /careers/01/crafts/b4j-ud/, title: "B4J-UD", what: "Uncrewed proof of the three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/b4j-d/, title: "B4J-D", what: "The crewed three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/b5d2/, title: "B5D2", what: "The three-seat Mun lander: flown uncrewed to the Mun and back; v2 with launch clamps"}
+    - {url: /careers/01/crafts/td-25-hop-1/, title: "TD-25 Hop 1", what: "A nine-part probe for a part test, held by launch clamps from its first version"}
     - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}
     - {url: /careers/01/crafts/sat-probe-3/, title: "Sat Probe 3", what: "An uncrewed satellite in a polar orbit of Kerbin"}
     - {url: /careers/01/crafts/sat-probes-1-12/, title: "Sat Probes 1 to 16", what: "The contract satellites around Kerbin, the Mun and Minmus"}

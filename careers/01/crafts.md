@@ -37,6 +37,7 @@ The craft file for each craft is on its article page.
 | [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | v1 | [Mission 21](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) | `Sat Probe 3.craft` |
 | [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | v1; Sat Probe 7 v2 (current, with launch clamps) | [Mission 21](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) (Sat Probe 3) | `Sat Probe N.craft` (N = 1 to 9); `Sat-Probe-7-v2.craft` |
 | [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | v2 (current, with launch clamps); v1 | [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/) (v1, as B5D2-U, flown once; the crewed B5D2 not yet) | `B5D2-v2.craft` (v1: `B5D2-v1.craft`) |
+| [TD-25 Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/td-25-hop-1/) | v1 (with launch clamps) | [Mission 27](/ksp-ai-bridge-on-lmp/careers/01/td-25-hop-1/) | `TD-25 Hop 1.craft` (file: `TD-25-Hop-1-v1.craft`) |
 | [Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sounding-flight-1/) | v1 | [Mission 22](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/) | `Sounding Lob 1.craft` |
 | [Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | v1 | [Mission 23](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | `Shield Sounding 1.craft` |
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | v1 | [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | `Dock Target 1.craft` |
@@ -73,6 +74,7 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | In a polar orbit of Kerbin |
 | [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | All sixteen in orbit: seven around Kerbin, five around the Mun, four around Minmus |
 | [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | B5D2-U flew uncrewed in Mission 26; the crewed flight is next |
+| [TD-25 Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/td-25-hop-1/) | Recovered after its only live flight, with the TD-25 broken at touchdown |
 | [Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sounding-flight-1/) | Recovered |
 | [Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | Recovered from the sea after its splashdown |
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | In orbit around Kerbin at 100 km, as the first station |

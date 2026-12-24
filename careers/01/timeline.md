@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 2 (so far) | 2026-12-24 (read at 18:09:30 UTC) | Y1 D251 00:44 (UT 5,402,687) | 1,500 h 44 min 47 s (5,402,687 s) | 39 h 15 min 55 s since the start (141,355 s) | 1,461 h 28 min 52 s since the start (5,261,332 s) | Three crewed Mun landings and one crewed Minmus landing done, sixteen satellites in orbit, launch clamps made the standard, the uncrewed three-seat Mun lander flown home, ready for a crew |
+| Run day 2 (so far) | 2026-12-24 (read at 19:08:30 UTC) | Y1 D251 01:49 (UT 5,406,551) | 1,501 h 49 min 11 s (5,406,551 s) | 40 h 14 min 55 s since the start (144,895 s) | 1,461 h 34 min 16 s since the start (5,261,656 s) | Three crewed Mun landings and one crewed Minmus landing done, sixteen satellites in orbit, launch clamps the standard, the first crewed clamped launch under way |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
 
@@ -26,6 +26,8 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| TD-25 Hop 1 is recovered after its first live launch in clamps (mission 27) | UTC 2026-12-24 18:52:25<br>PST 2026-12-24 10:52:25 | Y1 D251 01:33 |
+| TD-25 Hop 1 lifts off, the first launch held by launch clamps, directed by Flight Director Margaret H (mission 27) | UTC 2026-12-24 18:47:05<br>PST 2026-12-24 10:47:05 | Y1 D251 01:22 |
 | B5D2-U splashes down at sea and is recovered, uncrewed (mission 26) | UTC 2026-12-24 18:01:02<br>PST 2026-12-24 10:01:02 | Y1 D251 00:36 |
 | B5D2-U lands at Northwest Crater on the Mun, 1 m from the aim (mission 26) | UTC 2026-12-24 17:32:44<br>PST 2026-12-24 09:32:44 | Y1 D243 03:51 |
 | B5D2-U lifts off, the first flight of the three-seat Mun lander, directed by Senior Flight Director Jack G (mission 26) | UTC 2026-12-24 16:48:14<br>PST 2026-12-24 08:48:14 | Y1 D239 02:06 |
