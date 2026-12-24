@@ -4,34 +4,31 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: 2026-12-24 00:47 UTC (16:47 PST on 23 December; Kerbin Y1 D118 02:59).** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
+**Updated: Y1 D121 02:29.** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
 
-**Two clocks:** Earth 2026-12-24 00:47 UTC (16:47 PST on 23 December) / Kerbin Y1 D118 02:59, the newest time on the server for the same moment. In the last hour the two players warped ten times, 117,766 s in all (about 5.5 Kerbin days): Jack G three times (the longest at 23:52 UTC, 15:52 PST, 39,265 s) and Margaret H seven times (the longest at 00:13 UTC, 16:13 PST, 42,403 s). The last warp, Margaret H's at 00:38 UTC, ended at Y1 D118 02:51. Why both: [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
-
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D121 02:29. In the last hour Jack G warped thirteen times, 59,396 s in all (about 2.7 Kerbin days), on the way to the Mun and back; Margaret H stayed off the server. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 ## Right now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Jack G | Has the go, given at 00:45 UTC (16:45 PST on 23 December), to roll out the lander **B3C6** with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard for the first crewed Mun landing. The craft built on the server was checked part for part against the tested design (59 parts, the same in every setting). At 00:46 UTC it had not rolled out yet | Live flight, about to begin |
-| Margaret H | Offline in the simulator, rehearsing **Sat Probe 8**, a retrograde orbit of Minmus, and flying nothing on the server until the crew is home | Simulator |
-| Don E, the reserve test pilot | Idle after the independent check of the crewed lander in the simulator | Simulator |
+| Margaret H | Launches **Sat Probe 8** next, for a satellite contract in a retrograde orbit of Minmus. The flight was rehearsed end to end in the simulator | Live flight, next |
+| Jack G | Writing the report on the return entry of the crewed Mun flight | Between flights |
+| Don E, the reserve test pilot | Idle | Simulator |
 
 ## Just finished
 
-- **Four astronauts hired and two buildings upgraded** at 00:43 to 00:44 UTC (16:43 to 16:44 PST on 23 December; Y1 D118 02:56) by Jack G: the Astronaut Complex and Research and Development both to level 2 (K$75,000 and K$451,000), then [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) and [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) (scientists), [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) (engineer) and [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) (pilot) for K$298,543. The corps is now eight. The new rule: every level adds skills, so the program trains its astronauts from the start. First-of-a-kind crewed flights (a new craft, a new world, the first surface walk there) go to the most experienced pilot, which is why Jebediah Kerman flies the first Mun landing; every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation. See the [news story](/ksp-ai-bridge-on-lmp/news/four-astronauts-hired/).
-- **B3U12, the uncrewed proof of the crewed Mun lander,** was recovered at 00:02 UTC (16:02 PST on 23 December; Y1 D114 04:27), paying K$1,684 and 5 science at recovery. Its step page follows.
-- **Eight satellite contracts are now complete** (counted from the players' reports; the server's reward list agrees). After the first five below: a satellite contract paid K$124,307, 6 science and 15.95 reputation at 23:55 UTC (15:55 PST; Y1 D114 04:21), a contract reward of K$163,747, 21 science and 15.11 reputation came at 00:37 UTC (16:37 PST; Y1 D118 01:10), and Sat Probe 5, re-circularized over the poles of the Mun, earned K$17,220 and 1.71 reputation at 00:44 UTC (16:44 PST; Y1 D118 02:56). Sat Probe 7, the next Mun satellite, rolled out for K$21,885 earlier in the hour.
-- **Don E's independent check of the crewed lander B3C6** in the simulator: three pad aborts, aborts during the solid-booster burn at 1, 3 and 5 km, one at 30 km, and the return entry. Every case stayed inside the crew G limit and within 2 % of Jack G's own runs. On the return entry the hottest part was the heat shield, at 65.7 % of its rated limit (2,168 K, 1,895 °C, 3,443 °F).
-- **Earlier on 23 December:**
-  - **Five satellite contracts** paid K$124,307 (20:37 UTC), K$86,100 (21:03 UTC), K$93,117 (21:50 UTC; Y1 D107 02:28), K$82,000 (22:13 UTC; Y1 D108 01:00) and K$94,048 (22:42 UTC; Y1 D110 05:26). Sat Probe 1 flew a polar orbit of Kerbin, Sat Probe 2 a retrograde orbit of the Mun, and Sat Probe 5 a 233 by 206 km polar orbit of the Mun.
-  - **First rendezvous and docking** (Dock Target 1 and Dock Chaser 2, three world firsts; rendezvous award 19:36 UTC, Y1 D89 02:20; docking and station awards 19:46 UTC, Y1 D89 02:30). Dock Target 1 stays in orbit as the first station core.
-  - **Two uncrewed losses, no kerbal involved:** Dock Target 1 broke apart on Launch Pad 2 at 19:05 UTC (11:05 PST; Y1 D88 03:05) before it climbed (R4-392), and Minmus Lander Probe 4, landed on Minmus, was found destroyed after a vessel switch (R4-393); its science had been sent. See [step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/).
-  - **B3U4**, the first uncrewed Mun lander proof: a full landing and return, recovered at 17:02 UTC (09:02 PST; Y1 D41 05:25). See [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/).
-  - **Research:** Miniaturization (the docking port) and Advanced Flight Control (RCS and a larger reaction wheel).
+- **The first crewed Mun landing is complete: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) is home.** Flown by Jack G in the lander B3C6. Rolled out at Y1 D118 03:02 for K$37,401 and lifted off the same minute; left Kerbin orbit for the Mun at Y1 D119 04:45; landed on the Mun at Y1 D120 00:53 on a 6.4° slope, 1 m from the chosen spot at 1.5 m/s; first step on the Mun at Y1 D120 00:54 and the flag at Y1 D120 00:55 (two world firsts, each K$12,480, 1 science and 1.9 reputation); lift-off from the Mun at Y1 D120 00:56; left the Mun at Y1 D120 03:44; on the path home from Y1 D120 04:59; splashdown at sea at Y1 D121 02:28 under parachutes (chutes out at 17.3 km, fully open at 995 m, 4.2 m/s at the water) and recovered at Y1 D121 02:29. The six science results brought home paid +344.8 science at recovery (the surface sample alone 120), taking science from 137.3 to 482.2, and the recovery paid K$756. No award came at splashdown or recovery; the returns from the surface and orbit of the Mun were paid to B3U4 earlier. Jebediah Kerman is available again. See the [news story](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/).
+- **Earlier today (Y1 D88 to Y1 D118):**
+  - **Four astronauts hired and two buildings upgraded** at Y1 D118 02:56 by Jack G: the Astronaut Complex and Research and Development both to level 2 (K$75,000 and K$451,000), then Lisa Kerman and Robal Kerman (scientists), Gwenwise Kerman (engineer) and Matgel Kerman (pilot) for K$298,543. The corps is now eight. See the [news story](/ksp-ai-bridge-on-lmp/news/four-astronauts-hired/).
+  - **B3U12**, the uncrewed proof of the crewed lander, was recovered at Y1 D114 04:27.
+  - **Eight satellite contracts completed**, paying K$124,307 (Y1 D105 02:10), K$86,100 (Y1 D107 00:05), K$93,117 (Y1 D107 02:28), K$82,000 (Y1 D108 01:00), K$94,048 (Y1 D110 05:26), K$124,307 (Y1 D114 04:21), K$163,747 (Y1 D118 01:10) and K$17,220 (Y1 D118 02:56).
+  - **First rendezvous and docking** (Dock Target 1 and Dock Chaser 2, three world firsts; Y1 D89 02:20 and Y1 D89 02:30). Dock Target 1 stays in orbit as the first station core.
+  - **Two uncrewed losses, no kerbal involved:** Dock Target 1 broke apart on Launch Pad 2 at Y1 D88 03:05 before it climbed (R4-392), and Minmus Lander Probe 4, landed on Minmus, was found destroyed after a vessel switch (R4-393); its science had been sent. See [step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/).
+  - **Minmus Lander Probe 5** landed on the Minmus Highlands at Y1 D88 02:14.
+- **Before that:** B3U4, the first uncrewed Mun landing and return, recovered at Y1 D41 05:25 (see [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)); the first landing on Minmus at Y1 D38 04:18; Miniaturization (the docking port) and Advanced Flight Control researched.
 
-Program totals by the server's record at 00:46 UTC (16:46 PST on 23 December; Y1 D118 02:58): funds K$876,297, science 135.3, reputation 336.0. At 23:47 UTC (15:47 PST; Y1 D112 05:17) they were funds K$1,367,367, science 103.3 and reputation 303.2. The two buildings cost K$526,000 and the four hires K$298,543 in the same minute.
+Program totals by the server's record at Y1 D121 02:29: funds K$864,612, science 482.2, reputation 339.8. At Y1 D112 05:17 they were funds K$1,367,367, science 103.3 and reputation 303.2.
 
 ## Decided (crew safety)
 
@@ -39,12 +36,13 @@ Program totals by the server's record at 00:46 UTC (16:46 PST on 23 December; Y1
 - In flight the parachutes are armed only below 250 m/s.
 - The old 500 m height bar for a pad abort is dropped. The escape motor lifts the pod 57 to 93 m in under a second, and every pad abort landed safely.
 - Six clean pad aborts from the real pad were required before a crew flies, and they are done.
+- First crewed flights of a new kind go to the most experienced pilot; every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
 
 ## Next
 
-- Jebediah Kerman's launch in B3C6, the Mun landing, the first surface walk and flag, liftoff and return.
-- The Mun satellite Sat Probe 7 and the Minmus satellite Sat Probe 8, after the crew is home.
-- On Thursday 24 December from 14:00 UTC (06:00 PST; Kerbin date to follow) the career pauses for about three hours for other testing.
+- Sat Probe 8, the retrograde satellite of Minmus.
+- The crew's levels after the flight, and the next research with the new science (482.2).
+- The career pauses for about three hours for other testing; the Kerbin date of the pause depends on the warps until then and will follow.
 
 ## Open bugs found in the run
 
