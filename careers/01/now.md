@@ -87,7 +87,7 @@ Program totals by the server's record at Y1 D201 00:01: funds K$2,098,944, scien
 - The research just bought (the bigger docking port, the mobile science lab) put to use.
 - The career pauses for a separate session; the Kerbin date of the pause depends on the warps until then and will follow.
 
-## Open bugs found in the run
+## Open bugs found in the automated AI systems
 
 | Issue | What | Severity |
 | --- | --- | --- |

@@ -241,4 +241,9 @@ The landings themselves paid no funds: the first-time awards for Minmus had gone
   <figcaption>Probe 4 on the Greater Flats, seconds after touchdown, with the antenna out.</figcaption>
 </figure>
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-18-minmus-lander-probe-4-pad.png" alt="The uncrewed lander Minmus Lander Probe 4 standing on the launch pad before lift-off">
+  <figcaption>Minmus Lander Probe 4 on the new launch pad before lift-off.</figcaption>
+</figure>
+
 No picture shows Probe 5 on the ground: it landed in the dark, and the two pictures taken after touchdown show only the sky.

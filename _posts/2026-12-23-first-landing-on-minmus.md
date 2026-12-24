@@ -16,6 +16,11 @@ Two first-time awards were paid, Suborbit and Landing at Minmus, for +K$63,800 a
 
 The probe stays on Minmus, where it now keeps the Midlands company.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-17-minmus-lander-probe-2-landed.png" alt="The uncrewed lander Minmus Lander Probe 2 standing on the flat surface of Minmus">
+  <figcaption>Minmus Lander Probe 2 on the surface of Minmus after the landing.</figcaption>
+</figure>
+
 **What comes next:** The crewed Mun lander is next, after an uncrewed twin flies the whole profile first.
 
 *Related:* [Career 1 right now](/ksp-ai-bridge-on-lmp/careers/01/now/) | [Craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

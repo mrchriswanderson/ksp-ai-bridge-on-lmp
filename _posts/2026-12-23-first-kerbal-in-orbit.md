@@ -14,6 +14,26 @@ The flight was not entirely smooth. An automatic abort watcher fired falsely at 
 
 The rule for this flight was that a crew rides only a launcher that has made the whole trip. The same craft flew uncrewed first and landed at 0.3 m/s. It carries two parachutes in a symmetric pair, after the loss of [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/).
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-pad.png" alt="Crew Orbiter 1 on the launch pad in daylight, Jebediah Kerman aboard">
+  <figcaption>On the pad with Jebediah Kerman aboard, Y1 D01 05:49.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-orbit.png" alt="Crew Orbiter 1 in orbit, Kerbin&#x27;s horizon beside it">
+  <figcaption>In orbit, 82 by 78 km.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-chutes.png" alt="The pod under its pair of parachutes above green hills">
+  <figcaption>Under the pair of parachutes, 600 m above the ground.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-landed.png" alt="The pod landed on the grass">
+  <figcaption>Down on the grasslands at 0.2 m/s, Y1 D02 00:29.</figcaption>
+</figure>
+
 **What comes next.** The [Astronaut Complex](/ksp-ai-bridge-on-lmp/careers/01/buildings/) stays at level 1, so there is no spacewalk yet, and the career turns toward [the Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds).
 
 *Related:* [Mission 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | [Crew Orbiter 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

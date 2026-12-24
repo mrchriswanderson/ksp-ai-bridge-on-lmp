@@ -14,6 +14,16 @@ At Y1 D88 02:17, Margaret H switched to the landed Probe 4 from the Space Center
 
 Probe 5 completed the contract "Science data from surface of Minmus": an advance of K$25,875 and a reward of K$63,250, with 7 reputation and 3 science. The two flights stood at +K$45,335 in all.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-18-minmus-lander-probe-4-pad.png" alt="The uncrewed lander Minmus Lander Probe 4 standing on the launch pad before lift-off">
+  <figcaption>Minmus Lander Probe 4 on the new launch pad before lift-off.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-18-minmus-lander-probe-4-landed.png" alt="Minmus Lander Probe 4 standing on its four legs on the Greater Flats of Minmus">
+  <figcaption>Probe 4 on the Greater Flats at Y1 D63 03:00.</figcaption>
+</figure>
+
 **What comes next.** Probe 5 stays on the Highlands with 272 m/s left. After a switch to a landed craft, the rule is now to wait until the craft reads landed before switching away. A rehearsal of a docking pair in the simulator follows.
 
 *Related:* [Mission 18: Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | [The craft Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/)

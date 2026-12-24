@@ -14,6 +14,11 @@ The problem found: the descent stage ran dry 20 seconds into the braking burn an
 
 Four first-time awards were paid for the Mun: Suborbit, Landing, Return from the surface and Return from orbit. Together they gave K$113,360, 8 science and 17.9 reputation, and the recovery added K$2,211 and 30 science. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-12-b3u4-editor.png" alt="B3U4 in the Vehicle Assembly Building: a tall stack with a launch escape tower on top, the lander stages in the middle and two large tanks below">
+  <figcaption>B3U4 in the Vehicle Assembly Building before roll-out. No picture was taken during the flight.</figcaption>
+</figure>
+
 **What comes next.** A wider, lower descent stage is to be proven in the simulator, then flown uncrewed, before the crewed lander B3C3 flies.
 
 *Related:* [Mission 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | [The craft B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

@@ -14,6 +14,11 @@ The recovery paid K$756 and +344.8 science: the surface sample alone was worth 1
 
 The flight ran from Y1 D118 03:02 to Y1 D121 02:29, with 13 time warps along the way. The program's science now stands at 482.2, enough for the next research.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-14-b3c6-splashdown.png" alt="The pod of B3C6 floating on the sea after splashdown">
+  <figcaption>The pod on the sea after splashdown, Y1 D121 02:28.</figcaption>
+</figure>
+
 **What comes next.** Flight Director Margaret H directs Sat Probe 8 for a retrograde satellite orbit of Minmus. The program will look at the crew's levels after the flight and choose the next research.
 
 *Related:* [The first crewed Mun landing](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/) | [Mission 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)
