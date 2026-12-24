@@ -57,3 +57,7 @@
     - {url: /careers/01/kerbals/valentina-kerman/, title: "Valentina Kerman", what: "Pilot who was first in space in Career 1"}
     - {url: /careers/01/kerbals/bob-kerman/, title: "Bob Kerman", what: "Scientist awaiting a first flight"}
     - {url: /careers/01/kerbals/bill-kerman/, title: "Bill Kerman", what: "Engineer awaiting a first flight"}
+    - {url: /careers/01/kerbals/lisa-kerman/, title: "Lisa Kerman", what: "Scientist hired when the corps grew to eight"}
+    - {url: /careers/01/kerbals/robal-kerman/, title: "Robal Kerman", what: "Scientist hired when the corps grew to eight"}
+    - {url: /careers/01/kerbals/gwenwise-kerman/, title: "Gwenwise Kerman", what: "Engineer hired when the corps grew to eight"}
+    - {url: /careers/01/kerbals/matgel-kerman/, title: "Matgel Kerman", what: "Pilot hired when the corps grew to eight"}

@@ -61,7 +61,7 @@ Thirteen of the craft that have flown so far have their own article, with parts,
 | Sounding flights | [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/), [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) |
 | Orbiters | [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/), [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/), [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) |
 | Moon probes | [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) |
-| Landers | B3U4, the uncrewed Mun lander ([step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), and Minmus Lander Probe 2 ([step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)), Minmus Lander Probes 4 and 5 ([step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)) |
+| Landers | B3U4, the uncrewed Mun lander ([step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), Minmus Lander Probe 2 ([step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)), and Minmus Lander Probes 4 and 5 ([step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)) |
 
 ## Missions
 
