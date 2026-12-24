@@ -17,7 +17,7 @@ kerbin_date: "Y1 D01 02:20"
 | Recovered | Y1 D01 02:39 |
 | Apex | About 32.3 km |
 | Result | Success: the Hammer test and the radial parachute test completed |
-| Program funds | Server record: -K$5,024 roll-out, +K$9,600 first-time award, +K$22,500 and +K$28,125 contract rewards, +K$3,055 recovery. K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
+| Program funds | Server record: -K$5,024 roll-out, +K$9,600 first-time award, +K$22,500 and +K$28,125 contract rewards, +K$3,055 recovery. |
 | Science | 3 and 4 from the two contracts |
 | Anomalies | None recorded on this flight |
 

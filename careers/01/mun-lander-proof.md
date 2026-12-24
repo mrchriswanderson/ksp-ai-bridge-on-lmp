@@ -19,7 +19,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they ma
 
 Prove, with no one aboard, the whole profile that a crewed Mun lander will fly: climb to orbit, transfer to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), capture, land on a checked flat spot, lift off again to a low orbit, come home and land at sea under parachutes. The crewed twin, B3C3, flies only after this proof. Jack G chose the flat spot at latitude -1.73, longitude 130.29, where the terrain tool reads a ground slope of 2 degrees.
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted: the contract "Explore the Mun" was no longer on offer, so the funds below come from the world firsts and from the recovery.
+No contract was accepted: the contract "Explore the Mun" was no longer on offer, so the funds below come from the world firsts and from the recovery.
 
 ## The vehicle, and why it was chosen
 

@@ -14,7 +14,7 @@ permalink: /careers/01/crafts/orbiter-2/
 | Mass | 15.52 metric tons at lift-off |
 | Height | not recorded |
 | Parts | 30 |
-| Cost | K$7,110 by the build tool; K$7,055 was paid at roll-out (K$ is the Kerbal dollar) |
+| Cost | K$7,110 by the build tool; K$7,055 was paid at roll-out |
 | Delta-v | not recorded |
 | Stages | Not recorded as a count. The Thumper first stage, the Swivel second stage, then the probe stage with its parachute |
 | Crew | None |

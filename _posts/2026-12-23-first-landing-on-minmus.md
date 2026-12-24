@@ -12,7 +12,7 @@ The probe had launched at Y1 D14 02:00 and first entered a 25.1 km polar orbit o
 
 The chosen spot was not the first plan. The original site was on the Greater Flats, but a go/no-go gate ruled it out. The gate allowed a landing only with a 15 % fuel margin, and the site was off the track and in night.
 
-Two first-time awards were paid, Suborbit and Landing at Minmus, for +K$63,800 and +9 reputation. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) Two science readings sent home added +63.7 science.
+Two first-time awards were paid, Suborbit and Landing at Minmus, for +K$63,800 and +9 reputation. Two science readings sent home added +63.7 science.
 
 The probe stays on Minmus, where it now keeps the Midlands company.
 

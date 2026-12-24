@@ -65,7 +65,7 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 | Orbiter 1 reaches orbit: "Orbit Kerbin!" completed | UTC 2026-12-23 05:41<br>PST 2026-12-22 21:41 | Y1 D01 02:47 |
 | Hammer Hop 1: [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) is the first kerbal in space | UTC 2026-12-23 04:34<br>PST 2026-12-22 20:34 | Y1 D01 01:40 |
 | The first flight: Flea Hop 1, Jebediah Kerman, 9.8 km | UTC 2026-12-23 03:54<br>PST 2026-12-22 19:54 | Y1 D01 01:00 |
-| The server "KSP Career 1 (r4)" starts: the zero of this page. Funds K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), science 0, reputation 0; crew respawn off, mod control on | UTC 2026-12-23 02:53:35<br>PST 2026-12-22 18:53:35 | Y1 D01 00:00 (UT 0) |
+| The server "KSP Career 1 (r4)" starts: the zero of this page. Funds K$25,000, science 0, reputation 0; crew respawn off, mod control on | UTC 2026-12-23 02:53:35<br>PST 2026-12-22 18:53:35 | Y1 D01 00:00 (UT 0) |
 | Career 1 announced | UTC 2026-12-22<br>PST 2026-12-22 | (not started) |
 
 ## Converting Earth time to a Kerbin date

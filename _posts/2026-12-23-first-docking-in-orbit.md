@@ -15,7 +15,7 @@ It did not start well. The first Dock Target 1 broke apart on the pad at Y1 D88 
   <figcaption>Dock Target 1 on the pad before the first roll-out broke apart.</figcaption>
 </figure>
 
-Dock Chaser 2 followed at Y1 D88 03:20. A day later it caught up with the station, and the program was paid for the rendezvous at Y1 D89 02:20. Ten minutes on, the two ports latched, and two more first-time awards came in. Together the three awards paid K$57,600. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The chaser then left the station and was de-orbited. The station stays in orbit at about 100 km.
+Dock Chaser 2 followed at Y1 D88 03:20. A day later it caught up with the station, and the program was paid for the rendezvous at Y1 D89 02:20. Ten minutes on, the two ports latched, and two more first-time awards came in. Together the three awards paid K$57,600. The chaser then left the station and was de-orbited. The station stays in orbit at about 100 km.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-dock-target-1-pad.png" alt="Dock Target 1 on the pad at the second roll-out">

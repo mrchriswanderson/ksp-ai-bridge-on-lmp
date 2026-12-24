@@ -12,8 +12,7 @@ The craft was flown east from Kerbal Space Center to the edge of space and fell 
 
 The test itself took a moment. With the craft floating, the shield's test button was pressed and the contract completed at once. The splashdown also brought a first-time award, marked "Kerbin", and recovery from the water followed in the same minute.
 
-The one stumble was small: the first command to warp to the top of the climb stopped early, and a second finished the job. The bigger lesson was in the design. The large shield needed bigger winglets to keep the climb steady, and with them the craft flew cleanly. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-
+The one stumble was small: the first command to warp to the top of the climb stopped early, and a second finished the job. The bigger lesson was in the design. The large shield needed bigger winglets to keep the climb steady, and with them the craft flew cleanly.
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-shield-sounding-1-splashdown.png" alt="Shield Sounding 1 floating in the sea at dusk after splashdown">
   <figcaption>Shield Sounding 1 in the sea after splashdown at dusk.</figcaption>

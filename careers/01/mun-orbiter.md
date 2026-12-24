@@ -17,7 +17,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they ma
 
 ## Mission objective
 
-Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of [mission 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/). (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The orbiter stays at the Mun: it is not meant to come back.
+Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of [mission 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/). The orbiter stays at the Mun: it is not meant to come back.
 
 It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/buildings/): the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 

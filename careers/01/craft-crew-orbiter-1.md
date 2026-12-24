@@ -14,7 +14,7 @@ permalink: /careers/01/crafts/crew-orbiter-1/
 | Mass | 16.38 metric tons at lift-off |
 | Height | not recorded |
 | Parts | 24 |
-| Cost | K$6,705 by the build tool; K$6,740 with the kerbal aboard (K$ is the Kerbal dollar) |
+| Cost | K$6,705 by the build tool; K$6,740 with the kerbal aboard |
 | Delta-v | 3,680 m/s in vacuum (Thumper 970, Swivel 2,710) |
 | Lift-off thrust-to-weight | 1.56 |
 | Stages | 4: the Thumper, the decoupler and the Swivel, the pod's decoupler, the parachutes |

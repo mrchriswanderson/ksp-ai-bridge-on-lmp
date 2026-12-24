@@ -21,7 +21,7 @@ Prove again, with no one aboard, the whole profile that the three-seat crewed la
 
 The landing site was set by the standing rules for a site: a ground slope of at most 7 degrees, the Sun at least 20 degrees above the horizon at the arrival, a touchdown of at most 2 m/s and the craft standing for 60 seconds. Three regions were read at the arrival. Great Flats had the Sun only 14.2 degrees up, so it was turned down; Greater Flats was in darkness; the Lowlands of Minmus (latitude -16, longitude -166) had the Sun 73.6 degrees up and a predicted slope of 2.1 degrees, and were approved before the de-orbit burn.
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was accepted for this flight. Four first-time awards for Minmus were paid on the way, and other Flight Directors' contracts were paid while the flight ran; the funds are listed below.
+No contract was accepted for this flight. Four first-time awards for Minmus were paid on the way, and other Flight Directors' contracts were paid while the flight ran; the funds are listed below.
 
 ## The vehicle, and why it was chosen
 

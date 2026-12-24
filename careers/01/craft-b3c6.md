@@ -4,8 +4,7 @@ title: "B3C6"
 permalink: /careers/01/crafts/b3c6/
 ---
 
-**B3C6** was the crewed Mun lander: a 59-part, multi-stage lander with the Mk1 Command Pod, flown once by Senior Flight Director Jack G with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard. Rolled out and lifted off on Y1 D118 03:02, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot, and stood while Jebediah Kerman walked on the surface and planted a flag. It then lifted off to a low orbit, came home and splashed down at sea under parachutes on Y1 D121 02:28. It was the first crewed landing on the Mun and return, and it earned two first-time awards. (K$ is the Kerbal dollar.)
-
+**B3C6** was the crewed Mun lander: a 59-part, multi-stage lander with the Mk1 Command Pod, flown once by Senior Flight Director Jack G with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard. Rolled out and lifted off on Y1 D118 03:02, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot, and stood while Jebediah Kerman walked on the surface and planted a flag. It then lifted off to a low orbit, came home and splashed down at sea under parachutes on Y1 D121 02:28. It was the first crewed landing on the Mun and return, and it earned two first-time awards.
 | B3C6 | |
 | --- | --- |
 | Function | Crewed Mun lander: landing, surface walk, lift-off and return |

@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D05 01:38"
 ---
 
-*Senior Flight Director Jack G's [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) staged a decoupler at 146 km and landed on the Grasslands, earning K$49,500. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)*
+*Senior Flight Director Jack G's [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) staged a decoupler at 146 km and landed on the Grasslands, earning K$49,500.*
 
 | | |
 | --- | --- |

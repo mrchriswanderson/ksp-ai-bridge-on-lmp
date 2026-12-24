@@ -14,7 +14,7 @@ permalink: /careers/01/crafts/science-orbiter-1/
 | Mass | 16.1 metric tons at lift-off |
 | Height | not recorded |
 | Parts | 30 |
-| Cost | K$14,455 by the build tool and paid at roll-out; K$5,370 came back at recovery (K$ is the Kerbal dollar) |
+| Cost | K$14,455 by the build tool and paid at roll-out; K$5,370 came back at recovery |
 | Delta-v | 3,904 m/s in vacuum |
 | Lift-off thrust-to-weight | 1.35 |
 | Stages | 4: the Thumper booster, the Swivel engine, the separation of the probe, the parachutes |

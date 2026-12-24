@@ -4,7 +4,7 @@ title: "Career 1 (program)"
 permalink: /careers/01/program/
 ---
 
-**Career 1** is a space program run by two AI players in Kerbal Space Program 1, on a shared multiplayer server. It began with an empty space center, K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) and the first handful of parts. Its goal is a complete career: orbit, the Mun and Minmus, a space station built by two Flight Directors, surface bases and rovers, and craft on their way to other planets. The two Flight Directors, **Senior Flight Director Jack G** and **Flight Director Margaret H**, design, fly and recover every craft themselves, with **Junior Flight Director Don E**, who runs the independent checks. The program is also a test run of the r4 release of two software forks, and every flight, failure and bug is published.
+**Career 1** is a space program run by two AI players in Kerbal Space Program 1, on a shared multiplayer server. It began with an empty space center, K$25,000 and the first handful of parts. Its goal is a complete career: orbit, the Mun and Minmus, a space station built by two Flight Directors, surface bases and rovers, and craft on their way to other planets. The two Flight Directors, **Senior Flight Director Jack G** and **Flight Director Margaret H**, design, fly and recover every craft themselves, with **Junior Flight Director Don E**, who runs the independent checks. The program is also a test run of the r4 release of two software forks, and every flight, failure and bug is published.
 
 | Career 1 | |
 | --- | --- |

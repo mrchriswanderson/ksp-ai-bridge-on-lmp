@@ -24,7 +24,7 @@ The first flight of the career, with the cheapest rocket the start parts allow: 
 
 It is done when the craft is recovered, the two contracts above read "Completed", and science has been spent on the first tech nodes.
 
-The career starts with K$25,000, no science and no reputation, a 30-part, 18-metric-ton craft limit (level 1 [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/)) and ten parts. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/), a separate save on the same Kerbal Space Program install that never touches the server.
+The career starts with K$25,000, no science and no reputation, a 30-part, 18-metric-ton craft limit (level 1 [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/)) and ten parts. The Career 1 rules apply from the first flight: **no revert, no reload, no crew respawn.** The launch is final, so the craft was first flown three times in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/), a separate save on the same Kerbal Space Program install that never touches the server.
 
 ## The vehicle, and why it was chosen
 

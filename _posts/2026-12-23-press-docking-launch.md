@@ -15,7 +15,7 @@ The station core Dock Target 1 rolled out to the pad a second time at Y1 D88 03:
   <figcaption>Dock Target 1 on the pad at the second roll-out.</figcaption>
 </figure>
 
-The second roll-out cost K$20,185. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) Dock Chaser 2 followed at Y1 D88 03:20, at a cost of K$19,595, to meet the target in orbit.
+The second roll-out cost K$20,185. Dock Chaser 2 followed at Y1 D88 03:20, at a cost of K$19,595, to meet the target in orbit.
 
 **What comes next.** Dock Chaser 2 climbs after the target, closes on it and docks.
 

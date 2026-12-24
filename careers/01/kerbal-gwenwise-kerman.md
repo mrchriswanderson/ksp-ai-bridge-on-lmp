@@ -27,7 +27,7 @@ permalink: /careers/01/kerbals/gwenwise-kerman/
 
 ## Selection
 
-Gwenwise Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at Y1 D118 02:56 by Senior Flight Director Jack G, at a cost of K$79,054. K$ is the Kerbal dollar. The hire came seconds after the Astronaut Complex reached level 2 (bought at Y1 D118 02:56 for K$75,000), with Research and Development also at level 2 (Y1 D118 02:56, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
+Gwenwise Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at Y1 D118 02:56 by Senior Flight Director Jack G, at a cost of K$79,054. The hire came seconds after the Astronaut Complex reached level 2 (bought at Y1 D118 02:56 for K$75,000), with Research and Development also at level 2 (Y1 D118 02:56, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
 
 ## Flight experience
 

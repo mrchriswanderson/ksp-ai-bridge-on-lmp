@@ -19,8 +19,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they ma
 
 Earn new science from subjects no earlier flight had taken, and finish two part-test [contracts](https://wiki.kerbalspaceprogram.com/wiki/Contract) on the same flight:
 
-- **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler on the ground. Reward K$4,725, 1 science and 0.9 reputation. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-- **Test Heat Shield (1.25m) at the Launch Site**: test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward K$4,725, 1 science and 0.9 reputation.
+- **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler on the ground. Reward K$4,725, 1 science and 0.9 reputation.- **Test Heat Shield (1.25m) at the Launch Site**: test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward K$4,725, 1 science and 0.9 reputation.
 - **Science from a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket)**, all of it recovered: Materials Study in space near Kerbin, Materials Study flying at Kerbin, Temperature Scan over the Grasslands, and Atmospheric Pressure Scan flying at Kerbin. The values read before launch were 25, 17.5, 5.6 and 8.4, together 56.5.
 
 ## The vehicle, and why it was chosen

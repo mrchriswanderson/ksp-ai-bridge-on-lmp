@@ -4,8 +4,7 @@ title: "Sat Probe 3"
 permalink: /careers/01/crafts/sat-probe-3/
 ---
 
-**Sat Probe 3** is one of the program's standard satellites: a 38-part uncrewed probe with an OKTO probe core, an SC-9001 Science Jr., a Mystery Goo container and a Communotron 16 antenna, flown to a polar orbit of Kerbin. Directed by Flight Director Margaret H in a live flight starting on Y1 D107 00:36, it reached an orbit of 3,421.7 by 547.9 km at an inclination of 90.0 degrees and completed two contracts, a polar satellite and a reading from space. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-
+**Sat Probe 3** is one of the program's standard satellites: a 38-part uncrewed probe with an OKTO probe core, an SC-9001 Science Jr., a Mystery Goo container and a Communotron 16 antenna, flown to a polar orbit of Kerbin. Directed by Flight Director Margaret H in a live flight starting on Y1 D107 00:36, it reached an orbit of 3,421.7 by 547.9 km at an inclination of 90.0 degrees and completed two contracts, a polar satellite and a reading from space.
 | Sat Probe 3 | |
 | --- | --- |
 | Function | Uncrewed satellite for contracts; polar orbit of Kerbin |

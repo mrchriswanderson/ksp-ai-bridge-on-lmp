@@ -12,8 +12,7 @@ B3U4 lifted off at Y1 D39 01:40, was captured at the Mun on Y1 D40 and landed at
 
 The problem found: the descent stage ran dry 20 seconds into the braking burn and was dropped at about 3 km, with the legs and instruments. The cause was the fuel split between the stages: 905 m/s was asked of a descent stage that held 884. The pod stage landed on the bell of its own return engine.
 
-Four first-time awards were paid for the Mun: Suborbit, Landing, Return from the surface and Return from orbit. Together they gave K$113,360, 8 science and 17.9 reputation, and the recovery added K$2,211 and 30 science. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-
+Four first-time awards were paid for the Mun: Suborbit, Landing, Return from the surface and Return from orbit. Together they gave K$113,360, 8 science and 17.9 reputation, and the recovery added K$2,211 and 30 science.
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-12-b3u4-editor.png" alt="B3U4 in the Vehicle Assembly Building: a tall stack with a launch escape tower on top, the lander stages in the middle and two large tanks below">
   <figcaption>B3U4 in the Vehicle Assembly Building before roll-out. No picture was taken during the flight.</figcaption>

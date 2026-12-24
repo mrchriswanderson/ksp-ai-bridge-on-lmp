@@ -10,7 +10,7 @@ kerbin_date: "Y1 D135 04:41"
 
 The uncrewed lander Minmus Lander Probe 6 rolled out to the pad at Y1 D135 04:41, bound for the surface of Minmus. Flight Director Margaret H directed the flight. It is the second try: the first craft built for the mission broke apart on the pad before ignition (R4-392), and the rebuilt craft raised its lowest ring of winglets so that it stands on the booster's nozzle.
 
-Probe 6 is the design of [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), and K$21,895 was paid when it rolled out. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The mission is for a contract, "Science data from surface of Minmus", which asks for readings sent from the ground.
+Probe 6 is the design of [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), and K$21,895 was paid when it rolled out. The mission is for a contract, "Science data from surface of Minmus", which asks for readings sent from the ground.
 
 **What comes next.** The probe climbs to orbit, burns for Minmus and lands on the Lesser Flats.
 

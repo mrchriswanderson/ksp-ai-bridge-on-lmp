@@ -11,7 +11,7 @@ permalink: /careers/01/first-docking/
 - **Before this:** [Mission 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight log.
 

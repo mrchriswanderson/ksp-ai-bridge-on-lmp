@@ -4,8 +4,7 @@ title: "Hammer Hop 1"
 permalink: /careers/01/crafts/hammer-hop-1/
 ---
 
-**Hammer Hop 1** was the second rocket of Career 1: a nine-part, one-booster crewed vehicle built to cross the line into space at 70 km, come back by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) and complete two contracts, "Escape the atmosphere!" and the Mk16 parachute haul, in one flight. Directed by Flight Director Margaret H on Y1 D01, with the pilot [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard, it rose to 80.1 km on a single [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) solid booster, reached space 130 seconds after lift-off and landed under its parachute at about 5.6 m/s. Funds on this page are in K$, the Kerbal dollar.
-
+**Hammer Hop 1** was the second rocket of Career 1: a nine-part, one-booster crewed vehicle built to cross the line into space at 70 km, come back by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) and complete two contracts, "Escape the atmosphere!" and the Mk16 parachute haul, in one flight. Directed by Flight Director Margaret H on Y1 D01, with the pilot [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard, it rose to 80.1 km on a single [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) solid booster, reached space 130 seconds after lift-off and landed under its parachute at about 5.6 m/s.
 | Hammer Hop 1 | |
 | --- | --- |
 | Function | Crewed hop to space on one solid booster, with a decoupler |

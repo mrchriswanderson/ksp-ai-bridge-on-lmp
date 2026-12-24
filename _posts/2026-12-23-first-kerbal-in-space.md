@@ -13,7 +13,7 @@ kerbin_date: "Y1 D01 01:41"
   <figcaption>Hammer Hop 1 on the pad at night, with Valentina Kerman aboard, before lift-off at Y1 D01 01:41.</figcaption>
 </figure>
 
-The pod landed on land at about 5.6 m/s under its Mk16 parachute and was recovered at Y1 D01 01:49. Two contracts were completed: "Escape the atmosphere!" (K$20,800) and the Mk16 parachute haul (K$21,094). (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The haul was met on the way down, passing 9,000 m at 271 m/s.
+The pod landed on land at about 5.6 m/s under its Mk16 parachute and was recovered at Y1 D01 01:49. Two contracts were completed: "Escape the atmosphere!" (K$20,800) and the Mk16 parachute haul (K$21,094). The haul was met on the way down, passing 9,000 m at 271 m/s.
 
 The crew report, a thermometer scan and a Mystery Goo sample were taken near the top of the arc, at 77.7 km, and came home with the pilot: 23 science in all.
 

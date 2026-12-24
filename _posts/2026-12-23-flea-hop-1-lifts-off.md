@@ -20,8 +20,7 @@ The pod landed upright on land beside the launch pad at about 6.6 to 7 m/s and w
   <figcaption>Flea Hop 1 landed upright beside the pad, recovered at Y1 D01 01:11.</figcaption>
 </figure>
 
-The money came from an unexpected place. The first-time awards for the career's first records paid K$65,600, against K$15,840 for the two contracts together. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-
+The money came from an unexpected place. The first-time awards for the career's first records paid K$65,600, against K$15,840 for the two contracts together.
 The craft was six parts and 2.59 metric tons: a Mk1 Command Pod, a Mk16 Parachute, one RT-5 Flea booster limited to 40 % thrust, and three Mystery Goo units. Three rehearsals in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) settled the parachute at its maximum deploy altitude, 5,000 m. The descent took ten minutes on [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), because the server does not let a player skip it.
 
 **What comes next.** The science bought three tech nodes, and Flight Director Margaret H directs [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) toward the edge of space at Y1 D01 01:40.

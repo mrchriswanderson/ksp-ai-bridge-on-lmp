@@ -13,7 +13,7 @@ permalink: /careers/01/minmus-lander-probe/
 - **Before this:** [Mission 11: the second science sounding](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are read from the mission clock in the flight record. A warp moves the Kerbin clock far faster: this flight took about 25 Kerbin days. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 

@@ -23,7 +23,7 @@ Before the build, the [Astronaut Complex](/ksp-ai-bridge-on-lmp/careers/01/build
 
 Jack G chose the landing spot at latitude 0.94, longitude -30.36, where the terrain tool reads a ground slope of 6.4 to 6.5 degrees, in daylight with the Sun 14.8 degrees above the horizon. The spot lies 8.2 km off the ground track of the Mun orbit, so the landing program turned the orbit plane to reach it (32 of the 48 m/s of the de-orbit burn).
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No contract was completed by this flight: none of the offers on the board matched what it flew.
+No contract was completed by this flight: none of the offers on the board matched what it flew.
 
 ## The vehicle, and why it was chosen
 

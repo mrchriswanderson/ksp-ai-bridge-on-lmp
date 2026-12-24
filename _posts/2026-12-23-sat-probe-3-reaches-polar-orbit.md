@@ -10,7 +10,7 @@ kerbin_date: "Y1 D107 02:29"
 
 Flight Director Margaret H directed the flight. A polar orbit is the long way round: the satellite circles Kerbin from pole to pole, so that the planet turns beneath it and every part of the surface passes under its path in time. Sat Probe 3's orbit swings out to 3,421.7 km and down to 547.9 km, at an inclination of 90.0 degrees, close to what the contract asked for.
 
-At Y1 D107 02:28 the polar contract was complete: K$93,117.14, 4 science and 12.21 reputation. One minute later a second contract, a reading from space around Kerbin, paid K$20,227.98, 3 science and 4.51 reputation, from the same craft in the same orbit. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The satellite cost K$20,985.
+At Y1 D107 02:28 the polar contract was complete: K$93,117.14, 4 science and 12.21 reputation. One minute later a second contract, a reading from space around Kerbin, paid K$20,227.98, 3 science and 4.51 reputation, from the same craft in the same orbit. The satellite cost K$20,985.
 
 No first-time award was paid: Sat Probe 1 had already flown a polar contract. Sat Probe 3 still has 714 m/s of fuel in hand and stays in its orbit.
 

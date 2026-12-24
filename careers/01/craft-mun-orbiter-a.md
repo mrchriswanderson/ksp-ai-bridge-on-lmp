@@ -4,8 +4,7 @@ title: "Mun Orbiter A"
 permalink: /careers/01/crafts/mun-orbiter-a/
 ---
 
-**Mun Orbiter A** was the first craft of Career 1 to orbit the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 28-part, three-stage uncrewed probe built to reach a low Mun orbit and send its science home, with no return. Directed by Flight Director Margaret H in a live flight starting on Y1 D05, it entered a polar orbit of 40.4 by 40.3 km, completed the contract "Science data from space around the Mun" and earned the first-time award for the orbit of the Mun. It was built from parts already in hand, so it needed no new research and no new building. (K$ is the Kerbal dollar.)
-
+**Mun Orbiter A** was the first craft of Career 1 to orbit the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 28-part, three-stage uncrewed probe built to reach a low Mun orbit and send its science home, with no return. Directed by Flight Director Margaret H in a live flight starting on Y1 D05, it entered a polar orbit of 40.4 by 40.3 km, completed the contract "Science data from space around the Mun" and earned the first-time award for the orbit of the Mun. It was built from parts already in hand, so it needed no new research and no new building.
 | Mun Orbiter A | |
 | --- | --- |
 | Function | Uncrewed Mun orbiter; one way, no return |

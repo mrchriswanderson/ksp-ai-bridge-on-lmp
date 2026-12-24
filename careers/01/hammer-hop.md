@@ -18,7 +18,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they ma
 
 Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where Kerbin counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)):
 
-- **Escape the atmosphere!** Needs a flight above 70 km. Advance K$11,200, completion K$20,800, 8 reputation, 4 science. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) It would have expired within about a day, so this hop was flown first.
+- **Escape the atmosphere!** Needs a flight above 70 km. Advance K$11,200, completion K$20,800, 8 reputation, 4 science. It would have expired within about a day, so this hop was flown first.
 - **Haul [Mk16 Parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) into flight above Kerbin.** The Mk16 parachute must be flying between 6,000 and 9,000 m at 200 to 280 m/s, which the fall back from space passes through. Advance K$8,438, completion K$21,094, 5 reputation, 2 science.
 
 It is done when the craft and its pilot are recovered and the two contracts above read "Completed".

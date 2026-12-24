@@ -12,7 +12,7 @@ Flight Director Margaret H directed both attempts. The fix was small and specifi
 
 The flight itself was calm. Probe 6 burned for Minmus, corrected its course, captured into orbit and came down on the Lesser Flats at Y1 D143 04:51, at 1.5 m/s with 159 m/s of fuel to spare. Then came an unexpected wait: Kerbin sat below the horizon, so the probe could not send its readings until the radio link came round.
 
-At Y1 D144 00:22 the Materials Study went home, worth 43.75 science, and the contract "Science data from surface of Minmus" paid K$66,412.50, 3 science and 5.95 reputation. The Temperature Scan followed a minute later. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The contract paid about three times the price of the craft.
+At Y1 D144 00:22 the Materials Study went home, worth 43.75 science, and the contract "Science data from surface of Minmus" paid K$66,412.50, 3 science and 5.95 reputation. The Temperature Scan followed a minute later. The contract paid about three times the price of the craft.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-minmus-lander-probe-6-pad.png" alt="Minmus Lander Probe 6 on the launch pad with the new pad">

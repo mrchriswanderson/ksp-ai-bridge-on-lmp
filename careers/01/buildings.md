@@ -10,7 +10,7 @@ Every building of the Kerbal Space Center, its level now, and a dated row for ea
 
 Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the Kerbin date. Kerbin time is the server's clock in seconds since the start (UT); a Kerbin day is 21,600 s.
 
-**Last read:** Y1 D118 02:59 (UT 2,537,986). Six buildings have been upgraded. Funds after the two newest upgrades, at Y1 D118 02:56: K$1,157,620 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.). The levels of the Runway, the Space Plane Hangar and the Administration Building were last read at Y1 D06 02:21 (UT 116,507).
+**Last read:** Y1 D118 02:59 (UT 2,537,986). Six buildings have been upgraded. Funds after the two newest upgrades, at Y1 D118 02:56: K$1,157,620. The levels of the Runway, the Space Plane Hangar and the Administration Building were last read at Y1 D06 02:21 (UT 116,507).
 
 ## Levels now
 

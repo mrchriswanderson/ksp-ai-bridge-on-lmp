@@ -12,8 +12,7 @@ The probe had done everything else right. It reached orbit at 79.9 by 78.5 km, b
 
 The cause was not found. The flight recorder shows the probe hanging about 32 degrees off vertical under a single parachute mounted off the center line. Eight tries to repeat the loss, in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/) and on a second test simulator, all landed intact. It is filed as R4-387 and stays open for the r5 release.
 
-The new rule: returning craft carry parachutes in symmetric pairs, or one on the center line, with no part clipped into another. The roll-out cost K$7,055 and nothing was recovered. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-
+The new rule: returning craft carry parachutes in symmetric pairs, or one on the center line, with no part clipped into another. The roll-out cost K$7,055 and nothing was recovered.
 **What comes next.** There is no Orbiter 3. The round trip will be proven instead by an uncrewed flight of the crewed orbiter.
 
 *Related:* [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | [Orbiter 2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

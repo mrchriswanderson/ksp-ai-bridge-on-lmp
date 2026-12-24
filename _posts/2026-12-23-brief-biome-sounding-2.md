@@ -17,7 +17,7 @@ kerbin_date: "Y1 D14 00:42"
 | Recovered | Y1 D14 01:00 |
 | Apex | Not recorded; the plan cut off above 265,000 m |
 | Result | Success: landed at 0.146 / -78.681 (Highlands) at 3.3 m/s |
-| Program funds | K$708,276 at recovery (readout). K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
+| Program funds | K$708,276 at recovery (readout). |
 | Science | +22.1 (65 to 87.1) |
 | Anomalies | None recorded |
 

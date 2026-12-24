@@ -10,7 +10,7 @@ permalink: /careers/01/sat-probe-3/
 - **Directed by:** Flight Director Margaret H, in a live flight: rolled out Y1 D107 00:36, first contract completed Y1 D107 02:28, second Y1 D107 02:29
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin day has 6 hours and a year 426 days. Where the flight record gave no Kerbin date, the table says "not recorded".
 

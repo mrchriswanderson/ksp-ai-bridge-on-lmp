@@ -17,8 +17,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they ma
 
 ## Mission objective
 
-Reach [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin) with no crew aboard, and prove a round trip (de-orbit, entry, parachute, recovery) before any kerbal rides the same launcher. The contract is **Orbit Kerbin!** (advance K$16,800; K$31,200, 10 reputation and 6 science on completion). (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-
+Reach [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin) with no crew aboard, and prove a round trip (de-orbit, entry, parachute, recovery) before any kerbal rides the same launcher. The contract is **Orbit Kerbin!** (advance K$16,800; K$31,200, 10 reputation and 6 science on completion).
 Three craft were flown, each for a different reason:
 
 | Craft | Purpose | Result |

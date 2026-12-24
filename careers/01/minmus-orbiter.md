@@ -25,7 +25,7 @@ It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## The vehicle, and why it was chosen
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 **[Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/)** (30 parts, 17.39 metric tons, K$15,520; 1,808 m/s of [delta-v](https://wiki.kerbalspaceprogram.com/wiki/Delta-v) left in the 80 km orbit), from the top:
 

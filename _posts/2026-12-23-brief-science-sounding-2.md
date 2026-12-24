@@ -17,7 +17,7 @@ kerbin_date: "Y1 D13 04:46"
 | Recovered | Y1 D13 05:03 |
 | Apex | Apoapsis 265.26 km |
 | Result | Success: landed at 3.6 m/s on the Grasslands |
-| Program funds | Server record: -K$16,485 roll-out, +K$4,725 twice (contracts), +K$6,926 recovery; net +K$3,491 including a +K$1,800 advance. K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
+| Program funds | Server record: -K$16,485 roll-out, +K$4,725 twice (contracts), +K$6,926 recovery; net +K$3,491 including a +K$1,800 advance. |
 | Science | +58.6 |
 | Anomalies | None in the live flight |
 

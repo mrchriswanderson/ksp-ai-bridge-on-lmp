@@ -13,7 +13,7 @@ Three programs have settings, and the "Whose" column says which one each belongs
 - **LMP fork**: a server setting added by the LunaMultiplayer fork this career runs on (release 0.30.0r4).
 - **Bridge**: a setting of the KSP AI Bridge, kept in each player's own installation.
 
-The server's settings live in its `Config` folder, one file per group; the names below are the names in those files. Anything not listed is at its default. Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+The server's settings live in its `Config` folder, one file per group; the names below are the names in those files. Anything not listed is at its default. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The career
 

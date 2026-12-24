@@ -14,7 +14,7 @@ permalink: /careers/01/crafts/orbiter-1/
 | Mass | 15.51 metric tons at lift-off |
 | Height | not recorded |
 | Parts | 30 |
-| Cost | K$7,365 by the build tool, paid at roll-out (K$ is the Kerbal dollar) |
+| Cost | K$7,365 by the build tool, paid at roll-out |
 | Delta-v | 4,270 m/s in vacuum (Thumper 1,040, Swivel 3,229) |
 | Stages | Not recorded as a count. The Thumper first stage fires alone, then the Swivel second stage |
 | Crew | None |

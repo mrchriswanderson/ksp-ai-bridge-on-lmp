@@ -21,7 +21,7 @@ Missions 7 and 8 (satellite and rescue contracts) have not been flown yet: no su
 
 An uncrewed [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of the Mun on a **[free return](https://en.wikipedia.org/wiki/Free-return_trajectory)**: the probe leaves [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin), passes the Mun, and the Mun's gravity throws it back so that it falls into Kerbin's atmosphere without another big burn. It takes two science readings "in space high over the Mun", and is recovered on Kerbin, so the readings pay in full.
 
-No contract asked for this. A matching one ("Science data from space around the Mun", K$70,550 in all) appeared only after the flight. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The reward came from science and from three **first-time awards**: first flyby of the Mun, first escape from Kerbin, and first return from a flyby.
+No contract asked for this. A matching one ("Science data from space around the Mun", K$70,550 in all) appeared only after the flight. The reward came from science and from three **first-time awards**: first flyby of the Mun, first escape from Kerbin, and first return from a flyby.
 
 ## The vehicle, and why it was chosen
 

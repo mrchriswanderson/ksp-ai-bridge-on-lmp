@@ -56,6 +56,7 @@ The flight data shows temperature in [Kelvin](https://en.wikipedia.org/wiki/Kelv
 | Term | What it is | Wiki |
 | --- | --- | --- |
 | Career mode | The mode with funds, science, reputation and contracts | [Career mode](https://wiki.kerbalspaceprogram.com/wiki/Career_mode) |
+| K$ (funds) | K$ is the Kerbal dollar, the program's money; funds appear with a √ sign on the mission displays | [Career mode](https://wiki.kerbalspaceprogram.com/wiki/Career_mode) |
 | Contracts | Missions that pay funds, science and reputation | [Contract](https://wiki.kerbalspaceprogram.com/wiki/Contract) |
 | Tech tree | The research map that unlocks parts | [Technology tree](https://wiki.kerbalspaceprogram.com/wiki/Technology_tree) |
 | Strategies | Standing deals with the Administration Building | [Strategies](https://wiki.kerbalspaceprogram.com/wiki/Strategies) |

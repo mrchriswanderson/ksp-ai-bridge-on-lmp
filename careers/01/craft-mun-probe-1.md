@@ -14,7 +14,7 @@ permalink: /careers/01/crafts/mun-probe-1/
 | Mass | 17.72 metric tons at lift-off (18 metric tons is the pad limit) |
 | Height | not recorded |
 | Parts | 30 (the limit of the level 1 Vehicle Assembly Building) |
-| Cost | K$14,560, paid at roll-out; K$4,452 came back at recovery (K$ is the Kerbal dollar) |
+| Cost | K$14,560, paid at roll-out; K$4,452 came back at recovery |
 | Delta-v | About 5,150 m/s in vacuum |
 | Stages | 5: the Thumper, the decoupler and the Swivel, the decoupler and the Terrier, the pod's decoupler, the parachutes |
 | Crew | None |

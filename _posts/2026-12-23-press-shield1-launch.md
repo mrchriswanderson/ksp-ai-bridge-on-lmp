@@ -10,7 +10,7 @@ kerbin_date: "Y1 D14 01:12"
 
 The uncrewed Shield Sounding 1 lifted off from Kerbal Space Center at Y1 D14 01:12, flown east. Flight Director Margaret H directed the flight. Its task is to test a 1.875 m heat shield splashed down in the sea.
 
-Shield Sounding 1 has 27 parts and a mass of 17.165 metric tons, and K$15,205 was paid when the craft rolled out to the pad. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) One ascent plan flew the climb, with the engine cut off at an apoapsis of 60.8 km and 1,013 m/s left.
+Shield Sounding 1 has 27 parts and a mass of 17.165 metric tons, and K$15,205 was paid when the craft rolled out to the pad. One ascent plan flew the climb, with the engine cut off at an apoapsis of 60.8 km and 1,013 m/s left.
 
 **What comes next.** The craft falls back under parachutes into the sea, where the shield test is run.
 

@@ -12,7 +12,7 @@ The first contract was done before the craft even reached the top. The Flea haul
 
 The flight was a quiet one, which is what a rehearsed flight should be. The ascent had been practiced in the simulator first, and the live climb matched it almost to the meter. No part ran hot, and nothing went wrong.
 
-What stays in the books is the money and the science. The two contracts and the recovery together paid more than the craft cost, and four fresh readings from the grasslands added 16.5 science. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) No first-time award was paid this time.
+What stays in the books is the money and the science. The two contracts and the recovery together paid more than the craft cost, and four fresh readings from the grasslands added 16.5 science. No first-time award was paid this time.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-sounding-flight-1-landed.png" alt="Sounding Flight 1 on the grasslands after landing">

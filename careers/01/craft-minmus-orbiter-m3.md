@@ -4,8 +4,7 @@ title: "Minmus Orbiter M3"
 permalink: /careers/01/crafts/minmus-orbiter-m3/
 ---
 
-**Minmus Orbiter M3** was the first craft of Career 1 to orbit [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe that sent two sets of science home, one from high above Minmus and one from a low orbit. Directed by Flight Director Margaret H in a live flight starting on Y1 D06, it entered an orbit of 25.04 by 24.99 km with 716 m/s of delta-v left and earned three first-time awards (flyby, science and orbit of Minmus). It was chosen over the earlier designs M and M2, which are described on the mission page. (K$ is the Kerbal dollar.)
-
+**Minmus Orbiter M3** was the first craft of Career 1 to orbit [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe that sent two sets of science home, one from high above Minmus and one from a low orbit. Directed by Flight Director Margaret H in a live flight starting on Y1 D06, it entered an orbit of 25.04 by 24.99 km with 716 m/s of delta-v left and earned three first-time awards (flyby, science and orbit of Minmus). It was chosen over the earlier designs M and M2, which are described on the mission page.
 | Minmus Orbiter M3 | |
 | --- | --- |
 | Function | Uncrewed Minmus orbiter; one way, no return |

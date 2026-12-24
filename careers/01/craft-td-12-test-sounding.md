@@ -14,7 +14,7 @@ permalink: /careers/01/crafts/td12-test-sounding/
 | Mass | 16.105 metric tons at lift-off |
 | Height | not recorded |
 | Parts | 30 |
-| Cost | K$14,455 by the build tool, paid at roll-out; K$5,382 came back at recovery (K$ is the Kerbal dollar) |
+| Cost | K$14,455 by the build tool, paid at roll-out; K$5,382 came back at recovery |
 | Delta-v | 3,904 m/s in vacuum |
 | Stages | Not recorded as a count. In order: the Thumper first stage, the Swivel second stage, the TD-12 under test, then the parachutes |
 | Crew | None |

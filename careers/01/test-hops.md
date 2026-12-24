@@ -25,7 +25,7 @@ Earn funds and science with no crew at risk. With the first probe core researche
 | Test [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) Radial-Mount Parachute in flight over Kerbin | Stage the radial parachute at 8 to 11 km, at 180 to 270 m/s | K$28,125, 8 reputation, 4 science |
 | Test [Mk12-R](https://wiki.kerbalspaceprogram.com/wiki/Mk12-R_Radial-Mount_Drogue_Chute) Radial-Mount Drogue Chute in flight over Kerbin | Stage the drogue at 2,000 to 10,000 m, at 240 to 410 m/s | K$22,500, 6 reputation, 3 science |
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The mission also carries science for the recovery, and ends with a second craft, [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), that carries a science instrument.
+The mission also carries science for the recovery, and ends with a second craft, [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), that carries a science instrument.
 
 It is done when the probe is recovered and the three part-test contracts in the table (the Hammer, the Mk2-R radial parachute and the Mk12-R drogue) read "Completed".
 

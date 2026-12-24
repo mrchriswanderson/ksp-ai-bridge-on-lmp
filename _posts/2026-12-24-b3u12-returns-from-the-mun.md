@@ -10,7 +10,7 @@ kerbin_date: "Y1 D114 04:27"
 
 B3U12 lifted off at Y1 D109 01:55 and reached an orbit of 79.8 by 78.5 km. The transfer burn followed, and the lander was captured at the Mun on Y1 D112 03:05. It touched down at Y1 D112 03:42, 1 m from the chosen spot, at 1.5 m/s on a slope of 7.6 degrees, with a landing leg as first contact. After 60 s at rest with all 33 parts present, the descent stage was released, the return stage lifted off to a 15.6 by 14.0 km orbit, and the lander splashed down at sea at Y1 D114 04:25 and was recovered at Y1 D114 04:27.
 
-The roll-out cost K$37,816, and the recovery paid K$1,684 and 5 science. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) Splashdown came at 4.0 m/s with a peak of 7.5 g, and the hottest reading at entry was 62.6 % of the heat shield's limit. No contract was accepted and no world first was paid, because the earlier uncrewed proof, B3U4, had already earned the Mun firsts.
+The roll-out cost K$37,816, and the recovery paid K$1,684 and 5 science. Splashdown came at 4.0 m/s with a peak of 7.5 g, and the hottest reading at entry was 62.6 % of the heat shield's limit. No contract was accepted and no world first was paid, because the earlier uncrewed proof, B3U4, had already earned the Mun firsts.
 
 The redesign held. B3U4 had dropped its descent stage at about 3 km; B3U12 kept the stage attached all the way down and stood on a steeper slope than B3U4's 2 degrees. Two lessons came from the flight: the capture orbit was 42.9 by 42.8 km instead of the planned 26 to 30 km, and the splashdown came down about 7 km west of the corrected prediction, the same parachute drift as before.
 

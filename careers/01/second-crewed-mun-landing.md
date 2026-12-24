@@ -21,7 +21,7 @@ Fly the proven crewed Mun profile a second time, with the least-experienced pilo
 
 The landing site was East Farside Crater on the far side of the Mun, at latitude 0, longitude -140. The standing rules for a site were: a region not visited before, a ground slope of at most 7 degrees, the Sun up at the arrival, a touchdown of at most 2 m/s, and the craft standing for 60 seconds. The crater met them all (predicted slope 4.2 degrees, Sun 32.2 degrees above the horizon at the arrival). The site lies only about 0.1 km off the ground track of the Mun orbit, so the de-orbit burn was 17.1 m/s, against 48 m/s at mission 14.
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) Two contracts were open for this flight: "Plant flag on the Mun" and "Science data from surface of the Mun". Both paid, and no first-time award was earned: the first landing, the first surface walk and the first flag on the Mun were all done at mission 14.
+Two contracts were open for this flight: "Plant flag on the Mun" and "Science data from surface of the Mun". Both paid, and no first-time award was earned: the first landing, the first surface walk and the first flag on the Mun were all done at mission 14.
 
 ## The vehicle, and why it was chosen
 

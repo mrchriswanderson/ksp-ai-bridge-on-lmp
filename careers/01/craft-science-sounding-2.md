@@ -4,8 +4,7 @@ title: "Science Sounding 2"
 permalink: /careers/01/crafts/science-sounding-2/
 ---
 
-**Science Sounding 2** was an uncrewed, 30-part, two-stage probe for a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) that took four new science readings and finished two part-test contracts on the same flight. Directed by Flight Director Margaret H in a live flight on Y1 D13, it reached an apoapsis of 265.26 km, landed under two parachutes on the Grasslands at 3.6 m/s and was recovered, bringing +58.6 science. It is a change of [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/). (K$ is the Kerbal dollar.)
-
+**Science Sounding 2** was an uncrewed, 30-part, two-stage probe for a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) that took four new science readings and finished two part-test contracts on the same flight. Directed by Flight Director Margaret H in a live flight on Y1 D13, it reached an apoapsis of 265.26 km, landed under two parachutes on the Grasslands at 3.6 m/s and was recovered, bringing +58.6 science. It is a change of [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/).
 | Science Sounding 2 | |
 | --- | --- |
 | Function | Uncrewed sounding flight with recovery; four science readings and two part-test contracts |

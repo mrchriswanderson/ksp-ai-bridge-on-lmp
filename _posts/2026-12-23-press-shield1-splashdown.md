@@ -10,8 +10,7 @@ kerbin_date: "Y1 D14 01:23"
 
 Shield Sounding 1 splashed down in the sea at Y1 D14 01:23 and was recovered the same minute. Flight Director Margaret H directed the flight. The craft touched the water at 4.0 m/s, with a peak of 6.4 g.
 
-The first-time award marked "Kerbin" was paid at the splashdown: +K$4,800 and +1 reputation. The contract for the 1.875 m heat shield test completed at Y1 D14 01:23: +K$14,175, +2 science and +3.77 reputation. Recovery paid +K$4,823.14 and no science. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-
+The first-time award marked "Kerbin" was paid at the splashdown: +K$4,800 and +1 reputation. The contract for the 1.875 m heat shield test completed at Y1 D14 01:23: +K$14,175, +2 science and +3.77 reputation. Recovery paid +K$4,823.14 and no science.
 **What comes next.** Science stands one short of the 90 needed for the next research node.
 
 <figure>

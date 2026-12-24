@@ -25,7 +25,7 @@ permalink: /careers/01/kerbals/tangel-kerman/
 
 ## Selection
 
-Tangel Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at Y1 D189 00:59 by Senior Flight Director Jack G, at a cost of K$99,193. K$ is the Kerbal dollar. The hire came with that of [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/), and the corps grew to ten kerbals. The program rule is that every level adds skills, so the program trains its astronauts from the start: the first crewed flight of a new kind goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
+Tangel Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at Y1 D189 00:59 by Senior Flight Director Jack G, at a cost of K$99,193. The hire came with that of [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/), and the corps grew to ten kerbals. The program rule is that every level adds skills, so the program trains its astronauts from the start: the first crewed flight of a new kind goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
 
 ## Role in the program
 

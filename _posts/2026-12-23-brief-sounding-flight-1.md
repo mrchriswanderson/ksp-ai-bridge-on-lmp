@@ -17,7 +17,7 @@ kerbin_date: "Y1 D13 05:29"
 | Recovered | Y1 D13 05:41 |
 | Apex | 60.03 km |
 | Result | Success: landed at -0.096 / -77.868, 3.2 m/s |
-| Program funds | K$679,663 before, K$692,006 after (readouts). K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays. |
+| Program funds | K$679,663 before, K$692,006 after (readouts). |
 | Science | +19.5 (21.5 to 41) |
 | Anomalies | None recorded |
 

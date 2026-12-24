@@ -4,8 +4,7 @@ title: "Shield Sounding 1"
 permalink: /careers/01/crafts/shield-sounding-1/
 ---
 
-**Shield Sounding 1** is a 27-part, two-stage uncrewed probe of 17.165 metric tons, built to test a 1.875 m heat shield splashed down in the sea at Kerbin. Directed by Flight Director Margaret H in a live flight, it lifted off on Y1 D14 01:12, splashed down at 4.0 m/s on Y1 D14 01:23 and was recovered from the water. The contract was completed and a first-time award was paid at the splashdown. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-
+**Shield Sounding 1** is a 27-part, two-stage uncrewed probe of 17.165 metric tons, built to test a 1.875 m heat shield splashed down in the sea at Kerbin. Directed by Flight Director Margaret H in a live flight, it lifted off on Y1 D14 01:12, splashed down at 4.0 m/s on Y1 D14 01:23 and was recovered from the water. The contract was completed and a first-time award was paid at the splashdown.
 | Shield Sounding 1 | |
 | --- | --- |
 | Function | Uncrewed sounding flight; heat shield test at a splashdown |

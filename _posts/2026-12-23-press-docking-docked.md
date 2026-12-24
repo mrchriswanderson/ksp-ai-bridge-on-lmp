@@ -15,7 +15,7 @@ Dock Chaser 2 docked with the station core Dock Target 1 in orbit at Y1 D89 02:3
   <figcaption>Dock Chaser 2 on the pad.</figcaption>
 </figure>
 
-Three first-time awards were paid. The rendezvous at Y1 D89 02:20 paid K$24,000, 2 science and 4.98 reputation. At the docking, Y1 D89 02:30, two more paid K$28,800, 3 science and 5.97 reputation, and K$4,800 and 0.99 reputation. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The station is parked at 100 km (now 100.7 by 98.7 km, inclination 0.1), and the chaser was de-orbited afterwards.
+Three first-time awards were paid. The rendezvous at Y1 D89 02:20 paid K$24,000, 2 science and 4.98 reputation. At the docking, Y1 D89 02:30, two more paid K$28,800, 3 science and 5.97 reputation, and K$4,800 and 0.99 reputation. The station is parked at 100 km (now 100.7 by 98.7 km, inclination 0.1), and the chaser was de-orbited afterwards.
 
 **What comes next.** Three satellite contracts were accepted at Y1 D89 02:51, with advances of K$44,100, K$33,600 and K$34,954.08.
 
