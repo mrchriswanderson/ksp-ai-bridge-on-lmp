@@ -17,7 +17,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Fly the proven crewed Mun profile a second time, with a crew member who has never flown, and land in a region of the Mun that nobody has visited. Mission 14 was a first, so it went to the most experienced pilot. The program rule is that every flight after a first goes to the least-experienced astronaut: Valentina Kerman, a pilot at level 0 when the craft lifted off, was the only astronaut assigned. Jack G directed the craft from the ground.
+Fly the proven crewed Mun profile a second time, with the least-experienced pilot, and land in a region of the Mun that nobody has visited. Mission 14 was a first, so it went to the most experienced pilot. The program rule is that every flight after a first goes to the least-experienced astronaut: Valentina Kerman, a pilot at level 0 when the craft lifted off, was the only astronaut assigned. Jack G directed the craft from the ground.
 
 The landing site was East Farside Crater on the far side of the Mun, at latitude 0, longitude -140. The standing rules for a site were: a region not visited before, a ground slope of at most 7 degrees, the Sun up at the arrival, a touchdown of at most 2 m/s, and the craft standing for 60 seconds. The crater met them all (predicted slope 4.2 degrees, Sun 32.2 degrees above the horizon at the arrival). The site lies only about 0.1 km off the ground track of the Mun orbit, so the de-orbit burn was 17.1 m/s, against 48 m/s at mission 14.
 
