@@ -26,6 +26,8 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| Dust Drone 3 lands under three parachutes beside the survey sites near Kerman's Dust; two of the three survey points are paid (mission 30) | UTC 2026-12-24 22:09:13<br>PST 2026-12-24 14:09:13 | Y1 D274 04:52 |
+| Dust Drone 3 takes off, the first aircraft of the career, directed by Flight Director Margaret H (mission 30) | UTC 2026-12-24 21:43:22<br>PST 2026-12-24 13:43:22 | Y1 D274 03:48 |
 | B4J-D v3 touches down on land and is recovered with a crew of three, home from Minmus after the first science kit (mission 29) | UTC 2026-12-24 21:39:04<br>PST 2026-12-24 13:39:04 | Y1 D274 03:44 |
 | B4J-D v3 lands at Lesser Flats on Minmus with Valentina Kerman, Robal Kerman and Bill Kerman, 0 m from the aim (mission 29) | UTC 2026-12-24 21:18:33<br>PST 2026-12-24 13:18:33 | Y1 D263 03:18 |
 | B4J-D v3 lifts off, the first flight of the science kit, held by six launch clamps and directed by Senior Flight Director Jack G (mission 29) | UTC 2026-12-24 20:47:35<br>PST 2026-12-24 12:47:35 | Y1 D258 00:02 |
@@ -40,6 +42,10 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 | B3C6 splashes down and is recovered: Matgel Kerman is home with a Mun stone (mission 25) | UTC 2026-12-24 15:55:38<br>PST 2026-12-24 07:55:38 | Y1 D217 00:41 |
 | B3C6 lands in the Lowlands of the Mun, 0 m from the aim, with Matgel Kerman (mission 25) | UTC 2026-12-24 15:23:56<br>PST 2026-12-24 07:23:56 | Y1 D215 05:13 |
 | B3C6 lifts off with Matgel Kerman on a first flight, directed by Senior Flight Director Jack G (mission 25) | UTC 2026-12-24 14:59:06<br>PST 2026-12-24 06:59:06 | Y1 D214 00:55 |
+| The decoupler pad test: a small pad craft is rolled out and two decoupler contracts are completed | UTC 2026-12-24 14:18:40<br>PST 2026-12-24 06:18:40 | Y1 D201 03:11 |
+| Manifold Probe 3 leaves Kerbin's sphere of influence: the Sun awards are paid, the first for any craft | UTC 2026-12-24 11:07:52<br>PST 2026-12-24 03:07:52 | Y1 D198 01:12 |
+| Manifold Probe 3 completes the contract "Test Hydraulic Detachment Manifold on an escape trajectory out of the Mun" | UTC 2026-12-24 11:05:23<br>PST 2026-12-24 03:05:23 | Y1 D189 05:08 |
+| Manifold Probe 3 is rolled out, directed by Flight Director Margaret H | UTC 2026-12-24 09:58:56<br>PST 2026-12-24 01:58:56 | Y1 D189 01:00 |
 | Two astronauts hired: Nelfield Kerman and Tangel Kerman; the corps is ten | UTC 2026-12-24 09:57:55 and 09:57:57<br>PST 2026-12-24 01:57:55 and 01:57:57 | Y1 D189 00:59 |
 | B4J-D recovered: the first crewed Minmus landing is complete | UTC 2026-12-24 09:56:33<br>PST 2026-12-24 01:56:33 | Y1 D189 00:58 |
 | The first surface walk on Minmus, by Robal Kerman | UTC 2026-12-24 09:23:12<br>PST 2026-12-24 01:23:12 | Y1 D182 01:42 |

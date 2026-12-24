@@ -44,6 +44,9 @@
     - {url: /careers/01/td-25-hop-1/, title: "Mission 27: TD-25 Hop 1, the first launch held by clamps", what: "A small probe carries a decoupler above Kerbin: the first career launch from launch clamps"}
     - {url: /careers/01/b5d2-v2-crewed-mun/, title: "Mission 28: B5D2 v2, the first crew of three on the Mun", what: "Three kerbals land at East Crater on the Mun, plant a flag and come home"}
     - {url: /careers/01/minmus-science-kit/, title: "Mission 29: B4J-D v3, the first science kit on Minmus", what: "A spacewalk over Minmus, a landing at Lesser Flats and the first science kit set out on the ground"}
+    - {url: /careers/01/dust-drone-3/, title: "Mission 30: Dust Drone 3, the first survey by aircraft", what: "An uncrewed jet drone flies 843 km to Kerman's Dust and reads two of three survey points"}
+    - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
+    - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}
@@ -65,6 +68,8 @@
     - {url: /careers/01/crafts/b4j-d/, title: "B4J-D", what: "The crewed three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/b5d2/, title: "B5D2", what: "The three-seat Mun lander: flown uncrewed and then with a crew of three to the Mun and back"}
     - {url: /careers/01/crafts/td-25-hop-1/, title: "TD-25 Hop 1", what: "A nine-part probe for a part test, held by launch clamps from its first version"}
+    - {url: /careers/01/crafts/dust-drone-3/, title: "Dust Drone 3", what: "A 20-part uncrewed jet drone: the first aircraft of the career"}
+    - {url: /careers/01/crafts/manifold-probe-3/, title: "Manifold Probe 3", what: "A 33-part probe built around a pair of radial decouplers for a part test at the Mun"}
     - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}
     - {url: /careers/01/crafts/sat-probe-3/, title: "Sat Probe 3", what: "An uncrewed satellite in a polar orbit of Kerbin"}
     - {url: /careers/01/crafts/sat-probes-1-12/, title: "Sat Probes 1 to 16", what: "The contract satellites around Kerbin, the Mun and Minmus"}

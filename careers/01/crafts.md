@@ -42,6 +42,8 @@ The craft file for each craft is on its article page.
 | [Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | v1 | [Mission 23](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | `Shield Sounding 1.craft` |
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | v1 | [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | `Dock Target 1.craft` |
 | [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | v1 | [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | `Dock Chaser 2.craft` |
+| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | v1 (20 parts, no launch clamps) | [Mission 30](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/) | `Dust-Drone-3-v1.craft` |
+| [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/manifold-probe-3/) | v1 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/manifold-probe-3/) | Craft file not published yet |
 
 ## Fate of each craft
 
@@ -79,5 +81,7 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | Recovered from the sea after its splashdown |
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | In orbit around Kerbin at 100 km, as the first station |
 | [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | De-orbited after the first docking |
+| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | Landed under three parachutes beside the survey sites near Kerman's Dust; not recovered |
+| [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/manifold-probe-3/) | Left Kerbin's sphere of influence and went on to orbit the Sun; not recovered |
 
 Three craft kept their first names in the program's files and in their file names (TD12 Lob, Science Lob 2 and Sounding Lob 1), from before we called these flights soundings.
