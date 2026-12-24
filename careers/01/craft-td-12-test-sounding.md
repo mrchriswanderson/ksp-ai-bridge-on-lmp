@@ -4,7 +4,7 @@ title: "TD-12 Test Sounding"
 permalink: /careers/01/crafts/td12-test-sounding/
 ---
 
-**TD-12 Test Sounding** was an uncrewed, 30-part [sounding flight](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying) craft built to stage a [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) between 140 and 150 km on a sub-orbital path, for a contract. Flown by Jack G on 23 December 2026, it staged the decoupler at 146 km, completed the contract, landed under a symmetric pair of parachutes at 3.2 m/s and was recovered. It reused a flight profile already proven in a live flight, with the decoupler under test placed as the probe's own decoupler.
+**TD-12 Test Sounding** was an uncrewed, 30-part [sounding flight](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying) craft built to stage a [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) between 140 and 150 km on a sub-orbital path, for a contract. Flown by Jack G on Y1 D05, it staged the decoupler at 146 km, completed the contract, landed under a symmetric pair of parachutes at 3.2 m/s and was recovered. It reused a flight profile already proven in a live flight, with the decoupler under test placed as the probe's own decoupler.
 
 | TD-12 Test Sounding | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/td12-test-sounding/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
-| Launch history | 1 live flight (2026-12-23), 1 simulator run |
+| Launch history | 1 live flight (Y1 D05), 1 simulator run |
 | Outcome | Contract completed; TD-12 staged at 146 km; landed at 3.2 m/s; recovered |
 | Flown in | [Step 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) |
 
@@ -46,7 +46,7 @@ permalink: /careers/01/crafts/td12-test-sounding/
 
 ## Background
 
-The contract asked for a TD-12 decoupler to be staged between 140 and 150 km on a sub-orbital path over [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds). It had been held since 04:10 UTC (20:10 PST on 22 December; Kerbin Y1 D01 01:16) because no craft flown so far could do it. The reward was K$49,500, 10.9 reputation and 6 science. [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) had already flown a sounding profile to 265 km in a live flight, so the same profile was reused, with the decoupler under test placed as the probe's own decoupler.
+The contract asked for a TD-12 decoupler to be staged between 140 and 150 km on a sub-orbital path over [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds). It had been held since Y1 D01 01:16 because no craft flown so far could do it. The reward was K$49,500, 10.9 reputation and 6 science. [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) had already flown a sounding profile to 265 km in a live flight, so the same profile was reused, with the decoupler under test placed as the probe's own decoupler.
 
 A second contract, to stage the Thumper at 80 to 90 km, was tried in the simulator with the empty Thumper under the Swivel. That stack tumbled and hit the ground, so that contract was dropped from this craft.
 
@@ -83,13 +83,13 @@ The same two-plan flight was first flown in the simulator, on a separate save. T
 
 ### Live flight
 
-Jack G launched on 23 December 2026 at 10:21:44 UTC (02:21:44 PST on 23 December; Kerbin Y1 D05 01:38). The Thumper burned out and was dropped at 49.5 seconds; the Swivel then ran at 70 % throttle until the apoapsis passed 265,000 m (cut-off at 136.8 seconds, apoapsis 265.3 km). A prograde burn of 85 m/s, set 22 seconds ahead, aimed the fall at the grasslands, leaving an orbit of 265.3 km by minus 596.4 km, a path that falls back into the atmosphere.
+Jack G launched at Y1 D05 01:38. The Thumper burned out and was dropped at 49.5 seconds; the Swivel then ran at 70 % throttle until the apoapsis passed 265,000 m (cut-off at 136.8 seconds, apoapsis 265.3 km). A prograde burn of 85 m/s, set 22 seconds ahead, aimed the fall at the grasslands, leaving an orbit of 265.3 km by minus 596.4 km, a path that falls back into the atmosphere.
 
-The test plan waited until the altitude was below 146,000 m and the vertical speed below -1 m/s. The TD-12 was staged at 146 km at 10:28:21 UTC (02:28:21 PST on 23 December; Kerbin Y1 D05 01:49), 15 parts came off, and the contract completed there, paying K$49,500.
+The test plan waited until the altitude was below 146,000 m and the vertical speed below -1 m/s. The TD-12 was staged at 146 km at Y1 D05 01:49, 15 parts came off, and the contract completed there, paying K$49,500.
 
 The craft entered the atmosphere at 1,536 m/s. The parachutes opened partly at 12.3 km and 404 m/s (7.9 g) and were fully open 999 m above the ground at 82 m/s. The hottest part was the Mystery Goo, at 23.7 km on the way down: 660 °C (1,221 °F, 934 K), which is 77.8 % of the part's limit of 927 °C (1,700 °F). The temperature is worked out from the logged percentage. No part was lost. Peak g at entry was 12.23, and maximum dynamic pressure was 37.5 kPa.
 
-The craft landed at 0.181 / -77.747 at 3.2 m/s at 10:35:41 UTC (02:35:41 PST on 23 December; Kerbin Y1 D05 01:57), and was recovered about 10:36 UTC (02:36 PST on 23 December; Kerbin Y1 D05 01:57), returning K$5,382. The flight plan's command-by-command record is in the [flight log of Step 4b](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/#flight-log-command-by-command).
+The craft landed at 0.181 / -77.747 at 3.2 m/s at Y1 D05 01:57, and was recovered at about Y1 D05 01:57, returning K$5,382. The flight plan's command-by-command record is in the [flight log of Step 4b](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/#flight-log-command-by-command).
 
 One fault was found in the live flight, filed as [R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4): the prediction tool ignores a planned but unburned maneuver node. The prediction was read again after the burn.
 
@@ -101,7 +101,7 @@ Recovered after its only live flight. The craft file stays on the site as versio
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | As flown: the Science Orbiter 1 sounding profile with the TD-12 under test as the probe's decoupler, Thumper limited to 85 % | 1 live, 1 simulator |
+| v1 | Y1 D05 | As flown: the Science Orbiter 1 sounding profile with the TD-12 under test as the probe's decoupler, Thumper limited to 85 % | 1 live, 1 simulator |
 
 Later versions will be listed here, each with its own craft file.
 

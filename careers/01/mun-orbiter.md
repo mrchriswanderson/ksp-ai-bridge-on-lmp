@@ -6,14 +6,14 @@ permalink: /careers/01/mun-orbiter/
 
 # Step 10: the first Mun orbiter (Mun Orbiter A)
 
-- **Flown:** 2026-12-23, success: in orbit of the Mun, contract completed
+- **Flown:** success: in orbit of the Mun, contract completed
 - **Craft flown:** [Mun Orbiter A, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orbiter-A-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 10:43 to 10:57 UTC (02:43 to 02:57 PST on 23 December); on the Kerbin calendar, lift-off at Y1 D05 02:05 and the last read-out at Y1 D06 02:22
+- **Flown by:** Margaret H, in a live flight; lift-off at Y1 D05 02:05 and the last read-out at Y1 D06 02:22
 - **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D05 02:05" means Year 1, Day 5, 02:05 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock, so the two drift apart during a flight. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -84,31 +84,31 @@ The contract completed at the Materials Study send: K$51,425 (the advance was pa
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (349 minutes of Kerbin time in about a minute of real time).
+MET is in seconds after lift-off. This flight ran programs and single calls, with no flight plan, and four warps (349 minutes of Kerbin time).
 
-| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
-| 0 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off | UTC 10:44:09<br>PST 23 Dec 02:44:09<br>Y1 D05 02:05 |
-| 50 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged | UTC 10:45:00<br>PST 23 Dec 02:45:00<br>Y1 D05 02:06 |
-| 112 | Coast | The craft turned 33 degrees off the airflow with the engine off, and was steered back with the Swivel at 20 % | UTC 10:46:03<br>PST 23 Dec 02:46:03<br>Y1 D05 02:07 |
-| 165 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | UTC 10:46:56<br>PST 23 Dec 02:46:56<br>Y1 D05 02:08 |
-| 198 | Staging | The Swivel flamed out; stage 0 auto-staged | UTC 10:47:28<br>PST 23 Dec 02:47:28<br>Y1 D05 02:08 |
-| 258 | Situation | Sub-orbital to orbit | UTC 10:48:29<br>PST 23 Dec 02:48:29<br>Y1 D05 02:09 |
-| 260 | Program ended | Ascent finished: 81.3 by 78.6 km, inclination 3.51 degrees | UTC 10:48:31<br>PST 23 Dec 02:48:31<br>Y1 D05 02:09 |
-| 271 | Program: execute maneuver node | Two nodes: the transfer burn, 857.7 m/s prograde, and a plane correction of 14.1 m/s | UTC 10:48:41<br>PST 23 Dec 02:48:41<br>Y1 D05 02:10 |
-| 275 to 287 | Warp | 50 times, 3 min 40 s of Kerbin time, stopped by the shared alarm | UTC 10:48:45 to 10:48:57<br>PST 23 Dec 02:48:45 to 02:48:57<br>Y1 D05 02:10 to 02:13 |
-| 389 | Program ended | Transfer burn done: 859.9 m/s, residual 0.495. Orbit 11,498.2 by 80.7 km | UTC 10:50:39<br>PST 23 Dec 02:50:39<br>Y1 D05 02:15 |
-| 399 to 405 | Warp | 1,000 times, 6 s real, 1 h 27 min of Kerbin time | UTC 10:50:50 to 10:50:56<br>PST 23 Dec 02:50:50 to 02:50:56<br>Y1 D05 02:15 to 03:42 |
-| 409 | Program: execute maneuver node | Plane correction re-aimed after the burn: 14.5 m/s | UTC 10:50:59<br>PST 23 Dec 02:50:59<br>Y1 D05 03:51 |
-| 471 | Program ended | Correction done. Orbit 11,486.1 by 84 km, inclination 2.59 degrees | UTC 10:52:02<br>PST 23 Dec 02:52:02<br>Y1 D05 03:52 |
-| 475 to 485 | Warp | 1,000 times, 10 s real, 2 h 45 min of Kerbin time | UTC 10:52:05 to 10:52:15<br>PST 23 Dec 02:52:05 to 02:52:15<br>Y1 D05 03:52 to Y1 D06 00:38 |
-| 486 | Situation | Enters the Mun's sphere of influence | UTC 10:52:16<br>PST 23 Dec 02:52:16<br>Y1 D06 00:45 |
-| 493 | Program: execute maneuver node | Capture burn, 269.5 m/s retrograde, in 5,650 s | UTC 10:52:23<br>PST 23 Dec 02:52:23<br>Y1 D06 00:45 |
-| 500 to 533 | Warp | 1,000 times, 33 s real, 1 h 32 min of Kerbin time; stopped by the shared alarm | UTC 10:52:30 to 10:53:03<br>PST 23 Dec 02:52:30 to 02:53:03<br>Y1 D06 00:45 to 02:18 |
-| 609 | Situation | Captured: in orbit of the Mun. First-time award for the orbit of the Mun | UTC 10:54:19<br>PST 23 Dec 02:54:19<br>Y1 D06 02:19 |
-| 618 | Program ended | Capture done: 270.6 m/s, residual 0.099. Orbit 40.4 by 40.3 km, inclination 84.93 degrees | UTC 10:54:29<br>PST 23 Dec 02:54:29<br>Y1 D06 02:19 |
-| 637 | Contract | The first science sent home completes "Science data from space around the Mun" | UTC 10:54:47<br>PST 23 Dec 02:54:47<br>Y1 D06 02:19 |
-| 679 to 716 | Science | Two more transmissions (the Goo and the thermometer scan) | UTC 10:55:29 to 10:56:07<br>PST 23 Dec 02:55:29 to 02:56:07<br>Y1 D06 02:20 to 02:21 |
+| 0 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off | Y1 D05 02:05 |
+| 50 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged | Y1 D05 02:06 |
+| 112 | Coast | The craft turned 33 degrees off the airflow with the engine off, and was steered back with the Swivel at 20 % | Y1 D05 02:07 |
+| 165 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | Y1 D05 02:08 |
+| 198 | Staging | The Swivel flamed out; stage 0 auto-staged | Y1 D05 02:08 |
+| 258 | Situation | Sub-orbital to orbit | Y1 D05 02:09 |
+| 260 | Program ended | Ascent finished: 81.3 by 78.6 km, inclination 3.51 degrees | Y1 D05 02:09 |
+| 271 | Program: execute maneuver node | Two nodes: the transfer burn, 857.7 m/s prograde, and a plane correction of 14.1 m/s | Y1 D05 02:10 |
+| 275 to 287 | Warp | 50 times, 3 min 40 s of Kerbin time, stopped by the shared alarm | Y1 D05 02:10 to Y1 D05 02:13 |
+| 389 | Program ended | Transfer burn done: 859.9 m/s, residual 0.495. Orbit 11,498.2 by 80.7 km | Y1 D05 02:15 |
+| 399 to 405 | Warp | 1,000 times, 1 h 27 min of Kerbin time | Y1 D05 02:15 to Y1 D05 03:42 |
+| 409 | Program: execute maneuver node | Plane correction re-aimed after the burn: 14.5 m/s | Y1 D05 03:51 |
+| 471 | Program ended | Correction done. Orbit 11,486.1 by 84 km, inclination 2.59 degrees | Y1 D05 03:52 |
+| 475 to 485 | Warp | 1,000 times, 2 h 45 min of Kerbin time | Y1 D05 03:52 to Y1 D06 00:38 |
+| 486 | Situation | Enters the Mun's sphere of influence | Y1 D06 00:45 |
+| 493 | Program: execute maneuver node | Capture burn, 269.5 m/s retrograde, in 5,650 s | Y1 D06 00:45 |
+| 500 to 533 | Warp | 1,000 times, 1 h 32 min of Kerbin time; stopped by the shared alarm | Y1 D06 00:45 to Y1 D06 02:18 |
+| 609 | Situation | Captured: in orbit of the Mun. First-time award for the orbit of the Mun | Y1 D06 02:19 |
+| 618 | Program ended | Capture done: 270.6 m/s, residual 0.099. Orbit 40.4 by 40.3 km, inclination 84.93 degrees | Y1 D06 02:19 |
+| 637 | Contract | The first science sent home completes "Science data from space around the Mun" | Y1 D06 02:19 |
+| 679 to 716 | Science | Two more transmissions (the Goo and the thermometer scan) | Y1 D06 02:20 to Y1 D06 02:21 |
 
 ## Mission results
 
@@ -123,11 +123,11 @@ After the sends, the Science Jr. and the Goo are "inoperable (needs a scientist 
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| What | Funds | When (UTC / PST / Kerbin) |
+| What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the craft out to the pad | -K$14,360 | UTC 10:44:03<br>PST 23 Dec 02:44:03<br>Y1 D05 02:05 |
-| First-time award (orbit of the Mun) | +K$24,960 | UTC 10:54:19<br>PST 23 Dec 02:54:19<br>Y1 D06 02:19 |
-| Contract reward (Science data from space around the Mun; its advance of K$19,125 was paid at 10:20:44, 02:20:44 PST, when the contract was accepted; Y1 D05 01:37) | +K$51,425 | UTC 10:54:47<br>PST 23 Dec 02:54:47<br>Y1 D06 02:19 |
+| Rolling the craft out to the pad | -K$14,360 | Y1 D05 02:05 |
+| First-time award (orbit of the Mun) | +K$24,960 | Y1 D06 02:19 |
+| Contract reward (Science data from space around the Mun; its advance of K$19,125 was paid at Y1 D05 01:37, when the contract was accepted) | +K$51,425 | Y1 D06 02:19 |
 | **Net for the step** | **+K$62,025** | |
 
 ## What we learned in the simulator

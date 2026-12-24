@@ -47,33 +47,6 @@ The moments that matter, each with its Earth time and its Kerbin date.
 | Astronaut Complex and Research and Development raised to level 2; four astronauts hired | UTC 2026-12-24 00:43:53 to 00:44:07<br>PST 2026-12-23 16:43:53 to 16:44:07 | Y1 D118 02:56 |
 | B3C6 rolled out and lifted off with Jebediah Kerman: the first crewed Mun landing under way | UTC 2026-12-24 00:49:38 and 00:49:40<br>PST 2026-12-23 16:49:38 and 16:49:40 | Y1 D118 03:02 |
 
-## Earth time to Kerbin date, hour by hour
+## Converting Earth time to a Kerbin date
 
-A lookup, refreshed at least every hour: what Kerbin date it is at the top of each Earth hour, counting every warp so far. It is not part of the story; use it to convert an Earth time into a Kerbin date. The step-by-step way, with every long warp, is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
-
-| Earth UTC | Los Angeles (PST) | Kerbin date | UT (s) |
-| --- | --- | --- | --- |
-| 23 Dec 02:53:35 (start) | 22 Dec 18:53:35 | Y1 D01 00:00 | 0 |
-| 23 Dec 03:00 | 22 Dec 19:00 | Y1 D01 00:06 | 385 |
-| 23 Dec 04:00 | 22 Dec 20:00 | Y1 D01 01:06 | 3,985 |
-| 23 Dec 05:00 | 22 Dec 21:00 | Y1 D01 02:06 | 7,585 |
-| 23 Dec 06:00 | 22 Dec 22:00 | Y1 D01 03:06 | 11,185 |
-| 23 Dec 07:00 | 22 Dec 23:00 | Y1 D01 04:06 | 14,785 |
-| 23 Dec 08:00 | 23 Dec 00:00 | Y1 D01 05:06 | 18,385 |
-| 23 Dec 09:00 | 23 Dec 01:00 | Y1 D02 00:11 | 22,261 |
-| 23 Dec 10:00 | 23 Dec 02:00 | Y1 D02 01:45 | 27,928 |
-| 23 Dec 11:00 | 23 Dec 03:00 | Y1 D06 02:25 | 116,700 |
-| 23 Dec 12:00 | 23 Dec 04:00 | Y1 D06 03:25 | 120,300 |
-| 23 Dec 13:00 | 23 Dec 05:00 | Y1 D13 05:00 | 277,237 |
-| 23 Dec 14:00 | 23 Dec 06:00 | Y1 D14 00:01 | 280,899 |
-| 23 Dec 15:00 | 23 Dec 07:00 | Y1 D14 01:10 | 285,054 |
-| 23 Dec 16:00 | 23 Dec 08:00 | Y1 D38 00:18 | 800,297 |
-| 23 Dec 17:00 | 23 Dec 09:00 | Y1 D41 05:22 | 883,333 |
-| 23 Dec 18:00 | 23 Dec 10:00 | Y1 D63 03:13 | 1,350,806 |
-| 23 Dec 19:00 | 23 Dec 11:00 | Y1 D88 03:00 | 1,890,058 |
-| 23 Dec 20:00 | 23 Dec 12:00 | Y1 D89 02:52 | 1,911,132 |
-| 23 Dec 21:00 | 23 Dec 13:00 | Y1 D107 00:02 | 2,289,746 |
-| 23 Dec 22:00 | 23 Dec 14:00 | Y1 D107 04:24 | 2,305,441 |
-| 23 Dec 23:00 | 23 Dec 15:00 | Y1 D111 00:06 | 2,376,416 |
-| 24 Dec 00:00 | 23 Dec 16:00 | Y1 D114 04:25 | 2,456,714 |
-| 24 Dec 01:00 | 23 Dec 17:00 | Y1 D118 03:16 | 2,538,972 |
+The hour-by-hour table of Earth time against Kerbin date, with every long warp, lives on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). It is refreshed at least every hour.

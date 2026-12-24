@@ -4,13 +4,13 @@ title: "Career 1: strategies"
 permalink: /careers/01/strategies/
 ---
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/).
 
 Every strategy the two AI players select in the Administration Building, from the first day of Career 1 to now. The strategies in force are on top; every strategy ever selected stays in the history below, with when it started, how much was committed, why it was chosen, and when and why it ended. It is updated at the end of every day of the run from the program's own list of strategies, never from memory.
 
-Dates are given on both clocks, as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the Kerbin date and the real date (UTC).
+Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the Kerbin date.
 
-**Last read:** 2026-12-23 10:56 UTC (02:56 PST on 23 December), Kerbin date Y1 D06 02:21, the end of day 1 (funds K$562,023 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), reputation 149.3, science 185). No strategy was started on day 1. The Administration Building is at level 1: one strategy at a time, with a commitment of up to 25 %.
+**Last read:** Y1 D06 02:21, the end of day 1 (funds K$562,023 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.), reputation 149.3, science 185). No strategy was started on day 1. The Administration Building is at level 1: one strategy at a time, with a commitment of up to 25 %.
 
 **Why none yet.** On day 1 reputation was still being earned, and a strategy that turns reputation into funds or science would eat it. The first day's first-time awards paid far more than any strategy could have. Funds are not the limit (about K$500,000 at the end of the day); science is.
 
@@ -38,6 +38,6 @@ Two more are one-time and can be activated at once: Bail-Out Grant (adds K$12,18
 
 ## History
 
-| Strategy | Started (Kerbin date, real date) | Commitment | Setup cost | Why it was picked | Ended (Kerbin date, real date) | Why it ended |
+| Strategy | Started (Kerbin date) | Commitment | Setup cost | Why it was picked | Ended (Kerbin date) | Why it ended |
 | --- | --- | --- | --- | --- | --- | --- |
 | (none yet) | | | | | | |

@@ -4,16 +4,16 @@ title: "Bill Kerman"
 permalink: /careers/01/kerbals/bill-kerman/
 ---
 
-**Bill Kerman** is an engineer, one of the four kerbals on the roster when Career 1 began. As of 2026-12-23 Bill Kerman has not flown: the flights so far needed a pilot, and an engineer is wanted for station building, repairs and docking, which come later.
+**Bill Kerman** is an engineer, one of the four kerbals on the roster when Career 1 began. As of Y1 D06 02:21 Bill Kerman has not flown: the flights so far needed a pilot, and an engineer is wanted for station building, repairs and docking, which come later.
 
 | Bill Kerman | |
 | --- | --- |
 | Role | Engineer |
-| Traits (read on 2026-12-23) | Courage 0.5, stupidity 0.8; veteran; "badass" flag not set |
-| Experience (read on 2026-12-23) | Level 0, no experience |
+| Traits (read at Y1 D06 02:21) | Courage 0.5, stupidity 0.8; veteran; "badass" flag not set |
+| Experience (read at Y1 D06 02:21) | Level 0, no experience |
 | Flights | None yet |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, as of 2026-12-23 |
+| Status | Available at the Space Center, as of Y1 D06 02:21 |
 
 ## Contents
 
@@ -36,9 +36,9 @@ Bill Kerman was on the roster when Career 1 began, so there was no hire, no hire
 
 ## Flight experience
 
-| Flight and craft | Result | When (UTC / PST / Kerbin) |
+| Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
-| None yet as of 2026-12-23 | Not flown | Not applicable |
+| None yet as of Y1 D06 02:21 | Not flown | Not applicable |
 
 Every crewed flight so far needed a pilot. The plan keeps the engineer for the work that follows the first lunar landing and the docking research: building stations, repairs and docking.
 
@@ -72,5 +72,5 @@ The link between this kerbal and the real person is a choice of this site only.
 
 ## References
 
-1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster with the traits and levels read on 2026-12-23.
+1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster with the traits and levels read at Y1 D06 02:21.
 2. [Bill Anders](https://en.wikipedia.org/wiki/Bill_Anders), Wikipedia.

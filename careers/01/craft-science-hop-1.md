@@ -4,7 +4,7 @@ title: "Science Hop 1"
 permalink: /careers/01/crafts/science-hop-1/
 ---
 
-**Science Hop 1** was the first science rocket of Career 1: [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) changed to carry a science instrument. An uncrewed three-booster stack, it climbed to 32,319 meters, took readings in the upper atmosphere and brought the probe home to be recovered with the data. Flown by Jack G on 23 December 2026, it landed at 0.6 m/s and brought in 33.3 science from the recovered readings. Funds on this page are in K$, the Kerbal dollar.
+**Science Hop 1** was the first science rocket of Career 1: [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) changed to carry a science instrument. An uncrewed three-booster stack, it climbed to 32,319 meters, took readings in the upper atmosphere and brought the probe home to be recovered with the data. Flown by Jack G on Y1 D01, it landed at 0.6 m/s and brought in 33.3 science from the recovered readings. Funds on this page are in K$, the Kerbal dollar.
 
 | Science Hop 1 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/science-hop-1/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
-| Launch history | 1 live flight (2026-12-23), simulator practice (number of runs not recorded) |
+| Launch history | 1 live flight (Y1 D01), simulator practice (number of runs not recorded) |
 | Outcome | Recovered. Apex 32,319 m; touchdown at 0.6 m/s; 33.3 science from the recovered readings |
 | Flown in | [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) |
 
@@ -70,9 +70,9 @@ A practice run in the simulator, whose date, player and number of runs are not r
 
 ### Live flight
 
-Jack G launched on 23 December 2026 at 06:13:36 UTC (22:13:36 PST on 22 December; Kerbin Y1 D01 03:20), with the 30 parts at 7.49 metric tons. The second Hammer lit 12.7 seconds into the flight and the third at 102 seconds. The apex was 32,319 m. At the apex the Science Jr. and the barometer ran in the upper atmosphere, the first time any craft took readings there over Grasslands, and the Science Jr.'s door was then closed before the fall.
+Jack G launched at Y1 D01 03:20, with the 30 parts at 7.49 metric tons. The second Hammer lit 12.7 seconds into the flight and the third at 102 seconds. The apex was 32,319 m. At the apex the Science Jr. and the barometer ran in the upper atmosphere, the first time any craft took readings there over Grasslands, and the Science Jr.'s door was then closed before the fall.
 
-The drogue staged at 10,482 m and 205 m/s (1.3 g) at 06:16:48 UTC (22:16:48 PST; Kerbin Y1 D01 03:23), and the radials 2.4 seconds later at 10,000 m and 180 m/s (2.5 g). The drogue was fully deployed at 65 m/s and 5,703 m and the radial pair at 27 m/s and 3,205 m. The probe landed at 0.6 m/s and was recovered at 06:36:45 UTC (22:36:45 PST; Kerbin Y1 D01 03:43) for +K$3,867 and the science aboard.
+The drogue staged at 10,482 m and 205 m/s (1.3 g) at Y1 D01 03:23, and the radials 2.4 seconds later at 10,000 m and 180 m/s (2.5 g). The drogue was fully deployed at 65 m/s and 5,703 m and the radial pair at 27 m/s and 3,205 m. The probe landed at 0.6 m/s and was recovered at Y1 D01 03:43 for +K$3,867 and the science aboard.
 
 "Materials Study" brought 22.5 science and "Atmospheric Pressure Scan" 10.8, 33.3 in all, because they were recovered; sent by radio they would have given 7.9 and 5.4. After the flight the program had K$313,771, 67.1 science and 104 reputation. The command-by-command record is in the [flight log of Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/#flight-log-command-by-command).
 
@@ -86,7 +86,7 @@ Recovered after its only live flight. The craft file stays on the site as versio
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | As flown: Test Hop 1 without the Flea, Goo and thermometer; with a Science Jr. under the probe core, a barometer on the side, and 9 fins on the main Hammer | 1 live, simulator practice (number of runs not recorded) |
+| v1 | Y1 D01 | As flown: Test Hop 1 without the Flea, Goo and thermometer; with a Science Jr. under the probe core, a barometer on the side, and 9 fins on the main Hammer | 1 live, simulator practice (number of runs not recorded) |
 
 Later versions will be listed here, each with its own craft file.
 

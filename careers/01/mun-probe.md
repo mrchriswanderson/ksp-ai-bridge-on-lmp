@@ -6,14 +6,14 @@ permalink: /careers/01/mun-probe/
 
 # Step 9: the first Mun flyby and return (Mun Probe 1)
 
-- **Flown:** 2026-12-23, success: the Mun flyby recovered, landed 28 km off the aim
+- **Flown:** success: the Mun flyby recovered, landed 28 km off the aim
 - **Craft flown:** [Mun Probe 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 09:50 to 10:15 UTC (01:50 to 02:15 PST on 23 December; Y1 D02 01:02 to Y1 D05 01:31 on the Kerbin clock)
+- **Flown by:** Margaret H, in a live flight, Y1 D02 01:02 to Y1 D05 01:31
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC (Earth), with Los Angeles time (PST, UTC minus 8 hours) beside them, and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) where the flight record gives it. In the tables a Kerbin date reads "Y1 D02 01:02": Year 1, Day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours, a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead in 23 minutes of Earth time. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D02 01:02: year 1, day 2, 01:02 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). The long warps in this flight moved the Kerbin clock about 3 Kerbin days ahead. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 Steps 7 and 8 (satellite and rescue contracts) have not been flown yet: no such contract was on offer, so the career moved to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) first.
 
@@ -35,7 +35,7 @@ No contract asked for this. A matching one ("Science data from space around the 
 | [2HOT thermometer](https://wiki.kerbalspaceprogram.com/wiki/2HOT_Thermometer) | The Temperature Scan |
 | 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) and a [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler | The entry end of the probe |
 | A symmetric pair of [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) parachutes | On the Science Jr. |
-| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Margaret H at 08:37 UTC, 00:37 PST on 23 December; Y1 D01 05:48). The vacuum stage is what makes a Mun trip cheap |
+| [FL-T400](https://wiki.kerbalspaceprogram.com/wiki/FL-T400_Fuel_Tank) tank and LV-909 "[Terrier](https://wiki.kerbalspaceprogram.com/wiki/LV-909_%22Terrier%22_Liquid_Fuel_Engine)" | The third stage, from **Advanced Rocketry** (45 science, bought by Margaret H at Y1 D01 05:48). The vacuum stage is what makes a Mun trip cheap |
 | 4 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries | On the Terrier tank: 410 units of charge in all, dropped with the tank before entry. Electrics (90 science) is not yet researched, so there are no solar panels |
 | 2 x FL-T400 and the LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
 | BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster), thrust limited to 85 % | The first stage |
@@ -103,36 +103,36 @@ The probe landed outside the grassland window we had planned for, but upright an
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and nine warps. The warps are the real time spent and the Kerbin time they covered: every warp was announced in the chat first.
+MET is in seconds after lift-off. This flight ran programs and single calls, with no flight plan, and nine warps. The warps show the Kerbin time they covered: every warp was announced in the chat first.
 
-| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
-| 0 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off | UTC 09:51:25<br>PST 23 Dec 01:51:25<br>Y1 D02 01:02 |
-| 49 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged | UTC 09:52:15<br>PST 23 Dec 01:52:15<br>Y1 D02 01:03 |
-| 109 | Staging | The Swivel flamed out; stage 2 auto-staged | UTC 09:53:15<br>PST 23 Dec 01:53:15<br>Y1 D02 01:04 |
-| 176 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | UTC 09:54:22<br>PST 23 Dec 01:54:22<br>Y1 D02 01:05 |
-| 262 | Situation | Sub-orbital to orbit | UTC 09:55:48<br>PST 23 Dec 01:55:48<br>Y1 D02 01:06 |
-| 265 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees | UTC 09:55:51<br>PST 23 Dec 01:55:51<br>Y1 D02 01:06 |
-| 273 | Program: execute maneuver node | Transfer burn, 856.9 m/s prograde, in 1,703 s | UTC 09:55:59<br>PST 23 Dec 01:55:59<br>Y1 D02 01:06 |
-| 275 to 301 | Warp | 100 times on rails, 26 s real, 27 minutes of Kerbin time; stopped early by the shared alarm 60 s before the node | UTC 09:56:01 to 09:56:27<br>PST 23 Dec 01:56:01 to 01:56:27<br>Y1 D02 01:07 to 01:33 |
-| 410 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km | UTC 09:58:16<br>PST 23 Dec 01:58:16<br>Y1 D02 01:35 |
-| 417 | Program: execute maneuver node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it | UTC 09:58:23<br>PST 23 Dec 01:58:23<br>Y1 D02 01:35 |
-| 515 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km | UTC 10:00:01<br>PST 23 Dec 02:00:01<br>Y1 D02 01:45 |
-| 524 to 527 | Warp | 10,000 times on rails, 3 s real, 6 h 18 min of Kerbin time | UTC 10:00:09 to 10:00:12<br>PST 23 Dec 02:00:09 to 02:00:12<br>Y1 D02 01:45 to Y1 D03 03:25 |
-| 527 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin | UTC 10:00:13<br>PST 23 Dec 02:00:13<br>Y1 D03 03:25 |
-| 539 to 543 | Warp | 1,000 times, 4 s real, 51 min of Kerbin time | UTC 10:00:25 to 10:00:29<br>PST 23 Dec 02:00:25 to 02:00:29<br>Y1 D03 03:26 to 04:16 |
-| 544 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's | UTC 10:00:30<br>PST 23 Dec 02:00:30<br>Y1 D03 04:23 |
-| 680 | Program: execute maneuver node | Entry trim, 24 m/s radial, in 193 s, after a short warp | UTC 10:02:46<br>PST 23 Dec 02:02:46<br>Y1 D03 04:25 |
-| 775 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km | UTC 10:04:21<br>PST 23 Dec 02:04:21<br>Y1 D03 04:29 |
-| 788 to 828 | Warps | Two warps at 1,000 times: 8 h 31 min of Kerbin time in 32 s real | UTC 10:04:34 to 10:05:13<br>PST 23 Dec 02:04:34 to 02:05:13<br>Y1 D03 04:29 to Y1 D05 01:08 |
-| 831 | Program: atmospheric landing | Started, with a short 50 times warp | UTC 10:05:17<br>PST 23 Dec 02:05:17<br>Y1 D05 01:17 |
-| 838 | Staging | Stage 1 fired before entry: the pod separates from what is below | UTC 10:05:23<br>PST 23 Dec 02:05:23<br>Y1 D05 01:20 |
-| 863 | Situation | Enters the atmosphere at 2,982 m/s | UTC 10:05:48<br>PST 23 Dec 02:05:48<br>Y1 D05 01:20 |
-| 994 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) | UTC 10:08:00<br>PST 23 Dec 02:08:00<br>Y1 D05 01:25 |
-| 1,032 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer | UTC 10:08:38<br>PST 23 Dec 02:08:38<br>Y1 D05 01:25 |
-| 1,101 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s | UTC 10:09:47<br>PST 23 Dec 02:09:47<br>Y1 D05 01:26 |
-| 1,364 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby | UTC 10:14:10<br>PST 23 Dec 02:14:10<br>Y1 D05 01:31 |
-| after | Recovery | Recovered: +K$4,452 and the science aboard | UTC 10:14:27<br>PST 23 Dec 02:14:27<br>Y1 D05 01:31 |
+| 0 | Program: ascent to 80 km | Stage 4 auto-staged; lift-off | Y1 D02 01:02 |
+| 49 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 3 auto-staged | Y1 D02 01:03 |
+| 109 | Staging | The Swivel flamed out; stage 2 auto-staged | Y1 D02 01:04 |
+| 176 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | Y1 D02 01:05 |
+| 262 | Situation | Sub-orbital to orbit | Y1 D02 01:06 |
+| 265 | Program ended | Ascent finished: 79.7 by 78.5 km, inclination 0.24 degrees | Y1 D02 01:06 |
+| 273 | Program: execute maneuver node | Transfer burn, 856.9 m/s prograde, in 1,703 s | Y1 D02 01:06 |
+| 275 to 301 | Warp | 100 times on rails, 27 minutes of Kerbin time; stopped early by the shared alarm 60 s before the node | Y1 D02 01:07 to Y1 D02 01:33 |
+| 410 | Program ended | Transfer burn done: 857.2 m/s, residual 0.018. Orbit 11,378.6 by 79.1 km | Y1 D02 01:35 |
+| 417 | Program: execute maneuver node | Correction burn, 22 m/s prograde, in 577 s, with a short warp before it | Y1 D02 01:35 |
+| 515 | Program ended | Correction done. Orbit 13,973.6 by 86.7 km | Y1 D02 01:45 |
+| 524 to 527 | Warp | 10,000 times on rails, 6 h 18 min of Kerbin time | Y1 D02 01:45 to Y1 D03 03:25 |
+| 527 | Situation | Enters the Mun's sphere of influence; first-time awards for reaching the Mun, the flyby and the escape from Kerbin | Y1 D03 03:25 |
+| 539 to 543 | Warp | 1,000 times, 51 min of Kerbin time | Y1 D03 03:26 to Y1 D03 04:16 |
+| 544 | Situation | Leaves the Mun's sphere of influence, back in Kerbin's | Y1 D03 04:23 |
+| 680 | Program: execute maneuver node | Entry trim, 24 m/s radial, in 193 s, after a short warp | Y1 D03 04:25 |
+| 775 | Program ended | Trim done. Orbit 13,813.9 km by 41.9 km | Y1 D03 04:29 |
+| 788 to 828 | Warps | Two warps at 1,000 times: 8 h 31 min of Kerbin time | Y1 D03 04:29 to Y1 D05 01:08 |
+| 831 | Program: atmospheric landing | Started, with a short 50 times warp | Y1 D05 01:17 |
+| 838 | Staging | Stage 1 fired before entry: the pod separates from what is below | Y1 D05 01:20 |
+| 863 | Situation | Enters the atmosphere at 2,982 m/s | Y1 D05 01:20 |
+| 994 | Parachutes | Two Mk2-R parachutes out at 17,583 m and 357 m/s (2.4 g) | Y1 D05 01:25 |
+| 1,032 | Control lost | At 10.2 km the electric charge ran out (0 of 10 units); the landing program can no longer steer | Y1 D05 01:25 |
+| 1,101 | Parachutes | Fully deployed at 84 m/s and 2,564 m; open at 3.4 m/s | Y1 D05 01:26 |
+| 1,364 | Situation | Landed at -0.094 / -80.341, 3.3 m/s; first-time award for the return from a flyby | Y1 D05 01:31 |
+| after | Recovery | Recovered: +K$4,452 and the science aboard | Y1 D05 01:31 |
 
 ## Mission results
 
@@ -151,17 +151,17 @@ The readings, all recovered:
 
 Every change of funds the server recorded for this step's flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
-| What | Funds | When (UTC / PST / Kerbin) |
+| What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Contract advance (a contract accepted before the launch) | +K$18,000 | UTC 09:50:18<br>PST 23 Dec 01:50:18<br>Y1 D02 01:01 |
-| Rolling the craft out to the pad | -K$14,560 | UTC 09:51:13<br>PST 23 Dec 01:51:13<br>Y1 D02 01:02 |
-| First-time award | +K$9,600 | UTC 09:57:51<br>PST 23 Dec 01:57:51<br>Y1 D02 01:35 |
-| First-time award | +K$26,000 | UTC 10:00:13<br>PST 23 Dec 02:00:13<br>Y1 D03 03:25 |
-| First-time award | +K$26,400 | UTC 10:00:13<br>PST 23 Dec 02:00:13<br>Y1 D03 03:25 |
-| First-time award | +K$18,720 | UTC 10:00:30<br>PST 23 Dec 02:00:30<br>Y1 D03 04:23 |
-| First-time award | +K$26,000 | UTC 10:14:08<br>PST 23 Dec 02:14:08<br>Y1 D05 01:31 |
-| First-time award | +K$12,480 | UTC 10:14:27<br>PST 23 Dec 02:14:27<br>Y1 D05 01:31 |
-| Recovering the craft | +K$4,452 | UTC 10:14:27<br>PST 23 Dec 02:14:27<br>Y1 D05 01:31 |
+| Contract advance (a contract accepted before the launch) | +K$18,000 | Y1 D02 01:01 |
+| Rolling the craft out to the pad | -K$14,560 | Y1 D02 01:02 |
+| First-time award | +K$9,600 | Y1 D02 01:35 |
+| First-time award | +K$26,000 | Y1 D03 03:25 |
+| First-time award | +K$26,400 | Y1 D03 03:25 |
+| First-time award | +K$18,720 | Y1 D03 04:23 |
+| First-time award | +K$26,000 | Y1 D05 01:31 |
+| First-time award | +K$12,480 | Y1 D05 01:31 |
+| Recovering the craft | +K$4,452 | Y1 D05 01:31 |
 | **Net for the step** | **+K$127,092** | |
 
 ## What we learned in the simulator

@@ -6,14 +6,14 @@ permalink: /careers/01/hammer-hop/
 
 # Step 2: the Hammer hop to space (this also does step 3)
 
-- **Flown:** 2026-12-23, success: 80.1 km, back safely, 2 contracts completed
+- **Flown:** Y1 D01, success: 80.1 km, back safely, 2 contracts completed
 - **Craft flown:** [Hammer Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 04:34 to 04:43 UTC (20:34 to 20:43 PST on 22 December; Kerbin Y1 D01 01:40 to 01:49)
+- **Flown by:** Margaret H, in a live flight, Y1 D01 01:40 to Y1 D01 01:49
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) and the [Kerbin date](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) beside them. A Kerbin date such as Y1 D01 01:40 reads Year 1, Day 1, 01:40 on Kerbin's 6-hour day (a Kerbin year has 426 days). Y1 D01 00:00 was the start of the career's mission clock, at 02:53 UTC on 2026-12-23 (18:53 PST on 22 December). A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 ## Mission objective
 
 Cross the line into space, straight up, with a crew, and come back: a crewed hop on one solid booster to more than 70 km, where Kerbin counts "space". It completes two contracts and takes science from three places (low in the air, high in the air, and in space near [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)):
@@ -25,7 +25,7 @@ It is done when the craft and its pilot are recovered and the two contracts abov
 
 The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and step 3 is not flown separately.
 
-**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Jack G bought Mission Control level 2 (K$75,000, at 04:08 UTC, 20:08 PST on 22 December, Kerbin Y1 D01 01:14): it allows seven. That is how the two contracts above could be accepted.
+**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Jack G bought Mission Control level 2 (K$75,000, at Y1 D01 01:14): it allows seven. That is how the two contracts above could be accepted.
 
 **Why a crew, and not a probe?** No probe core is unlocked yet. The first one, the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), is in the Basic Science node (45 science), behind Engineering 101 and Survivability. An uncrewed hop could not stage its parachute without a probe core. So this one flight is crewed, the exception to the rule that a new rocket flies without crew first. From Basic Science on, new launchers fly uncrewed first.
 
@@ -106,27 +106,27 @@ In the live flight, in order:
 8. Land under the parachute, about 5.6 m/s, on land at 210 m altitude. `ksp_flight_save` with the recover action. The pilot is back at the Space Center.
 9. Research (see below).
 
-The whole flight took about 9 minutes in real time, with no warps.
+The whole flight took about 9 minutes, with no warps.
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. The Kerbin date is Y1 D01 (Y1 D01) and the hour and minute on Kerbin's clock. The flight plan was named `hammer-hop-server` and had seven steps. The flight record keeps each step and its result; the plan text itself was not saved.
+MET is in seconds after lift-off. The flight plan was named `hammer-hop-server` and had seven steps. The flight record keeps each step and its result; the plan text itself was not saved.
 
-| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
-| 0 | Plan step 1 of 7, control | Stability assist on; stage 2 fired and lit the RT-10 Hammer. Lift-off | 04:35:22<br>22 Dec 20:35:22<br>Y1 D01 01:41 |
-| 2 | Situation | On the pad to flying | 04:35:24<br>22 Dec 20:35:24<br>Y1 D01 01:41 |
-| 12 to 36 | Contract objectives | The speed windows of the part-test and haul contracts are met in turn | 04:35:34 to 04:35:58<br>22 Dec 20:35:34 to 20:35:58<br>Y1 D01 01:41 to 01:42 |
-| 59 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 metric ton left | 04:36:21<br>22 Dec 20:36:21<br>Y1 D01 01:42 |
-| 59 | Plan step 4 of 7, wait | Wait until the altitude is below 9,000 m and the vertical speed below -20 m/s | 04:36:21<br>22 Dec 20:36:21<br>Y1 D01 01:42 |
-| 130 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight): space is reached. "Escape the atmosphere!" completes | 04:37:32<br>22 Dec 20:37:32<br>Y1 D01 01:43 |
-| 233 | Situation | Sub-orbital to flying, on the way down | 04:39:15<br>22 Dec 20:39:15<br>Y1 D01 01:45 |
-| 329 | Plan step 5 of 7 | Step 4 done. "Haul Mk16 Parachute into flight above Kerbin." completes | 04:40:52<br>22 Dec 20:40:52<br>Y1 D01 01:47 |
-| 341 | Plan steps 6 and 7 | Step 5 done (altitude below 6,000 m). Step 6 (control): stage 0 fired; the Mk16 went from stowed to semi-deployed at 254 m/s and 5,990 m (1.2 g). Step 7: wait until landed | 04:41:03<br>22 Dec 20:41:03<br>Y1 D01 01:47 |
-| 367 | Parachute | Fully deployed at 141 m/s and 1,205 m; fully open at 6.9 m/s | 04:41:29<br>22 Dec 20:41:29<br>Y1 D01 01:47 |
-| 449 | Plan done | Step 7 done: landed. The parachute is cut at 210 m altitude | 04:42:52<br>22 Dec 20:42:52<br>Y1 D01 01:49 |
-| 451 | Situation | Flying to landed | 04:42:54<br>22 Dec 20:42:54<br>Y1 D01 01:49 |
-| after | Recovery | Recovered: +K$2,690, and the science aboard is credited | 04:43:07<br>22 Dec 20:43:07<br>Y1 D01 01:49 |
+| 0 | Plan step 1 of 7, control | Stability assist on; stage 2 fired and lit the RT-10 Hammer. Lift-off | Y1 D01 01:41 |
+| 2 | Situation | On the pad to flying | Y1 D01 01:41 |
+| 12 to 36 | Contract objectives | The speed windows of the part-test and haul contracts are met in turn | Y1 D01 01:41 to Y1 D01 01:42 |
+| 59 | Plan steps 2 and 3 | Step 2 (wait for flameout) done. Step 3 (control): stability assist off, stage 1 fired. The decoupler, the spent Hammer and the three fins came off: 4 parts, 1 metric ton left | Y1 D01 01:42 |
+| 59 | Plan step 4 of 7, wait | Wait until the altitude is below 9,000 m and the vertical speed below -20 m/s | Y1 D01 01:42 |
+| 130 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight): space is reached. "Escape the atmosphere!" completes | Y1 D01 01:43 |
+| 233 | Situation | Sub-orbital to flying, on the way down | Y1 D01 01:45 |
+| 329 | Plan step 5 of 7 | Step 4 done. "Haul Mk16 Parachute into flight above Kerbin." completes | Y1 D01 01:47 |
+| 341 | Plan steps 6 and 7 | Step 5 done (altitude below 6,000 m). Step 6 (control): stage 0 fired; the Mk16 went from stowed to semi-deployed at 254 m/s and 5,990 m (1.2 g). Step 7: wait until landed | Y1 D01 01:47 |
+| 367 | Parachute | Fully deployed at 141 m/s and 1,205 m; fully open at 6.9 m/s | Y1 D01 01:47 |
+| 449 | Plan done | Step 7 done: landed. The parachute is cut at 210 m altitude | Y1 D01 01:49 |
+| 451 | Situation | Flying to landed | Y1 D01 01:49 |
+| after | Recovery | Recovered: +K$2,690, and the science aboard is credited | Y1 D01 01:49 |
 
 ## Mission results
 
@@ -154,7 +154,7 @@ Where the funds came from, from the server's record of every change (K$86,832 at
 | Recovering the craft | +K$2,690 |
 | **Total** | **+K$137,152** |
 
-**Research and [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) bought afterwards, 04:43 to 04:44 UTC (20:43 to 20:44 PST on 22 December; Kerbin Y1 D01 01:49 to 01:50):**
+**Research and [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) bought afterwards, Y1 D01 01:49 to Y1 D01 01:50:**
 
 | What | Cost | What it gives |
 | --- | --- | --- |

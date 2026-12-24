@@ -4,7 +4,7 @@ title: "Flea Hop 1"
 permalink: /careers/01/crafts/flea-hop-1/
 ---
 
-**Flea Hop 1** was the first rocket of Career 1: a six-part, one-booster vehicle built to be the cheapest possible first flight. Flown by Jack G on 23 December 2026, with the pilot [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard, it rose to 9,841 meters on a single [solid booster](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) and came down by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) beside the launch pad. It completed the career's first two contracts and brought in the first funds, science and reputation.
+**Flea Hop 1** was the first rocket of Career 1: a six-part, one-booster vehicle built to be the cheapest possible first flight. Flown by Jack G on Y1 D01, with the pilot [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard, it rose to 9,841 meters on a single [solid booster](https://wiki.kerbalspaceprogram.com/wiki/RT-5_%22Flea%22_Solid_Fuel_Booster) and came down by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) beside the launch pad. It completed the career's first two contracts and brought in the first funds, science and reputation.
 
 | Flea Hop 1 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/flea-hop-1/
 | Crew | 1 (pilot Jebediah Kerman) |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
-| Launch history | 1 live flight (2026-12-23), 3 simulator flights |
+| Launch history | 1 live flight (Y1 D01), 3 simulator flights |
 | Outcome | Recovered. Apex 9,841 m; touchdown at about 6.6 to 7 m/s |
 | Flown in | [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) |
 
@@ -62,7 +62,7 @@ The craft was flown three times in the simulator before the live flight, with th
 
 ### Live flight
 
-Jack G launched on 23 December 2026 at 03:54 UTC (19:54 PST on 22 December). The booster burned for 22 seconds and the rocket reached its apex at 9,841 meters, 54 seconds after lift-off. The parachute was staged at the apex and fully open at about 4,000 meters above the ground. The pilot landed on land beside the pad at about 6.6 to 7 m/s, with a one-frame peak of 9.01 g at the parachute's opening and a sampled 5.4 g. The pilot's g budget used was 7.3 %. The descent took ten minutes of real time, because a server does not allow warping to skip it. The craft was recovered at 04:05 UTC. "Launch our first vessel!" completed at lift-off, and "Gather scientific data from Kerbin." completed at the recovery. The recovery paid 3,500.57 funds. The command-by-command record is in the [flight log of Step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/#flight-log-command-by-command).
+Jack G launched at Y1 D01 01:00. The booster burned for 22 seconds and the rocket reached its apex at 9,841 meters, 54 seconds after lift-off. The parachute was staged at the apex and fully open at about 4,000 meters above the ground. The pilot landed on land beside the pad at about 6.6 to 7 m/s, with a one-frame peak of 9.01 g at the parachute's opening and a sampled 5.4 g. The pilot's g budget used was 7.3 %. The descent took ten minutes, because a server does not allow warping to skip it. The craft was recovered (Kerbin date not read yet). "Launch our first vessel!" completed at lift-off, and "Gather scientific data from Kerbin." completed at the recovery. The recovery paid 3,500.57 funds. The command-by-command record is in the [flight log of Step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/#flight-log-command-by-command).
 
 ## Fate
 
@@ -72,7 +72,7 @@ Recovered after its only live flight. The parts came back as funds. The craft fi
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | As flown: Mk1 pod, Mk16 parachute, Flea booster at 40 % thrust, three Goo units, parachute deploy altitude 5,000 m | 1 live, 3 simulator |
+| v1 | Y1 D01 | As flown: Mk1 pod, Mk16 parachute, Flea booster at 40 % thrust, three Goo units, parachute deploy altitude 5,000 m | 1 live, 3 simulator |
 
 Later versions will be listed here, each with its own craft file.
 

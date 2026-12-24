@@ -6,14 +6,14 @@ permalink: /careers/01/minmus-orbiter/
 
 # Step 10b: the first Minmus orbiter (Minmus Orbiter M3)
 
-- **Flown:** 2026-12-23, success: in orbit of Minmus, two sets of science sent, three first-time awards (Flyby, Science and Orbit of Minmus), +89.9 science
+- **Flown:** success: in orbit of Minmus, two sets of science sent, three first-time awards (Flyby, Science and Orbit of Minmus), +89.9 science
 - **Craft flown:** [Minmus Orbiter M3, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Orbiter-M3-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, 2026-12-23, 12:02 to 12:23 UTC (04:02 to 04:23 PST on 23 December); the flight itself: lift-off 12:03:50, 04:03:50 PST (Kerbin Y1 D06 03:28), capture 12:17:01, 04:17:01 PST (Kerbin Y1 D13 04:10)
+- **Flown by:** Margaret H, in a live flight; the flight itself: lift-off at Y1 D06 03:28, capture at Y1 D13 04:10
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D06 03:28" means Year 1, Day 6, 03:28 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: this flight took about 14 minutes of Earth time and about 7 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D06 03:28: year 1, day 6, 03:28 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). This flight took about 7 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up.
 
 ## Mission objective
 
@@ -83,7 +83,7 @@ In the live flight, Margaret H alone. The craft was not in the server's craft li
 | Ascent | `ksp_ascent` to 80 km. Orbit 80.4 by 78.5 km, inclination 0.17, 1,808 m/s left |
 | Transfer | `ksp_vessels` target Minmus, `ksp_plan` with `transfer` and a [periapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) of 25 km: a node of 921.8 m/s (burned with warp: 922.2 given, residual 0.017) |
 | First correction | `ksp_plan` with `correct`, `body=Minmus`, `periapsis_km=25` planned 0.019 m/s and was not flown |
-| Warps | The probe core set to hibernate while warping. To the transfer node, then `ksp_warp` to the sphere of influence of Minmus (the first-time award Flyby), 38 h 29 min of Kerbin time in 14 s |
+| Warps | The probe core set to hibernate while warping. To the transfer node, then `ksp_warp` to the sphere of influence of Minmus (the first-time award Flyby), 38 h 29 min of Kerbin time |
 | Second correction | Inside the sphere of influence the periapsis read 22.1 km. `ksp_plan` with `correct` again: 0.35 m/s, flown. Periapsis 25 km, inclination 83.17 |
 | Antenna | Extended with `ksp_part_action`; `ksp_comms` read first. The server's station reaches 158.1 Mm: signal 0.8 at 45.6 Mm. Charge about 594 of 610 |
 | Send 1 (space high, Lowlands, about 2,007 to 2,040 km) | Science Jr. 1 and the 2HOT, with the value read before each send: Materials Study 21.9 and Temperature Scan 10 (worth 62.5 and 20 if recovered). Also the first-time award Science (Minmus) |
@@ -92,32 +92,32 @@ In the live flight, Margaret H alone. The craft was not in the server's craft li
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. This flight ran programs and single calls, with no flight plan, and four warps (about 2,465 minutes of Kerbin time in about 1.3 minutes of real time).
+MET is in seconds after lift-off. This flight ran programs and single calls, with no flight plan, and four warps (about 2,465 minutes of Kerbin time).
 
-| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
-| 0 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off | UTC 12:03:50<br>PST 23 Dec 04:03:50<br>Y1 D06 03:28 |
-| 43 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged | UTC 12:04:34<br>PST 23 Dec 04:04:34<br>Y1 D06 03:29 |
-| 102 | Staging | The Swivel flamed out; stage 0 auto-staged | UTC 12:05:32<br>PST 23 Dec 04:05:32<br>Y1 D06 03:30 |
-| 174 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | UTC 12:06:44<br>PST 23 Dec 04:06:44<br>Y1 D06 03:31 |
-| 257 | Situation | Sub-orbital to orbit | UTC 12:08:08<br>PST 23 Dec 04:08:08<br>Y1 D06 03:33 |
-| 260 | Program ended | Ascent finished: 80.4 by 78.5 km, inclination 0.17 degrees | UTC 12:08:11<br>PST 23 Dec 04:08:11<br>Y1 D06 03:33 |
-| 267 | Program: execute maneuver node | Transfer burn, 921.8 m/s (prograde 921.8, radial 3.02), node in 978 s | UTC 12:08:17<br>PST 23 Dec 04:08:17<br>Y1 D06 03:33 |
-| 275 to 292 | Warp | 100 times, 17 s real, 15 min of Kerbin time; cut 60 s before the shared alarm of the burn | UTC 12:08:25 to 12:08:42<br>PST 23 Dec 04:08:25 to 04:08:42<br>Y1 D06 03:33 to 03:48 |
-| 1,264 | Program ended | Transfer burn done: 922.2 m/s given, residual 0.017. Orbit 48,604.8 by 78.9 km | UTC 12:10:32<br>PST 23 Dec 04:10:32<br>Y1 D06 03:49 |
-| 1,269 to 139,573 | Warp | 10,000 times, 14 s real, 38 h 29 min of Kerbin time | UTC 12:10:37 to 12:10:51<br>PST 23 Dec 04:10:37 to 04:10:51<br>Y1 D06 03:49 to Y1 D13 00:19 |
-| 144,628 | Situation | Enters the sphere of influence of Minmus. First-time award for the flyby of Minmus | UTC 12:10:55<br>PST 23 Dec 04:10:55<br>Y1 D13 01:39 |
-| 144,635 | Program: execute maneuver node | Correction, 0.35 m/s (prograde 0.006, normal 0.075, radial 0.34), node in 597 s | UTC 12:11:01<br>PST 23 Dec 04:11:01<br>Y1 D13 01:39 |
-| 144,641 to 145,158 | Warp | 100 times, 13 s real, 8 min 38 s of Kerbin time | UTC 12:11:07 to 12:11:20<br>PST 23 Dec 04:11:07 to 04:11:20<br>Y1 D13 01:39 to 01:48 |
-| 145,235 | Program ended | Correction done: 0.35 m/s, residual 0.002. Minmus periapsis 25 km, inclination 83.17 degrees | UTC 12:12:36<br>PST 23 Dec 04:12:36<br>Y1 D13 01:49 |
-| 145,251 | Science | Send 1: Materials Study +21.9. First-time award for science at Minmus | UTC 12:12:52<br>PST 23 Dec 04:12:52<br>Y1 D13 01:49 |
-| 145,254 | Science | Send 1: Temperature Scan +10.0 | UTC 12:12:56<br>PST 23 Dec 04:12:56<br>Y1 D13 01:49 |
-| 145,376 | Program: execute maneuver node | Capture burn, 169.8 m/s retrograde, node in 8,307 s | UTC 12:14:58<br>PST 23 Dec 04:14:58<br>Y1 D13 01:51 |
-| 145,381 to 153,607 | Warp | 1,000 times, 35 s real, 2 h 17 min of Kerbin time | UTC 12:15:03 to 12:15:38<br>PST 23 Dec 04:15:03 to 04:15:38<br>Y1 D13 01:51 to 04:08 |
-| 153,684 | Situation | Captured: in orbit of Minmus. First-time award for the orbit of Minmus | UTC 12:16:55<br>PST 23 Dec 04:16:55<br>Y1 D13 04:10 |
-| 153,690 | Program ended | Capture done: 169.8 m/s, residual 0.02. Orbit 25 by 25 km, inclination 83.17 degrees | UTC 12:17:01<br>PST 23 Dec 04:17:01<br>Y1 D13 04:10 |
-| 153,704 | Science | Send 2: Materials Study +35.0 | UTC 12:17:15<br>PST 23 Dec 04:17:15<br>Y1 D13 04:10 |
-| 153,708 | Science | Send 2: Temperature Scan +16.0 | UTC 12:17:19<br>PST 23 Dec 04:17:19<br>Y1 D13 04:10 |
+| 0 | Program: ascent to 80 km | Stage 2 auto-staged; lift-off | Y1 D06 03:28 |
+| 43 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged | Y1 D06 03:29 |
+| 102 | Staging | The Swivel flamed out; stage 0 auto-staged | Y1 D06 03:30 |
+| 174 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | Y1 D06 03:31 |
+| 257 | Situation | Sub-orbital to orbit | Y1 D06 03:33 |
+| 260 | Program ended | Ascent finished: 80.4 by 78.5 km, inclination 0.17 degrees | Y1 D06 03:33 |
+| 267 | Program: execute maneuver node | Transfer burn, 921.8 m/s (prograde 921.8, radial 3.02), node in 978 s | Y1 D06 03:33 |
+| 275 to 292 | Warp | 100 times, 15 min of Kerbin time; cut 60 s before the shared alarm of the burn | Y1 D06 03:33 to Y1 D06 03:48 |
+| 1,264 | Program ended | Transfer burn done: 922.2 m/s given, residual 0.017. Orbit 48,604.8 by 78.9 km | Y1 D06 03:49 |
+| 1,269 to 139,573 | Warp | 10,000 times, 38 h 29 min of Kerbin time | Y1 D06 03:49 to Y1 D13 00:19 |
+| 144,628 | Situation | Enters the sphere of influence of Minmus. First-time award for the flyby of Minmus | Y1 D13 01:39 |
+| 144,635 | Program: execute maneuver node | Correction, 0.35 m/s (prograde 0.006, normal 0.075, radial 0.34), node in 597 s | Y1 D13 01:39 |
+| 144,641 to 145,158 | Warp | 100 times, 8 min 38 s of Kerbin time | Y1 D13 01:39 to Y1 D13 01:48 |
+| 145,235 | Program ended | Correction done: 0.35 m/s, residual 0.002. Minmus periapsis 25 km, inclination 83.17 degrees | Y1 D13 01:49 |
+| 145,251 | Science | Send 1: Materials Study +21.9. First-time award for science at Minmus | Y1 D13 01:49 |
+| 145,254 | Science | Send 1: Temperature Scan +10.0 | Y1 D13 01:49 |
+| 145,376 | Program: execute maneuver node | Capture burn, 169.8 m/s retrograde, node in 8,307 s | Y1 D13 01:51 |
+| 145,381 to 153,607 | Warp | 1,000 times, 2 h 17 min of Kerbin time | Y1 D13 01:51 to Y1 D13 04:08 |
+| 153,684 | Situation | Captured: in orbit of Minmus. First-time award for the orbit of Minmus | Y1 D13 04:10 |
+| 153,690 | Program ended | Capture done: 169.8 m/s, residual 0.02. Orbit 25 by 25 km, inclination 83.17 degrees | Y1 D13 04:10 |
+| 153,704 | Science | Send 2: Materials Study +35.0 | Y1 D13 04:10 |
+| 153,708 | Science | Send 2: Temperature Scan +16.0 | Y1 D13 04:10 |
 
 ## Mission results
 
@@ -133,16 +133,16 @@ After this flight, a re-send of the thermometer from the low orbit read a value 
 
 Every change of funds the server recorded for this flight, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (this orbiter stays at Minmus, so nothing comes back).
 
-| What | Funds | When (UTC / PST / Kerbin) |
+| What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the craft out to the pad | -K$15,520 | UTC 12:03:43<br>PST 23 Dec 04:03:43<br>Y1 D06 03:28 |
-| First-time award (flyby of Minmus), from Margaret H's client | +K$29,000 | UTC 12:10:55<br>PST 23 Dec 04:10:55<br>Y1 D13 01:39 |
-| The same award a second time, from the server's own session (R4-391: paid twice) | +K$29,000 | UTC 12:10:55<br>PST 23 Dec 04:10:55<br>Y1 D13 01:39 |
-| First-time award (science at Minmus) | +K$13,920 | UTC 12:12:52<br>PST 23 Dec 04:12:52<br>Y1 D13 01:49 |
-| First-time award (orbit of Minmus) | +K$27,840 | UTC 12:16:55<br>PST 23 Dec 04:16:55<br>Y1 D13 04:10 |
+| Rolling the craft out to the pad | -K$15,520 | Y1 D06 03:28 |
+| First-time award (flyby of Minmus), from Margaret H's client | +K$29,000 | Y1 D13 01:39 |
+| The same award a second time, from the server's own session (R4-391: paid twice) | +K$29,000 | Y1 D13 01:39 |
+| First-time award (science at Minmus) | +K$13,920 | Y1 D13 01:49 |
+| First-time award (orbit of Minmus) | +K$27,840 | Y1 D13 04:10 |
 | **Net for the step** | **+K$84,240** | |
 
-Of the net, K$29,000 is the double payment. After the flight, at 12:21 UTC, 04:21 PST (Kerbin Y1 D13 04:14), Margaret H accepted two new contracts (advances of K$7,881 and K$1,800) and one contract paid K$20,228; they are not part of this flight.
+Of the net, K$29,000 is the double payment. After the flight, at Y1 D13 04:14, Margaret H accepted two new contracts (advances of K$7,881 and K$1,800) and one contract paid K$20,228; they are not part of this flight.
 
 ## What we learned in the simulator
 

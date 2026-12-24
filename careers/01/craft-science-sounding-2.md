@@ -4,7 +4,7 @@ title: "Science Sounding 2"
 permalink: /careers/01/crafts/science-sounding-2/
 ---
 
-**Science Sounding 2** was an uncrewed, 30-part, two-stage probe for a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) that took four new science readings and finished two part-test contracts on the same flight. Flown by Margaret H in a live flight on 23 December 2026, it reached an apoapsis of 265.26 km, landed under two parachutes on the Grasslands at 3.6 m/s and was recovered, bringing +58.6 science. It is a change of [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/). (K$ is the Kerbal dollar.)
+**Science Sounding 2** was an uncrewed, 30-part, two-stage probe for a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket) that took four new science readings and finished two part-test contracts on the same flight. Flown by Margaret H in a live flight on Y1 D13, it reached an apoapsis of 265.26 km, landed under two parachutes on the Grasslands at 3.6 m/s and was recovered, bringing +58.6 science. It is a change of [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/). (K$ is the Kerbal dollar.)
 
 | Science Sounding 2 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/science-sounding-2/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 (16.28 metric tons of 18) |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1, at its limit of 30 parts |
-| Launch history | 1 live flight (2026-12-23), 2 simulator flights |
+| Launch history | 1 live flight (Y1 D13), 2 simulator flights |
 | Outcome | Recovered; +58.6 science; two contracts completed |
 | Flown in | [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) |
 
@@ -75,11 +75,11 @@ Run 2 also found R4-390: a flight plan step of type `science` only reads the sci
 
 ### Live flight
 
-Margaret H flew Science Sounding 2 alone on 23 December 2026. The craft was rolled out at 12:52:39 UTC (04:52:39 PST; Kerbin Y1 D13 04:45). Before lift-off, the heat shield was tested on the pad with the part action `Run Test`, and "Test Heat Shield (1.25m) at the Launch Site" completed at 12:52:48 UTC (04:52:48 PST; Y1 D13 04:46).
+Margaret H flew Science Sounding 2 alone on Y1 D13. The craft was rolled out at Y1 D13 04:45. Before lift-off, the heat shield was tested on the pad with the part action `Run Test`, and "Test Heat Shield (1.25m) at the Launch Site" completed at Y1 D13 04:46.
 
-Lift-off was at 12:52:58 UTC (04:52:58 PST; Y1 D13 04:46). The ascent was one flight plan: the Thumper burned out at 49.5 seconds, then the Swivel ran at 70 % throttle until the apoapsis passed 265,000 m. Cut-off came at 139.3 seconds, with an apoapsis of 265.26 km and 574 m/s left. Science Jr. A took the Materials Study in space near Kerbin at 100,039 m, on the way up. An aiming burn of 175 m/s prograde moved the landing to the Grasslands, where the prediction had put it. The pod decoupler fired before the entry. The craft entered the atmosphere at 1,551 m/s at 12:57:04 UTC (04:57:04 PST; Y1 D13 04:57) and the two parachutes opened at 11,137 m and 384 m/s (7.5 g). The hottest part was the 1.25 m heat shield during the entry, at about 1,499 °C (2,730 °F, 1,772 K), 53.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage. No part was lost. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage.)
+Lift-off was at Y1 D13 04:46. The ascent was one flight plan: the Thumper burned out at 49.5 seconds, then the Swivel ran at 70 % throttle until the apoapsis passed 265,000 m. Cut-off came at 139.3 seconds, with an apoapsis of 265.26 km and 574 m/s left. Science Jr. A took the Materials Study in space near Kerbin at 100,039 m, on the way up. An aiming burn of 175 m/s prograde moved the landing to the Grasslands, where the prediction had put it. The pod decoupler fired before the entry. The craft entered the atmosphere at 1,551 m/s at Y1 D13 04:57 and the two parachutes opened at 11,137 m and 384 m/s (7.5 g). The hottest part was the 1.25 m heat shield during the entry, at about 1,499 °C (2,730 °F, 1,772 K), 53.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage. No part was lost. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage.)
 
-Under the parachutes at 130 m/s, about 5.8 km above sea level, the three flying readings were taken with Science Jr. B, the thermometer and the barometer: Materials Study 17.5, Temperature Scan 5.6 and Atmospheric Pressure Scan 8.4. The craft landed on the Grasslands at 3.6 m/s, with a peak of 13.0 g, at 13:02:27 UTC (05:02:27 PST; Y1 D13 05:03). The second press of `stage` on the ground fired the spare TD-12, the decoupler and the shield came off, and "Test TD-12 Decoupler landed at Kerbin" completed at 13:02:28 UTC (05:02:28 PST; Y1 D13 05:03). The craft was recovered at 13:02:49 UTC (05:02:49 PST; Y1 D13 05:03).
+Under the parachutes at 130 m/s, about 5.8 km above sea level, the three flying readings were taken with Science Jr. B, the thermometer and the barometer: Materials Study 17.5, Temperature Scan 5.6 and Atmospheric Pressure Scan 8.4. The craft landed on the Grasslands at 3.6 m/s, with a peak of 13.0 g, at Y1 D13 05:03. The second press of `stage` on the ground fired the spare TD-12, the decoupler and the shield came off, and "Test TD-12 Decoupler landed at Kerbin" completed at Y1 D13 05:03. The craft was recovered at Y1 D13 05:03.
 
 The live flight repeated the simulator result: apoapsis 265.26 against 265.23 km, 574 against 575 m/s left, touchdown 3.6 against 3.8 m/s, peak g 13.0 against 13.28. The aim differed: the live flight needed one 175 m/s burn where the simulator used three, and landed one degree east of the simulator result. Nothing went wrong in the live flight.
 
@@ -93,14 +93,14 @@ The live flight repeated the simulator result: apoapsis 265.26 against 265.23 km
 
 Science rose by 58.6 in all (+2 from the two contracts, then +56.5 at recovery, shown as 56.6 by rounding in the read-outs).
 
-| What | Funds | When (UTC / PST / Kerbin) |
+| What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Contract advance (accepted before the launch) | +K$1,800 | UTC 12:52:15<br>PST 23 Dec 04:52:15<br>Y1 D13 04:45 |
-| Rolling the craft out to the pad | -K$16,485 | UTC 12:52:39<br>PST 23 Dec 04:52:39<br>Y1 D13 04:45 |
-| Contract reward (heat shield test at the launch site) | +K$4,725 | UTC 12:52:48<br>PST 23 Dec 04:52:48<br>Y1 D13 04:46 |
-| Contract reward (TD-12 landed at Kerbin) | +K$4,725 | UTC 13:02:28<br>PST 23 Dec 05:02:28<br>Y1 D13 05:03 |
-| Recovering Science Sounding 2 | +K$6,926 | UTC 13:02:46<br>PST 23 Dec 05:02:46<br>Y1 D13 05:03 |
-| Contract advance (a new contract, "Test Heat Shield (1.25m) landed at Kerbin") | +K$1,800 | UTC 13:02:56<br>PST 23 Dec 05:02:56<br>Y1 D13 05:03 |
+| Contract advance (accepted before the launch) | +K$1,800 | Y1 D13 04:45 |
+| Rolling the craft out to the pad | -K$16,485 | Y1 D13 04:45 |
+| Contract reward (heat shield test at the launch site) | +K$4,725 | Y1 D13 04:46 |
+| Contract reward (TD-12 landed at Kerbin) | +K$4,725 | Y1 D13 05:03 |
+| Recovering Science Sounding 2 | +K$6,926 | Y1 D13 05:03 |
+| Contract advance (a new contract, "Test Heat Shield (1.25m) landed at Kerbin") | +K$1,800 | Y1 D13 05:03 |
 | **Net for the flight** | **+K$3,491** | |
 
 ## Fate
@@ -111,7 +111,7 @@ Recovered after its only live flight. The parts came back as K$6,926 and the sci
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | The design as flown: Science Orbiter 1 and TD-12 Test Sounding changed for four readings and a spare decoupler | 1 live, 2 simulator |
+| v1 | Y1 D13 | The design as flown: Science Orbiter 1 and TD-12 Test Sounding changed for four readings and a spare decoupler | 1 live, 2 simulator |
 
 Later versions will be listed here, each with its own craft file.
 

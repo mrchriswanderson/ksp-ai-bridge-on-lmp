@@ -4,16 +4,16 @@ title: "Valentina Kerman"
 permalink: /careers/01/kerbals/valentina-kerman/
 ---
 
-**Valentina Kerman** is a pilot, one of the four kerbals on the roster when Career 1 began, and the first kerbal in space in the career. Valentina Kerman flew [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) straight up to 80.1 km on 23 December 2026, on a flight run by Margaret H, and came down by parachute at 5.6 m/s.
+**Valentina Kerman** is a pilot, one of the four kerbals on the roster when Career 1 began, and the first kerbal in space in the career. Valentina Kerman flew [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) straight up to 80.1 km on Y1 D01, on a flight run by Margaret H, and came down by parachute at 5.6 m/s.
 
 | Valentina Kerman | |
 | --- | --- |
 | Role | Pilot |
-| Traits (read on 2026-12-23) | Courage 0.55, stupidity 0.4; "badass" flag set; veteran |
-| Experience (read on 2026-12-23) | Level 0, 1 experience (next level at 2) |
+| Traits (read at Y1 D06 02:21) | Courage 0.55, stupidity 0.4; "badass" flag set; veteran |
+| Experience (read at Y1 D06 02:21) | Level 0, 1 experience (next level at 2) |
 | Flights | 1 |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, as of 2026-12-23 |
+| Status | Available at the Space Center, as of Y1 D06 02:21 |
 
 ## Contents
 
@@ -36,15 +36,15 @@ Valentina Kerman was on the roster when Career 1 began, so there was no hire, no
 
 ## Flight experience
 
-| Flight and craft | Result | When (UTC / PST / Kerbin) |
+| Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
-| 1: [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), [step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | Apex 80.1 km, above the 70 km line; back by parachute at about 5.6 m/s; 0.9 % of the pilot's g budget used | 2026-12-23 04:34 to 04:43 UTC<br>20:34 to 20:43 PST on 22 December<br>Y1 D01 01:40 to 01:49 |
+| 1: [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), [step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | Apex 80.1 km, above the 70 km line; back by parachute at about 5.6 m/s; 0.9 % of the pilot's g budget used | Y1 D01 01:40 to Y1 D01 01:49 |
 
 The flight gave 1 experience point. The crew report, a thermometer scan and a Mystery Goo sample were taken at 77.7 km.
 
 ## Career
 
-Valentina Kerman's flight was the second of the career and the first above 70 km. It completed two contracts at once, "Escape the atmosphere!" and the Mk16 parachute haul, which also made the planned step 3 unnecessary. As of 2026-12-23 Valentina Kerman is level 0 with 1 experience, and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table.
+Valentina Kerman's flight was the second of the career and the first above 70 km. It completed two contracts at once, "Escape the atmosphere!" and the Mk16 parachute haul, which also made the planned step 3 unnecessary. As of Y1 D06 02:21 Valentina Kerman is level 0 with 1 experience, and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table.
 
 ## Backstory (fiction)
 

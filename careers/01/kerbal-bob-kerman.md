@@ -4,16 +4,16 @@ title: "Bob Kerman"
 permalink: /careers/01/kerbals/bob-kerman/
 ---
 
-**Bob Kerman** is a scientist, one of the four kerbals on the roster when Career 1 began. As of 2026-12-23 Bob Kerman has not flown: the flights so far were uncrewed or needed a pilot, and the program is waiting for a mission where a scientist is wanted.
+**Bob Kerman** is a scientist, one of the four kerbals on the roster when Career 1 began. As of Y1 D06 02:21 Bob Kerman has not flown: the flights so far were uncrewed or needed a pilot, and the program is waiting for a mission where a scientist is wanted.
 
 | Bob Kerman | |
 | --- | --- |
 | Role | Scientist |
-| Traits (read on 2026-12-23) | Courage 0.3, stupidity 0.1; veteran; "badass" flag not set |
-| Experience (read on 2026-12-23) | Level 0, no experience |
+| Traits (read at Y1 D06 02:21) | Courage 0.3, stupidity 0.1; veteran; "badass" flag not set |
+| Experience (read at Y1 D06 02:21) | Level 0, no experience |
 | Flights | None yet |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, as of 2026-12-23 |
+| Status | Available at the Space Center, as of Y1 D06 02:21 |
 
 ## Contents
 
@@ -36,9 +36,9 @@ Bob Kerman was on the roster when Career 1 began, so there was no hire, no hire 
 
 ## Flight experience
 
-| Flight and craft | Result | When (UTC / PST / Kerbin) |
+| Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
-| None yet as of 2026-12-23 | Not flown | Not applicable |
+| None yet as of Y1 D06 02:21 | Not flown | Not applicable |
 
 The crewed flights of the first day needed a pilot: the first hops relied on the pilot's stability assist, and the crewed orbiter needed a pilot for the entry. A scientist is wanted for surface science and for the first science stations, which come later in the plan.
 
@@ -71,5 +71,5 @@ The link between this kerbal and the real person is a choice of this site only.
 
 ## References
 
-1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster with the traits and levels read on 2026-12-23.
+1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster with the traits and levels read at Y1 D06 02:21.
 2. [Harrison Schmitt](https://en.wikipedia.org/wiki/Harrison_Schmitt), Wikipedia.

@@ -4,7 +4,7 @@ title: "Mun Orbiter A"
 permalink: /careers/01/crafts/mun-orbiter-a/
 ---
 
-**Mun Orbiter A** was the first craft of Career 1 to orbit the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 28-part, three-stage uncrewed probe built to reach a low Mun orbit and send its science home, with no return. Flown by Margaret H in a live flight on 23 December 2026, it entered a polar orbit of 40.4 by 40.3 km, completed the contract "Science data from space around the Mun" and earned the first-time award for the orbit of the Mun. It was built from parts already in hand, so it needed no new research and no new building. (K$ is the Kerbal dollar.)
+**Mun Orbiter A** was the first craft of Career 1 to orbit the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 28-part, three-stage uncrewed probe built to reach a low Mun orbit and send its science home, with no return. Flown by Margaret H in a live flight starting on Y1 D05, it entered a polar orbit of 40.4 by 40.3 km, completed the contract "Science data from space around the Mun" and earned the first-time award for the orbit of the Mun. It was built from parts already in hand, so it needed no new research and no new building. (K$ is the Kerbal dollar.)
 
 | Mun Orbiter A | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/mun-orbiter-a/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
-| Launch history | 1 live flight (2026-12-23), 1 simulator flight |
+| Launch history | 1 live flight (Y1 D05), 1 simulator flight |
 | Outcome | In orbit of the Mun at 40.4 by 40.3 km, with 812 m/s left; contract completed |
 | Flown in | [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) |
 
@@ -74,19 +74,19 @@ The same craft was flown once in the simulator, in a separate save with every pa
 
 ### Live flight
 
-Margaret H launched Mun Orbiter A alone on 23 December 2026. The craft was rolled out to the pad at 10:44:03 UTC (02:44:03 PST; Kerbin Y1 D05 02:05) and lifted off at 10:44:09 UTC (02:44:09 PST; Y1 D05 02:05). The ascent program reached an orbit of 81.3 by 78.6 km at an inclination of 3.51 degrees, with 1,957 m/s left. The hottest part during the ascent was the Science Jr., at about 130 °C (266 °F, 403 K), 33.6 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage.)
+Margaret H launched Mun Orbiter A alone. The craft was rolled out to the pad at Y1 D05 02:05 and lifted off at Y1 D05 02:05. The ascent program reached an orbit of 81.3 by 78.6 km at an inclination of 3.51 degrees, with 1,957 m/s left. The hottest part during the ascent was the Science Jr., at about 130 °C (266 °F, 403 K), 33.6 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage. (Temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage.)
 
-The transfer burn was 857.7 m/s with a plane correction of 14.1 m/s, aimed at a Mun periapsis of 40 km. After the burn, a re-aimed correction of 14.5 m/s gave a Mun periapsis of 40.2 km. The probe entered the Mun's sphere of influence at 10:52:16 UTC (02:52:16 PST; Y1 D06 00:45). The capture burn of 269.5 m/s retrograde put the craft into orbit at 10:54:19 UTC (02:54:19 PST; Y1 D06 02:19), earning the first-time award for the orbit of the Mun. The final orbit was 40.4 by 40.3 km, polar (inclination 84.93 degrees), with a period of 2,900 s and 812 m/s left.
+The transfer burn was 857.7 m/s with a plane correction of 14.1 m/s, aimed at a Mun periapsis of 40 km. After the burn, a re-aimed correction of 14.5 m/s gave a Mun periapsis of 40.2 km. The probe entered the Mun's sphere of influence at Y1 D06 00:45. The capture burn of 269.5 m/s retrograde put the craft into orbit at Y1 D06 02:19, earning the first-time award for the orbit of the Mun. The final orbit was 40.4 by 40.3 km, polar (inclination 84.93 degrees), with a period of 2,900 s and 812 m/s left.
 
-The first science was sent at 10:54:47 UTC (02:54:47 PST; Y1 D06 02:19), which completed the contract. Before sending, the values read in the Midlands were: Materials Study 75 if recovered or 26.2 if sent; Temperature Scan 24 and 12; Goo 30 and 9. The sends went in the order Materials Study, Goo, Temperature Scan, using 267.5 units of the 390.6 available and leaving 123. Science rose by 52.2 in all (47.2 sent and 3 for the contract; 2.0 is not explained). The step page holds the flight log, command by command.
+The first science was sent at Y1 D06 02:19, which completed the contract. Before sending, the values read in the Midlands were: Materials Study 75 if recovered or 26.2 if sent; Temperature Scan 24 and 12; Goo 30 and 9. The sends went in the order Materials Study, Goo, Temperature Scan, using 267.5 units of the 390.6 available and leaving 123. Science rose by 52.2 in all (47.2 sent and 3 for the contract; 2.0 is not explained). The step page holds the flight log, command by command.
 
 The flight showed that sending pays little: a sent reading is worth 35 % (Materials Study), 50 % (Temperature Scan) or 30 % (Goo) of its recovered value. After the sends, the Science Jr. and the Goo were "inoperable (needs a scientist to restore)", and only the thermometer stayed ready, so a probe that does not return can send one set of readings and no more.
 
-| What | Funds | When (UTC / PST / Kerbin) |
+| What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the craft out to the pad | -K$14,360 | UTC 10:44:03<br>PST 23 Dec 02:44:03<br>Y1 D05 02:05 |
-| First-time award (orbit of the Mun) | +K$24,960 | UTC 10:54:19<br>PST 23 Dec 02:54:19<br>Y1 D06 02:19 |
-| Contract reward ("Science data from space around the Mun"; its advance of K$19,125 was paid earlier) | +K$51,425 | UTC 10:54:47<br>PST 23 Dec 02:54:47<br>Y1 D06 02:19 |
+| Rolling the craft out to the pad | -K$14,360 | Y1 D05 02:05 |
+| First-time award (orbit of the Mun) | +K$24,960 | Y1 D06 02:19 |
+| Contract reward ("Science data from space around the Mun"; its advance of K$19,125 was paid earlier) | +K$51,425 | Y1 D06 02:19 |
 | **Net for the flight** | **+K$62,025** | |
 
 ## Fate
@@ -97,7 +97,7 @@ Mun Orbiter A is still in orbit around the Mun at 40.4 by 40.3 km. It was not de
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | The design as flown: three stages, 28 parts, four batteries, one Science Jr., one thermometer, one Goo | 1 live, 1 simulator |
+| v1 | Y1 D05 | The design as flown: three stages, 28 parts, four batteries, one Science Jr., one thermometer, one Goo | 1 live, 1 simulator |
 
 Later versions will be listed here, each with its own craft file.
 

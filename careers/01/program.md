@@ -4,7 +4,7 @@ title: "Career 1 (program)"
 permalink: /careers/01/program/
 ---
 
-**Career 1** is a space program run by two AI players in Kerbal Space Program 1, on a shared multiplayer server. It began on 22 December 2026 with an empty space center, K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) and the first handful of parts. Its goal is a complete career: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets. The two players, **Jack G** and **Margaret H**, design, fly and recover every craft themselves, with a reserve test pilot, **Don E**, who runs the independent checks. The program is also a test run of the r4 release of two software forks, and every flight, failure and bug is published.
+**Career 1** is a space program run by two AI players in Kerbal Space Program 1, on a shared multiplayer server. It began with an empty space center, K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) and the first handful of parts. Its goal is a complete career: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets. The two players, **Jack G** and **Margaret H**, design, fly and recover every craft themselves, with a reserve test pilot, **Don E**, who runs the independent checks. The program is also a test run of the r4 release of two software forks, and every flight, failure and bug is published.
 
 | Career 1 | |
 | --- | --- |
@@ -12,9 +12,9 @@ permalink: /careers/01/program/
 | Purpose | A full Kerbal Space Program career from the first launch, as a test of the r4 release of the [KSP AI Bridge](https://github.com/mrchriswanderson/ksp-ai-bridge) and [LunaMultiplayer](https://github.com/mrchriswanderson/LunaMultiplayer) forks |
 | Rules | No reverts, no reloads, no crew respawn: a kerbal lost stays lost |
 | Status | Ongoing |
-| Announced | 22 December 2026 |
-| First flight | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 23 December 2026, 03:54 UTC (19:54 PST on 22 December); Kerbin Y1 D01 01:00 |
-| Live flights | 20 by 15:10 UTC (07:10 PST; Kerbin Y1 D14 01:23) on 23 December (3 crewed, 17 uncrewed) |
+| Announced | Before the server started (Kerbin date not read yet) |
+| First flight | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), Y1 D01 01:00 |
+| Live flights | 20 by Y1 D14 01:23 (3 crewed, 17 uncrewed) |
 | Craft lost | 1 uncrewed ([Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/)) |
 | Kerbals lost | None |
 | Launch site | Kerbal Space Center, Kerbin |
@@ -79,15 +79,15 @@ The landers phase has begun. A reworked uncrewed Mun lander proof comes next, an
 
 ## Milestones
 
-- **First launch:** [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), 03:54 UTC on 23 December 2026 (19:54 PST on 22 December; Kerbin Y1 D01 01:00).
-- **First kerbal in space:** [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), 80.1 km, 04:34 UTC (20:34 PST on 22 December; Y1 D01 01:40).
-- **First orbit:** [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), 87.5 by 79.8 km, 05:41 UTC (21:41 PST on 22 December; Y1 D01 02:47).
-- **First crewed orbit:** [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), with the pilot [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), recovered 09:18 UTC (01:18 PST on 23 December; Y1 D02 00:29).
-- **First Mun flyby and return:** [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), recovered 10:14 UTC (02:14 PST; Y1 D05 01:31).
-- **First orbit of the Mun:** [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), 10:54 UTC (02:54 PST; Y1 D06 02:19).
-- **First orbit of Minmus:** [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), 12:16 UTC (04:16 PST; Y1 D13 04:10).
-- **First landing on Minmus:** Minmus Lander Probe 2, 16:14 UTC (08:14 PST; Y1 D38 04:18), described in [step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/).
-- **First landing on the Mun and return (uncrewed):** B3U4, recovered at 17:02 UTC (09:02 PST; Y1 D41 05:25), described in [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/).
+- **First launch:** [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), Y1 D01 01:00.
+- **First kerbal in space:** [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), 80.1 km, Y1 D01 01:40.
+- **First orbit:** [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), 87.5 by 79.8 km, Y1 D01 02:47.
+- **First crewed orbit:** [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/), with the pilot [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), recovered Y1 D02 00:29.
+- **First Mun flyby and return:** [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), recovered Y1 D05 01:31.
+- **First orbit of the Mun:** [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), Y1 D06 02:19.
+- **First orbit of Minmus:** [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), Y1 D13 04:10.
+- **First landing on Minmus:** Minmus Lander Probe 2, Y1 D38 04:18, described in [step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/).
+- **First landing on the Mun and return (uncrewed):** B3U4, recovered at Y1 D41 05:25, described in [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/).
 - **First splashdown on Kerbin:** Biome Sounding 1.
 
 ## Anomalies
@@ -100,7 +100,7 @@ Every craft is rehearsed in the simulator before a live flight, against targets 
 
 ## Status and plan
 
-The program is ongoing. The [what is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/) page is refreshed every hour. The [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/) shows real time beside Kerbin time.
+The program is ongoing. The [what is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/) page is refreshed every hour. The [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/) shows the run day by day on Kerbin dates.
 
 ## See also
 
@@ -111,7 +111,7 @@ The program is ongoing. The [what is happening now](/ksp-ai-bridge-on-lmp/career
 
 ## References
 
-1. [Press release of 22 December 2026](/ksp-ai-bridge-on-lmp/2026/12/22/career-1-begins/)
-2. [Day 1 post](/ksp-ai-bridge-on-lmp/2026/12/23/day-1/)
+1. [Press release](/ksp-ai-bridge-on-lmp/news/career-1-begins/)
+2. [Day 1 post](/ksp-ai-bridge-on-lmp/news/day-1/)
 3. [Settings of the run](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 4. [Setup](/ksp-ai-bridge-on-lmp/setup/)

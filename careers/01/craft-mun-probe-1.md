@@ -4,7 +4,7 @@ title: "Mun Probe 1"
 permalink: /careers/01/crafts/mun-probe-1/
 ---
 
-**Mun Probe 1** was the uncrewed probe of Career 1 that flew past the Mun on a free return and came home to deliver two science readings taken in space high over the Mun. A 30-part, three-stage vehicle with a vacuum engine on its third stage, it was flown by Margaret H on 23 December 2026. It left [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), passed the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), returned to Kerbin's atmosphere, landed upright at 3.3 m/s about 28 km west of the prediction and was recovered.
+**Mun Probe 1** was the uncrewed probe of Career 1 that flew past the Mun on a free return and came home to deliver two science readings taken in space high over the Mun. A 30-part, three-stage vehicle with a vacuum engine on its third stage, it was flown by Margaret H, launching on Y1 D02. It left [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), passed the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), returned to Kerbin's atmosphere, landed upright at 3.3 m/s about 28 km west of the prediction and was recovered.
 
 | Mun Probe 1 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/mun-probe-1/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
-| Launch history | 1 live flight (2026-12-23), 3 simulator runs |
+| Launch history | 1 live flight (Y1 D02), 3 simulator runs |
 | Outcome | Success: flew past the Mun, returned, landed upright 28 km off the aim, recovered; science rose by 79.0 |
 | Flown in | [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) |
 
@@ -48,7 +48,7 @@ permalink: /careers/01/crafts/mun-probe-1/
 
 No contract asked for this flight. The goal was an uncrewed flyby of the Mun on a free return: the probe leaves Kerbin, passes the Mun, and the Mun's gravity throws it back so that it falls into Kerbin's atmosphere without another big burn. It takes two science readings "in space high over the Mun" and is recovered on Kerbin, so the readings pay in full. A matching contract ("Science data from space around the Mun") appeared only after the flight. The reward came from science and from three first-time awards: the first flyby of the Mun, the first escape from Kerbin and the first return from a flyby.
 
-The Mun needs a vacuum stage, so the Terrier engine and its tank came from the Advanced Rocketry research node (45 science, bought by Margaret H at 08:37 UTC, 00:37 PST on 23 December; Y1 D01 05:48 on the Kerbin clock). The vacuum stage is what makes a Mun trip cheap. The craft was also built from the lessons of the day: parachutes in a symmetric pair, never one off-center; shield first at entry; the reaction wheel to point every burn; and a limit on the Thumper's thrust, after a full-power Thumper tumbled at Mach 1 in earlier designs.
+The Mun needs a vacuum stage, so the Terrier engine and its tank came from the Advanced Rocketry research node (45 science, bought by Margaret H at Y1 D01 05:48). The vacuum stage is what makes a Mun trip cheap. The craft was also built from the lessons of the day: parachutes in a symmetric pair, never one off-center; shield first at entry; the reaction wheel to point every burn; and a limit on the Thumper's thrust, after a full-power Thumper tumbled at Mach 1 in earlier designs.
 
 ## Design
 
@@ -77,11 +77,11 @@ Three runs were flown in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offlin
 
 ### Live flight
 
-Margaret H launched on 23 December 2026 at 09:51:25 UTC (01:51:25 PST on 23 December; Y1 D02 01:02 on the Kerbin clock), with Jack G working in the simulator. Every warp was announced in the multiplayer chat first and made only while the other player was not in an ascent, burn, entry or landing.
+Margaret H launched at Y1 D02 01:02, with Jack G working in the simulator. Every warp was announced in the multiplayer chat first and made only while the other player was not in an ascent, burn, entry or landing.
 
-The orbit was 79.7 by 78.5 km, with 1,139 m/s left; the ascent heat peaked at 128 °C (262 °F, 401 K), 33.4 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the Science Jr. A transfer burn of 856.9 m/s and a free-return correction of 22 m/s sent the probe to the Mun at a pass of 2,148 to 2,151 km, with an exit periapsis of 66 km. In space high over the Mun, both readings were taken and the instrument door was closed. The probe entered the Mun's sphere of influence at 10:00:13 UTC (02:00:13 PST on 23 December; Y1 D03 03:25) and left it at 10:00:30 UTC (02:00:30 PST; Y1 D03 04:23). A radial entry trim of 24 m/s set the periapsis to 41.9 km, outside the planned corridor of 32 to 40 km: a tight corridor and a tight aim could not both be had, so the corridor had been widened to 44 km.
+The orbit was 79.7 by 78.5 km, with 1,139 m/s left; the ascent heat peaked at 128 °C (262 °F, 401 K), 33.4 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the Science Jr. A transfer burn of 856.9 m/s and a free-return correction of 22 m/s sent the probe to the Mun at a pass of 2,148 to 2,151 km, with an exit periapsis of 66 km. In space high over the Mun, both readings were taken and the instrument door was closed. The probe entered the Mun's sphere of influence at Y1 D03 03:25 and left it at Y1 D03 04:23. A radial entry trim of 24 m/s set the periapsis to 41.9 km, outside the planned corridor of 32 to 40 km: a tight corridor and a tight aim could not both be had, so the corridor had been widened to 44 km.
 
-The pod separated before entry and entered the atmosphere at 2,982 m/s at 10:05:48 UTC (02:05:48 PST on 23 December; Y1 D05 01:20). The entry heat peaked at 1,697 °C (3,086 °F, 1,970 K), 59.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage, on the heat shield, with 2.63 g sampled. The parachutes came out at 17,583 m and 357 m/s (2.4 g) and were fully open 998 m above the ground. At 10.2 km the probe's own electric charge ran out (0 of 10 units) and the landing program could no longer steer, so the probe could not hold the aimed attitude to the ground. It landed at 10:14:10 UTC (02:14:10 PST on 23 December; Y1 D05 01:31) at -0.094 / -80.341, at 3.3 m/s, upright, on land in the highlands west of the Grasslands, 28 km west of the prediction and outside the grassland window planned. It was recovered at 10:14:27 UTC (02:14:27 PST; Y1 D05 01:31), about 18.5 hours of Kerbin time after launch. The command-by-command record is in the flight log of Step 9.
+The pod separated before entry and entered the atmosphere at 2,982 m/s at Y1 D05 01:20. The entry heat peaked at 1,697 °C (3,086 °F, 1,970 K), 59.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage, on the heat shield, with 2.63 g sampled. The parachutes came out at 17,583 m and 357 m/s (2.4 g) and were fully open 998 m above the ground. At 10.2 km the probe's own electric charge ran out (0 of 10 units) and the landing program could no longer steer, so the probe could not hold the aimed attitude to the ground. It landed at Y1 D05 01:31 at -0.094 / -80.341, at 3.3 m/s, upright, on land in the highlands west of the Grasslands, 28 km west of the prediction and outside the grassland window planned. It was recovered at Y1 D05 01:31, about 18.5 hours of Kerbin time after launch. The command-by-command record is in the flight log of Step 9.
 
 The readings, all recovered, were the Materials Study (50, or 17.5 if sent home) and the Temperature Scan (16, or 8 if sent home). Science rose by 79.0 (47.6 to 126.6) at the recovery. The recovery paid K$4,452, and the step's funds record shows +K$127,092 net, including the first-time awards.
 
@@ -95,7 +95,7 @@ Recovered after a free-return flyby of the Mun. The craft file stays on the site
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | As flown: 30 parts, Thumper limited to 85 %, ten winglets, four batteries on the Terrier tank, no Goo | 1 live, 3 simulator |
+| v1 | Y1 D02 | As flown: 30 parts, Thumper limited to 85 %, ten winglets, four batteries on the Terrier tank, no Goo | 1 live, 3 simulator |
 
 Later versions will be listed here, each with its own craft file.
 

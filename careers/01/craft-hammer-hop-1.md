@@ -4,7 +4,7 @@ title: "Hammer Hop 1"
 permalink: /careers/01/crafts/hammer-hop-1/
 ---
 
-**Hammer Hop 1** was the second rocket of Career 1: a nine-part, one-booster crewed vehicle built to cross the line into space at 70 km, come back by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) and complete two contracts, "Escape the atmosphere!" and the Mk16 parachute haul, in one flight. Flown by Margaret H on 23 December 2026, with the pilot [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard, it rose to 80.1 km on a single [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) solid booster, reached space 130 seconds after lift-off and landed under its parachute at about 5.6 m/s. Funds on this page are in K$, the Kerbal dollar.
+**Hammer Hop 1** was the second rocket of Career 1: a nine-part, one-booster crewed vehicle built to cross the line into space at 70 km, come back by [parachute](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) and complete two contracts, "Escape the atmosphere!" and the Mk16 parachute haul, in one flight. Flown by Margaret H on Y1 D01, with the pilot [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard, it rose to 80.1 km on a single [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) solid booster, reached space 130 seconds after lift-off and landed under its parachute at about 5.6 m/s. Funds on this page are in K$, the Kerbal dollar.
 
 | Hammer Hop 1 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/hammer-hop-1/
 | Crew | 1 (pilot Valentina Kerman) |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
-| Launch history | 1 live flight (2026-12-23), 7 simulator flights |
+| Launch history | 1 live flight (Y1 D01), 7 simulator flights |
 | Outcome | Recovered. Apex 80.1 km; space reached 130 s after lift-off; touchdown at about 5.6 m/s. Two contracts completed |
 | Flown in | [Steps 2 and 3: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) |
 
@@ -48,7 +48,7 @@ permalink: /careers/01/crafts/hammer-hop-1/
 
 The mission needed more than 70 km straight up with a crew that survives, far more than the apex of 9.8 km that the first rocket, [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), reached. That asked for a bigger solid booster and a way to throw the spent booster away. No probe core was unlocked yet, and an uncrewed hop could not stage its parachute without one, so this one flight was crewed.
 
-Two contracts were flown for. "Escape the atmosphere!" needed a flight above 70 km. "Haul Mk16 Parachute into flight above Kerbin." needed the Mk16 parachute flying between 6,000 and 9,000 meters at 200 to 280 m/s, which the fall back from space passes through. The plan had called the first contract "step 3", but the hop at 40 % thrust reaches 80 km, so one flight did both. Before the flight, Jack G bought [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 for K$75,000 at 04:08 UTC (20:08 PST on 22 December; Kerbin Y1 D01 01:14), because level 1 allows only two active contracts and both slots were held by the contracts of Step 1.
+Two contracts were flown for. "Escape the atmosphere!" needed a flight above 70 km. "Haul Mk16 Parachute into flight above Kerbin." needed the Mk16 parachute flying between 6,000 and 9,000 meters at 200 to 280 m/s, which the fall back from space passes through. The plan had called the first contract "step 3", but the hop at 40 % thrust reaches 80 km, so one flight did both. Before the flight, Jack G bought [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 for K$75,000 at Y1 D01 01:14, because level 1 allows only two active contracts and both slots were held by the contracts of Step 1.
 
 ## Design
 
@@ -85,9 +85,9 @@ Run 1 and run 3 are the two kerbals lost in the simulator. A reading taken at 70
 
 ### Live flight
 
-Margaret H launched with Valentina Kerman aboard on 23 December 2026 at 04:35:22 UTC (20:35:22 PST on 22 December; Kerbin Y1 D01 01:41), with no warps. The Hammer's stability assist was on up to burnout. At 59 seconds the decoupler dropped the spent Hammer and the three fins, leaving 4 parts and 1 metric ton. Space was reached 130 seconds after lift-off, at 04:37:32 UTC (20:37:32 PST; Kerbin Y1 D01 01:43), and "Escape the atmosphere!" completed. The crew report, the thermometer scan and the Mystery Goo were taken at 77.7 km, 25 seconds before the apex of 80.1 km, and the goo's cover was then closed so that the open door would not take the heat of re-entry.
+Margaret H launched with Valentina Kerman aboard at Y1 D01 01:41, with no warps. The Hammer's stability assist was on up to burnout. At 59 seconds the decoupler dropped the spent Hammer and the three fins, leaving 4 parts and 1 metric ton. Space was reached 130 seconds after lift-off, at Y1 D01 01:43, and "Escape the atmosphere!" completed. The crew report, the thermometer scan and the Mystery Goo were taken at 77.7 km, 25 seconds before the apex of 80.1 km, and the goo's cover was then closed so that the open door would not take the heat of re-entry.
 
-On the way down the Mk16 contract was met at 329 seconds, passing 9,000 meters at 271 m/s, at 04:40:52 UTC (20:40:52 PST; Kerbin Y1 D01 01:47), and completed. The parachute was staged at 5,990 meters and 254 m/s, was fully deployed at 141 m/s and 1,205 meters, and the pod landed at about 5.6 m/s on land at 210 meters altitude at 04:42:52 UTC (20:42:52 PST; Kerbin Y1 D01 01:49). The craft was recovered at 04:43:07 UTC (20:43:07 PST; Kerbin Y1 D01 01:49).
+On the way down the Mk16 contract was met at 329 seconds, passing 9,000 meters at 271 m/s, at Y1 D01 01:47, and completed. The parachute was staged at 5,990 meters and 254 m/s, was fully deployed at 141 m/s and 1,205 meters, and the pod landed at about 5.6 m/s on land at 210 meters altitude at Y1 D01 01:49. The craft was recovered at Y1 D01 01:49.
 
 The one-frame peak was 6.70 g at the parachute's full opening (141 m/s, 996 meters above the ground), above the 6 g target but only 0.9 % of the pilot's g budget; the sampled entry load was about 4 to 5 g. The hottest instrument was the thermometer's skin, which peaked at 225 °C (437 °F), 41.5 % of the part's limit of 927 °C (1,700 °F), 63 seconds after lift-off, just after the decoupler dropped the fins. On the way down it peaked at 189 °C (372 °F), 38.5 % of its limit, at 871 m/s and 23 km. The pod's own skin peaked at 15.5 % of its limit. At touchdown 47 of 50 units of electric charge were left.
 
@@ -101,7 +101,7 @@ Recovered after its only live flight. The craft file stays on the site as versio
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | As flown: Mk1 pod, Mk16 parachute, TD-12 decoupler, Hammer at 40 % thrust, three fins, Goo and thermometer; no antenna | 1 live, 7 simulator |
+| v1 | Y1 D01 | As flown: Mk1 pod, Mk16 parachute, TD-12 decoupler, Hammer at 40 % thrust, three fins, Goo and thermometer; no antenna | 1 live, 7 simulator |
 
 Later versions will be listed here, each with its own craft file.
 

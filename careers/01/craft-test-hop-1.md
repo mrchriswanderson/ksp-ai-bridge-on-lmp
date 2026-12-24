@@ -4,7 +4,7 @@ title: "Test Hop 1"
 permalink: /careers/01/crafts/test-hop-1/
 ---
 
-**Test Hop 1** was the first uncrewed rocket of Career 1: a stack of three [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) boosters under a small probe group, built to complete part-test contracts. The Hammer was to be staged at about 32 km, then a radial parachute and a drogue chute staged on the way down, and the probe recovered. Flown by Jack G three times on 23 December 2026, it was recovered each time. Flight 1 missed its tests; flights 2 and 3 completed the Hammer, Mk2-R and Mk12-R part tests. Funds on this page are in K$, the Kerbal dollar.
+**Test Hop 1** was the first uncrewed rocket of Career 1: a stack of three [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) boosters under a small probe group, built to complete part-test contracts. The Hammer was to be staged at about 32 km, then a radial parachute and a drogue chute staged on the way down, and the probe recovered. Flown by Jack G three times on Y1 D01, it was recovered each time. Flight 1 missed its tests; flights 2 and 3 completed the Hammer, Mk2-R and Mk12-R part tests. Funds on this page are in K$, the Kerbal dollar.
 
 | Test Hop 1 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/test-hop-1/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
-| Launch history | 3 live flights (2026-12-23), 13 simulator flights |
+| Launch history | 3 live flights (Y1 D01), 13 simulator flights |
 | Outcome | Recovered after each flight. Flight 1 missed its tests; flights 2 and 3 completed three part tests |
 | Flown in | [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) |
 
@@ -91,11 +91,11 @@ The runs also set the staging height at about 32,250 m, since below 31.8 km the 
 
 ### Live flights
 
-**Flight 1.** Lift-off at 04:57:37 UTC on 23 December 2026 (20:57:37 PST on 22 December; Kerbin Y1 D01 02:04). A wait ended 1.2 seconds after lift-off on a notice from the server (R4-386), and the next call staged the main Hammer 1.4 seconds after lift-off, while the first Hammer still burned. The apex was 18.9 km and no contract window was reached. The probe came down on its parachutes anyway (drogue at 4,250 m and 287 m/s, 8.5 g) and landed at 3.2 m/s. It was recovered at 05:13:46 UTC (21:13:46 PST; Kerbin Y1 D01 02:20) for +K$3,074, with no contract completed. The flight cost about K$5,000, and since then every wait carries a condition that a server notice cannot satisfy.
+**Flight 1.** Lift-off at Y1 D01 02:04. A wait ended 1.2 seconds after lift-off on a notice from the server (R4-386), and the next call staged the main Hammer 1.4 seconds after lift-off, while the first Hammer still burned. The apex was 18.9 km and no contract window was reached. The probe came down on its parachutes anyway (drogue at 4,250 m and 287 m/s, 8.5 g) and landed at 3.2 m/s. It was recovered at Y1 D01 02:20 for +K$3,074, with no contract completed. The flight cost about K$5,000, and since then every wait carries a condition that a server notice cannot satisfy.
 
-**Flight 2.** Lift-off at 05:14:33 UTC (21:14:33 PST on 22 December; Kerbin Y1 D01 02:20). The kick Hammer burned for 9.4 seconds, the second Hammer lit at 11.5 seconds and burned out at 35 seconds. The test Hammer was staged at 32,250 m and 147.9 m/s, 104.4 seconds into the flight, at 05:16:17 UTC (21:16:17 PST; Kerbin Y1 D01 02:22), and "Test RT-10 Hammer in flight over Kerbin" completed (K$22,500). The drogue was staged at 8,591 m and 242 m/s (1.4 g) and the radial parachutes at 8,124 m and 220 m/s (2.9 g), at 05:17:40 UTC (21:17:40 PST; Kerbin Y1 D01 02:24), completing "Test Mk2-R Radial-Mount Parachute" (K$28,125). The probe landed at 0.3 m/s and was recovered at 05:32:38 UTC (21:32:38 PST; Kerbin Y1 D01 02:39) for +K$3,055.
+**Flight 2.** Lift-off at Y1 D01 02:20. The kick Hammer burned for 9.4 seconds, the second Hammer lit at 11.5 seconds and burned out at 35 seconds. The test Hammer was staged at 32,250 m and 147.9 m/s, 104.4 seconds into the flight, at Y1 D01 02:22, and "Test RT-10 Hammer in flight over Kerbin" completed (K$22,500). The drogue was staged at 8,591 m and 242 m/s (1.4 g) and the radial parachutes at 8,124 m and 220 m/s (2.9 g), at Y1 D01 02:24, completing "Test Mk2-R Radial-Mount Parachute" (K$28,125). The probe landed at 0.3 m/s and was recovered at Y1 D01 02:39 for +K$3,055.
 
-**Flight 3.** Lift-off at 05:41:45 UTC (21:41:45 PST on 22 December; Kerbin Y1 D01 02:48), flown for the drogue contract accepted before it. The apex was 32,018 m, and the science ran at the top of the climb. The drogue was staged at 9,427 m and 253 m/s (1.3 g) at 05:44:38 UTC (21:44:38 PST; Kerbin Y1 D01 02:51), completing "Test Mk12-R Radial-Mount Drogue Chute" (K$22,500), and the radials followed at 8,766 m and 219 m/s (2.7 g). The probe landed at 0.4 m/s and was recovered at 05:59:44 UTC (21:59:44 PST; Kerbin Y1 D01 03:06) for +K$3,062.
+**Flight 3.** Lift-off at Y1 D01 02:48, flown for the drogue contract accepted before it. The apex was 32,018 m, and the science ran at the top of the climb. The drogue was staged at 9,427 m and 253 m/s (1.3 g) at Y1 D01 02:51, completing "Test Mk12-R Radial-Mount Drogue Chute" (K$22,500), and the radials followed at 8,766 m and 219 m/s (2.7 g). The probe landed at 0.4 m/s and was recovered at Y1 D01 03:06 for +K$3,062.
 
 The command-by-command record of the three flights is in the [flight log of Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/#flight-log-command-by-command).
 
@@ -107,7 +107,7 @@ Recovered after each of its three live flights. The craft file stays on the site
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | As flown: three Hammers with decouplers, 16 fins, probe group with drogue, two radial parachutes and a battery | 3 live, 13 simulator |
+| v1 | Y1 D01 | As flown: three Hammers with decouplers, 16 fins, probe group with drogue, two radial parachutes and a battery | 3 live, 13 simulator |
 
 Later versions will be listed here, each with its own craft file.
 

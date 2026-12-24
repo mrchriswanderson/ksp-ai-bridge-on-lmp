@@ -4,7 +4,7 @@ title: "Orbiter 2"
 permalink: /careers/01/crafts/orbiter-2/
 ---
 
-**Orbiter 2** was [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) with a reaction wheel in place of the Mystery Goo, built to reach [orbit](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying), de-orbit and come back, so that a round trip could be proven with no crew before any kerbal rides the same launcher. Flown by Margaret H on 23 December 2026 (UTC), it reached orbit, flew the de-orbit burn and entry, and opened its parachute, but was lost at touchdown at 4.3 m/s under a fully open parachute.
+**Orbiter 2** was [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) with a reaction wheel in place of the Mystery Goo, built to reach [orbit](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying), de-orbit and come back, so that a round trip could be proven with no crew before any kerbal rides the same launcher. Flown by Margaret H on Y1 D01, it reached orbit, flew the de-orbit burn and entry, and opened its parachute, but was lost at touchdown at 4.3 m/s under a fully open parachute.
 
 | Orbiter 2 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/orbiter-2/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
-| Launch history | 1 live flight (2026-12-23 UTC), simulator runs |
+| Launch history | 1 live flight (Y1 D01), simulator runs |
 | Outcome | Orbit 79.9 by 78.5 km; de-orbit burn and entry worked; lost at touchdown at 4.3 m/s (R4-387) |
 | Flown in | [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) |
 
@@ -46,7 +46,7 @@ permalink: /careers/01/crafts/orbiter-2/
 
 ## Background
 
-Before a crew rides a launcher, the whole trip down must be proven with no crew aboard. That needs a reaction wheel to point the de-orbit burn, which came from the Flight Control research node (45 science, bought at about 06:36 UTC, 22:36 PST on 22 December; Kerbin Y1 D01 03:42; science 67.1 to 22.1). Orbiter 2 is Orbiter 1 with the Goo replaced by the wheel, with the Thumper's thrust limited to 80 %.
+Before a crew rides a launcher, the whole trip down must be proven with no crew aboard. That needs a reaction wheel to point the de-orbit burn, which came from the Flight Control research node (45 science, bought at about Y1 D01 03:42; science 67.1 to 22.1). Orbiter 2 is Orbiter 1 with the Goo replaced by the wheel, with the Thumper's thrust limited to 80 %.
 
 ## Design
 
@@ -77,11 +77,11 @@ With the Thumper at full thrust, three runs tumbled at Mach 1.0 to 1.2, at 9 to 
 
 ### Live flight
 
-Margaret H launched at 06:59:09 UTC (22:59:09 PST on 22 December; Kerbin Y1 D01 04:05). The Thumper flamed out at 53 seconds. A Basic Fin reached 475 °C (887 °F, 748 K), which is 80 % of the part's limit of 661 °C (1,222 °F). The craft reached orbit at 79.9 by 78.5 km, inclination 0.73 degrees, at 07:04:01 UTC (23:04:01 PST on 22 December; Kerbin Y1 D01 04:10).
+Margaret H launched at Y1 D01 04:05. The Thumper flamed out at 53 seconds. A Basic Fin reached 475 °C (887 °F, 748 K), which is 80 % of the part's limit of 661 °C (1,222 °F). The craft reached orbit at 79.9 by 78.5 km, inclination 0.73 degrees, at Y1 D01 04:10.
 
 The de-orbit burn (42.7 m/s retrograde) was pointed within 1 degree and left an orbit of 78.6 by 31.1 km. The probe separated, entered shield first, and opened its parachute at 167 m/s and 8,996 m; it was fully open 652 m above the ground at 58 m/s.
 
-At 07:34:27 UTC (23:34:27 PST on 22 December; Kerbin Y1 D01 04:40), at 346 m above sea level and 4.3 m/s under a fully open parachute, the bridge reported "structural failure at Small Inline Reaction Wheel" and the flight data reported that the vessel "crashed through terrain". The probe core exploded and the mission was lost. The landing was also far from the intended place, about 700 km west of the space center, because a rule of thumb for where a burn lands, used instead of the planner's own prediction, was wrong for a burn at that point of the orbit.
+At Y1 D01 04:40, at 346 m above sea level and 4.3 m/s under a fully open parachute, the bridge reported "structural failure at Small Inline Reaction Wheel" and the flight data reported that the vessel "crashed through terrain". The probe core exploded and the mission was lost. The landing was also far from the intended place, about 700 km west of the space center, because a rule of thumb for where a burn lands, used instead of the planner's own prediction, was wrong for a burn at that point of the orbit.
 
 What is known about the cause:
 
@@ -100,7 +100,7 @@ Lost at touchdown at 4.3 m/s (R4-387). Nothing was recovered; the K$7,055 paid a
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | As flown: Orbiter 1 with a reaction wheel in place of the Goo, Thumper limited to 80 %, battery, thermometer and antenna clipped onto the wheel | 1 live, simulator runs |
+| v1 | Y1 D01 | As flown: Orbiter 1 with a reaction wheel in place of the Goo, Thumper limited to 80 %, battery, thermometer and antenna clipped onto the wheel | 1 live, simulator runs |
 
 Later versions will be listed here. No Orbiter 3 was built: the round trip is proven instead by the uncrewed proof flight of the crewed orbiter. Returning craft now carry parachutes in symmetric pairs, or one on the center line, and no part is clipped into another.
 

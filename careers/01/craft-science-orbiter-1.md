@@ -4,7 +4,7 @@ title: "Science Orbiter 1"
 permalink: /careers/01/crafts/science-orbiter-1/
 ---
 
-**Science Orbiter 1** was an uncrewed sounding-flight probe of Career 1: a 30-part, two-stage vehicle built to carry three science instruments to 265 km above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) and bring them home by parachute. Flown by Margaret H on 23 December 2026, it reached an apoapsis of 265.3 km, landed at 3.2 m/s about 1 km from its aim and was recovered. The readings it carried raised the program's science from 16.1 to 81.9 (+65.8).
+**Science Orbiter 1** was an uncrewed sounding-flight probe of Career 1: a 30-part, two-stage vehicle built to carry three science instruments to 265 km above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) and bring them home by parachute. Flown by Margaret H on Y1 D01, it reached an apoapsis of 265.3 km, landed at 3.2 m/s about 1 km from its aim and was recovered. The readings it carried raised the program's science from 16.1 to 81.9 (+65.8).
 
 | Science Orbiter 1 | |
 | --- | --- |
@@ -21,7 +21,7 @@ permalink: /careers/01/crafts/science-orbiter-1/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 (at its limit of 30 parts) |
-| Launch history | 1 live flight (2026-12-23), 2 simulator runs |
+| Launch history | 1 live flight (Y1 D01), 2 simulator runs |
 | Outcome | Recovered about 1 km from the aim; +65.8 science |
 | Flown in | [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) |
 
@@ -80,9 +80,9 @@ In both runs the parachutes were fully open about 1,000 m above the ground (997 
 
 ### Live flight
 
-Margaret H launched on 23 December 2026 at 08:22:19 UTC (00:22:19 PST on 23 December; Y1 D01 05:28 on the Kerbin clock). It was flown after the crewed orbit flight of Step 6 had landed, because the server's clock runs in real time and only one flight should be in the air at a time.
+Margaret H launched at Y1 D01 05:28. It was flown after the crewed orbit flight of Step 6 had landed, because the server's clock cannot be stopped and only one flight should be in the air at a time.
 
-The Thumper dropped away at 49.5 seconds and the Swivel then burned at 70 % throttle until the apoapsis reached 265,000 m, cut off at 137 seconds with about 698 m/s left. After a 240-second coast, the science was run at the top and the instrument door and the Goo's cover were closed. A prograde burn of 85 m/s, placed 20 seconds ahead, aimed the fall at the space center. The probe then separated, held the shield forward, entered the atmosphere at 1,539 m/s and opened both parachutes at 12,280 m and 404 m/s (7.9 g). They were fully open at 1,661 m, at 83 m/s. The probe landed at 08:36:04 UTC (00:36:04 PST on 23 December; Y1 D01 05:47 on the Kerbin clock), at -0.378 / -78.192, at 3.2 m/s with a peak of 12.3 g. It was recovered at 08:36:22 UTC (00:36:22 PST; Y1 D01 05:47). The command-by-command record is in the flight log of Step 5.
+The Thumper dropped away at 49.5 seconds and the Swivel then burned at 70 % throttle until the apoapsis reached 265,000 m, cut off at 137 seconds with about 698 m/s left. After a 240-second coast, the science was run at the top and the instrument door and the Goo's cover were closed. A prograde burn of 85 m/s, placed 20 seconds ahead, aimed the fall at the space center. The probe then separated, held the shield forward, entered the atmosphere at 1,539 m/s and opened both parachutes at 12,280 m and 404 m/s (7.9 g). They were fully open at 1,661 m, at 83 m/s. The probe landed at Y1 D01 05:47, at -0.378 / -78.192, at 3.2 m/s with a peak of 12.3 g. It was recovered at Y1 D01 05:47. The command-by-command record is in the flight log of Step 5.
 
 The apoapsis was 265.3 km and the landing was aimed at -0.39 / -78.20. The parachutes were fully open 998 m above the ground.
 
@@ -106,7 +106,7 @@ Recovered after its only live flight, about 1 km from the aim. The craft file st
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | 2026-12-23 | As flown: 30 parts, Thumper limited to 85 %, a symmetric pair of Mk2-R parachutes, ten winglets and two fins | 1 live, 2 simulator |
+| v1 | Y1 D01 | As flown: 30 parts, Thumper limited to 85 %, a symmetric pair of Mk2-R parachutes, ten winglets and two fins | 1 live, 2 simulator |
 
 Later versions will be listed here, each with its own craft file.
 

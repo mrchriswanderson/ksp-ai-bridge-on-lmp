@@ -4,7 +4,7 @@ title: "Career 1: settings"
 permalink: /careers/01/settings/
 ---
 
-The settings Career 1 runs with since its server started on 23 December 2026, on the r4 release of the two software forks: the LunaMultiplayer (LMP) fork and the KSP AI Bridge fork.
+The settings Career 1 runs with since its server started (Y1 D01 00:01), on the r4 release of the two software forks: the LunaMultiplayer (LMP) fork and the KSP AI Bridge fork.
 
 Three programs have settings, and the "Whose" column says which one each belongs to:
 
@@ -80,7 +80,7 @@ Career 1 is a go-forward career: no reverts, no reloading an earlier save (multi
 | WarpCheckpointMinutes, WarpCheckpointGameDays | 60, 20 | LMP fork | a long warp pauses at checkpoints so the other player can act |
 | MinimumWarpProtocol | 41 | LMP fork | a client must know the fork's warp turns to join |
 
-The server's clock runs in real time between warps: one Kerbin second for each real second, whether or not anyone is playing. See the [timeline]({{ '/careers/01/timeline/' | relative_url }}).
+The server's clock keeps running between warps, whether or not anyone is playing. See the [timeline]({{ '/careers/01/timeline/' | relative_url }}).
 
 ## Craft sharing, screenshots, network
 

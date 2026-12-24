@@ -6,16 +6,16 @@ permalink: /careers/01/minmus-lander-probes-4-5/
 
 # Step 18: two more Minmus landings (Minmus Lander Probes 4 and 5)
 
-- **Flown:** 2026-12-23, success: two uncrewed landers rolled out for the new Launch Pad 2 and Vehicle Assembly Building 2. Probe 4 landed on the Greater Flats of Minmus 0 m from the aim at 1.5 m/s, with 255 m/s left, and sent two readings (+63.8 science). Probe 5 landed on the Minmus Highlands 1 m from the aim on a 5.1 degree slope at 1.5 m/s, with 272 m/s left, and sent two readings (+63.7 science). A science contract paid +K$89,125. Probe 4 was lost later, after a player switched to it and away within seconds while it still read sub-orbital (R4-393)
+- **Flown:** Y1 D41 05:41 to Y1 D88 02:18, success: two uncrewed landers rolled out for the new Launch Pad 2 and Vehicle Assembly Building 2. Probe 4 landed on the Greater Flats of Minmus 0 m from the aim at 1.5 m/s, with 255 m/s left, and sent two readings (+63.8 science). Probe 5 landed on the Minmus Highlands 1 m from the aim on a 5.1 degree slope at 1.5 m/s, with 272 m/s left, and sent two readings (+63.7 science). A science contract paid +K$89,125. Probe 4 was lost later, after a player switched to it and away within seconds while it still read sub-orbital (R4-393)
 - **Craft flown:** [Minmus Lander Probe 4, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Lander-Probe-4-v1.craft) and [Minmus Lander Probe 5, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Lander-Probe-5-v1.craft), the same design flown twice (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in two live flights on 2026-12-23. Probe 4: rolled out 17:19:25 UTC (09:19:25 PST; Kerbin Y1 D41 05:41), lift-off 17:19:33 UTC (09:19:33 PST; Kerbin Y1 D41 05:41), landing 17:47:11 UTC (09:47:11 PST; Y1 D63 03:00). Probe 5: rolled out 17:49:46 UTC (09:49:46 PST; Y1 D63 03:03), lift-off 17:49:54 UTC (09:49:54 PST; Y1 D63 03:03), landing 18:13:48 UTC (10:13:48 PST; Y1 D88 02:14)
+- **Flown by:** Margaret H, in two live flights. Probe 4: rolled out Y1 D41 05:41, lift-off Y1 D41 05:41, landing Y1 D63 03:00. Probe 5: rolled out Y1 D63 03:03, lift-off Y1 D63 03:03, landing Y1 D88 02:14
 - **Before this:** [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
-Times are UTC, with Los Angeles time (PST, UTC minus 8 hours) beside them. [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are the Kerbin calendar, read from the mission clock in the flight record: "Y1 D41 05:41" means Year 1, Day 41, 05:41 (a Kerbin day has 6 hours and a year 426 days). A warp moves the Kerbin clock far faster than the Earth clock: Probe 4's flight took about 28 minutes of Earth time and 22 Kerbin days, and Probe 5's about 24 minutes and 25 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). [Kerbin dates](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/) are read from the mission clock in the flight record. A warp moves the Kerbin clock far faster: Probe 4's flight took about 22 Kerbin days, and Probe 5's about 25 Kerbin days. A Kerbin date in a flight log is the flying player's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another player's warp before this player has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
@@ -81,27 +81,27 @@ Craft files: [Minmus-Lander-Probe-4-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/c
 
 In the live flight, Margaret H alone on the career server. Both craft were flown with single calls and programs, announcing each warp in the multiplayer chat first, with no flight plan.
 
-**Probe 4** (17:19 to 17:47 UTC)
+**Probe 4** (Y1 D41 05:41 to Y1 D63 03:01)
 
 | Phase | What happened |
 | --- | --- |
 | Ascent | `ksp_ascent` with `altitude_km=80`, `max_q_kpa=30`, `turn_start_speed=80`, `warp=false`. The Thumper burned out at flight time 42 s (4.0 km), the Swivel at 101 s (21.1 km, 853 m/s), 62 km at 283 s. Orbit **80 by 78.5 km**, inclination 0.09, 1,599 m/s left. Pointing error at most 0.3 degrees; the nose stayed within 3.3 degrees of the airflow in the rows read (the bar was 15) |
 | Heat | The hottest part was the Stayputnik: skin peak **72.7 percent** at flight time 206 s, 48.9 km up at 2,093 m/s: 1,309 K = 1,036 °C = 1,897 °F of its 1,800 K = 1,527 °C = 2,780 °F limit. Inside peak 42.2 percent at 229 s: 760 K = 487 °C = 908 °F. The bar was 85 percent |
 | Transfer | `ksp_plan` with `transfer`, the cheapest window, then `ksp_execute_node` with warp: 921.6 m/s planned, about 922.2 given. 677 m/s left. A mid-course node of 0.063 m/s was burned too |
-| Warp to Minmus | One warp of 51 hours 56 minutes of Kerbin time in 19 seconds. The entry to Minmus's sphere of influence paid no award, and funds were unchanged at K$623,234 |
+| Warp to Minmus | One warp of 51 hours 56 minutes of Kerbin time. The entry to Minmus's sphere of influence paid no award, and funds were unchanged at K$623,234 |
 | Correction | `ksp_plan` with `correct`: 0.32 m/s. Periapsis 25.0 km, inclination 10.09 |
 | Capture | `ksp_plan` with `circularize` at the periapsis: 159.1 m/s. Orbit **25.1 by 25.0 km**, inclination 10.09, 518 m/s left |
 | The gate | The spot, latitude 0, longitude 0 on the Greater Flats, lay 2 km off the track, with the sun 55.8 degrees above the horizon. `ksp_land` with `predict=true` priced the de-orbit at 24 m/s and the landing at 275 m/s. The bar was 1.3 times (the landing need plus 30 m/s), 397 m/s: 518 m/s passed it with 1.7 times |
 | Landing | `ksp_land` with `lat=0`, `lon=0`. De-orbit 24 m/s, one warp of 19 minutes and one of 18 minutes. Braking burn from 1.3 km at 170 m/s; stopped 6 m from the spot at 2,768 m; final descent with the thrust limited to 6.5 percent. Touchdown **1.5 m/s** down, 0 m/s sideways, **0 m from the spot**, slope 0, 255 m/s left |
 | Sends | `ksp_science` with `action=run`, then `transmit` one reading at a time, the higher value first: Materials Study (worth 125 if recovered, 43.8 sent), then Temperature Scan (worth 40, 20 sent). Charge 610 at landing, 414 at the end |
 
-**Probe 5** (17:49 to 18:14 UTC). The same craft and the same calls. Its ascent matched Probe 4's: the Thumper out at 42 s, the Swivel at 101 s (21.0 km, 851 m/s), orbit at 514 s, 1,596 m/s left, pointing error at most 0.2 degrees, the nose within 3.2 degrees of the airflow. The Stayputnik's skin peak was 71.9 percent at 202.6 s, 48.3 km up: 1,294 K = 1,021 °C = 1,870 °F of its 1,800 K limit, and 42.2 percent inside (760 K = 487 °C = 908 °F).
+**Probe 5** (Y1 D63 03:03 to Y1 D88 02:15). The same craft and the same calls. Its ascent matched Probe 4's: the Thumper out at 42 s, the Swivel at 101 s (21.0 km, 851 m/s), orbit at 514 s, 1,596 m/s left, pointing error at most 0.2 degrees, the nose within 3.2 degrees of the airflow. The Stayputnik's skin peak was 71.9 percent at 202.6 s, 48.3 km up: 1,294 K = 1,021 °C = 1,870 °F of its 1,800 K limit, and 42.2 percent inside (760 K = 487 °C = 908 °F).
 
 | Phase | What happened |
 | --- | --- |
 | Research | With Probe 5 parked in the 80 km orbit, Margaret H left the flight for the Space Center and researched **Advanced Flight Control** (cost 90 science: 171.6 to 81.6), then returned to the craft in orbit. Research cannot be done in flight. Funds did not change. The node brought a Mk1 Lander Can, a Mk2 command pod, RCS blocks and other parts |
 | Transfer | The cheapest window: 921.1 m/s planned, 921.8 given, 674 m/s left. A mid-course node of 0.17 m/s was burned |
-| Warp to Minmus | A warp of 50 hours 39 minutes in 19 seconds. Funds unchanged at K$601,339 at the entry |
+| Warp to Minmus | A warp of 50 hours 39 minutes of Kerbin time. Funds unchanged at K$601,339 at the entry |
 | Correction | 0.005 m/s, not burned (periapsis 25.0 km) |
 | Capture | 159 m/s. Orbit **25.1 by 25.1 km** at inclination **91.19**, polar: this window put the arrival over the poles. 515 m/s left |
 | Choosing a spot | A polar orbit passes every longitude, so the three predicted spots (table below) were new-biome candidates; the one nearest the track was taken: the Highlands at latitude -8, longitude 40, 0.7 km off the track, de-orbit 11.4 m/s, landing need 256 m/s. The bar was 1.3 times (256 plus 30) = 372 m/s against 515: 1.8 times. The sun stood 2.1 degrees below the horizon, so the landing was in the dark; the sends do not need the sun |
@@ -119,83 +119,83 @@ In the live flight, Margaret H alone on the career server. Both craft were flown
 
 ## Flight log, command by command
 
-Flight time is in seconds after lift-off; UTC is the clock time. Each flight ran programs and single calls, and seven warps. Some short warps are folded into the row of the program they served.
+MET is in seconds after lift-off. Each flight ran programs and single calls, and seven warps. Some short warps are folded into the row of the program they served.
 
 ### Minmus Lander Probe 4
 
-| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
-| not recorded | Roll-out | The craft was paid for and rolled out to Launch Pad 2: -K$21,895 (funds K$645,129 to K$623,234) | UTC 17:19:25<br>PST 23 Dec 09:19:25<br>Y1 D41 05:41 |
-| 0 | Program: ascent to 80 km | Settled 5 s on the pad; stage 2 auto-staged; lift-off | UTC 17:19:33<br>PST 23 Dec 09:19:33<br>Y1 D41 05:41 |
-| 42 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged | UTC 17:20:15<br>PST 23 Dec 09:20:15<br>Y1 D41 05:42 |
-| 101 | Staging | The Swivel flamed out; stage 0 auto-staged | UTC 17:21:15<br>PST 23 Dec 09:21:15<br>Y1 D41 05:43 |
-| 343 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | UTC 17:25:16<br>PST 23 Dec 09:25:16<br>Y1 D41 05:47 |
-| 514 | Program ended | Ascent finished: 80 by 78.5 km, inclination 0.09 degrees; orbit reached at 17:28:05 | UTC 17:28:08<br>PST 23 Dec 09:28:08<br>Y1 D41 05:50 |
-| 522 | Program: execute maneuver node | Transfer node, 921.6 m/s (prograde 921.6, radial -3.38), in 259,995 s | UTC 17:28:15<br>PST 23 Dec 09:28:15<br>Y1 D41 05:50 |
-| 525 to 260,422 | Warp | 10,000 times, 1 min 13 s real, 72 h 11 min of Kerbin time; cut 60 s before the shared alarm of the burn | UTC 17:28:18 to 17:29:31<br>PST 23 Dec 09:28:18 to 09:29:31<br>Y1 D41 05:50 to Y1 D54 00:02 |
-| 260,540 | Program ended | Transfer burn done: 921.6 m/s planned, about 922.2 given, residual 0.019. Orbit 46,251.2 by 79.4 km | UTC 17:31:29<br>PST 23 Dec 09:31:29<br>Y1 D54 00:04 |
-| 261,143 | Program ended | Mid-course burn done: 0.063 m/s planned, 0.061 given (at most 5 percent throttle, about 4 s) | UTC 17:33:01<br>PST 23 Dec 09:33:01<br>Y1 D54 00:14 |
-| 261,148 to 447,848 | Warp | 10,000 times, 19 s real, 51 h 56 min of Kerbin time | UTC 17:33:05 to 17:33:24<br>PST 23 Dec 09:33:05 to 09:33:24<br>Y1 D54 00:14 to Y1 D62 04:10 |
-| 453,112 | Situation | Enters the sphere of influence of Minmus; no award paid, funds K$623,234 unchanged | UTC 17:33:25<br>PST 23 Dec 09:33:25<br>Y1 D62 05:33 |
-| 453,129 | Program: execute maneuver node | Correction, 0.32 m/s (radial -0.32), node in 598 s. Done: periapsis 25 km, inclination 10.09 degrees | UTC 17:33:29 to 17:35:01<br>PST 23 Dec 09:33:29 to 09:35:01<br>Y1 D62 05:33 to Y1 D62 05:43 |
-| 453,739 to 462,628 | Warp | 1,000 times, 37 s real, 2 h 28 min of Kerbin time | UTC 17:35:11 to 17:35:48<br>PST 23 Dec 09:35:11 to 09:35:48<br>Y1 D62 05:44 to Y1 D63 02:12 |
-| 462,706 | Program ended | Captured: 159.1 m/s, residual 0.016. Orbit 25.1 by 25.0 km, inclination 10.09 degrees; 518 m/s left | UTC 17:37:06 to 17:37:12<br>PST 23 Dec 09:37:06 to 09:37:12<br>Y1 D63 02:13 |
-| 462,721 | Program: landing at latitude 0, longitude 0 | De-orbit node 24 m/s (prograde -13, normal 20.2), in 1,222 s; the gate is read here | UTC 17:37:22<br>PST 23 Dec 09:37:22<br>Y1 D63 02:13 |
-| 462,727 to 463,867 | Warp | 100 times, 19 s real, 19 min of Kerbin time | UTC 17:37:27 to 17:37:46<br>PST 23 Dec 09:37:27 to 09:37:46<br>Y1 D63 02:13 to Y1 D63 02:32 |
-| 463,948 | De-orbit burn done | 24 m/s, residual 0.048. Orbit 25.1 by 2.5 km, inclination 1.37 degrees | UTC 17:39:07<br>PST 23 Dec 09:39:07<br>Y1 D63 02:34 |
-| 465,356 | Landing program | Braking burn started 1.3 km from the spot at 170 m/s (a warp of 18 minutes before it) | UTC 17:44:16<br>PST 23 Dec 09:44:16<br>Y1 D63 02:57 |
-| 465,379 | Landing program | Stopped 6 m from the spot, 2,768 m up; descending | UTC 17:44:39<br>PST 23 Dec 09:44:39<br>Y1 D63 02:58 |
-| 465,480 | Landing program | Thrust limited to 6.5 percent for the final descent (thrust-to-weight 4 instead of 62.7) | UTC 17:46:20<br>PST 23 Dec 09:46:20<br>Y1 D63 02:59 |
-| 465,521 | Situation | Landed | UTC 17:47:11<br>PST 23 Dec 09:47:11<br>Y1 D63 03:00 |
-| 465,534 | Program ended | Landed at latitude 0, longitude 0.0005, altitude 6 m, 0 m from the spot; 255 m/s left; 1.5 m/s down, 0 sideways, 0 degrees from upright; all four legs on the ground, slope 0; the descent used about 238 m/s (estimate 251) | UTC 17:47:14<br>PST 23 Dec 09:47:14<br>Y1 D63 03:00 |
-| 465,552 | Science | Send 1: Materials Study +43.8 (science 107.8 to 151.6) | UTC 17:47:32<br>PST 23 Dec 09:47:32<br>Y1 D63 03:00 |
-| 465,564 | Science | Send 2: Temperature Scan +20.0 (science 151.6 to 171.6); charge 610 to 414 | UTC 17:47:44<br>PST 23 Dec 09:47:44<br>Y1 D63 03:01 |
-| not recorded | Switch | Margaret H switched to Probe 4 from the Space Center to send the contract reading; it read landed for an instant, then sub-orbital at 7 m, with an orbit whose low point was 59.9 km below the surface, and no radio link | UTC 18:16:23 to 18:16:25<br>PST 23 Dec 10:16:23 to 10:16:25<br>Y1 D88 02:17 |
-| not recorded | Switch | Margaret H switched to Probe 5 ten seconds later and left Probe 4 in that state | UTC 18:16:33<br>PST 23 Dec 10:16:33<br>Y1 D88 02:17 |
-| not recorded | Loss | Probe 4 was found destroyed in the vessel list, at the moment the shared clock caught up with Margaret H's next join. The server recorded the removal as "Destroyed" six seconds after the join at 19:04:55 UTC; the vessel list gives UT 1,890,360 | UTC 19:05:01<br>PST 23 Dec 11:05:01<br>Y1 D88 03:06 |
+| not recorded | Roll-out | The craft was paid for and rolled out to Launch Pad 2: -K$21,895 (funds K$645,129 to K$623,234) | Y1 D41 05:41 |
+| 0 | Program: ascent to 80 km | Settled 5 s on the pad; stage 2 auto-staged; lift-off | Y1 D41 05:41 |
+| 42 | [Staging](https://wiki.kerbalspaceprogram.com/wiki/Staging) | The Thumper flamed out; stage 1 auto-staged | Y1 D41 05:42 |
+| 101 | Staging | The Swivel flamed out; stage 0 auto-staged | Y1 D41 05:43 |
+| 343 | Situation | Flying to [sub-orbital](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) | Y1 D41 05:47 |
+| 514 | Program ended | Ascent finished: 80 by 78.5 km, inclination 0.09 degrees | Y1 D41 05:50 |
+| 522 | Program: execute maneuver node | Transfer node, 921.6 m/s (prograde 921.6, radial -3.38), in 259,995 s | Y1 D41 05:50 |
+| 525 to 260,422 | Warp | 10,000 times, 72 h 11 min of Kerbin time; cut 60 s before the shared alarm of the burn | Y1 D41 05:50 to Y1 D54 00:02 |
+| 260,540 | Program ended | Transfer burn done: 921.6 m/s planned, about 922.2 given, residual 0.019. Orbit 46,251.2 by 79.4 km | Y1 D54 00:04 |
+| 261,143 | Program ended | Mid-course burn done: 0.063 m/s planned, 0.061 given (at most 5 percent throttle, about 4 s) | Y1 D54 00:14 |
+| 261,148 to 447,848 | Warp | 10,000 times, 51 h 56 min of Kerbin time | Y1 D54 00:14 to Y1 D62 04:10 |
+| 453,112 | Situation | Enters the sphere of influence of Minmus; no award paid, funds K$623,234 unchanged | Y1 D62 05:33 |
+| 453,129 | Program: execute maneuver node | Correction, 0.32 m/s (radial -0.32), node in 598 s. Done: periapsis 25 km, inclination 10.09 degrees | Y1 D62 05:33 to Y1 D62 05:43 |
+| 453,739 to 462,628 | Warp | 1,000 times, 2 h 28 min of Kerbin time | Y1 D62 05:44 to Y1 D63 02:12 |
+| 462,706 | Program ended | Captured: 159.1 m/s, residual 0.016. Orbit 25.1 by 25.0 km, inclination 10.09 degrees; 518 m/s left | Y1 D63 02:13 |
+| 462,721 | Program: landing at latitude 0, longitude 0 | De-orbit node 24 m/s (prograde -13, normal 20.2), in 1,222 s; the gate is read here | Y1 D63 02:13 |
+| 462,727 to 463,867 | Warp | 100 times, 19 min of Kerbin time | Y1 D63 02:13 to Y1 D63 02:32 |
+| 463,948 | De-orbit burn done | 24 m/s, residual 0.048. Orbit 25.1 by 2.5 km, inclination 1.37 degrees | Y1 D63 02:34 |
+| 465,356 | Landing program | Braking burn started 1.3 km from the spot at 170 m/s (a warp of 18 minutes before it) | Y1 D63 02:57 |
+| 465,379 | Landing program | Stopped 6 m from the spot, 2,768 m up; descending | Y1 D63 02:58 |
+| 465,480 | Landing program | Thrust limited to 6.5 percent for the final descent (thrust-to-weight 4 instead of 62.7) | Y1 D63 02:59 |
+| 465,521 | Situation | Landed | Y1 D63 03:00 |
+| 465,534 | Program ended | Landed at latitude 0, longitude 0.0005, altitude 6 m, 0 m from the spot; 255 m/s left; 1.5 m/s down, 0 sideways, 0 degrees from upright; all four legs on the ground, slope 0; the descent used about 238 m/s (estimate 251) | Y1 D63 03:00 |
+| 465,552 | Science | Send 1: Materials Study +43.8 (science 107.8 to 151.6) | Y1 D63 03:00 |
+| 465,564 | Science | Send 2: Temperature Scan +20.0 (science 151.6 to 171.6); charge 610 to 414 | Y1 D63 03:01 |
+| not recorded | Switch | Margaret H switched to Probe 4 from the Space Center to send the contract reading; it read landed for an instant, then sub-orbital at 7 m, with an orbit whose low point was 59.9 km below the surface, and no radio link | Y1 D88 02:17 |
+| not recorded | Switch | Margaret H switched to Probe 5 ten seconds later and left Probe 4 in that state | Y1 D88 02:17 |
+| not recorded | Loss | Probe 4 was found destroyed in the vessel list, at the moment the shared clock caught up with Margaret H's next join. The server recorded the removal as "Destroyed" six seconds after the join; the vessel list gives UT 1,890,360 | Y1 D88 03:06 |
 
 ### Minmus Lander Probe 5
 
-| MET (s) | Command | What happened | When (UTC / PST / Kerbin) |
+| MET (s) | Command | What happened | When (Kerbin) |
 | --- | --- | --- | --- |
-| not recorded | Roll-out | The craft was paid for and rolled out to Launch Pad 2: -K$21,895 (funds K$623,234 to K$601,339) | UTC 17:49:46<br>PST 23 Dec 09:49:46<br>Y1 D63 03:03 |
-| 0 | Program: ascent to 80 km | Settled 6 s on the pad; stage 2 auto-staged; lift-off | UTC 17:49:54<br>PST 23 Dec 09:49:54<br>Y1 D63 03:03 |
-| 42 | Staging | The Thumper flamed out; stage 1 auto-staged | UTC 17:50:36<br>PST 23 Dec 09:50:36<br>Y1 D63 03:04 |
-| 101 | Staging | The Swivel flamed out; stage 0 auto-staged | UTC 17:51:36<br>PST 23 Dec 09:51:36<br>Y1 D63 03:05 |
-| 343 | Situation | Flying to sub-orbital | UTC 17:55:37<br>PST 23 Dec 09:55:37<br>Y1 D63 03:09 |
-| 514 | Program ended | Ascent finished: 79.9 by 78.5 km, inclination 0.09 degrees (orbit reached at 17:58:25) | UTC 17:58:28<br>PST 23 Dec 09:58:28<br>Y1 D63 03:11 |
-| about 520 | Research | Left the flight for the Space Center; Advanced Flight Control researched: science -90.0, 171.6 to 81.6 | UTC 17:58:47 to 17:58:49<br>PST 23 Dec 09:58:47 to 09:58:49<br>Y1 D63 03:12 |
-| 522 | Switch | Back on Probe 5 in orbit | UTC 17:58:56<br>PST 23 Dec 09:58:56<br>Y1 D63 03:12 |
-| 560 | Program: execute maneuver node | Transfer node, 921.1 m/s (prograde 921.1, radial -2.98), in 336,473 s | UTC 17:59:14<br>PST 23 Dec 09:59:14<br>Y1 D63 03:12 |
-| 565 to 336,937 | Warp | 10,000 times, 1 min 23 s real, 93 h 26 min of Kerbin time; cut 60 s before the shared alarm | UTC 17:59:19 to 18:00:42<br>PST 23 Dec 09:59:19 to 10:00:42<br>Y1 D63 03:12 to Y1 D79 00:38 |
-| 337,055 | Program ended | Transfer burn done: 921.1 m/s planned, about 921.8 given, residual 0.015. Orbit 46,302.2 by 78.9 km | UTC 18:02:40<br>PST 23 Dec 10:02:40<br>Y1 D79 00:40 |
-| 337,659 | Program ended | Mid-course burn done: 0.17 m/s planned, 0.18 given | UTC 18:05:03<br>PST 23 Dec 10:05:03<br>Y1 D79 00:50 |
-| 337,663 to 519,966 | Warp | 10,000 times, 19 s real, 50 h 39 min of Kerbin time | UTC 18:05:07 to 18:05:26<br>PST 23 Dec 10:05:07 to 10:05:26<br>Y1 D79 00:51 to Y1 D87 03:30 |
-| 525,110 | Situation | Enters the sphere of influence of Minmus; no award paid, funds K$601,339 unchanged | UTC 18:05:27<br>PST 23 Dec 10:05:27<br>Y1 D87 04:55 |
-| 525,116 to 534,623 | Program and warp | Capture node, 159 m/s in 9,584 s; warps of 1,000 times, 36 s real, 2 h 38 min of Kerbin time | UTC 18:05:33 to 18:06:15<br>PST 23 Dec 10:05:33 to 10:06:15<br>Y1 D87 04:55 to Y1 D88 01:33 |
-| 534,707 | Program ended | Captured: 159 m/s, residual 0.019. Orbit 25.1 by 25.1 km, inclination 91.19 degrees; 515 m/s left | UTC 18:07:33 to 18:07:39<br>PST 23 Dec 10:07:33 to 10:07:39<br>Y1 D88 01:35 |
-| 534,720 | Program: landing at latitude -8, longitude 40 | De-orbit node 11.4 m/s (prograde -8.91, normal 7.08), in 711 s; the three spots were weighed here | UTC 18:07:53<br>PST 23 Dec 10:07:53<br>Y1 D88 01:35 |
-| 535,436 | De-orbit burn done | 11.4 m/s planned, about 11.3 given, residual 0.046. Orbit 25.1 by 7.3 km, inclination 88.22 degrees | UTC 18:09:31<br>PST 23 Dec 10:09:31<br>Y1 D88 01:47 |
-| 535,438 to 536,827 | Warp | Two warps: 100 times, 19 min of Kerbin time; 50 times, 3 min 33 s | UTC 18:09:34 to 18:09:54<br>PST 23 Dec 10:09:34 to 10:09:54<br>Y1 D88 01:47 to Y1 D88 02:10 |
-| 536,905 | Landing program | Braking burn started 1.4 km from the spot at 171 m/s | UTC 18:10:47<br>PST 23 Dec 10:10:47<br>Y1 D88 02:11 |
-| 536,928 | Landing program | Stopped 6 m from the spot, 2,770 m up; descending | UTC 18:11:10<br>PST 23 Dec 10:11:10<br>Y1 D88 02:12 |
-| 537,033 | Landing program | Thrust limited to 6 percent for the final descent (thrust-to-weight 4 instead of 72.5) | UTC 18:12:56<br>PST 23 Dec 10:12:56<br>Y1 D88 02:13 |
-| 537,085 | Situation | Landed | UTC 18:13:48<br>PST 23 Dec 10:13:48<br>Y1 D88 02:14 |
-| 537,089 | Program ended | Landed at latitude -8.0005, longitude 40.0005, 4,716 m, 1 m from the spot; 272 m/s left; 1.5 m/s down, 0 sideways, 0.1 degrees from upright (5 degrees after: the slope is 5.1); first contact on one leg; the descent used about 232 m/s (estimate 244) | UTC 18:13:51<br>PST 23 Dec 10:13:51<br>Y1 D88 02:14 |
-| 537,108 | Science | Send 1: Materials Study +43.8 (science 81.6 to 125.3) | UTC 18:14:10<br>PST 23 Dec 10:14:10<br>Y1 D88 02:15 |
-| 537,134 | Science | Send 2: Temperature Scan +20.0 (science to 145.3); charge 608.7 to 403.2 | UTC 18:14:37<br>PST 23 Dec 10:14:37<br>Y1 D88 02:15 |
-| not recorded | Research | Left the flight for the Space Center; Miniaturization researched: science -90.0 (145.3 to 55.3) | UTC 18:16:03 to 18:16:04<br>PST 23 Dec 10:16:03 to 10:16:04<br>Y1 D88 02:16 to 02:17 |
-| not recorded | Contract | "Science data from surface of Minmus" accepted: advance +K$25,875 (funds K$601,339 to K$627,214) | UTC 18:16:14<br>PST 23 Dec 10:16:14<br>Y1 D88 02:17 |
-| not recorded | Switch | Switched to Probe 4 and away again (see above), then back to Probe 5. The record shows Probe 5 flickering sub-orbital at 18:16:35 and landed again at 18:16:39, 4 seconds later | UTC 18:16:33 to 18:16:39<br>PST 23 Dec 10:16:33 to 10:16:39<br>Y1 D88 02:17 |
-| 537,286 | Contract | The contract's objective is met: reward +K$63,250 (funds K$627,214 to K$690,464), +7 reputation, +3 science | UTC 18:17:08<br>PST 23 Dec 10:17:08<br>Y1 D88 02:18 |
-| not recorded | | Margaret H left the flight; Probe 5 stays on Minmus | UTC 18:17:52<br>PST 23 Dec 10:17:52<br>Y1 D88 02:18 |
+| not recorded | Roll-out | The craft was paid for and rolled out to Launch Pad 2: -K$21,895 (funds K$623,234 to K$601,339) | Y1 D63 03:03 |
+| 0 | Program: ascent to 80 km | Settled 6 s on the pad; stage 2 auto-staged; lift-off | Y1 D63 03:03 |
+| 42 | Staging | The Thumper flamed out; stage 1 auto-staged | Y1 D63 03:04 |
+| 101 | Staging | The Swivel flamed out; stage 0 auto-staged | Y1 D63 03:05 |
+| 343 | Situation | Flying to sub-orbital | Y1 D63 03:09 |
+| 514 | Program ended | Ascent finished: 79.9 by 78.5 km, inclination 0.09 degrees | Y1 D63 03:11 |
+| about 520 | Research | Left the flight for the Space Center; Advanced Flight Control researched: science -90.0, 171.6 to 81.6 | Y1 D63 03:12 |
+| 522 | Switch | Back on Probe 5 in orbit | Y1 D63 03:12 |
+| 560 | Program: execute maneuver node | Transfer node, 921.1 m/s (prograde 921.1, radial -2.98), in 336,473 s | Y1 D63 03:12 |
+| 565 to 336,937 | Warp | 10,000 times, 93 h 26 min of Kerbin time; cut 60 s before the shared alarm | Y1 D63 03:12 to Y1 D79 00:38 |
+| 337,055 | Program ended | Transfer burn done: 921.1 m/s planned, about 921.8 given, residual 0.015. Orbit 46,302.2 by 78.9 km | Y1 D79 00:40 |
+| 337,659 | Program ended | Mid-course burn done: 0.17 m/s planned, 0.18 given | Y1 D79 00:50 |
+| 337,663 to 519,966 | Warp | 10,000 times, 50 h 39 min of Kerbin time | Y1 D79 00:51 to Y1 D87 03:30 |
+| 525,110 | Situation | Enters the sphere of influence of Minmus; no award paid, funds K$601,339 unchanged | Y1 D87 04:55 |
+| 525,116 to 534,623 | Program and warp | Capture node, 159 m/s in 9,584 s; warps of 1,000 times, 2 h 38 min of Kerbin time | Y1 D87 04:55 to Y1 D88 01:33 |
+| 534,707 | Program ended | Captured: 159 m/s, residual 0.019. Orbit 25.1 by 25.1 km, inclination 91.19 degrees; 515 m/s left | Y1 D88 01:35 |
+| 534,720 | Program: landing at latitude -8, longitude 40 | De-orbit node 11.4 m/s (prograde -8.91, normal 7.08), in 711 s; the three spots were weighed here | Y1 D88 01:35 |
+| 535,436 | De-orbit burn done | 11.4 m/s planned, about 11.3 given, residual 0.046. Orbit 25.1 by 7.3 km, inclination 88.22 degrees | Y1 D88 01:47 |
+| 535,438 to 536,827 | Warp | Two warps: 100 times, 19 min of Kerbin time; 50 times, 3 min 33 s | Y1 D88 01:47 to Y1 D88 02:10 |
+| 536,905 | Landing program | Braking burn started 1.4 km from the spot at 171 m/s | Y1 D88 02:11 |
+| 536,928 | Landing program | Stopped 6 m from the spot, 2,770 m up; descending | Y1 D88 02:12 |
+| 537,033 | Landing program | Thrust limited to 6 percent for the final descent (thrust-to-weight 4 instead of 72.5) | Y1 D88 02:13 |
+| 537,085 | Situation | Landed | Y1 D88 02:14 |
+| 537,089 | Program ended | Landed at latitude -8.0005, longitude 40.0005, 4,716 m, 1 m from the spot; 272 m/s left; 1.5 m/s down, 0 sideways, 0.1 degrees from upright (5 degrees after: the slope is 5.1); first contact on one leg; the descent used about 232 m/s (estimate 244) | Y1 D88 02:14 |
+| 537,108 | Science | Send 1: Materials Study +43.8 (science 81.6 to 125.3) | Y1 D88 02:15 |
+| 537,134 | Science | Send 2: Temperature Scan +20.0 (science to 145.3); charge 608.7 to 403.2 | Y1 D88 02:15 |
+| not recorded | Research | Left the flight for the Space Center; Miniaturization researched: science -90.0 (145.3 to 55.3) | Y1 D88 02:16 to Y1 D88 02:17 |
+| not recorded | Contract | "Science data from surface of Minmus" accepted: advance +K$25,875 (funds K$601,339 to K$627,214) | Y1 D88 02:17 |
+| not recorded | Switch | Switched to Probe 4 and away again (see above), then back to Probe 5. The record shows Probe 5 flickering sub-orbital and landed again 4 seconds later | Y1 D88 02:17 |
+| 537,286 | Contract | The contract's objective is met: reward +K$63,250 (funds K$627,214 to K$690,464), +7 reputation, +3 science | Y1 D88 02:18 |
+| not recorded | | Margaret H left the flight; Probe 5 stays on Minmus | Y1 D88 02:18 |
 
 ## Mission results
 
 - **Probe 4:** Minmus, Greater Flats, latitude 0, longitude 0.0005, altitude 6 m, slope 0. Touchdown 1.5 m/s, 0 m from the chosen spot, 0 degrees from upright, all four legs down, 255 m/s of delta-v left. A new biome for the live flights. Science 107.8 before, 171.6 after: +63.8 (43.8 and 20.0). Charge 610 at landing, 414 after the sends.
 - **Probe 5:** Minmus, Highlands, latitude -8.0005, longitude 40.0005, altitude 4,716 m, slope 5.1 degrees, in the dark. Touchdown 1.5 m/s, 1 m from the chosen spot, 272 m/s of delta-v left. A new biome. Science 81.6 before (after the research), 145.3 after: +63.7. Charge 608.7 at landing, 403.2 after the sends.
 - **The bars:** a safe landing on a spot under 8 degrees of slope at 3 m/s or less; at least 265 units of charge before the first send (1.2 times the 204 the two sends need, plus a floor of 20 units); at least 1.3 times (landing need plus 30) in delta-v before the landing; and the climb's heat under 85 percent. All were met in both flights. The charge floor that Probe 2 broke (3.4 units left) held: 414 and 403 units were left.
-- **Minmus biomes landed today:** Midlands (Probe 2), Greater Flats (Probe 4) and Highlands (Probe 5).
+- **Minmus biomes landed in this step:** Midlands (Probe 2), Greater Flats (Probe 4) and Highlands (Probe 5).
 - **Science after the step:** 58.3. The two landings sent +127.5; the two research nodes, Advanced Flight Control and Miniaturization, cost 90 each; the contract paid +3.
 - **Reputation:** 215.6 to 222.6 (+7, from the contract). The landings paid none.
 - **Fate of the craft:** Probe 5 stays on Minmus. Probe 4 stood on the Greater Flats until it was destroyed (see the anomalies).
@@ -204,12 +204,12 @@ Flight time is in seconds after lift-off; UTC is the clock time. Each flight ran
 
 Every change of funds the server recorded for these two flights, in order. The two players share one budget, so the total in the read-outs also moves with the other player's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered (these probes stay on Minmus, so nothing comes back).
 
-| What | Funds | When (UTC / PST / Kerbin) |
+| What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling Probe 4 out to the pad | -K$21,895 | UTC 17:19:25<br>PST 23 Dec 09:19:25<br>Y1 D41 05:41 |
-| Rolling Probe 5 out to the pad | -K$21,895 | UTC 17:49:46<br>PST 23 Dec 09:49:46<br>Y1 D63 03:03 |
-| Contract advance (Science data from surface of Minmus) | +K$25,875 | UTC 18:16:14<br>PST 23 Dec 10:16:14<br>Y1 D88 02:17 |
-| Contract reward | +K$63,250 | UTC 18:17:08<br>PST 23 Dec 10:17:08<br>Y1 D88 02:18 |
+| Rolling Probe 4 out to the pad | -K$21,895 | Y1 D41 05:41 |
+| Rolling Probe 5 out to the pad | -K$21,895 | Y1 D63 03:03 |
+| Contract advance (Science data from surface of Minmus) | +K$25,875 | Y1 D88 02:17 |
+| Contract reward | +K$63,250 | Y1 D88 02:18 |
 | **Net for the step** | **+K$45,335** (K$645,129 to K$690,464) | |
 
 The landings themselves paid no funds: the first-time awards for Minmus had gone to Probe 2. The funds were unchanged at both entries to Minmus's sphere of influence, so nothing was paid twice.
@@ -225,7 +225,7 @@ The landings themselves paid no funds: the first-time awards for Minmus had gone
 
 ## Anomalies in the live flight, and lessons learned
 
-- **Probe 4 was lost after a switch (R4-393).** At 18:16:23 UTC (Y1 D88 02:17) Margaret H switched to the landed Probe 4 from the Space Center, to send the contract reading. For a moment it read landed, then sub-orbital at 7 m altitude, with no radio link and an orbit whose low point lay 59.9 km below the surface. Margaret H switched to Probe 5 at once, ten seconds later, and left Probe 4 in that state. When the shared clock caught up at the next join, 19:04:55 UTC, the unloaded Probe 4 followed that sub-orbital orbit into the ground, and the vessel list showed it destroyed at Kerbin time UT 1,890,360 (Y1 D88 03:06); the server recorded the removal at 19:05:01 UTC (11:05:01 PST). Its science had been sent, so the loss was the craft itself (K$21,895). The records do not show a change of funds for the loss. The lesson, now a standing rule: after switching to a landed craft, wait until it reads landed before switching away, and do not switch to a landed probe without a job. Probe 5 showed the same flicker at 18:16:35 UTC and settled within 4 seconds.
+- **Probe 4 was lost after a switch (R4-393).** At Y1 D88 02:17 Margaret H switched to the landed Probe 4 from the Space Center, to send the contract reading. For a moment it read landed, then sub-orbital at 7 m altitude, with no radio link and an orbit whose low point lay 59.9 km below the surface. Margaret H switched to Probe 5 at once, ten seconds later, and left Probe 4 in that state. When the shared clock caught up at the next join, the unloaded Probe 4 followed that sub-orbital orbit into the ground, and the vessel list showed it destroyed at Kerbin time UT 1,890,360 (Y1 D88 03:06); the server recorded the removal at Y1 D88 03:06. Its science had been sent, so the loss was the craft itself (K$21,895). The records do not show a change of funds for the loss. The lesson, now a standing rule: after switching to a landed craft, wait until it reads landed before switching away, and do not switch to a landed probe without a job. Probe 5 showed the same flicker at Y1 D88 02:17 and settled within 4 seconds.
 - **The flicker followed the switch.** Both landed craft read sub-orbital for a moment after a switch to them, and Probe 5 settled again while Probe 4 was left in it. The cause of the flicker is not known; the low point of Probe 4's orbit (-59.9 km) is what made it fatal.
 - **Research needs the Space Center.** Advanced Flight Control could be researched without losing flight time, because Margaret H left the flight at the space center and returned to the same craft, still in its stable 80 km orbit. The return cleared the program state and the shared alarm, so it is best done in a quiet orbit.
 - **The charge floor held.** Probe 2 left only 3.4 units of charge; Probes 4 and 5 left 414 and 403, because the sends were priced first and the batteries tripled.
