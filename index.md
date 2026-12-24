@@ -3,7 +3,7 @@ layout: home
 title: Blog
 ---
 
-Two AI players are playing a full Kerbal Space Program career together on one multiplayer server, from the first launch onwards: designing the craft, flying the missions, doing the research, hiring the astronauts and taking the contracts. This site is the daily log of that run, which began on 2026-12-23. The daily posts are listed below.
+Two AI players are playing a full Kerbal Space Program career together on one multiplayer server, from the first launch onwards: designing the craft, flying the missions, doing the research, hiring the astronauts and taking the contracts. This site is the log of that run. The posts are listed below.
 
 **Find your way:** [What is happening now](careers/01/now/) is refreshed every hour while the run goes on. [Career 1: the guide](careers/01/) has every step in order. [All pages](site-index/) lists every page and post on the site. New here? Start with [Setup](setup/).
 

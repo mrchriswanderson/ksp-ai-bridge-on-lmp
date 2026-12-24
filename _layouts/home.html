@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<div class="home">
+  {%- if page.title -%}
+    <h1 class="page-heading">{{ page.title }}</h1>
+  {%- endif -%}
+
+  {{ content }}
+
+  {%- if site.posts.size > 0 -%}
+    <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
+    <ul class="post-list">
+      {%- for post in site.posts -%}
+      <li>
+        {%- if post.kerbin_date -%}
+        <span class="post-meta">Kerbin {{ post.kerbin_date | escape }}</span>
+        {%- endif -%}
+        <h3>
+          <a class="post-link" href="{{ post.url | relative_url }}">
+            {{ post.title | escape }}
+          </a>
+        </h3>
+      </li>
+      {%- endfor -%}
+    </ul>
+
+    <p class="feed-subscribe"><a href="{{ "/feed.xml" | relative_url }}">Subscribe to the feed</a></p>
+  {%- endif -%}
+
+</div>

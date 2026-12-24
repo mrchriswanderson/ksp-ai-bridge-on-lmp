@@ -3,7 +3,7 @@ description: "The Kerbal Space Center news desk: Career 1, from the first launch
 url: "https://mrchriswanderson.github.io"
 baseurl: "/ksp-ai-bridge-on-lmp"
 theme: minima
-permalink: /:year/:month/:day/:title/
+permalink: /news/:title/
 header_pages:
   - careers/01/index.md
   - site-index.md

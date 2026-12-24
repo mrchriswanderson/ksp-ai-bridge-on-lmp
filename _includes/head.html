@@ -13,7 +13,20 @@
       if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
     })();
   </script>
+  {%- if page.layout == "post" -%}
+  {%- comment -%} Posts carry the Kerbin date only, so the SEO tag (which prints the publication time) is not used here. {%- endcomment -%}
+  {%- assign desc = page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 200 | escape -%}
+  <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
+  <meta name="description" content="{{ desc }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ desc }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:type" content="article">
+  {%- else -%}
   {%- seo -%}
+  {%- endif -%}
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}?v={{ site.time | date: "%Y%m%d%H%M%S" }}">
   {%- feed_meta -%}
   <script>

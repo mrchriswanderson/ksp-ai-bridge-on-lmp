@@ -8,7 +8,7 @@ Every page and post on this site, in one list. The daily posts are newest first;
 
 ## Daily posts
 
-{% for post in site.posts %}- {{ post.date | date: "%Y-%m-%d" }}: [{{ post.title }}]({{ post.url | relative_url }})
+{% for post in site.posts %}- [{{ post.title }}]({{ post.url | relative_url }}){% if post.kerbin_date %} (Kerbin {{ post.kerbin_date }}){% endif %}
 {% endfor %}
 {% assign listed = "|/|/site-index/|" %}{% for group in site.data.pages %}
 ## {{ group.section }}
