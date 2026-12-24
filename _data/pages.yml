@@ -33,6 +33,7 @@
     - {url: /careers/01/minmus-lander-proof-b4j-ud/, title: "Step 16: the uncrewed proof of the three-seat lander (B4J-UD)", what: "Uncrewed proof of the three-seat lander: Minmus landing, return and recovery"}
     - {url: /careers/01/minmus-lander-probe/, title: "Step 17: the first Minmus landing", what: "An uncrewed probe lands on Minmus one meter from its chosen spot"}
     - {url: /careers/01/minmus-lander-probes-4-5/, title: "Step 18: Minmus Lander Probes 4 and 5", what: "Two uncrewed Minmus landers on the Greater Flats and Highlands; one lost afterward"}
+    - {url: /careers/01/first-crewed-minmus-landing/, title: "Step 19: the first crewed Minmus landing (B4J-D)", what: "Three kerbals land on Minmus; Robal Kerman brings home a Green Sandstone"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}
@@ -51,6 +52,7 @@
     - {url: /careers/01/crafts/b3u12/, title: "B3U12", what: "Uncrewed proof of the crewed Mun lander, flown once and recovered"}
     - {url: /careers/01/crafts/b3c6/, title: "B3C6", what: "The crewed Mun lander, flown twice: with Jebediah Kerman and with Valentina Kerman"}
     - {url: /careers/01/crafts/b4j-ud/, title: "B4J-UD", what: "Uncrewed proof of the three-seat lander, flown once to Minmus and back"}
+    - {url: /careers/01/crafts/b4j-d/, title: "B4J-D", what: "The crewed three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/minmus-lander-probe-2/, title: "Minmus Lander Probe 2", what: "Uncrewed lander that made the first landing on Minmus"}
     - {url: /careers/01/crafts/minmus-lander-probes-4-5/, title: "Minmus Lander Probes 4 and 5", what: "Two identical uncrewed landers on the Greater Flats and Highlands"}
     - {url: /careers/01/crafts/orbiter-1/, title: "Orbiter 1", what: "First craft of Career 1 in Kerbin orbit, still there"}
@@ -71,3 +73,5 @@
     - {url: /careers/01/kerbals/robal-kerman/, title: "Robal Kerman", what: "Scientist hired when the corps grew to eight"}
     - {url: /careers/01/kerbals/gwenwise-kerman/, title: "Gwenwise Kerman", what: "Engineer hired when the corps grew to eight"}
     - {url: /careers/01/kerbals/matgel-kerman/, title: "Matgel Kerman", what: "Pilot hired when the corps grew to eight"}
+    - {url: /careers/01/kerbals/nelfield-kerman/, title: "Nelfield Kerman", what: "Scientist hired when the corps grew to ten"}
+    - {url: /careers/01/kerbals/tangel-kerman/, title: "Tangel Kerman", what: "Engineer hired when the corps grew to ten"}

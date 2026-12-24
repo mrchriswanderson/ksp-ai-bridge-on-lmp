@@ -4,31 +4,46 @@ title: "Robal Kerman"
 permalink: /careers/01/kerbals/robal-kerman/
 ---
 
-**Robal Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. As of Y1 D118 02:59 Robal Kerman has not flown.
+**Robal Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Robal Kerman flew once, as the scientist on B4J-D, the first crewed landing on Minmus, and walked on the surface there. As of Y1 D189 00:58 Robal Kerman is level 1 and available.
 
 | Robal Kerman | |
 | --- | --- |
 | Role | Scientist |
 | Traits (read at Y1 D118 02:59) | Courage 0.44, stupidity 0.70; "badass" flag not set; not a veteran |
-| Experience (read at Y1 D118 02:59) | Level 0, no experience |
-| Flights | None yet |
+| Experience Level (the player's report, as of Y1 D189 00:58) | Level 1 |
+| Flights | 1 |
 | Hired and cost | Y1 D118 02:56, K$71,031 |
-| Status | Available at the Space Center, as of Y1 D118 02:59 |
+| Status | Available at the Space Center, as of Y1 D189 00:58 |
 
 ## Contents
 
 1. [Selection](#selection)
-2. [Role in the program](#role-in-the-program)
-3. [Backstory (fiction)](#backstory-fiction)
-4. [See also](#see-also)
-5. [References](#references)
+2. [Flight experience](#flight-experience)
+3. [Role in the program](#role-in-the-program)
+4. [Career](#career)
+5. [Backstory (fiction)](#backstory-fiction)
+6. [See also](#see-also)
+7. [References](#references)
 
 ## Selection
 
 Robal Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at Y1 D118 02:56 by Senior Flight Director Jack G, at a cost of K$71,031. K$ is the Kerbal dollar. The hire came seconds after the Astronaut Complex reached level 2 (bought at Y1 D118 02:56 for K$75,000), with Research and Development also at level 2 (Y1 D118 02:56, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
+
+## Flight experience
+
+| Flight and craft | Result | When (Kerbin) |
+| --- | --- | --- |
+| 1: B4J-D, [step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | The first crewed landing on Minmus, flown by Jack G with Jebediah Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer). Landed on the Great Flats of Minmus. Robal Kerman went out on EVA, picked up a Green Sandstone, took a surface sample and made an EVA report; the first surface walk on Minmus award paid +K$13,920, +1 science and +1.75 reputation. Recovered with the sandstone | Lift-off Y1 D166 03:32; landed Y1 D182 01:40; EVA Y1 D182 01:42 to 01:49; lift-off from Minmus Y1 D182 01:50; recovered Y1 D189 00:58 |
+
+After the flight the player's report gives Robal Kerman level 1.
+
 ## Role in the program
 
-A scientist is wanted for surface science and for the first science stations, which come later in the plan. The flights so far were uncrewed or needed a pilot, so no flight has yet used a scientist. [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) is the other scientist on the roster, and Robal Kerman is level 0 with no experience.
+A scientist is wanted for surface science and for the first science stations, which come later in the plan. Robal Kerman is the first scientist to fly: the first crewed landing on Minmus used a scientist for the first time, and the sandstone Robal Kerman picked up on the surface came home in the recovery that paid the contract "Bring Green Sandstone back". [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) is the other scientist on the first roster, and [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) joined as a scientist at Y1 D189 00:59.
+
+## Career
+
+Robal Kerman walked on the surface of Minmus at Y1 D182 01:42, the first surface walk there, and was outside for seven minutes. The flight took the career's first scientist from level 0 to level 1.
 
 ## Backstory (fiction)
 
@@ -39,6 +54,7 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 - [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/), the other new scientist
 - [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/), the new engineer
 - [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), the new pilot
+- [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/), a scientist hired at Y1 D189 00:59
 - [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/), the scientist on the first roster
 - [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)
 - [Career 1: buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/)
@@ -47,3 +63,4 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 
 1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster record, with the hires read at Y1 D118 02:59.
 2. [Career 1: buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/), the Astronaut Complex and Research and Development levels.
+3. [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article with the flight log.

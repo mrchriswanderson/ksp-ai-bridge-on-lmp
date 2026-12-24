@@ -58,6 +58,11 @@ The moments that matter, each with its Earth time and its Kerbin date.
 | B4J-UD lifts off for Minmus, flown by Jack G | UTC 2026-12-24 07:04:34<br>PST 2026-12-23 23:04:34 | Y1 D143 04:51 |
 | B4J-UD lands on the Lowlands of Minmus | UTC 2026-12-24 07:40:39<br>PST 2026-12-23 23:40:39 | Y1 D158 02:45 |
 | B4J-UD is recovered, the first return from Minmus | UTC 2026-12-24 08:07:35<br>PST 2026-12-24 00:07:35 | Y1 D166 02:56 |
+| B4J-D lifts off for Minmus with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, flown by Jack G | UTC 2026-12-24 08:28:18<br>PST 2026-12-24 00:28:18 | Y1 D166 03:32 |
+| B4J-D lands on the Great Flats of Minmus: the first crewed landing there | UTC 2026-12-24 09:21:55<br>PST 2026-12-24 01:21:55 | Y1 D182 01:40 |
+| The first surface walk on Minmus, by Robal Kerman | UTC 2026-12-24 09:23:12<br>PST 2026-12-24 01:23:12 | Y1 D182 01:42 |
+| B4J-D recovered: the first crewed Minmus landing is complete | UTC 2026-12-24 09:56:33<br>PST 2026-12-24 01:56:33 | Y1 D189 00:58 |
+| Two astronauts hired: Nelfield Kerman and Tangel Kerman; the corps is ten | UTC 2026-12-24 09:57:55 and 09:57:57<br>PST 2026-12-24 01:57:55 and 01:57:57 | Y1 D189 00:59 |
 
 ## Converting Earth time to a Kerbin date
 

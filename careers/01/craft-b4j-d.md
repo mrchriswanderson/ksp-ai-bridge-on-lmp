@@ -1,0 +1,106 @@
+---
+layout: page
+title: "B4J-D"
+permalink: /careers/01/crafts/b4j-d/
+---
+
+**B4J-D** was the crewed three-seat Minmus lander: a 68-part, multi-stage lander with the Mk1-3 command pod, flown once by Senior Flight Director Jack G with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D166 03:32 for K$51,810, it landed on the Great Flats of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) on Y1 D182 01:40 and was recovered on Y1 D189 00:58. The uncrewed twin [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) had proved the design first. (K$ is the Kerbal dollar.)
+
+| B4J-D | |
+| --- | --- |
+| Function | Crewed three-seat Minmus lander: the whole profile from launch to recovery, with the Green Sandstone pickup |
+| Version | v1 |
+| Country of origin | Kerbin (Kerbal Space Center) |
+| Mass | 128.92 metric tons, from the design as proved by the uncrewed twin; the mass at the crewed roll-out is not recorded |
+| Height | not recorded |
+| Parts | 68 |
+| Cost | K$51,810, paid at roll-out |
+| Delta-v | Stage table of the uncrewed twin, from the build tool, in a vacuum: 1,432 m/s (Mainsail and boosters), 602 (Mainsail alone), 1,563 (Skipper), 1,775 (descent Terrier; 1,960 once read in orbit) and 602 (return stage); the total is not recorded |
+| Stages | 6 in the build tool's stage table of the twin |
+| Crew | 3: Jebediah Kerman, Robal Kerman and Gwenwise Kerman |
+| Launch site | Launch pad, Kerbal Space Center |
+| Built in | Vehicle Assembly Building (VAB) |
+| Launch history | 1 live flight (Y1 D166); the abort set, a crewed touchdown trial and the whole crewed Minmus mission were flown first in the simulator |
+| Outcome | Crewed landing on the Great Flats of Minmus on Y1 D182 01:40; craft recovered on Y1 D189 00:58 |
+| Flown in | [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) |
+
+## Contents
+
+1. [Background](#background)
+2. [Design](#design)
+3. [Testing and outcomes](#testing-and-outcomes)
+4. [Fate](#fate)
+5. [Versions](#versions)
+6. [See also](#see-also)
+7. [References](#references)
+
+## Background
+
+B4J-D is the crewed twin of [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed lander proved in [Step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/). The mission is the crewed landing on Minmus and the return of Green Sandstone, which needs a crew of three. The lander therefore had to be larger than the one-seat Mun lander [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/). The crewed flight came only after the uncrewed proof: the whole profile was flown first with no one aboard.
+
+The first three-seat design, B4H, was turned down in the simulator. Its descent stage had only 917 m/s in orbit, because the same tank also did the orbit insertion, against about 1,340 m/s needed after orbit. A run in the simulator with the descent stage refueled in Minmus orbit (marked as a test shortcut) then set the real need: at least 1,650 m/s in the descent stage after orbit and at least 550 m/s in the return stage. The redesign B4J keeps the lander unchanged from B4H and moves the lander onto a bigger launcher (Jumbo-64 tank, Mainsail engine, Thumper boosters).
+
+The chutes were the open question. With four Mk2-R parachutes the crewed craft was predicted to touch down at about 4.8 m/s. The larger Mk25 and Mk16 parachutes do not mount on the side of a part, so a second ring of two Mk2-R was added, six in all. A crewed touchdown trial in the simulator with six canopies gave 3.6 m/s. The six-parachute pair B4J-D and B4J-UD was frozen then, and B4J and B4J-U (four parachutes) were set aside.
+
+## Design
+
+B4J-D is the design of B4J-UD without the OKTO probe core: the pod flies the craft, with the crew of three aboard. The design has 68 parts. The mass of each part is not recorded. From the top:
+
+| Parts | Role |
+| --- | --- |
+| Mk1-3 command pod, 1.875 m heat shield, six Mk2-R radial parachutes in two rings | The crew's seats and the part that comes home |
+| Launch escape system on a TD-12 decoupler, mounted upside down so that the tower leaves with the escape system | The crew's way out of a failed climb |
+| Return stage: X200-8 tank filled to 32 % with an LV-909 "Terrier" | Lift-off from Minmus, the return burn and the trims |
+| Descent stage: X200-16 tank with a Terrier, six girder arms carrying six LT-2 landing struts | The landing; stays on Minmus |
+| Upper stage: X200-32 tank with an RE-I5 "Skipper" and four fins | The last part of the climb; dropped in orbit |
+| Rockomax Jumbo-64 tank with an RE-M3 "Mainsail" and six BACC "Thumper" boosters | The first stage of the climb |
+
+By the build tool the stack of the twin tips over only on a slope steeper than 48.9 degrees full and 41.6 degrees empty (bar: 25), and the Mainsail's bell is the lowest part, so the climb stands on the Mainsail on the pad.
+
+## Testing and outcomes
+
+### Simulator
+
+The abort set was flown in the simulator by a second pilot with a level 0 crew of three. Three pad aborts with the escape system at 80 % thrust gave crew G budgets of 2,309, 2,302 and 2,224. Climb aborts at 1 km, 3 km and 5 km gave 1,127, 2,030 and 2,385, an abort at 30 km gave 2,424, and an abort with no escape system at 35 km gave 3,280. All eight abort cases passed with a crew of three, the worst at 5.5 % of the crew limit (the 51,000 bar).
+
+A crewed touchdown trial with the six canopies came down at 3.6 m/s in the simulator. The whole crewed Minmus mission was then flown in the simulator, including the Green Sandstone pickup, before the live flight.
+
+The uncrewed twin B4J-UD flew the same profile in a live flight with no one aboard: see its [craft article](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) and [Step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/).
+
+### Live flight
+
+Jack G launched B4J-D once, with Jebediah Kerman, Robal Kerman and Gwenwise Kerman aboard, rolled out on Y1 D166 03:32 for K$51,810. The craft landed on the Great Flats of Minmus on Y1 D182 01:40 and was recovered on Y1 D189 00:58. The flight log, the funds record and the Green Sandstone result are on the [step page](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/). The hottest part temperature on the climb and at the entry is not recorded here.
+
+| What | Funds | When (Kerbin) |
+| --- | --- | --- |
+| Rolling B4J-D out to the pad | -K$51,810 | Y1 D166 03:32 |
+
+The awards and the recovery payment are not recorded here; the step page holds the funds record.
+
+## Fate
+
+Recovered on Y1 D189 00:58, with the crew of three. The craft file is kept as the record of the design.
+
+## Versions
+
+| Version | Date | Change | Flights |
+| --- | --- | --- | --- |
+| v1 | Y1 D166 | The design as flown: 68 parts, Mk1-3 command pod with three seats, six Mk2-R parachutes, Terrier return and descent stages, Skipper upper stage and Mainsail with six Thumper boosters for the climb. The same design as B4J-UD except for the probe core | 1 live |
+
+Later versions will be listed here, each with its own craft file.
+
+## See also
+
+- [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article
+- [Step 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), flown with the uncrewed twin
+- [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed twin
+- [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed Mun lander
+- [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/), the crew aboard
+- [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+- [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) on Wikipedia, for the kind of craft
+
+## References
+
+1. [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article.
+2. [Step 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the proof flight.
+3. Craft file: [B4J-D-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v1.craft). Save it as `B4J-D.craft` in your save's `Ships/VAB` folder.

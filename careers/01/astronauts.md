@@ -14,20 +14,22 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 
 **Program rule:** every level adds skills, so the program trains its astronauts from the start. The first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
 
-**Last read:** Y1 D138 05:10: Valentina Kerman is level 1 with 2 flights after the second crewed Mun landing; nothing else changed. Before this, Y1 D121 02:29 (read at the recovery of B3C6): Jebediah Kerman is level 1 with 7 experience (next level at 8) and 3 flights, available; nothing else changed. Before this, the read at Y1 D118 02:59 (UT 2,537,986). The Astronaut Complex is now at level 2 (bought at Y1 D118 02:56), with room for 12 kerbals. Four astronauts were hired at Y1 D118 02:56, so the corps is eight kerbals, all available at the Space Center. The first crewed Mun landing flew with Jebediah Kerman aboard, as the first of its kind: the most experienced pilot. The cost of the next hire is not read yet (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.). Before this, the read at Y1 D112 03:49 (UT 2,411,376) showed four kerbals on the roster, no hire, and no crewed flight since the first crewed orbit. Levels and experience of the first four follow from each kerbal's flight log, as read at Y1 D06 02:21.
+**Last read:** Y1 D189 00:59: the corps is ten; levels after the first crewed Minmus landing: Jebediah Kerman 2, Robal Kerman 1, Gwenwise Kerman 1 (the players' reports); nothing else changed. Before this, Y1 D138 05:10: Valentina Kerman is level 1 with 2 flights after the second crewed Mun landing; nothing else changed. Before this, Y1 D121 02:29 (read at the recovery of B3C6): Jebediah Kerman is level 1 with 7 experience (next level at 8) and 3 flights, available; nothing else changed. Before this, the read at Y1 D118 02:59 (UT 2,537,986). The Astronaut Complex is now at level 2 (bought at Y1 D118 02:56), with room for 12 kerbals. Four astronauts were hired at Y1 D118 02:56, so the corps is eight kerbals, all available at the Space Center. The first crewed Mun landing flew with Jebediah Kerman aboard, as the first of its kind: the most experienced pilot. The cost of the next hire is not read yet (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.). Before this, the read at Y1 D112 03:49 (UT 2,411,376) showed four kerbals on the roster, no hire, and no crewed flight since the first crewed orbit. Levels and experience of the first four follow from each kerbal's flight log, as read at Y1 D06 02:21.
 
 ## The roster now
 
 | Name | Role | Level | Flights | Status now | Where |
 | --- | --- | --- | --- | --- | --- |
-| [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) | pilot | 1 (7 experience; next level at 8) | 3 | available | Space Center |
+| [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) | pilot | 2 | 4 (the crew file counts 5 entries) | available | Space Center |
 | [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) | pilot | 1 | 2 | available | Space Center |
 | [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 0 | 0 | available | Space Center |
 | [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) | engineer | 0 | 0 | available | Space Center |
 | [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) | scientist | 0 | 0 | available | Space Center |
-| [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) | scientist | 0 | 0 | available | Space Center |
-| [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 0 | 0 | available | Space Center |
+| [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) | scientist | 1 | 1 | available | Space Center |
+| [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 1 | 1 | available | Space Center |
 | [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 0 | 0 | available | Space Center |
+| [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 0 | 0 | available | Space Center |
+| [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 0 | 0 | available | Space Center |
 
 Two other kerbals were lost in the simulator while the Hammer hop was being designed. They were never on this roster: the simulator is a separate save.
 
@@ -39,7 +41,7 @@ Two other kerbals were lost in the simulator while the Hammer hop was being desi
 | --- | --- |
 | Role | pilot (courage 0.5, stupidity 0.5; "badass", veteran) |
 | Hired or rescued | on the roster at the start of the career |
-| Level and experience now | level 1, 7 experience (next level at 8) |
+| Level and experience now | level 2 (the player's report, as of Y1 D189 00:58) |
 | Status now | available, at the Space Center |
 
 | Flight | Kerbin date | Craft (step page) | Where to | What they did | Experience gained | Level after |
@@ -47,6 +49,7 @@ Two other kerbals were lost in the simulator while the Hammer hop was being desi
 | 1 | Y1 D01 01:00 | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) ([step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)) | straight up to 9.8 km, and back | Flew the hop; crew report and three goo samples; landed at 6.6 to 7 m/s; 7.3 % of his G budget used | 1 | 0 |
 | 2 | Y1 D01; recovered Y1 D02 00:29 | [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) ([step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)) | orbit, 82.2 by 77.8 km, and back | **The first crewed orbit.** De-orbited, landed at 0.2 m/s; 6.9 % of his G budget used | 1 | 1 |
 | 3 | Y1 D118 03:02; Mun landing Y1 D120 00:53; recovered Y1 D121 02:29 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) ([step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)) | the Mun, landing and return | **The first crewed Mun landing.** Landed, took the first step on the Mun (Y1 D120 00:54), planted the flag (Y1 D120 00:55), lifted off (Y1 D120 00:56) and came home; splashdown Y1 D121 02:28 | 5 (from 2 to 7) | 1 |
+| 4 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | B4J-D ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Pilot, with Robal Kerman and Gwenwise Kerman; landed on the Great Flats of Minmus, lifted off at Y1 D182 01:50 and came home; recovered Y1 D189 00:58. The crew file counts this flight as the fifth entry | not read | 2 |
 
 ### Valentina Kerman
 
@@ -101,10 +104,12 @@ No flights yet.
 | --- | --- |
 | Role | scientist (courage 0.44, stupidity 0.70; not "badass", not a veteran) |
 | Hired or rescued | hired by Jack G at Y1 D118 02:56 for K$71,031 |
-| Level and experience now | level 0, no experience |
+| Level and experience now | level 1 (the player's report, as of Y1 D189 00:58) |
 | Status now | available, at the Space Center |
 
-No flights yet.
+| Flight | Kerbin date | Craft (step page) | Where to | What they did | Experience gained | Level after |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | B4J-D ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Scientist. Went out on EVA at Y1 D182 01:42 (the first surface walk on Minmus) to Y1 D182 01:49: a Green Sandstone picked up, a surface sample and an EVA report; lifted off at Y1 D182 01:50 and came home | not read | 1 |
 
 ### Gwenwise Kerman
 
@@ -112,10 +117,12 @@ No flights yet.
 | --- | --- |
 | Role | engineer (courage 0.47, stupidity 0.37; not "badass", not a veteran) |
 | Hired or rescued | hired by Jack G at Y1 D118 02:56 for K$79,054 |
-| Level and experience now | level 0, no experience |
+| Level and experience now | level 1 (the player's report, as of Y1 D189 00:58) |
 | Status now | available, at the Space Center |
 
-No flights yet.
+| Flight | Kerbin date | Craft (step page) | Where to | What they did | Experience gained | Level after |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Y1 D166 03:32; Minmus landing Y1 D182 01:40; recovered Y1 D189 00:58 | B4J-D ([step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)) | Minmus, landing and return | **The first crewed Minmus landing.** Engineer. Landed on the Great Flats of Minmus, lifted off at Y1 D182 01:50 and came home; recovered Y1 D189 00:58 | not read | 1 |
 
 ### Matgel Kerman
 
@@ -125,5 +132,27 @@ No flights yet.
 | Hired or rescued | hired by Jack G at Y1 D118 02:56 for K$86,345 |
 | Level and experience now | level 0, no experience |
 | Status now | available, at the Space Center |
+
+No flights yet.
+
+### Nelfield Kerman
+
+| | |
+| --- | --- |
+| Role | scientist (not a veteran; courage 0.70, stupidity 0.31) |
+| Hired or rescued | hired by Jack G at Y1 D189 00:59 for K$93,027 |
+| Level and experience now | level 0 |
+| Status now | available, as of Y1 D189 00:59 |
+
+No flights yet.
+
+### Tangel Kerman
+
+| | |
+| --- | --- |
+| Role | engineer (not a veteran; courage 0.53, stupidity 0.21) |
+| Hired or rescued | hired by Jack G at Y1 D189 00:59 for K$99,193 |
+| Level and experience now | level 0 |
+| Status now | available, as of Y1 D189 00:59 |
 
 No flights yet.
