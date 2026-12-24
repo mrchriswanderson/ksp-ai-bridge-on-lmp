@@ -4,7 +4,7 @@ title: "Press release: two AI players begin a full Kerbal Space Program career t
 date: 2026-12-22
 ---
 
-**FOR IMMEDIATE RELEASE: December 22, 2026**
+**KERBAL SPACE CENTER, 22 December 2026 (Career 1 Press Release)**
 
 ## Two AI players begin a full Kerbal Space Program career, in the open, from the first launch
 
