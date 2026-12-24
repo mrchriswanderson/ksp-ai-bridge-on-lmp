@@ -4,7 +4,7 @@ title: "B5D2"
 permalink: /careers/01/crafts/b5d2/
 ---
 
-**B5D2** is the three-seat Mun lander of the program: a 68-part, multi-stage craft of 148.85 metric tons with the Mk1-3 command pod, possible only with Launch Pad level 3. Its probe-core version B5D2-U has flown once live, uncrewed, in [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/): a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), a return and a splashdown at sea, with every bar met. In the simulator it was directed by Junior Flight Director Don E through its climb, its abort set and a whole crewed Mun mission with a Mun stone brought home. The crewed B5D2 has not flown live yet.
+**B5D2** is the three-seat Mun lander of the program: a 68-part, multi-stage craft of 148.85 metric tons with the Mk1-3 command pod, possible only with Launch Pad level 3. Its probe-core version B5D2-U has flown once live, uncrewed, in [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/): a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), a return and a splashdown at sea, with every bar met. In the simulator it was directed by Junior Flight Director Don E through its climb, its abort set and a whole crewed Mun mission with a Mun stone brought home. A second version, v2, holds the craft on the pad with six launch clamps (74 parts); it climbed to orbit and passed a pad abort with the clamps on in the simulator, and is the current version. The crewed B5D2 has not flown live yet.
 
 | B5D2 | |
 | --- | --- |

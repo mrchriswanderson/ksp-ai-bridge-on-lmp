@@ -4,16 +4,16 @@ title: "B3C6"
 permalink: /careers/01/crafts/b3c6/
 ---
 
-**B3C6** was the crewed Mun lander: a 59-part, multi-stage lander with the Mk1 Command Pod, flown three times by Senior Flight Director Jack G: first with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard (mission 14), then with Valentina Kerman (mission 15) and with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) (mission 25, see below). On its first flight, rolled out and lifted off on Y1 D118 03:02, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot, and stood while Jebediah Kerman walked on the surface and planted a flag. It then lifted off to a low orbit, came home and splashed down at sea under parachutes on Y1 D121 02:28. It was the first crewed landing on the Mun and return, and it earned two first-time awards.
+**B3C6** was the crewed Mun lander: a 59-part, multi-stage lander with the Mk1 Command Pod, flown three times by Senior Flight Director Jack G: first with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard (mission 14), then with Valentina Kerman (mission 15) and with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) (mission 25, see below). On its first flight, rolled out and lifted off on Y1 D118 03:02, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot, and stood while Jebediah Kerman walked on the surface and planted a flag. It then lifted off to a low orbit, came home and splashed down at sea under parachutes on Y1 D121 02:28. It was the first crewed landing on the Mun and return, and it earned two first-time awards. A second version, v2, adds four launch clamps (63 parts); it climbed to orbit and passed a pad abort with the clamps on in the simulator, and is the current version. The flown v1 keeps its three live flights.
 
 | B3C6 | |
 | --- | --- |
 | Function | Crewed Mun lander: landing, surface walk, lift-off and return |
-| Version | v1 |
+| Version | v2 (current; v1 is the design as flown, without launch clamps) |
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | 91.87 metric tons at lift-off |
 | Height | not recorded |
-| Parts | 59 on the server |
+| Parts | 63 in v2; 59 in v1 (the version on the server); v2 adds four launch clamps |
 | Cost | K$37,401, paid at roll-out |
 | Delta-v | 4,053 m/s left in the first orbit (79.9 by 78.5 km); total in a vacuum not recorded |
 | Stages | not recorded as a count: climb stages (two Skipper tanks and four boosters), transfer stage, descent stage, pod stage |
@@ -58,6 +58,13 @@ The design is a tall stack with a launch escape system on top. The lift-off [thr
 | Two Rockomax X200-32 tanks, two RE-I5 "Skipper" engines, two adapters, a TD-25 decoupler | The first climb stages |
 | Four BACC "Thumper" boosters on radial decouplers, eight Basic Fins, ten truss pieces | The boosters and the structure around the stack |
 
+B3C6 v2 adds four launch clamps (TT18-A Launch Stability Enhancers), one on the outer side of each of the four Thumper boosters. They sit at 23, 113, 203 and 293 degrees around the rocket, 3.1 m out, so that their lattice towers stand clear of the low ring of fins at 0, 90, 180 and 270 degrees. The clamps are staged with the Skipper engines and the Thumpers, so they let go at ignition. The clamp parts come from the build tested by Junior Flight Director Don E and were added to the frozen B3C6 file with nothing else changed, checked part by part. v2 has 63 parts against 59 in v1.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b3c6-v2-vab.png" alt="B3C6 v2 in the Vehicle Assembly Building with four red-topped clamp towers around the boosters">
+  <figcaption>B3C6 v2 in the Vehicle Assembly Building, with four clamp towers around the boosters (a simulator picture).</figcaption>
+</figure>
+
 The mass of each part is not recorded. The hatch of the lander is 8.7 m above the ground and the lander has no ladder to the ground; a ladder on the next lander is the fix noted.
 
 ## Testing and outcomes
@@ -69,6 +76,13 @@ The same profile was flown first in the simulator, and the rehearsal found what 
 - **The abort set.** On the pad, three aborts with the escape system at 80 % thrust gave crew G budgets of 41,508, 41,239 and 40,170 (peaks 16.6 to 16.8 g, apex about 120 m above the ground, parachutes fully open about 113 m above the ground, touchdown 0.0 to 1.7 m/s), against a bar of 51,000. A second pilot's three gave 41,523, 41,459 and 41,444, so six of six abort tests at the launch pad passed (three by Jack G, three by Junior Flight Director Don E). Aborts without the escape system, after it is jettisoned at 30 km, were flown at 35 km (budget 2,414) and 50 km (2,125), with the pod separated alone, turned shield-first, and landing at 3.8 m/s on its parachutes.
 - **The surface walk.** On a copy of the lander standing on a 6.4 degree slope, the crew report and the three descent-stage instruments ran from the pod and were collected into it, the hatch was clear, the EVA report, the surface sample and the flag were done, and the kerbal boarded again by jetpack: about 133 s on the surface, no fall, no slide, no propellant used outbound.
 - **Two findings.** The hatch is 8.7 m above the ground and the lander has no ladder, so the kerbal lets go of the hatch ladder, comes to rest on the lander's own structure and walks off. And right after boarding, the first stage command was refused (staging locked) and the ascent program then flew with the descent stage still attached. The live flight therefore waited 35 s after boarding and read the part count fall from 32 to 10 before starting the ascent.
+
+**Version v2 (launch clamps).** Junior Flight Director Don E checked v2 in the simulator on Y1 D251. In the climb to orbit the clamps released at ignition (63 parts to 59, nothing else lost), the strongest pull on a clamp joint was 4.1 % of its breaking load, and the orbit was 80.0 by 78.5 km at inclination 0.13 with 3,281 m/s left. In a pad abort with the clamps on (one crew, escape tower at 80 % thrust) the crew g budget was 41,365 against the bar of 51,000, the peak was 18.9 g, the parachutes opened and the landing was whole. This matches B3C6's own pad aborts without clamps (40,170 to 41,508), so the clamps change nothing in an abort. v2 has flown only in the simulator so far.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b3c6-v2-pad-simulator.png" alt="B3C6 v2 held by its launch clamps on the launch pad in daylight">
+  <figcaption>B3C6 v2 held by its clamps on the launch pad, in the simulator (not a live flight).</figcaption>
+</figure>
 
 ### Live flight
 
@@ -118,7 +132,8 @@ Recovered after splashdown, with Jebediah Kerman. The crew and craft came home a
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y1 D118 | The design as flown: 59 parts, Mk1 Command Pod, three Terrier stages, five landing legs, two Skipper engines and four Thumper boosters for the climb. The same design as B3U12 except for the probe core and the crew | 3 live |
+| v1 | Y1 D118 | The design as flown: 59 parts, Mk1 Command Pod, three Terrier stages, five landing legs, two Skipper engines and four Thumper boosters for the climb. The same design as B3U12 except for the probe core and the crew. Craft file: [B3C6-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B3C6-v1.craft) | 3 live |
+| v2 | Y1 D251 | Four TT18-A launch clamps added, one on each Thumper booster, staged with the Skipper and the Thumpers; a climb to orbit and a pad abort with the clamps on, both in the simulator; 63 parts. Frozen on Y1 D251 | 0 live |
 
 Later versions will be listed here, each with its own craft file.
 
@@ -138,4 +153,4 @@ Later versions will be listed here, each with its own craft file.
 
 1. [Mission 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
-3. Craft file: [B3C6-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B3C6-v1.craft). Save it as `B3C6.craft` in your save's `Ships/VAB` folder.
+3. Craft files: [B3C6-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B3C6-v1.craft) (59 parts, as flown) and [B3C6-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B3C6-v2.craft) (63 parts, four launch clamps; the current version). Save the one you want as `B3C6.craft` in your save's `Ships/VAB` folder.
