@@ -5,7 +5,7 @@ permalink: /careers/01/sat-probe-3/
 ---
 
 - **Flown:** Y1 D107 00:36 to Y1 D107 02:29, success: an uncrewed satellite reached a polar orbit of Kerbin, 3,421.7 by 547.9 km at an inclination of 90.0 degrees. Two contracts were completed: a polar satellite (+K$93,117.14, +4 science, +12.21 reputation) and a reading from space (+K$20,227.98, +3 science, +4.51 reputation). No first-time award was paid
-- **Craft flown:** Sat Probe 3, v1 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/), v1 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight: rolled out Y1 D107 00:36, first contract completed Y1 D107 02:28, second Y1 D107 02:29
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)

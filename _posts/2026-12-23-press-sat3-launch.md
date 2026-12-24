@@ -19,4 +19,4 @@ The orbit is the one a contract asks for: about 3,433 by 548 km at an inclinatio
   <figcaption>Sat Probe 3 on the launch pad before lift-off.</figcaption>
 </figure>
 
-*Related:* [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) | [Sat Probe 3 reaches polar orbit](/ksp-ai-bridge-on-lmp/news/sat-probe-3-reaches-polar-orbit/)
+*Related:* [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) | [The craft: Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | [Sat Probe 3 reaches polar orbit](/ksp-ai-bridge-on-lmp/news/sat-probe-3-reaches-polar-orbit/)

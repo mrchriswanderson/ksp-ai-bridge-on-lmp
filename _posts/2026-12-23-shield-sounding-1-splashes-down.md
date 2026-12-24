@@ -21,4 +21,4 @@ The one stumble was small: the first command to warp to the top of the climb sto
 
 **What comes next.** Science stands one short of the 90 needed for the next research node.
 
-*Related:* [Mission 23: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | [Press release: Shield Sounding 1 Splashes Down](/ksp-ai-bridge-on-lmp/news/press-shield1-splashdown/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 23: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | [The craft: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | [Press release: Shield Sounding 1 Splashes Down](/ksp-ai-bridge-on-lmp/news/press-shield1-splashdown/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

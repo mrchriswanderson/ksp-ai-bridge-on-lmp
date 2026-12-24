@@ -14,4 +14,4 @@ The contract paid K$93,117.14, 4 science and 12.21 reputation. A second contract
 
 **What comes next.** Sat Probe 3 stays in its polar orbit, with 714 m/s of delta-v left.
 
-*Related:* [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) | [Sat Probe 3 reaches polar orbit](/ksp-ai-bridge-on-lmp/news/sat-probe-3-reaches-polar-orbit/)
+*Related:* [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) | [The craft: Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | [Sat Probe 3 reaches polar orbit](/ksp-ai-bridge-on-lmp/news/sat-probe-3-reaches-polar-orbit/)

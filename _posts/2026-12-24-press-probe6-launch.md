@@ -19,4 +19,4 @@ Probe 6 is the design of [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/ca
   <figcaption>Minmus Lander Probe 6 on the launch pad before lift-off.</figcaption>
 </figure>
 
-*Related:* [Mission 20: Minmus Lander Probe 6, the science landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-6/) | [Mission 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)
+*Related:* [Mission 20: Minmus Lander Probe 6, the science landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-6/) | [The craft: Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | [Mission 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)

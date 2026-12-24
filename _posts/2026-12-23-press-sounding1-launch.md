@@ -14,4 +14,4 @@ Sounding Flight 1 has 30 parts and a mass of 17.59 metric tons, and K$15,485 was
 
 **What comes next.** The craft coasts to its apex, lands on the grasslands under parachutes and is recovered.
 
-*Related:* [Mission 22: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 22: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/) | [The craft: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sounding-flight-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

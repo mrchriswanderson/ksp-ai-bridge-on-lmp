@@ -92,6 +92,7 @@ The landers phase is under way: two uncrewed Mun lander proofs have flown, and t
 - **First orbit of Minmus:** [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), Y1 D13 04:10.
 - **First landing on Minmus:** Minmus Lander Probe 2, Y1 D38 04:18, described in [mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/).
 - **First landing on the Mun and return (uncrewed):** B3U4, recovered at Y1 D41 05:25, described in [mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/).
+- **First rendezvous and first docking in orbit:** Dock Chaser 2 with Dock Target 1, Y1 D89 02:20 and 02:30 ([mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/)).
 - **First crewed landing on the Mun and return:** B3C6 with Jebediah Kerman, landed Y1 D120 00:53, recovered Y1 D121 02:29 (mission 14).
 - **First surface walk on the Mun:** Y1 D120 00:54.
 - **First flag on the Mun:** Y1 D120 00:55.

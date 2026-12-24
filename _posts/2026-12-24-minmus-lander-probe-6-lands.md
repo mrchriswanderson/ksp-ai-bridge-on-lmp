@@ -21,4 +21,4 @@ At Y1 D144 00:22 the Materials Study went home, worth 43.75 science, and the con
 
 **What comes next.** The probe stays on Minmus.
 
-*Related:* [Mission 20: Minmus Lander Probe 6, the science landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-6/) | [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 20: Minmus Lander Probe 6, the science landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-6/) | [The craft: Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

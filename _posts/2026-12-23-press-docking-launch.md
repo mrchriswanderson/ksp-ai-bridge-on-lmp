@@ -19,4 +19,4 @@ The second roll-out cost K$20,185. (K$ is the Kerbal dollar; funds appear with a
 
 **What comes next.** Dock Chaser 2 climbs after the target, closes on it and docks.
 
-*Related:* [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | [Two craft meet in orbit and dock](/ksp-ai-bridge-on-lmp/news/first-docking-in-orbit/)
+*Related:* [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | [The craft: Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | [The craft: Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | [Two craft meet in orbit and dock](/ksp-ai-bridge-on-lmp/news/first-docking-in-orbit/)

@@ -21,4 +21,4 @@ No first-time award was paid: Sat Probe 1 had already flown a polar contract. Sa
 
 **What comes next.** More satellites follow for the contracts the board offers.
 
-*Related:* [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) | [The craft: Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

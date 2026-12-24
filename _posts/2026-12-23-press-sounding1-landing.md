@@ -19,4 +19,4 @@ Two contracts were completed. The Flea haul finished at Y1 D13 05:32 on the clim
   <figcaption>Sounding Flight 1 on the grasslands after landing.</figcaption>
 </figure>
 
-*Related:* [Mission 22: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/) | [Flight brief: Sounding Flight 1](/ksp-ai-bridge-on-lmp/news/brief-sounding-flight-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 22: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/) | [The craft: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sounding-flight-1/) | [Flight brief: Sounding Flight 1](/ksp-ai-bridge-on-lmp/news/brief-sounding-flight-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

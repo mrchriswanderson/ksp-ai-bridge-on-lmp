@@ -5,7 +5,7 @@ permalink: /careers/01/minmus-lander-probe-6/
 ---
 
 - **Flown:** Y1 D135 04:41 to Y1 D144 00:23, success: an uncrewed lander touched down on the Lesser Flats of Minmus at 1.5 m/s with 159 m/s left, and sent two readings home (+63.75 science). The contract "Science data from surface of Minmus" paid +K$66,412.50, +3 science and +5.95 reputation. No first-time award was paid
-- **Craft flown:** Minmus Lander Probe 6, v1, the design of [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) with the lowest ring of winglets raised (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/), v1, the design of [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) with the lowest ring of winglets raised (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight: rolled out Y1 D135 04:41, landing Y1 D143 04:51, readings sent Y1 D144 00:22 and Y1 D144 00:23. This was the second try on the pad: the first craft broke apart before ignition (R4-392)
 - **Before this:** [Mission 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)

@@ -5,7 +5,7 @@ permalink: /careers/01/first-docking/
 ---
 
 - **Flown:** Y1 D88 03:13 (second roll-out of the target) to Y1 D89 02:30 (docking), success: the first rendezvous and the first docking in orbit, three first-time awards, +K$57,600 in awards; the first roll-out of the target broke apart on the pad
-- **Craft flown:** Dock Target 1 (the first station core) and Dock Chaser 2 (craft articles not yet published; see [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) (the first station core) and [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight
 - **Before this:** [Mission 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)

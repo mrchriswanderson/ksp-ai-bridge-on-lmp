@@ -5,7 +5,7 @@ permalink: /careers/01/sounding-flight-1/
 ---
 
 - **Flown:** success: lift-off Y1 D13 05:29, recovered at Y1 D13 05:40 with +16.5 science from four readings; 2 contracts completed
-- **Craft flown:** Sounding Flight 1, v1 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sounding-flight-1/), v1 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight; lift-off at Y1 D13 05:29 and recovery at Y1 D13 05:40
 - **Before this:** [Mission 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)

@@ -14,4 +14,4 @@ Kerbin was below the horizon at touchdown, so the science readings waited for th
 
 **What comes next.** The probe sends a Materials Study and a Temperature Scan to complete the contract "Science data from surface of Minmus".
 
-*Related:* [Mission 20: Minmus Lander Probe 6, the science landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-6/) | [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/)
+*Related:* [Mission 20: Minmus Lander Probe 6, the science landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-6/) | [The craft: Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/)

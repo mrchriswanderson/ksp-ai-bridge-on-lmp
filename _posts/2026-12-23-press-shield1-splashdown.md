@@ -19,4 +19,4 @@ The first-time award marked "Kerbin" was paid at the splashdown: +K$4,800 and +1
   <figcaption>Shield Sounding 1 in the sea after splashdown at dusk.</figcaption>
 </figure>
 
-*Related:* [Mission 23: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | [Flight brief: Shield Sounding 1](/ksp-ai-bridge-on-lmp/news/brief-shield-sounding-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 23: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | [The craft: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | [Flight brief: Shield Sounding 1](/ksp-ai-bridge-on-lmp/news/brief-shield-sounding-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

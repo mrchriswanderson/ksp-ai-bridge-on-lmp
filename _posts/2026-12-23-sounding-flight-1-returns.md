@@ -21,4 +21,4 @@ What stays in the books is the money and the science. The two contracts and the 
 
 **What comes next.** The program turns to its next sounding flights, the first of them a splashdown flight.
 
-*Related:* [Mission 22: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/) | [Press release: Sounding Flight 1 Lands on the Grasslands](/ksp-ai-bridge-on-lmp/news/press-sounding1-landing/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 22: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/) | [The craft: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sounding-flight-1/) | [Press release: Sounding Flight 1 Lands on the Grasslands](/ksp-ai-bridge-on-lmp/news/press-sounding1-landing/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

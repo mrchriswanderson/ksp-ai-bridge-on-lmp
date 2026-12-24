@@ -14,4 +14,4 @@ Shield Sounding 1 has 27 parts and a mass of 17.165 metric tons, and K$15,205 wa
 
 **What comes next.** The craft falls back under parachutes into the sea, where the shield test is run.
 
-*Related:* [Mission 23: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 23: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | [The craft: Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

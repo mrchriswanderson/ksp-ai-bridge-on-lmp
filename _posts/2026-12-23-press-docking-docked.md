@@ -19,4 +19,4 @@ Three first-time awards were paid. The rendezvous at Y1 D89 02:20 paid K$24,000,
 
 **What comes next.** Three satellite contracts were accepted at Y1 D89 02:51, with advances of K$44,100, K$33,600 and K$34,954.08.
 
-*Related:* [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | [Two craft meet in orbit and dock](/ksp-ai-bridge-on-lmp/news/first-docking-in-orbit/)
+*Related:* [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | [The craft: Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | [The craft: Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | [Two craft meet in orbit and dock](/ksp-ai-bridge-on-lmp/news/first-docking-in-orbit/)

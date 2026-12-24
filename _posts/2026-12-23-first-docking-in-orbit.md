@@ -31,4 +31,4 @@ The docking matters more than the money. Straight after the docking, three satel
 
 **What comes next.** The station stays in orbit at 100 km.
 
-*Related:* [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | [The craft: Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | [The craft: Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

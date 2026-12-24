@@ -5,7 +5,7 @@ permalink: /careers/01/shield-sounding-1/
 ---
 
 - **Flown:** success: lift-off Y1 D14 01:12, splashed down and recovered at Y1 D14 01:23; 1 contract completed, 1 first-time award
-- **Craft flown:** Shield Sounding 1, v1 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/), v1 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight; lift-off at Y1 D14 01:12 and recovery at Y1 D14 01:23
 - **Before this:** [Mission 22: Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/)
