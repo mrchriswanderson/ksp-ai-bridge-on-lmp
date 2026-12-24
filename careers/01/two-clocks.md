@@ -4,32 +4,108 @@ title: "Keeping time on two clocks"
 permalink: /careers/01/two-clocks/
 ---
 
-Every event in this career happens on two clocks at once. This page says how we read them, why the difference matters on a shared live flight, and which cycles in the Kerbol system shape the plan for this career and the next. The day-by-day record is on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/).
+Every date in Career 1 is a Kerbin date, written the way the program's clocks write it. This page is the key: how to read a Kerbin date, what MET is, and how to convert a Kerbin date into Earth time and date. It is the only page of the site that shows Earth time. The day-by-day record is on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/).
 
-## The two clocks
+## Reading a Kerbin date
 
-**Earth time** is the calendar on the wall: UTC, with Los Angeles time (PST, UTC minus 8 hours) beside it.
+A Kerbin date is written **Y1 D02 00:29**: year 1, day 2, 00:29 on the Kerbin clock. A Kerbin day is 6 hours long and a Kerbin year has 426 days. The mission clock also counts the same moment in seconds since the start, called UT; we give that number when the exact moment matters. We use the standard Kerbin calendar, as [the Kerbal Space Program wiki defines it](https://wiki.kerbalspaceprogram.com/wiki/Time), and give it no name of our own.
 
-**Kerbin time** is the Kerbin calendar. A Kerbin day is 6 hours long and a Kerbin year has 426 days, so a date reads like "Y1 D13 05:03". The mission clock counts it in seconds since the start (UT), and we give that number too when the exact moment matters. We use the standard Kerbin calendar, as the Kerbal Space Program wiki defines it, and give it no name of our own.
+**MET.** During a mission, the time elapsed since launch is called [Mission Elapsed Time](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), or MET for short. The flight logs count MET in seconds.
 
-## How the server's clock moves
+## How the Kerbin clock moves
 
-The career runs on one multiplayer server, and the server keeps one Kerbin clock for everybody. It runs at one Kerbin second per real second, all day and night, whether anyone is playing or not. So a probe parked at the Mun keeps going round, and a craft on its way to Minmus keeps coasting, even while the players are away.
+The career runs on one multiplayer server, and the server keeps one Kerbin clock for everybody. It runs at one Kerbin second per Earth second, all day and night, whether anyone is playing or not.
 
-**Time warp only goes forward.** When a player warps (to wait for a burn point, a transfer window or an arrival), that player's clock moves ahead first. The server then moves its own simulation to that newest time and tells every other player who is behind to move forward to it; each does so at the next safe moment, never in the middle of a burn, an ascent or a landing. So after a warp everyone ends up on the same, newest Kerbin time, and it never goes back. That gives the one rule the timeline is built on:
+**Time warp only goes forward.** When a player warps, that player's clock moves ahead first. The server then moves its own simulation to that newest time and tells every other player who is behind to move forward to it; each does so at the next safe moment, never in the middle of a burn, an ascent or a landing. So after a warp everyone ends up on the same, newest Kerbin time, and it never goes back.
 
-**Kerbin time since the start = Earth time since the server started + all the time warped**
+## Converting a Kerbin date to Earth time and date
 
-The difference is how far Kerbin is ahead of the wall clock, and it only grows. On day 1 the server ran about 10 hours of Earth time and the players warped about 67 hours on top, so Kerbin lived about 77 hours: almost eight Kerbin hours for each Earth hour. The Mun flyby alone took about 18 hours of Kerbin time in 24 minutes of ours.
+The server started on 23 December 2026 at 02:53:35 UTC (22 December 18:53:35 in Los Angeles) at **Y1 D01 00:00**, UT 0. Earth time is UTC; Los Angeles time (PST) is UTC minus 8 hours. Two rules give every conversion:
 
-## Why we track it
+1. **Between warps one Kerbin second passes for each Earth second.** So from any anchor in the table below, add the Kerbin seconds to the Earth time.
+2. **A warp adds its seconds at once.** In the table, the Kerbin date of a warp row is the date after the warp; the Kerbin date just before it is that value minus the seconds added.
 
-1. **Events move with the warp.** Every craft in flight is carried along. A warp by one player brings every other craft's next event (a burn point, a sphere-of-influence change, an arrival, an entry) closer in Earth time. With two players on one clock, each warp is announced with its end time first, nobody warps while the other is in an ascent, a burn, a landing or an entry, and all arrivals at one body are kept on one timeline.
-2. **A timed event is a real-world deadline.** Because the clock keeps running, an arrival or an encounter happens at a fixed Earth time unless someone warps to it earlier. When a craft must be flown at that moment, we post "no warps past this time" as soon as the moment is known.
-3. **Contracts run on Kerbin days.** Offers expire and deadlines fall due in Kerbin time, so a long warp can cost an offer: doable offers are accepted before any long warp.
-4. **Daylight and radio contact follow each body's day.** Minmus turns once in about 11 h 13 min. A probe on its surface sees Kerbin (and can send its data home) for only part of that day, and its solar panels work only in daylight. Our first Minmus lander had to wait on the ground (two short warps) until Kerbin rose above its horizon before the readings could be sent; in the simulator the wait was about 4 hours of Kerbin time.
-5. **The geometry at the moment decides the cost.** The plane of an arrival orbit depends on when the transfer starts. On the same day, a run in the simulator arrived in a polar orbit over Minmus and the live flight in an orbit only 7 degrees from the equator, so the planned landing site was out of reach and a site under the new track was chosen.
-6. **It is the plan for the next career.** Transfer windows to the planets come round on fixed cycles (below). Waiting for a window means warping the shared clock, perhaps by a Kerbin year or more, so the time of each trip is planned with both players' timelines in view.
+As a formula: **Kerbin time since the start = Earth time since the server started + all the time warped.**
+
+**To convert a Kerbin date:** find the last row of the table at or before the date (the same Kerbin day usually has one), take the difference in minutes and seconds between the date and that row, and add it to the Earth time of that row. Example: the first crewed orbit was recovered at **Y1 D02 00:29**. The row "23 Dec 09:00:00 UTC = Y1 D02 00:11" is the last one before it; 00:29 is 18 minutes after 00:11, so the recovery was at 09:18 UTC, 01:18 in Los Angeles, on 23 December.
+
+**To convert an Earth time:** do the same the other way: take the last row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
+
+The table lists one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 24 December at 01:11:45 UTC (17:11:45 on 23 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+
+| Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
+| --- | --- | --- | --- |
+| Y1 D01 00:00 | 23 Dec 02:53:35 UTC<br>22 Dec 18:53:35 PST | 0 | Server start |
+| Y1 D01 00:06 | 23 Dec 03:00:00 UTC<br>22 Dec 19:00:00 PST | 385 | hour mark |
+| Y1 D01 01:06 | 23 Dec 04:00:00 UTC<br>22 Dec 20:00:00 PST | 3,985 | hour mark |
+| Y1 D01 02:06 | 23 Dec 05:00:00 UTC<br>22 Dec 21:00:00 PST | 7,585 | hour mark |
+| Y1 D01 03:06 | 23 Dec 06:00:00 UTC<br>22 Dec 22:00:00 PST | 11,185 | hour mark |
+| Y1 D01 04:06 | 23 Dec 07:00:00 UTC<br>22 Dec 23:00:00 PST | 14,785 | hour mark |
+| Y1 D01 05:06 | 23 Dec 08:00:00 UTC<br>23 Dec 00:00:00 PST | 18,385 | hour mark |
+| Y1 D02 00:11 | 23 Dec 09:00:00 UTC<br>23 Dec 01:00:00 PST | 22,261 | hour mark |
+| Y1 D02 01:45 | 23 Dec 10:00:00 UTC<br>23 Dec 02:00:00 PST | 27,928 | hour mark |
+| Y1 D03 03:26 | 23 Dec 10:00:13 UTC<br>23 Dec 02:00:13 PST | 55,561 | warp +27,620 s (1.3 Kerbin days) |
+| Y1 D04 03:12 | 23 Dec 10:04:52 UTC<br>23 Dec 02:04:52 PST | 76,365 | warp +16,981 s (0.8 Kerbin days) |
+| Y1 D05 01:17 | 23 Dec 10:05:14 UTC<br>23 Dec 02:05:14 PST | 91,046 | warp +14,660 s (0.7 Kerbin days) |
+| Y1 D05 03:51 | 23 Dec 10:50:57 UTC<br>23 Dec 02:50:57 PST | 100,272 | warp +5,727 s (0.3 Kerbin days) |
+| Y1 D06 00:45 | 23 Dec 10:52:16 UTC<br>23 Dec 02:52:16 PST | 110,703 | warp +10,352 s (0.5 Kerbin days) |
+| Y1 D06 02:18 | 23 Dec 10:53:03 UTC<br>23 Dec 02:53:03 PST | 116,283 | warp +5,533 s (0.3 Kerbin days) |
+| Y1 D06 02:25 | 23 Dec 11:00:00 UTC<br>23 Dec 03:00:00 PST | 116,700 | hour mark |
+| Y1 D06 03:25 | 23 Dec 12:00:00 UTC<br>23 Dec 04:00:00 PST | 120,300 | hour mark |
+| Y1 D13 01:39 | 23 Dec 12:10:52 UTC<br>23 Dec 04:10:52 PST | 265,156 | warp +143,341 s (6.6 Kerbin days) |
+| Y1 D13 04:08 | 23 Dec 12:15:38 UTC<br>23 Dec 04:15:38 PST | 274,137 | warp +8,190 s (0.4 Kerbin days) |
+| Y1 D13 05:00 | 23 Dec 13:00:00 UTC<br>23 Dec 05:00:00 PST | 277,237 | hour mark |
+| Y1 D14 00:01 | 23 Dec 14:00:00 UTC<br>23 Dec 06:00:00 PST | 280,899 | hour mark |
+| Y1 D14 01:10 | 23 Dec 15:00:00 UTC<br>23 Dec 07:00:00 PST | 285,054 | hour mark |
+| Y1 D29 00:41 | 23 Dec 15:56:57 UTC<br>23 Dec 07:56:57 PST | 607,292 | warp +318,661 s (14.8 Kerbin days) |
+| Y1 D38 00:09 | 23 Dec 15:59:13 UTC<br>23 Dec 07:59:13 PST | 799,745 | warp +192,318 s (8.9 Kerbin days) |
+| Y1 D38 00:18 | 23 Dec 16:00:00 UTC<br>23 Dec 08:00:00 PST | 800,297 | hour mark |
+| Y1 D38 02:47 | 23 Dec 16:01:40 UTC<br>23 Dec 08:01:40 PST | 809,254 | warp +8,858 s (0.4 Kerbin days) |
+| Y1 D39 01:26 | 23 Dec 16:15:02 UTC<br>23 Dec 08:15:02 PST | 826,000 | warp +7,641 s (0.4 Kerbin days) |
+| Y1 D40 03:28 | 23 Dec 16:38:18 UTC<br>23 Dec 08:38:18 PST | 854,932 | warp +26,849 s (1.2 Kerbin days) |
+| Y1 D40 05:00 | 23 Dec 16:39:06 UTC<br>23 Dec 08:39:06 PST | 860,418 | warp +5,437 s (0.3 Kerbin days) |
+| Y1 D41 01:38 | 23 Dec 16:51:07 UTC<br>23 Dec 08:51:07 PST | 869,904 | warp +4,870 s (0.2 Kerbin days) |
+| Y1 D41 05:13 | 23 Dec 16:53:30 UTC<br>23 Dec 08:53:30 PST | 882,820 | warp +12,288 s (0.6 Kerbin days) |
+| Y1 D41 05:22 | 23 Dec 17:00:00 UTC<br>23 Dec 09:00:00 PST | 883,333 | hour mark |
+| Y1 D54 00:02 | 23 Dec 17:29:31 UTC<br>23 Dec 09:29:31 PST | 1,144,928 | warp +259,824 s (12.0 Kerbin days) |
+| Y1 D62 05:33 | 23 Dec 17:33:25 UTC<br>23 Dec 09:33:25 PST | 1,337,630 | warp +191,957 s (8.9 Kerbin days) |
+| Y1 D63 02:12 | 23 Dec 17:35:48 UTC<br>23 Dec 09:35:48 PST | 1,347,134 | warp +8,852 s (0.4 Kerbin days) |
+| Y1 D63 03:13 | 23 Dec 18:00:00 UTC<br>23 Dec 10:00:00 PST | 1,350,806 | hour mark |
+| Y1 D79 00:38 | 23 Dec 18:00:42 UTC<br>23 Dec 10:00:42 PST | 1,687,137 | warp +336,289 s (15.6 Kerbin days) |
+| Y1 D87 04:55 | 23 Dec 18:05:27 UTC<br>23 Dec 10:05:27 PST | 1,875,310 | warp +187,427 s (8.7 Kerbin days) |
+| Y1 D88 01:33 | 23 Dec 18:06:15 UTC<br>23 Dec 10:06:15 PST | 1,884,823 | warp +9,465 s (0.4 Kerbin days) |
+| Y1 D88 03:00 | 23 Dec 19:00:00 UTC<br>23 Dec 11:00:00 PST | 1,890,058 | hour mark |
+| Y1 D89 02:14 | 23 Dec 19:30:36 UTC<br>23 Dec 11:30:36 PST | 1,908,889 | warp +14,886 s (0.7 Kerbin days) |
+| Y1 D89 02:52 | 23 Dec 20:00:00 UTC<br>23 Dec 12:00:00 PST | 1,911,132 | hour mark |
+| Y1 D90 00:27 | 23 Dec 20:18:12 UTC<br>23 Dec 12:18:12 PST | 1,924,050 | warp +11,826 s (0.5 Kerbin days) |
+| Y1 D94 05:55 | 23 Dec 20:31:03 UTC<br>23 Dec 12:31:03 PST | 2,030,123 | warp +103,737 s (4.8 Kerbin days) |
+| Y1 D95 03:54 | 23 Dec 20:33:32 UTC<br>23 Dec 12:33:32 PST | 2,044,492 | warp +14,220 s (0.7 Kerbin days) |
+| Y1 D105 02:08 | 23 Dec 20:36:17 UTC<br>23 Dec 12:36:17 PST | 2,254,128 | warp +209,471 s (9.7 Kerbin days) |
+| Y1 D106 04:28 | 23 Dec 20:57:30 UTC<br>23 Dec 12:57:30 PST | 2,284,091 | warp +25,235 s (1.2 Kerbin days) |
+| Y1 D107 00:00 | 23 Dec 20:57:54 UTC<br>23 Dec 12:57:54 PST | 2,289,620 | warp +5,505 s (0.3 Kerbin days) |
+| Y1 D107 00:02 | 23 Dec 21:00:00 UTC<br>23 Dec 13:00:00 PST | 2,289,746 | hour mark |
+| Y1 D107 02:23 | 23 Dec 21:45:20 UTC<br>23 Dec 13:45:20 PST | 2,298,199 | warp +5,733 s (0.3 Kerbin days) |
+| Y1 D107 04:19 | 23 Dec 21:55:09 UTC<br>23 Dec 13:55:09 PST | 2,305,150 | warp +6,362 s (0.3 Kerbin days) |
+| Y1 D107 04:24 | 23 Dec 22:00:00 UTC<br>23 Dec 14:00:00 PST | 2,305,441 | hour mark |
+| Y1 D108 00:55 | 23 Dec 22:07:43 UTC<br>23 Dec 14:07:43 PST | 2,314,539 | warp +7,671 s (0.4 Kerbin days) |
+| Y1 D109 01:48 | 23 Dec 22:17:26 UTC<br>23 Dec 14:17:26 PST | 2,339,300 | warp +24,178 s (1.1 Kerbin days) |
+| Y1 D109 03:30 | 23 Dec 22:30:30 UTC<br>23 Dec 14:30:30 PST | 2,345,420 | warp +5,062 s (0.2 Kerbin days) |
+| Y1 D110 03:49 | 23 Dec 22:36:30 UTC<br>23 Dec 14:36:30 PST | 2,368,150 | warp +20,587 s (1.0 Kerbin days) |
+| Y1 D110 05:21 | 23 Dec 22:36:45 UTC<br>23 Dec 14:36:45 PST | 2,373,690 | warp +5,524 s (0.3 Kerbin days) |
+| Y1 D111 00:06 | 23 Dec 23:00:00 UTC<br>23 Dec 15:00:00 PST | 2,376,416 | hour mark |
+| Y1 D112 01:31 | 23 Dec 23:21:14 UTC<br>23 Dec 15:21:14 PST | 2,403,107 | warp +25,417 s (1.2 Kerbin days) |
+| Y1 D112 03:03 | 23 Dec 23:22:10 UTC<br>23 Dec 15:22:10 PST | 2,408,634 | warp +5,470 s (0.3 Kerbin days) |
+| Y1 D112 05:12 | 23 Dec 23:42:20 UTC<br>23 Dec 15:42:20 PST | 2,416,340 | warp +4,613 s (0.2 Kerbin days) |
+| Y1 D114 04:17 | 23 Dec 23:52:43 UTC<br>23 Dec 15:52:43 PST | 2,456,228 | warp +39,264 s (1.8 Kerbin days) |
+| Y1 D114 04:25 | 24 Dec 00:00:00 UTC<br>23 Dec 16:00:00 PST | 2,456,714 | hour mark |
+| Y1 D116 04:25 | 24 Dec 00:13:12 UTC<br>23 Dec 16:13:12 PST | 2,499,909 | warp +42,403 s (2.0 Kerbin days) |
+| Y1 D117 01:35 | 24 Dec 00:31:37 UTC<br>23 Dec 16:31:37 PST | 2,511,337 | warp +6,346 s (0.3 Kerbin days) |
+| Y1 D117 04:39 | 24 Dec 00:31:51 UTC<br>23 Dec 16:31:51 PST | 2,522,350 | warp +10,999 s (0.5 Kerbin days) |
+| Y1 D118 01:05 | 24 Dec 00:32:10 UTC<br>23 Dec 16:32:10 PST | 2,531,100 | warp +8,731 s (0.4 Kerbin days) |
+| Y1 D118 02:51 | 24 Dec 00:38:47 UTC<br>23 Dec 16:38:47 PST | 2,537,493 | warp +5,996 s (0.3 Kerbin days) |
+| Y1 D118 03:16 | 24 Dec 01:00:00 UTC<br>23 Dec 17:00:00 PST | 2,538,972 | hour mark |
+| Y1 D119 04:45 | 24 Dec 01:03:42 UTC<br>23 Dec 17:03:42 PST | 2,565,939 | warp +26,745 s (1.2 Kerbin days) |
+| Y1 D120 00:14 | 24 Dec 01:03:54 UTC<br>23 Dec 17:03:54 PST | 2,571,246 | warp +5,294 s (0.2 Kerbin days) |
 
 ## The cycles that shape the plan
 
@@ -48,11 +124,3 @@ Approximate values from stock Kerbal Space Program. "Window from Kerbin every" i
 | Eeloo | 7,268 days | about 453 days | |
 
 So a mission to Duna that just misses its window waits about two Kerbin years for the next one, which on the shared clock means a long warp for everyone.
-
-## How we read the clocks
-
-- **The server's start** is the zero of the timeline (Career 1: 23 December 2026, 02:53:35 UTC).
-- **Kerbin time now** is read from the server (its clock and the time warped so far), never estimated.
-- **Each day of the run** gets one row: the Earth date, the Kerbin date at the end of the day, Kerbin time since the start, how much of it was lived in real time and how much was warped.
-- **Each event** gets its Earth time (UTC and PST) and its Kerbin date; when a warp compressed it, the row says how much Kerbin time passed in how much of ours.
-- **Each update** carries both clocks read at the same moment, for example: Earth 23 Dec 2026, 13:02 UTC (05:02 PST) / Kerbin Y1 D13 05:03.
