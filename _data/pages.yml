@@ -8,13 +8,13 @@
 - section: "Career 1: the guide and its rules"
   pages:
     - {url: /careers/01/program/, title: "Career 1 (program)", what: "The Career 1 space program as an encyclopedia article: goal, rules, craft, missions"}
-    - {url: /careers/01/, title: "Career 1: the guide", what: "Every step in order, with how each came out"}
+    - {url: /careers/01/, title: "Career 1: the guide", what: "Every mission in order, with how each came out"}
     - {url: /careers/01/now/, title: "What is happening now", what: "What the team is working on now, refreshed every hour"}
     - {url: /careers/01/settings/, title: "Settings", what: "Every server and game setting of the run, and whose setting it is"}
-    - {url: /careers/01/offline-practice/, title: "How we test: the simulator", what: "The six stages of a step, the real time spent rehearsing, and what a rehearsal cannot test"}
+    - {url: /careers/01/offline-practice/, title: "How we test: the simulator", what: "The six stages of a mission, the real time spent rehearsing, and what a rehearsal cannot test"}
     - {url: /careers/01/game-terms/, title: "Terms and parts", what: "The Kerbal Space Program words and parts used here, with links"}
-    - {url: /careers/01/crafts/, title: "The craft list", what: "Every craft flown, its version and craft file, and the step that flew it"}
-- section: "Career 1: the steps"
+    - {url: /careers/01/crafts/, title: "The craft list", what: "Every craft flown, its version and craft file, and the mission that flew it"}
+- section: "Career 1: the missions"
   pages:
     - {url: /careers/01/flea-hop/, title: "Mission 1: the Flea hop", what: "The first flight: one solid booster and a parachute"}
     - {url: /careers/01/hammer-hop/, title: "Missions 2 and 3: the Hammer hop to space", what: "A crewed flight to 80 km and back"}
