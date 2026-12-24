@@ -4,27 +4,26 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D137 03:17.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what is next, and what is in the way.
+**Updated: Y1 D141 05:36.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D137 03:17. In the last hour Jack G warped seven times, 35,581 s in all (about 1.6 Kerbin days), on the way to the Mun; Margaret H did not warp. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D141 05:36. In the last hour the two players warped nineteen times, 91,133 s in all (about 4.2 Kerbin days): Jack G thirteen times (26,569 s) and Margaret H six times (64,565 s). How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 ## Right now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Jack G | Flying **B3C6** on the second crewed Mun landing, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard (the least-experienced pilot, by the program rule), for the contracts "Plant flag on the Mun" and "Science data from surface of the Mun". Rolled out at Y1 D135 05:08 for K$37,401, with the same lift-off minute; a burn in Kerbin's sphere of influence until Y1 D135 05:35; a burn in the Mun's sphere at Y1 D137 02:35 to 02:36; at Y1 D137 03:17 the landing is under way and not yet complete | Live flight |
-| Margaret H | **Minmus Lander Probe 6** is coasting to Minmus for "Science data from surface of Minmus" (the Lesser Flats): rolled out at Y1 D135 04:41 for K$21,895, burn in Kerbin's sphere at Y1 D135 05:05 to 05:06. **Sat Probe 10** is parked in a 100.6 by 98.5 km Kerbin orbit, waiting for its Mun window about a day ahead. Margaret H stays off the server until the crew is home | Live flight, on the way |
-| Don E, Junior Flight Director | Cross-checking the three-seat Minmus lander **B4H** in the simulator (it reaches orbit with 1,695 m/s left) | Simulator |
+| Margaret H | Flying two probes. **Sat Probe 10** made its Mun transfer burn at Y1 D140 01:16, was captured at the Mun at Y1 D141 05:04, and has a plane-change burn next for "Position satellite in a specific orbit of the Mun". **Minmus Lander Probe 6** made a course correction at Y1 D141 01:41 on the way to Minmus ("Science data from surface of Minmus") | Live flight |
+| Jack G | Not flying on the server; working on the redesign of the three-seat lander as **B4J** on a bigger launcher, in the simulator. A new satellite contract in a keosynchronous orbit of Kerbin is accepted | Simulator |
+| Don E, Junior Flight Director | Cross-checked the three-seat lander B4H in the simulator: it passed every abort with a crew of three (worst case 7.4 % of the crew limit), but a full Minmus mission run found its descent stage about 430 m/s short, because that stage also does the climb to orbit. That is why B4J gets a bigger launcher | Simulator |
 
 ## Just finished
 
-- **A craft broke apart on the pad (R4-392, second time).** The craft meant to be Minmus Lander Probe 6, built from the Probe 5 design, rolled out at Y1 D135 04:25 for K$21,895 and broke apart before ignition. Pieces recovered paid back K$8,980, so the net loss was K$12,915 (funds K$1,452,057 afterward). Nothing else was hurt. The test series on a test simulator showed that the design stood on the tips of its lowest fins, 0.43 m below its engine nozzle: the same file broke in 11 of 11 roll-outs, while craft standing on their engine nozzle (the satellite probes, the rebuilt Probe 6, the crewed B3C6 ten times with a crew) rolled out whole. A new program rule followed: every craft stands on an engine nozzle or a strong part, and its structure must read sound right after it reaches the pad, or there is no ignition (a crew aborts). The rebuilt Probe 6, with its lowest fin ring raised, rolled out whole at Y1 D135 04:41 and lifted off clean.
-- **Sat Probe 10** lifted off at Y1 D135 04:18 (rolled out for K$21,885) and is parked in orbit for the contract "Position satellite in a specific orbit of the Mun".
-- **The second crewed Mun landing passed its simulator run** with a level 0 pilot, at East Farside Crater; crewed launches were held for the pad loss and then cleared for B3C6 only.
-- **Four contracts accepted** by Margaret H at Y1 D135 03:38 (advances K$65,826, K$25,875, K$50,486 and K$6,400; seven of seven contract slots active).
-- **Earlier:** three satellite contracts completed (Sat Probe 8, Sat Probe 5 adjusted, Sat Probe 9; Y1 D135 00:04 to 03:22); the first crewed Mun landing, recovered at Y1 D121 02:29 (see [step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)); four astronauts hired at Y1 D118 02:56.
+- **The second crewed Mun landing is complete: [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) is home.** Flown by Jack G in B3C6. Lift-off Y1 D135 05:08; landing in East Farside Crater, on the far side of the Mun, at Y1 D137 03:41, 1 m from the aim at 1.5 m/s; spacewalk with a jetpack descent, a surface sample, an EVA report and a flag; lift-off from the Mun at Y1 D137 03:46; splashdown at Y1 D138 05:10 and recovery the same minute. Valentina Kerman is now level 1. No first-time awards were paid (the landing, the walk and the flag were done on the [first crewed landing](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/)). Rewards: "Plant flag on the Mun" paid K$182,596 and 16.19 reputation at Y1 D137 03:45; "Science data from surface of the Mun" paid K$49,887, 3 science and 6.56 reputation at Y1 D138 05:10; the recovery paid K$1,626 and +344.14 science from seven results (science 99.65 to 446.79). See the [news story](/ksp-ai-bridge-on-lmp/news/second-crewed-mun-landing/).
+- **Research bought** at Y1 D138 05:14: Advanced Construction (90 science), Heavier Rocketry (160) and Advanced Fuel Systems (160), taking science from 446.79 to 36.79.
+- **Contracts accepted:** Jack G accepted a satellite contract at Y1 D138 05:11 (advance K$61,122); Margaret H accepted a part test at the Mun at Y1 D138 05:14 (advance K$27,000).
+- **Earlier:** a craft built from the Probe 5 design broke apart on the pad at Y1 D135 04:25 (R4-392, second time); Sat Probe 10 lifted off at Y1 D135 04:18; the first crewed Mun landing, recovered at Y1 D121 02:29 (see [step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)); four astronauts hired at Y1 D118 02:56.
 
-Program totals by the server's record at Y1 D137 03:17: funds K$1,392,762, science 99.7, reputation 371.6 (science and reputation unchanged since Y1 D135 03:22). At Y1 D135 04:24 funds were K$1,464,972.
+Program totals by the server's record at Y1 D141 05:36: funds K$1,714,992, science 36.8, reputation 394.4. At Y1 D137 03:17 they were funds K$1,392,762, science 99.7 and reputation 371.6.
 
 ## Decided (crew safety)
 
@@ -37,9 +36,9 @@ Program totals by the server's record at Y1 D137 03:17: funds K$1,392,762, scien
 
 ## Next
 
-- The landing of B3C6 on the Mun, the flag and the surface science, then the return.
-- Minmus Lander Probe 6's arrival at Minmus; Sat Probe 10's Mun window.
-- A crewed Minmus landing with a scientist on EVA, for "Bring Green Sandstone back" (the three-seat lander is in rehearsal).
+- Sat Probe 10's plane-change burn and its orbit of the Mun; Minmus Lander Probe 6's arrival at Minmus.
+- The three-seat lander (B4J) and a crewed Minmus landing with a scientist on EVA, for "Bring Green Sandstone back".
+- The new research (Advanced Construction, Heavier Rocketry, Advanced Fuel Systems) put to use.
 - The career pauses for about three hours for other testing; the Kerbin date of the pause depends on the warps until then and will follow.
 
 ## Open bugs found in the run
