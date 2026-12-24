@@ -58,7 +58,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | On Minmus | Minmus Lander Probe 2 | latitude 0, longitude 160 |
 | On Minmus | Minmus Lander Probe 5 | latitude -8, longitude 40 |
 | On Minmus | Minmus Lander Probe 6 | latitude 6.5, longitude -180 |
-| Around the Sun | Manifold Probe 3 | in orbit of the Sun, having left Kerbin's sphere of influence; its vessel file still reads "escaping the Mun" |
+| Around the Sun | Manifold Probe 3 | in orbit of the Sun, having left Kerbin's sphere of influence; its orbit is being read |
 | On the Mun | Two flags | "Kerbin Space Program Career 1 first crewed Mun landing" (latitude 0.94, longitude -30.36) and "Jack-G Farside Crater site" (latitude 0, longitude -140) |
 | Around Kerbin | Debris | 10 pieces of spent stages from earlier flights |
 
@@ -70,7 +70,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 - **Launch Pad level 3 was bought** at Y1 D189 01:58 for K$282,000 (the highest level, with no mass limit), and three research nodes at the same moment, 160 science each: Specialized Construction, Advanced Electrics and Advanced Exploration (a bigger docking port, solar panels, the mobile science lab). Science fell from 543.29 to 63.29.
 - **Earlier:** the first crewed landing on Minmus, with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, recovered at Y1 D189 00:58 (see [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)); two astronauts hired at Y1 D189 00:59; the uncrewed proof B4J-UD, recovered at Y1 D166 02:56 (see [mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)).
 
-Program totals by the server's record at Y1 D201 01:01: funds K$2,228,693, science 84.3, reputation 476.7. At Y1 D189 01:10 they were funds K$2,097,472, science 543.3 and reputation 441.2.
+Program totals by the server's record at Y1 D201 01:01: funds K$2,228,693, science 84.3, reputation 476.7. An hour earlier, at Y1 D201 00:01, they were funds K$2,098,944, science 84.3 and reputation 475.0.
 
 ## Decided (crew safety)
 

@@ -19,8 +19,8 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they ma
 
 Earn new science from subjects no earlier flight had taken, and finish two part-test [contracts](https://wiki.kerbalspaceprogram.com/wiki/Contract) on the same flight:
 
-- **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)** (contract id f9015fbd): stage a TD-12 decoupler on the ground. Reward K$4,725, 1 science and 0.9 reputation. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
-- **Test Heat Shield (1.25m) at the Launch Site** (contract id e4131ad6): test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward K$4,725, 1 science and 0.9 reputation.
+- **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) Decoupler landed at [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)**: stage a TD-12 decoupler on the ground. Reward K$4,725, 1 science and 0.9 reputation. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+- **Test Heat Shield (1.25m) at the Launch Site**: test the 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29) on the pad. Reward K$4,725, 1 science and 0.9 reputation.
 - **Science from a [sounding flight](https://en.wikipedia.org/wiki/Sounding_rocket)**, all of it recovered: Materials Study in space near Kerbin, Materials Study flying at Kerbin, Temperature Scan over the Grasslands, and Atmospheric Pressure Scan flying at Kerbin. The values read before launch were 25, 17.5, 5.6 and 8.4, together 56.5.
 
 ## The vehicle, and why it was chosen
@@ -104,7 +104,7 @@ MET is in seconds after lift-off. One flight plan, `sci-lob-2-ascent-server`, fl
 
 ## Mission results
 
-- **Contracts:** 2 completed. "Test Heat Shield (1.25m) at the Launch Site" (id e4131ad6) completed on the pad at Y1 D13 04:46. "Test TD-12 Decoupler landed at Kerbin" (id f9015fbd) completed at Y1 D13 05:03, when the spare TD-12 was staged on the ground.
+- **Contracts:** 2 completed. "Test Heat Shield (1.25m) at the Launch Site" completed on the pad at Y1 D13 04:46. "Test TD-12 Decoupler landed at Kerbin" completed at Y1 D13 05:03, when the spare TD-12 was staged on the ground.
 - **Ascent:** apoapsis 265.26 km, 574 m/s left (the plan was to stay between 255 and 275 km with at least 520 m/s).
 - **Aim:** one burn of 175 m/s, then the prediction read after it. The landing was on the Grasslands, at -0.089 / -77.217, where the prediction (-0.092 / -77.22) had put it.
 - **Touchdown:** 3.6 m/s (the limit we set was 5 m/s). Max q 47.2 kPa; peak g 13.0, a probe's profile.
