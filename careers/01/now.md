@@ -4,25 +4,27 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D181 01:17.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what is next, and what is in the way.
+**Updated: Y1 D189 01:10.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D181 01:17. In the last hour Jack G warped nine times, 313,457 s in all (about 14.5 Kerbin days), and Margaret H once, 950 s: 314,407 s together. The two players took turns: Jack G waited before each of Margaret H's burns and warped on after "burn done". How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D189 01:10. In the last hour Jack G warped thirteen times, 168,763 s in all (about 7.8 Kerbin days), on the crewed flight to Minmus and back; three of the warps were waits in Minmus orbit for daylight at the landing site. Margaret H did not warp. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 ## Right now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Jack G | Flying the first crewed Minmus landing for the contract "Bring Green Sandstone back", in **B4J-D** with three kerbals: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) (pilot), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) (scientist) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) (engineer), the two new hires on their first flight. Rolled out at Y1 D166 03:32 for K$51,810 and lifted off the same minute; in orbit at Y1 D166 03:37; transfer burn to Minmus at Y1 D166 04:20 to 04:25; a correction burn at Y1 D168 04:16; then two long warps. The lander is coasting to Minmus: the capture burn is planned for Y1 D181 01:20 and was not done at Y1 D181 01:17. It has not landed | Live flight |
-| Margaret H | Waiting for the crew to be home. Next are the contract "Position satellite in keosynchronous orbit of Kerbin" and the part test "Test Hydraulic Detachment Manifold on an escape trajectory out of the Mun" | Live flight, next |
-| Don E, Junior Flight Director | B4J-D passed its last abort case (a 1 km abort, parachutes opened at the top of the arc) and the whole crewed Minmus mission in the simulator without refuelling, including the Green Sandstone pickup. A study of the Minmus temperature survey offer found it needs a large hopper, so it stays unaccepted. Now drafting "Crew Ferry 1", a three-seat ferry that docks to Dock Target 1 in Kerbin orbit | Simulator |
+| Margaret H | Flying **Manifold Probe 3**, an uncrewed part test, rolled out at Y1 D189 01:00 for K$18,105 and in orbit at Y1 D189 01:07. A transfer burn comes next, then the keosynchronous satellite contract | Live flight |
+| Jack G | Between flights: the crewed Minmus landing is done (below), and four new contracts and two new astronauts were taken on at Y1 D189 00:59 | Between flights |
+| Don E, Junior Flight Director | Drafting **B5**, a three-seat lander able to reach the Mun, in the simulator | Simulator |
 
 ## Just finished
 
-- **Sat Probe 12 completed its contract** for a satellite in a retrograde orbit of the Mun (194.6 by 188.9 km). Rolled out at Y1 D166 03:05 (K$21,885), in orbit at Y1 D166 03:11, Mun transfer burn at Y1 D166 03:33, a correction at Y1 D166 03:43, capture burn at Y1 D168 01:00. The contract completed at Y1 D168 01:05: +K$89,519, +9 science and +8.43 reputation. It is the Mun satellite contract accepted at Y1 D141 05:40. Margaret H timed the burns around Jack G's crewed flight with shared alarms.
-- **B4J-UD, the uncrewed proof of the three-seat lander, is home**: landed on the Lowlands of Minmus at Y1 D158 02:45, lifted off at Y1 D158 02:47, reached a 15 km orbit at Y1 D158 02:52, and was recovered at Y1 D166 02:56, the first return from Minmus, with four first-time awards. See [step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) and the [news story](/ksp-ai-bridge-on-lmp/news/three-seat-lander-returns-from-minmus/).
-- **Earlier:** the second crewed Mun landing with Valentina Kerman, recovered at Y1 D138 05:10 (see [step 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)); the first, with Jebediah Kerman, at Y1 D121 02:29 (see [step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)); four astronauts hired at Y1 D118 02:56.
+- **The first crewed landing on Minmus is complete.** Jack G flew the three-seat lander B4J-D with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard (the two new hires on their first flight). Lift-off Y1 D166 03:32; capture at Minmus Y1 D181 01:20; touchdown on the Great Flats at Y1 D182 01:40; Robal Kerman went out on EVA (Y1 D182 01:42 to 01:49), picked up a Green Sandstone, took a surface sample and an EVA report; lift-off from Minmus Y1 D182 01:50; return burn Y1 D182 02:52; down on water at Y1 D189 00:57 and recovered at Y1 D189 00:58. One first-time award: the first surface walk on Minmus (K$13,920, 1 science, 1.75 reputation). The contract "Bring Green Sandstone back" paid K$150,938 and 2.14 reputation; the recovery paid +371.25 science, taking science from 172.04 to 543.29. Levels after, by the player's report: Jebediah Kerman 2, Robal Kerman 1, Gwenwise Kerman 1. See the [news story](/ksp-ai-bridge-on-lmp/news/first-crewed-minmus-landing/).
+- **Four contracts accepted** at Y1 D189 00:59 (advances K$73,867, K$5,926, K$1,800 and K$1,800, K$83,393 in all) and **two astronauts hired** (Nelfield Kerman, a scientist, K$93,027, and Tangel Kerman, an engineer, K$99,193): the corps is ten.
+- **Sat Probe 12** completed its retrograde Mun orbit contract at Y1 D168 01:05 (+K$89,519, +9 science, +8.43 reputation).
+- **B4J-UD**, the uncrewed proof, was recovered at Y1 D166 02:56, the first return from Minmus (see [step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)).
+- **Earlier:** the second crewed Mun landing with Valentina Kerman, recovered at Y1 D138 05:10 (see [step 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)); the first, with Jebediah Kerman, at Y1 D121 02:29 (see [step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)).
 
-Program totals by the server's record at Y1 D181 01:17: funds K$2,053,659, science 171.0, reputation 437.3. At Y1 D166 02:57 they were funds K$2,037,835, science 162.0 and reputation 428.8.
+Program totals by the server's record at Y1 D189 01:10: funds K$2,097,472, science 543.3, reputation 441.2. At Y1 D181 01:17 they were funds K$2,053,659, science 171.0 and reputation 437.3.
 
 ## Decided (crew safety)
 
@@ -36,10 +38,9 @@ Program totals by the server's record at Y1 D181 01:17: funds K$2,053,659, scien
 
 ## Next
 
-- B4J-D's Minmus capture, landing on a Green Sandstone region, the pickup and the return.
-- The keosynchronous satellite contract and the hydraulic detachment manifold test, after the crew is home.
-- The three-seat ferry "Crew Ferry 1", which docks to Dock Target 1.
-- The career pauses for about three hours for other testing; the Kerbin date of the pause depends on the warps until then and will follow.
+- The keosynchronous satellite contract and the part-test contracts (a hydraulic detachment manifold, a decoupler test at the launch site, another landed at Kerbin).
+- The three-seat ferry "Crew Ferry 1" and the three-seat lander B5 for the Mun.
+- The career pauses for about three and a half hours for a separate session; the Kerbin date of the pause depends on the warps until then and will follow.
 
 ## Open bugs found in the run
 
