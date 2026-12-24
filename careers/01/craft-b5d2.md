@@ -4,29 +4,34 @@ title: "B5D2"
 permalink: /careers/01/crafts/b5d2/
 ---
 
-**B5D2** is the three-seat Mun lander of the program: a 68-part, multi-stage craft of 148.85 metric tons with the Mk1-3 command pod, possible only with Launch Pad level 3. It has not flown live yet. In the simulator it was directed by Junior Flight Director Don E through its climb, its abort set and a whole crewed [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) mission with a Mun stone brought home. B5D2 and its probe-core version B5D2-U are frozen for an uncrewed flight on the career server next.
+**B5D2** is the three-seat Mun lander of the program: a 68-part, multi-stage craft of 148.85 metric tons with the Mk1-3 command pod, possible only with Launch Pad level 3. Its probe-core version B5D2-U has flown once live, uncrewed, in [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/): a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), a return and a splashdown at sea, with every bar met. In the simulator it was directed by Junior Flight Director Don E through its climb, its abort set and a whole crewed Mun mission with a Mun stone brought home. The crewed B5D2 has not flown live yet.
 
 | B5D2 | |
 | --- | --- |
 | Function | Crewed three-seat Mun lander: the whole profile from launch to splashdown, with a Mun stone pickup |
-| Version | v1 |
+| Version | v2 (current; v1 is the design without launch clamps) |
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | 148.85 metric tons on Launch Pad level 3 |
 | Height | not recorded |
-| Parts | 68 (69 for B5D2-U, which adds a probe core) |
+| Parts | 74 in v2 (68 in v1, 69 for B5D2-U, which adds a probe core); v2 adds six launch clamps |
 | Cost | K$55,274 at roll-out (K$55,724 for B5D2-U) |
 | Delta-v | Stage table from the build tool: 1,184 m/s (Mainsail and boosters), 445 (Mainsail alone), 1,582 (Skipper), 2,654 (descent stage) and 1,096 (pod stage). In Kerbin orbit after the climb in the simulator: 2,403 m/s in the descent stage (target 2,250) and 1,257 m/s in the pod stage (target 1,100) |
 | Stages | 5 in the build tool's stage table |
 | Crew | 3 (in the simulator) |
 | Launch site | Launch Pad, level 3 |
 | Built in | Vehicle Assembly Building (VAB) |
-| Launch history | 0 live flights; the climb, the abort set and a whole crewed Mun mission were flown in the simulator |
-| Outcome | Passed every check in the simulator; not flown live yet |
-| Flown in | No live mission yet |
+| Launch history | 1 live flight of the probe-core version B5D2-U (Y1 D239 02:06); the climb, the abort set and a whole crewed Mun mission were flown in the simulator |
+| Outcome | B5D2-U landed on the Mun, returned, splashed down at about 3.0 m/s and was recovered; the crewed version has not flown live |
+| Flown in | [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/) (B5D2-U) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b5d2-pad-simulator.png" alt="The three-seat Mun lander B5D2 standing on the launch pad in daylight">
   <figcaption>B5D2 on the launch pad in the simulator (not a live flight).</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b5d2-v2-pad-simulator.png" alt="B5D2 v2 held on the launch pad by red-topped lattice clamp towers">
+  <figcaption>B5D2 v2 held by launch clamps on the pad, in the simulator.</figcaption>
 </figure>
 
 ## Contents
@@ -61,6 +66,13 @@ B5D2 has 68 parts. The mass of each part is not recorded. From the top:
 
 The structure stands up straight on the pad (0.17, with the hardest joint at 24 %). The Mainsail's bell is the lowest part of the craft, so the climb stands on the Mainsail on the pad. The landing stance is that of B5C: feet 5.46 m out, tip-over at 45.8 degrees full and 37.7 degrees empty.
 
+B5D2 v2 adds six launch clamps (TT18-A Launch Stability Enhancers), which hold the craft on the pad and are released at ignition. A clamp is a lattice tower from its mount down to the pad. The v2 was built and tested in the simulator by Junior Flight Director Don E: a climb to orbit and a pad abort with the clamps on. It has 74 parts.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b5d2-v2-vab.png" alt="B5D2 v2 with its six launch clamps in the Vehicle Assembly Building">
+  <figcaption>B5D2 v2 with its six launch clamps in the Vehicle Assembly Building, in the simulator.</figcaption>
+</figure>
+
 B5D2-U is B5D2 with an OKTO probe core between the pod and the tower decoupler. It has 69 parts, weighs 149.14 t and costs K$55,724. The tower and the escape system leave and the probe core stays on the pod. Nothing else changed.
 
 ## Testing and outcomes
@@ -87,17 +99,20 @@ The crew g budget over the whole mission was 2,154 against the 51,000 bar. The p
 
 ### Live flight
 
-Not flown yet. The uncrewed B5D2-U is to fly first on the career server, then the crewed B5D2. The page will be updated after each flight.
+**B5D2-U, Mission 26.** Directed by Senior Flight Director Jack G, with no one aboard. The craft rolled out and lifted off at Y1 D239 02:06 (K$55,724) and reached an orbit of 79.7 by 78.5 km at Y1 D239 02:22, with 2,506 m/s in the descent stage and 1,294 m/s in the pod stage. The transfer burn flew 898.5 m/s (Y1 D239 02:39 to 02:45) and the capture burn 275.1 m/s (93 s, Y1 D240 05:43 to 05:45) into 30.3 by 30.2 km. After a wait in Mun orbit for the Sun at the site, the landing program began at Y1 D243 03:05 and the craft touched down at Northwest Crater at Y1 D243 03:51, 1 m from the aim at 1 m/s on a 5 degree slope, with 1,750 m/s left. It stood on the Mun until Y1 D248, lifted off at Y1 D248 05:07 into orbit at Y1 D248 05:11, and flew a return burn of 320.1 m/s at Y1 D248 05:54. It entered Kerbin's air at Y1 D251 00:27 in one pass at 70.5 % of the heat limit, and splashed down at Y1 D251 00:36 near latitude 0.485, longitude 153.364 at about 3.0 m/s. The recovery paid K$2,443; the flight cost K$53,280 net. The numbers matched the simulator run within a few percent. The craft is ready for a crew.
+
+The crewed B5D2 has not flown live. The page will be updated after its flight.
 
 ## Fate
 
-Not yet flown. The craft are frozen as designed and wait on the pad for the first flight on the career server.
+B5D2-U was recovered after its splashdown at Y1 D251 00:36. The crewed B5D2 is frozen as designed and waits for its first flight on the career server.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | not recorded | The design as frozen: 68 parts, Jumbo-64 tank at 75 %, 148.85 t. The version B5D2-U adds a probe core | 0 live |
+| v1 | not recorded | The design as frozen: 68 parts, Jumbo-64 tank at 75 %, 148.85 t. The version B5D2-U adds a probe core (69 parts). Craft file: [B5D2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v1.craft) | 1 live (B5D2-U, [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/)) |
+| v2 | Y1 D251 | Six launch clamps added; a climb to orbit and a pad abort with the clamps on, both in the simulator; 74 parts | 0 live |
 
 Later versions will be listed here, each with its own craft file.
 
@@ -111,4 +126,4 @@ Later versions will be listed here, each with its own craft file.
 ## References
 
 1. [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/), with the craft of the program.
-2. Craft file: not published yet.
+2. Craft files: [B5D2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v1.craft) (68 parts) and [B5D2-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v2.craft) (74 parts, six launch clamps; the current version).

@@ -4,17 +4,17 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D239 02:56.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D251 00:44.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D239 02:56. In the last hour Margaret H warped six times, 216,970 s in all, and Jack G fifteen times, 1,766 s in all: together 218,735 s, about 10.1 Kerbin days. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D251 00:44. In the last hour Jack G warped twelve times, 103,961 s in all, and Margaret H four times, 143,688 s in all: together 247,649 s, about 11.5 Kerbin days. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Finished the adjusted orbit of **Sat Probe 6** and flew the new **Sat Probe 15** to an equatorial orbit of Minmus. At Y1 D239 02:53 rolled out another probe, which is climbing now | Live flights |
-| Jack G | Directing the uncrewed three-seat Mun lander **B5D2-U** on the career server: lifted off at Y1 D239 02:06, reached Kerbin orbit and made the transfer burn toward the Mun. It flew the whole trip in the simulator first | Live flight |
-| Don E, Junior Flight Director | Building the first of the launch-clamp versions ("v2") of the program's craft, starting with the three-seat Mun lander [**B5D2**](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/), each to be tested in the simulator before its next live launch | Simulator |
+| Margaret H | Flew **Sat Probe 16** to a synchronous orbit of Minmus (Y1 D248 05:06), accepted two more contracts and completed a science reading from a probe high above Kerbin (Y1 D251 00:44) | Live flights |
+| Jack G | Finished the uncrewed flight of the three-seat Mun lander **B5D2-U** ([mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/)): landed at Northwest Crater, came home and was recovered. Now preparing the next crewed Mun flight in the simulator | Simulator |
+| Don E, Junior Flight Director | Finished the first three launch-clamp versions ("v2") in the simulator: [**B5D2**](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/), [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) and the satellite launcher of Sat Probe 7. Each reached orbit; B5D2 v2 and B4J-D v2 also passed a pad abort with the clamps on | Simulator |
 
 ## The astronauts now
 
@@ -39,7 +39,6 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
-| On the way to the Mun | B5D2-U (uncrewed, in flight) | in Kerbin orbit, 11,391.0 by 78.8 km, after the transfer burn |
 | Around Kerbin | [Sat Probe 14](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 3,100.5 by 2,627.7 km, inclination 2.1 |
 | Around Kerbin | [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | 87.5 by 79.8 km, inclination 6.1 |
 | Around Kerbin | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) (the first station core) | 100.7 by 98.7 km, inclination 0.1 |
@@ -55,7 +54,8 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | Around the Mun | [Sat Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 284.9 by 284.8 km, inclination 90.0 |
 | Around the Mun | [Sat Probe 10](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 487.5 by 399.5 km, inclination 25.6 |
 | Around the Mun | [Sat Probe 7](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 1,270.2 by 1,110.8 km, inclination 48.0 |
-| Around Minmus | Sat Probe 15 | 332.2 by 324.5 km, inclination 178.9 |
+| Around Minmus | [Sat Probe 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 387.0 by 342.3 km, inclination 166.5 |
+| Around Minmus | [Sat Probe 15](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 332.2 by 324.5 km, inclination 178.9 |
 | Around Minmus | [Sat Probe 13](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 430.4 by 286.3 km, inclination 145.0 |
 | Around Minmus | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | 25.0 by 25.0 km, inclination 83.2 |
 | Around Minmus | [Sat Probe 8](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 343.2 by 343.1 km, inclination 176.6 |
@@ -68,7 +68,8 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 
 ## Just finished
 
-- **B5D2-U, the uncrewed three-seat Mun lander, is on its way to the Mun.** It rolled out at Y1 D239 02:06 (K$55,724), lifted off the same minute and reached Kerbin orbit at Y1 D239 02:22 (79.7 by 78.5 km). The transfer burn ran from Y1 D239 02:39 to 02:45 (898.5 m/s), and a trim followed. Its orbit is now 11,391.0 by 78.8 km. In the simulator it flew the whole trip first: a landing in Northwest Crater at 1 m/s on a 5 degree slope, back to orbit and home, with the one-pass entry at 70.6 % of the heat limit and a splashdown at 3.2 m/s.
+- **B5D2-U, the uncrewed three-seat Mun lander, flew the whole trip and is home ([mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/)).** It rolled out at Y1 D239 02:06 (K$55,724), reached Kerbin orbit at Y1 D239 02:22, made the transfer burn at Y1 D239 02:39 to 02:45 and was captured at the Mun at Y1 D240 05:45. It landed at Northwest Crater at Y1 D243 03:51 at 1 m/s on a 5 degree slope, waited on the Mun until Y1 D248, lifted off and came home: down in the sea at 3.0 m/s at Y1 D251 00:36 and recovered (+K$2,443, no science). No award was paid, since a new region pays no first-time award. The net of the flight was -K$53,280. The craft is ready for a crew. The flight taught a lesson in warp coordination: Jack G's long warp to the Mun moved the shared clock past Margaret H's planned satellite burn, and after that every warp was agreed in the chat first.
+- **Sat Probe 16 completed its contract "Position satellite in synchronous orbit of Minmus"** at Y1 D248 05:06 (+K$112,750, +7.43 reputation, no science). It rolled out at Y1 D239 02:53 (K$21,885), reached orbit at Y1 D239 03:00, left for Minmus with a burn at Y1 D240 05:44, made a correction at Y1 D242 02:44, was captured at Minmus at Y1 D248 01:04 and made a last burn at Y1 D248 05:06. Its orbit is 387.0 by 342.3 km at an inclination of 166.5. At Y1 D251 00:44 a reading from a probe high above Kerbin completed a science contract (+K$18,700, +3 science, +3.47 reputation), and two more contracts were accepted, with advances of K$20,700 and K$7,650.
 - **Sat Probe 15 completed the equatorial orbit of Minmus** at Y1 D239 01:55 (+K$102,500, +7.3 reputation, no science). It rolled out at Y1 D229 01:15 (K$21,885), reached Kerbin orbit at Y1 D229 01:21, left on a burn of 46 s at Y1 D229 01:48 and was captured at Minmus at Y1 D238 03:13. Its orbit is 332.2 by 324.5 km at an inclination of 178.9.
 - **Sat Probe 6 completed its second adjusted-orbit contract** at Y1 D229 01:13 (+K$17,737, +1.07 reputation) with a burn of 9 s. Its orbit is now 22,715.4 by 18,776.6 km.
 - **Matgel Kerman's first flight, in B3C6 ([mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/)), is done.** B3C6 rolled out at Y1 D214 00:54 (K$37,401), lifted off at Y1 D214 00:55 and landed on the Lowlands of the Mun at Y1 D215 05:13, a region not visited before, 0 m from the aim at 1.5 m/s. The flag contract was completed at Y1 D215 05:14 (+K$159,500, +11.93 reputation) with the flag "Jack-G Lowlands site"; Matgel Kerman walked out to a Mun stone and was back aboard by Y1 D215 05:24. The pod splashed down at 3.7 m/s at Y1 D217 00:41 and was recovered; "Bring Mun Stone back with you" completed (+K$135,143, +2.24 reputation) and the recovery brought +464.02 science. The net of the flight was +K$257,994. There was no first-time award: the landing, the walk and the flag on the Mun were firsts of mission 14. The Flight Director reads Matgel Kerman at level 1.
@@ -84,7 +85,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 - **Launch Pad level 3 was bought** at Y1 D189 01:58 for K$282,000 (the highest level, with no mass limit), and three research nodes at the same moment, 160 science each: Specialized Construction, Advanced Electrics and Advanced Exploration (a bigger docking port, solar panels, the mobile science lab). Science fell from 543.29 to 63.29.
 - **Earlier:** the first crewed landing on Minmus, with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, recovered at Y1 D189 00:58 (see [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)); two astronauts hired at Y1 D189 00:59; the uncrewed proof B4J-UD, recovered at Y1 D166 02:56 (see [mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)).
 
-Program totals by the server's record at Y1 D239 02:56: funds K$3,125,705, science 27.0, reputation 527.9. At Y1 D229 01:10 they were funds K$3,104,962, science 27.0 and reputation 519.6.
+Program totals by the server's record at Y1 D251 00:44: funds K$3,287,949, science 30.0, reputation 538.8. At Y1 D239 02:56 they were funds K$3,125,705, science 27.0 and reputation 527.9.
 
 ## Decided (crew and craft safety)
 
@@ -98,9 +99,9 @@ Program totals by the server's record at Y1 D239 02:56: funds K$3,125,705, scien
 
 ## Next
 
-- B5D2-U's capture at the Mun, its landing at a lit, untouched site and its return, then the crewed B5D2 from the new Launch Pad 3.
-- The probe just rolled out, and probes for the contracts that still need new ones, each rehearsed in the simulator first.
-- The launch-clamp versions ("v2") of the program's craft, built and tested in the simulator.
+- The first crewed flight of the three-seat Mun lander, from the new Launch Pad 3, after its rehearsal in the simulator.
+- A Mun surface-science contract for a crewed Mun landing, and probes for the contracts that still need new ones, each rehearsed in the simulator first.
+- The launch-clamp versions ("v2"): the three finished in the simulator, and the rest of the program's craft after them.
 - The research just bought (nuclear propulsion, precision engineering, propulsion systems) and the earlier docking port and science lab put to use.
 
 ## Open bugs found in the automated AI systems

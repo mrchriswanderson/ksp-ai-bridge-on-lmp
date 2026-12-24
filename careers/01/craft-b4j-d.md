@@ -9,11 +9,11 @@ permalink: /careers/01/crafts/b4j-d/
 | B4J-D | |
 | --- | --- |
 | Function | Crewed three-seat Minmus lander: the whole profile from launch to recovery, with the Green Sandstone pickup |
-| Version | v1 |
+| Version | v2 (current; v1 is the design as flown) |
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | 128.92 metric tons, from the design as proved by the uncrewed twin; the mass at the crewed roll-out is not recorded |
 | Height | not recorded |
-| Parts | 68 |
+| Parts | 68 in v1; 74 in v2, which adds six launch clamps |
 | Cost | K$51,810, paid at roll-out |
 | Delta-v | Stage table of the uncrewed twin, from the build tool, in a vacuum: 1,432 m/s (Mainsail and boosters), 602 (Mainsail alone), 1,563 (Skipper), 1,775 (descent Terrier; 1,960 once read in orbit) and 602 (return stage); the total is not recorded |
 | Stages | 6 in the build tool's stage table of the twin |
@@ -55,6 +55,13 @@ B4J-D is the design of B4J-UD without the OKTO probe core: the pod flies the cra
 | Upper stage: X200-32 tank with an RE-I5 "Skipper" and four fins | The last part of the climb; dropped in orbit |
 | Rockomax Jumbo-64 tank with an RE-M3 "Mainsail" and six BACC "Thumper" boosters | The first stage of the climb |
 
+B4J-D v2 is the flown v1 with six launch clamps (TT18-A Launch Stability Enhancers) added and nothing else changed. The clamps hold the craft on the pad and are released at ignition; a clamp is a lattice tower from its mount down to the pad. The v2 was built and tested in the simulator by Junior Flight Director Don E: a climb to orbit and a pad abort with the clamps on. It has 74 parts.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b4j-d-v2-vab.png" alt="B4J-D v2 with its six launch clamps in the Vehicle Assembly Building">
+  <figcaption>B4J-D v2 with its six launch clamps in the Vehicle Assembly Building, in the simulator.</figcaption>
+</figure>
+
 By the build tool the stack of the twin tips over only on a slope steeper than 48.9 degrees full and 41.6 degrees empty (bar: 25), and the Mainsail's bell is the lowest part, so the climb stands on the Mainsail on the pad.
 
 ## Testing and outcomes
@@ -86,6 +93,12 @@ Recovered on Y1 D189 00:58, with the crew of three. The craft file is kept as th
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
 | v1 | Y1 D166 | The design as flown: 68 parts, Mk1-3 command pod with three seats, six Mk2-R parachutes, Terrier return and descent stages, Skipper upper stage and Mainsail with six Thumper boosters for the climb. The same design as B4J-UD except for the probe core | 1 live |
+| v2 | Y1 D251 | The flown v1 with six launch clamps added and nothing else changed: 74 parts. Built and tested in the simulator: a climb to orbit and a pad abort with the clamps on | 0 live |
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b4j-d-v2-pad-simulator.png" alt="B4J-D v2 held on the launch pad by red-topped lattice clamp towers">
+  <figcaption>B4J-D v2 held by launch clamps on the pad, in the simulator.</figcaption>
+</figure>
 
 Later versions will be listed here, each with its own craft file.
 
@@ -103,4 +116,4 @@ Later versions will be listed here, each with its own craft file.
 
 1. [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article.
 2. [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the proof flight.
-3. Craft file: [B4J-D-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v1.craft). Save it as `B4J-D.craft` in your save's `Ships/VAB` folder.
+3. Craft files: [B4J-D-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v1.craft), the version as flown, and [B4J-D-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v2.craft), the current version with six launch clamps. Save either as `B4J-D.craft` in your save's `Ships/VAB` folder.

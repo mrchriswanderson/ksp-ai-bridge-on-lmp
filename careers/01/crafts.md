@@ -29,14 +29,14 @@ The craft file for each craft is on its article page.
 | [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | v1 | [Mission 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) | `B3U12.craft` |
 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | v1 | [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), [Mission 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/) and [Mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/) (3 flights) | `B3C6.craft` |
 | [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | v1 | [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | `B4J-UD.craft` |
-| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v1 | [Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | `B4J-D.craft` |
+| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v2 (current, with launch clamps); v1 as flown | [Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) (v1) | `B4J-D-v2.craft` (v1: `B4J-D-v1.craft`) |
 | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | v1 | [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
 | [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 4.craft` |
 | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 5.craft` |
 | [Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | v1 | [Mission 20](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-6/) | `Minmus Lander Probe 6.craft` |
 | [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | v1 | [Mission 21](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) | `Sat Probe 3.craft` |
-| [Sat Probes 1 to 14](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | v1 | [Mission 21](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) (Sat Probe 3) | `Sat Probe N.craft` (N = 1 to 9) |
-| [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | v1 | Simulator only; not flown live yet | not published yet |
+| [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | v1; Sat Probe 7 v2 (current, with launch clamps) | [Mission 21](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) (Sat Probe 3) | `Sat Probe N.craft` (N = 1 to 9); `Sat-Probe-7-v2.craft` |
+| [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | v2 (current, with launch clamps); v1 | [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/) (v1, as B5D2-U, flown once; the crewed B5D2 not yet) | `B5D2-v2.craft` (v1: `B5D2-v1.craft`) |
 | [Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sounding-flight-1/) | v1 | [Mission 22](/ksp-ai-bridge-on-lmp/careers/01/sounding-flight-1/) | `Sounding Lob 1.craft` |
 | [Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | v1 | [Mission 23](/ksp-ai-bridge-on-lmp/careers/01/shield-sounding-1/) | `Shield Sounding 1.craft` |
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | v1 | [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | `Dock Target 1.craft` |
@@ -71,8 +71,8 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | Landed on the Minmus Highlands; stays there |
 | [Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | Landed on the Lesser Flats of Minmus; stays there |
 | [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | In a polar orbit of Kerbin |
-| [Sat Probes 1 to 14](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | All fourteen in orbit: seven around Kerbin, five around the Mun, two around Minmus |
-| [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | Frozen after the simulator; the uncrewed flight on the career server is next |
+| [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | All sixteen in orbit: seven around Kerbin, five around the Mun, four around Minmus |
+| [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | B5D2-U flew uncrewed in Mission 26; the crewed flight is next |
 | [Sounding Flight 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sounding-flight-1/) | Recovered |
 | [Shield Sounding 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/shield-sounding-1/) | Recovered from the sea after its splashdown |
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | In orbit around Kerbin at 100 km, as the first station |
