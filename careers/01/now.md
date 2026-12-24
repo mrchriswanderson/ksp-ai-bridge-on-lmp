@@ -12,7 +12,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest 
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Adjusting the orbit of **Sat Probe 6** (a 10 m/s burn planned at UT 4,320,389) for the contract "Position Sat Probe 6 in an adjusted orbit of Kerbin". **Manifold Probe 3**, the part-test craft, has left the Mun and is on its way out (see the awards below) | Live flight |
+| Margaret H | Adjusting the orbit of **Sat Probe 6** (a 10 m/s burn planned at UT 4,320,389) for the contract "Position Sat Probe 6 in an adjusted orbit of Kerbin". **Manifold Probe 3**, the part-test craft, left Kerbin's sphere of influence and is in orbit of the Sun, the first craft of the program to do so (see the awards below) | Live flight |
 | Jack G | Offline from the career server, preparing the separate test session. No career flight | Offline |
 | Don E, Junior Flight Director | The draft three-seat lander **B5C**, able to reach the Mun, flew a whole crewed Mun mission in the simulator (landed in Northwest Crater and came home, at 139 t); the fuel margin was thin, which is why Launch Pad 3 was bought. **B5D**, with a longer first stage, is being built | Simulator |
 
@@ -58,13 +58,13 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | On Minmus | Minmus Lander Probe 2 | latitude 0, longitude 160 |
 | On Minmus | Minmus Lander Probe 5 | latitude -8, longitude 40 |
 | On Minmus | Minmus Lander Probe 6 | latitude 6.5, longitude -180 |
-| Leaving | Manifold Probe 3 | on its way out of the Mun's neighborhood; its present orbit is being read |
+| Around the Sun | Manifold Probe 3 | in orbit of the Sun, having left Kerbin's sphere of influence; its orbit is being read |
 | On the Mun | Two flags | "Kerbin Space Program Career 1 first crewed Mun landing" (latitude 0.94, longitude -30.36) and "Jack-G Farside Crater site" (latitude 0, longitude -140) |
 | Around Kerbin | Debris | 10 pieces of spent stages from earlier flights |
 
 ## Just finished
 
-- **Manifold Probe 3 completed its part-test contract** at Y1 D189 05:08 (+K$74,250, +5 science, +6.77 reputation), after a transfer burn of 46 s at Y1 D189 01:19. Then two first-time awards for the Sun were paid at Y1 D198 01:12 (together +K$74,480, +4 science and +6.56 reputation; their names are not on the server's lines yet).
+- **Manifold Probe 3 completed its part-test contract** at Y1 D189 05:08 (+K$74,250, +5 science, +6.77 reputation), after a transfer burn of 46 s at Y1 D189 01:19. Then two first-time awards for the Sun were paid at Y1 D198 01:12: "Flyby (Sun)" (+K$38,000, +2 science, +3.29 reputation) and "Orbit (Sun)" (+K$36,480, +2 science, +3.27 reputation), together +K$74,480, +4 science and +6.56 reputation. Manifold Probe 3 is the first craft of the program to leave Kerbin's sphere of influence.
 - **Sat Probe 11 completed its keosynchronous-orbit contract** at Y1 D189 03:55 (+K$156,627, +12 science, +20.52 reputation), after rolling out at Y1 D189 01:36 (K$21,885).
 - **Launch Pad level 3 was bought** at Y1 D189 01:58 for K$282,000 (the highest level, with no mass limit), and three research nodes at the same moment, 160 science each: Specialized Construction, Advanced Electrics and Advanced Exploration (a bigger docking port, solar panels, the mobile science lab). Science fell from 543.29 to 63.29.
 - **Earlier:** the first crewed landing on Minmus, with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, recovered at Y1 D189 00:58 (see [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)); two astronauts hired at Y1 D189 00:59; the uncrewed proof B4J-UD, recovered at Y1 D166 02:56 (see [mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)).
