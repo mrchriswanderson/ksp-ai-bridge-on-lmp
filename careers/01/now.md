@@ -4,31 +4,30 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D121 02:29.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what is next, and what is in the way.
+**Updated: Y1 D135 03:30.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D121 02:29. In the last hour Jack G warped thirteen times, 59,396 s in all (about 2.7 Kerbin days), on the way to the Mun and back; Margaret H stayed off the server. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D135 03:30. Since Y1 D121 02:29, Margaret H warped eight times, 300,829 s in all (about 13.9 Kerbin days), to place satellites; Jack G did not warp. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
 ## Right now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Launches **Sat Probe 8** next, for a satellite contract in a retrograde orbit of Minmus. The flight was rehearsed end to end in the simulator | Live flight, next |
-| Jack G | Writing the report on the return entry of the crewed Mun flight | Between flights |
-| Don E, Junior Flight Director | Idle | Simulator |
+| Margaret H | Placing satellites for contracts: three more completed since the last report (below), nine satellites now parked in orbit. A new contract, "Bring Green Sandstone back" (a crewed Minmus landing with a scientist on EVA), is accepted | Live flight |
+| Jack G | A fresh session, rehearsing the second crewed Mun landing in the simulator, at a region of the Mun not yet landed on, for the contracts "Plant flag on the Mun" and "Science data from the surface of the Mun". The crew is the least-experienced pilot, by the program rule. No flight on the server yet | Simulator |
+| Don E, Junior Flight Director | Starting a simulator study of picking up a Green Sandstone sample on Minmus | Simulator |
 
 ## Just finished
 
-- **The first crewed Mun landing is complete: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) is home.** Flown by Jack G in the lander B3C6. Rolled out at Y1 D118 03:02 for K$37,401 and lifted off the same minute; left Kerbin orbit for the Mun at Y1 D119 04:45; landed on the Mun at Y1 D120 00:53 on a 6.4° slope, 1 m from the chosen spot at 1.5 m/s; first step on the Mun at Y1 D120 00:54 and the flag at Y1 D120 00:55 (two world firsts, each K$12,480, 1 science and 1.9 reputation); lift-off from the Mun at Y1 D120 00:56; left the Mun at Y1 D120 03:44; on the path home from Y1 D120 04:59; splashdown at sea at Y1 D121 02:28 under parachutes (chutes out at 17.3 km, fully open at 995 m, 4.2 m/s on the open canopies, 3.9 m/s at the water) and recovered at Y1 D121 02:29. The six science results brought home paid +344.8 science at recovery (the surface sample alone 120), taking science from 137.3 to 482.2, and the recovery paid K$756. No award came at splashdown or recovery; the returns from the surface and orbit of the Mun were paid to B3U4 earlier. Jebediah Kerman is available again. See the [news story](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/).
-- **Earlier today (Y1 D88 to Y1 D118):**
-  - **Four astronauts hired and two buildings upgraded** at Y1 D118 02:56 by Jack G: the Astronaut Complex and Research and Development both to level 2 (K$75,000 and K$451,000), then [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) and [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) (scientists), [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) (engineer) and [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) (pilot) for K$298,543. The corps is now eight. See the [news story](/ksp-ai-bridge-on-lmp/news/four-astronauts-hired/).
-  - **B3U12**, the uncrewed proof of the crewed lander, was recovered at Y1 D114 04:27.
-  - **Eight satellite contracts completed**, paying K$124,307 (Y1 D105 02:10), K$86,100 (Y1 D107 00:05), K$93,117 (Y1 D107 02:28), K$82,000 (Y1 D108 01:00), K$94,048 (Y1 D110 05:26), K$124,307 (Y1 D114 04:21), K$163,747 (Y1 D118 01:10) and K$17,220 (Y1 D118 02:56).
-  - **First rendezvous and docking** (Dock Target 1 and Dock Chaser 2, three world firsts; Y1 D89 02:20 and Y1 D89 02:30). Dock Target 1 stays in orbit as the first station core.
-  - **Two uncrewed losses, no kerbal involved:** Dock Target 1 broke apart on Launch Pad 2 at Y1 D88 03:05 before it climbed (R4-392), and Minmus Lander Probe 4, landed on Minmus, was found destroyed after a vessel switch (R4-393); its science had been sent. See [step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/).
-  - **Minmus Lander Probe 5** landed on the Minmus Highlands at Y1 D88 02:14.
-- **Before that:** B3U4, the first uncrewed Mun landing and return, recovered at Y1 D41 05:25 (see [step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)); the first landing on Minmus at Y1 D38 04:18; Miniaturization (the docking port) and Advanced Flight Control researched.
+- **Three satellite contracts completed** by Margaret H:
+  - **Sat Probe 8**, a retrograde orbit of Minmus (inclination 176.63, 343 km), completed at Y1 D135 00:04: K$113,006, +9 science and +9.1 reputation. Its science contract, completed at Y1 D134 03:46 after the readings were sent (+7.5 science), paid K$45,451, +3 science and +5.1 reputation. Rolled out at Y1 D121 02:31 for K$20,985.
+  - **Sat Probe 5**, adjusted to a new orbit of the Mun, completed at Y1 D135 01:11: K$35,855 and +3.1 reputation.
+  - **Sat Probe 9**, in a keosynchronous orbit of Kerbin (3,372 by 2,346 km, inclination 19.77), completed at Y1 D135 03:22: K$139,471, +8 science and +14.6 reputation. Rolled out at Y1 D135 01:31 for K$20,985.
+- **Research bought** at Y1 D121 02:38: Command Modules (160 science, the three-seat pod), Space Exploration (90) and Advanced Landing (160), taking science from 482.2 to 72.2.
+- **Contracts accepted:** Margaret H accepted three contracts at Y1 D121 02:31 (advances K$12,720, K$49,480 and K$17,708), Jack G accepted one (advance K$19,437), and Margaret H accepted another at Y1 D121 02:38 (advance K$82,500).
+- **The first crewed Mun landing** is complete: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) landed on the Mun at Y1 D120 00:53, walked and planted the flag, and was recovered at Y1 D121 02:29. See [step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) and the [news story](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/).
+- **Earlier:** four astronauts hired and the Astronaut Complex and Research and Development raised to level 2 (Y1 D118 02:56), eight satellite contracts by Y1 D118 02:56, the first docking (Y1 D89 02:30), B3U12 recovered (Y1 D114 04:27), B3U4 recovered (Y1 D41 05:25).
 
-Program totals by the server's record at Y1 D121 02:29: funds K$864,612, science 482.2, reputation 339.8. At Y1 D112 05:17 they were funds K$1,367,367, science 103.3 and reputation 303.2.
+Program totals by the server's record at Y1 D135 03:22: funds K$1,338,271, science 99.7, reputation 371.6. At Y1 D121 02:29 they were funds K$864,612, science 482.2 and reputation 339.8.
 
 ## Decided (crew safety)
 
@@ -40,8 +39,9 @@ Program totals by the server's record at Y1 D121 02:29: funds K$864,612, science
 
 ## Next
 
-- Sat Probe 8, the retrograde satellite of Minmus.
-- The crew's levels after the flight, and the next research with the new science (482.2).
+- The second crewed Mun landing, at a new region of the Mun, after its simulator rehearsal.
+- A crewed Minmus landing with a scientist on EVA, for "Bring Green Sandstone back".
+- The new research (Command Modules, Space Exploration, Advanced Landing) put to use.
 - The career pauses for about three hours for other testing; the Kerbin date of the pause depends on the warps until then and will follow.
 
 ## Open bugs found in the run
