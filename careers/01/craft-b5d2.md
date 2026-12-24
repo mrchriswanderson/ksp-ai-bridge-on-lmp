@@ -56,7 +56,8 @@ B5D2 has 68 parts. The mass of each part is not recorded. From the top:
 | Pod stage with an LV-909 "Terrier" | Lift-off from the Mun, the return burn and the trims |
 | Descent stage with a Terrier and six LT-2 landing struts | The transfer, the capture and the landing; stays on the Mun |
 | Upper stage: Jumbo-64 tank filled to 75 % with an RE-I5 "Skipper" and fins | The last part of the climb; dropped in orbit |
-| First stage: Mainsail engine with BACC "Thumper" boosters | The first stage of the climb |
+| First stage: a Jumbo-64 tank, a Mainsail engine and six BACC "Thumper" boosters on radial decouplers | The first stage of the climb |
+| A ladder on the lander | A way down to the surface for the crew; B3C6 and B4J-D have none |
 
 The structure stands up straight on the pad (0.17, with the hardest joint at 24 %). The Mainsail's bell is the lowest part of the craft, so the climb stands on the Mainsail on the pad. The landing stance is that of B5C: feet 5.46 m out, tip-over at 45.8 degrees full and 37.7 degrees empty.
 
