@@ -39,25 +39,25 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
-| Around Kerbin | Orbiter 1 | 87.5 by 79.8 km, inclination 6.1 |
-| Around Kerbin | Dock Target 1 (the first station core) | 100.7 by 98.7 km, inclination 0.1 |
-| Around Kerbin | Sat Probe 3 | 3,421.7 by 547.9 km, inclination 90.0 |
+| Around Kerbin | [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | 87.5 by 79.8 km, inclination 6.1 |
+| Around Kerbin | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) (the first station core) | 100.7 by 98.7 km, inclination 0.1 |
+| Around Kerbin | [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | 3,421.7 by 547.9 km, inclination 90.0 |
 | Around Kerbin | Sat Probe 9 | 3,371.7 by 2,345.9 km, inclination 19.8 |
 | Around Kerbin | Sat Probe 4 | 4,386.0 by 3,076.0 km, inclination 5.0 |
 | Around Kerbin | Sat Probe 11 | about 3,936 by 1,790 km, inclination 20.0 |
 | Around Kerbin | Sat Probe 6 | 20,500.1 by 18,776.6 km, inclination 0.1 |
 | Around Kerbin | Sat Probe 1 | 33,429.7 by 21,146.1 km, inclination 90.0 |
-| Around the Mun | Mun Orbiter A | 40.4 by 40.3 km, inclination 84.9 |
+| Around the Mun | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | 40.4 by 40.3 km, inclination 84.9 |
 | Around the Mun | Sat Probe 12 | 194.6 by 188.9 km, inclination 180.0 |
 | Around the Mun | Sat Probe 2 | 218.1 by 188.4 km, inclination 178.2 |
 | Around the Mun | Sat Probe 5 | 284.9 by 284.8 km, inclination 90.0 |
 | Around the Mun | Sat Probe 10 | 487.5 by 399.5 km, inclination 25.6 |
 | Around the Mun | Sat Probe 7 | 1,117.4 by 1,110.8 km, inclination 47.9 |
-| Around Minmus | Minmus Orbiter M3 | 25.0 by 25.0 km, inclination 83.2 |
+| Around Minmus | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | 25.0 by 25.0 km, inclination 83.2 |
 | Around Minmus | Sat Probe 8 | 343.2 by 343.1 km, inclination 176.6 |
-| On Minmus | Minmus Lander Probe 2 | latitude 0, longitude 160 |
-| On Minmus | Minmus Lander Probe 5 | latitude -8, longitude 40 |
-| On Minmus | Minmus Lander Probe 6 | latitude 6.5, longitude -180 |
+| On Minmus | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | latitude 0, longitude 160 |
+| On Minmus | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | latitude -8, longitude 40 |
+| On Minmus | [Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | latitude 6.5, longitude -180 |
 | Around the Sun | Manifold Probe 3 | in orbit of the Sun, having left Kerbin's sphere of influence; its orbit is being read |
 | On the Mun | Two flags | "Kerbin Space Program Career 1 first crewed Mun landing" (latitude 0.94, longitude -30.36) and "Jack-G Farside Crater site" (latitude 0, longitude -140) |
 | Around Kerbin | Debris | 10 pieces of spent stages from earlier flights |
