@@ -28,6 +28,7 @@ The craft file for each craft is on its article page.
 | [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | v1 | [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | `B3U4.craft` |
 | [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | v1 | [Step 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) | `B3U12.craft` |
 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | v1 | [Step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) | `B3C6.craft` |
+| [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | v1 | [Step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | `B4J-UD.craft` |
 | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | v1 | [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
 | [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 4.craft` |
 | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 5.craft` |
@@ -54,6 +55,7 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | Recovered after a full Mun landing and return |
 | [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | Recovered after a full Mun landing and return |
 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | Recovered after the first crewed Mun landing and return |
+| [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | Recovered after the first return from Minmus |
 | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | Landed on the Minmus Midlands; stays there |
 | [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | Landed on the Greater Flats of Minmus; found destroyed later after a vessel switch (R4-393) |
 | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | Landed on the Minmus Highlands; stays there |

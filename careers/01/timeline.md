@@ -55,6 +55,9 @@ The moments that matter, each with its Earth time and its Kerbin date.
 | B3C6 lands in East Farside Crater, on the far side of the Mun | UTC 2026-12-24 05:14:31<br>PST 2026-12-23 21:14:31 | Y1 D137 03:41 |
 | The flag contract "Plant flag on the Mun" is completed | UTC 2026-12-24 05:17:48<br>PST 2026-12-23 21:17:48 | Y1 D137 03:45 |
 | B3C6 recovered: Valentina Kerman is home | UTC 2026-12-24 05:38:09<br>PST 2026-12-23 21:38:09 | Y1 D138 05:10 |
+| B4J-UD lifts off for Minmus, flown by Jack G | UTC 2026-12-24 07:04:34<br>PST 2026-12-23 23:04:34 | Y1 D143 04:51 |
+| B4J-UD lands on the Lowlands of Minmus | UTC 2026-12-24 07:40:39<br>PST 2026-12-23 23:40:39 | Y1 D158 02:45 |
+| B4J-UD is recovered, the first return from Minmus | UTC 2026-12-24 08:07:35<br>PST 2026-12-24 00:07:35 | Y1 D166 02:56 |
 
 ## Converting Earth time to a Kerbin date
 

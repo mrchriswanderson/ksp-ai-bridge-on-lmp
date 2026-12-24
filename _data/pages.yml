@@ -29,6 +29,8 @@
     - {url: /careers/01/mun-lander-proof/, title: "Step 12: the uncrewed Mun lander proof", what: "Uncrewed Mun lander proof: full landing and return, partly successful"}
     - {url: /careers/01/mun-lander-proof-b3u12/, title: "Step 13: the second uncrewed Mun lander proof (B3U12)", what: "Second uncrewed Mun lander proof: landing, return and splashdown, recovered"}
     - {url: /careers/01/first-crewed-mun-landing/, title: "Step 14: the first crewed Mun landing (B3C6)", what: "Jebediah Kerman lands on the Mun, plants the flag and comes home"}
+    - {url: /careers/01/second-crewed-mun-landing/, title: "Step 15: the second crewed Mun landing (B3C6 again)", what: "Valentina Kerman lands in East Farside Crater on the Mun's far side and comes home"}
+    - {url: /careers/01/minmus-lander-proof-b4j-ud/, title: "Step 16: the uncrewed proof of the three-seat lander (B4J-UD)", what: "Uncrewed proof of the three-seat lander: Minmus landing, return and recovery"}
     - {url: /careers/01/minmus-lander-probe/, title: "Step 17: the first Minmus landing", what: "An uncrewed probe lands on Minmus one meter from its chosen spot"}
     - {url: /careers/01/minmus-lander-probes-4-5/, title: "Step 18: Minmus Lander Probes 4 and 5", what: "Two uncrewed Minmus landers on the Greater Flats and Highlands; one lost afterward"}
 - section: "Career 1: the record"
@@ -47,7 +49,8 @@
     - {url: /careers/01/crafts/td12-test-sounding/, title: "TD-12 Test Sounding", what: "Sounding flight that staged a TD-12 decoupler at 146 km"}
     - {url: /careers/01/crafts/b3u4/, title: "B3U4", what: "Uncrewed twin of the crewed Mun lander, flown once"}
     - {url: /careers/01/crafts/b3u12/, title: "B3U12", what: "Uncrewed proof of the crewed Mun lander, flown once and recovered"}
-    - {url: /careers/01/crafts/b3c6/, title: "B3C6", what: "The crewed Mun lander of the first landing, flown once with Jebediah Kerman"}
+    - {url: /careers/01/crafts/b3c6/, title: "B3C6", what: "The crewed Mun lander, flown twice: with Jebediah Kerman and with Valentina Kerman"}
+    - {url: /careers/01/crafts/b4j-ud/, title: "B4J-UD", what: "Uncrewed proof of the three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/minmus-lander-probe-2/, title: "Minmus Lander Probe 2", what: "Uncrewed lander that made the first landing on Minmus"}
     - {url: /careers/01/crafts/minmus-lander-probes-4-5/, title: "Minmus Lander Probes 4 and 5", what: "Two identical uncrewed landers on the Greater Flats and Highlands"}
     - {url: /careers/01/crafts/orbiter-1/, title: "Orbiter 1", what: "First craft of Career 1 in Kerbin orbit, still there"}
