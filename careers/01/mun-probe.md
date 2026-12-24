@@ -7,7 +7,7 @@ permalink: /careers/01/mun-probe/
 # Step 9: the first Mun flyby and return (Mun Probe 1)
 
 - **Flown:** success: the Mun flyby recovered, landed 28 km off the aim
-- **Craft flown:** [Mun Probe 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Mun Probe 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in a live flight, Y1 D02 01:02 to Y1 D05 01:31
 - **Before this:** [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)
@@ -69,8 +69,6 @@ Stages: the Thumper; decoupler and Swivel; decoupler and Terrier; decoupler (the
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-09-mun-probe-1-vab-3q.png" alt="Mun Probe 1 in the Vehicle Assembly Building, seen from the side and slightly above">
   <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
-
-Craft file: [Mun-Probe-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe-1.craft) (save it as `Mun Probe 1.craft` in your save's `Ships/VAB` folder).
 
 ## What it takes to build it
 

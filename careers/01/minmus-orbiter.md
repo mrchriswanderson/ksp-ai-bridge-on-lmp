@@ -7,7 +7,7 @@ permalink: /careers/01/minmus-orbiter/
 # Step 10b: the first Minmus orbiter (Minmus Orbiter M3)
 
 - **Flown:** success: in orbit of Minmus, two sets of science sent, three first-time awards (Flyby, Science and Orbit of Minmus), +89.9 science
-- **Craft flown:** [Minmus Orbiter M3, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Orbiter-M3-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Minmus Orbiter M3, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in a live flight; the flight itself: lift-off at Y1 D06 03:28, capture at Y1 D13 04:10
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
@@ -62,8 +62,6 @@ The Minmus trip needs about 1,100 m/s after the ascent (transfer about 920, a co
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10b-minmus-orbiter-m3-vab-3q.png" alt="Minmus Orbiter M3 in the Vehicle Assembly Building, seen from the side and slightly above">
   <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
-
-Craft file: [Minmus-Orbiter-M3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Orbiter-M3.craft) (save it as `Minmus Orbiter M3.craft` in your save's `Ships/VAB` folder).
 
 ## What it takes to build it
 

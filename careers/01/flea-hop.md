@@ -7,7 +7,7 @@ permalink: /careers/01/flea-hop/
 # Step 1: the Flea hop
 
 - **Flown:** Y1 D01, success: recovered, 2 contracts completed
-- **Craft flown:** [Flea Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Flea Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)
 - **Flown by:** Jack G, in a live flight, Y1 D01 01:00 to Y1 D01 01:11
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
@@ -73,8 +73,7 @@ What the runs showed:
   <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
 
-The table above is the whole craft: six parts. Craft file: [Flea-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.
-
+The table above is the whole craft: six parts.
 ## What it takes to build it
 
 | | Flea Hop 1 |

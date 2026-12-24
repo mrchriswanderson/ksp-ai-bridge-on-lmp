@@ -7,9 +7,9 @@ permalink: /careers/01/first-crewed-orbit/
 # Step 6: the first crewed orbit (Crew Orbiter 1)
 
 - **Flown:** Y1 D01 to Y1 D02, success: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in orbit and home safely
-- **Craft flown:** [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Orbiter-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight: the uncrewed proof Y1 D01 04:41 to Y1 D01 05:22, the crewed flight Y1 D01 05:48 to Y1 D02 00:29
+- **Flown by:** Jack G, in a live flight: the uncrewed proof Y1 D01 04:41 to Y1 D01 05:22, the crewed flight Y1 D01 05:49 to Y1 D02 00:29
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -65,8 +65,6 @@ What the runs taught: stage the parachutes near 8 km, not 15; the retrograde att
   <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
 
-Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Orbiter-1.craft) (save it as `Crew Orbiter 1.craft` in your save's `Ships/VAB` folder).
-
 ## What it takes to build it
 
 | | Crew Orbiter 1 |
@@ -86,7 +84,7 @@ Craft file: [Crew-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-O
 4. Separate the pod at Y1 D01 05:08, about 100 seconds before the air, then `ksp_attitude` retrograde.
 5. Entry: heat peak 445 °C (833 °F, 718 K), 59.8 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the battery (temperatures marked "from the percentage" are the logged percentage times the part's limit; the flight record keeps only the percentage, and the part is the one the flight's logs name as hottest); g 2.71 sampled. Parachutes staged at 8,105 m and 253 m/s; fully open 998 m above ground; touchdown **0.3 m/s**, 9 km west of the prediction. Recovered at Y1 D01 05:22.
 
-### The crewed flight, Y1 D01 05:48 to Y1 D02 00:29
+### The crewed flight, Y1 D01 05:49 to Y1 D02 00:29
 
 The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at Y1 D01 05:24 and recovered from the pad at Y1 D01 05:26: the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Margaret H needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at Y1 D01 05:48.
 

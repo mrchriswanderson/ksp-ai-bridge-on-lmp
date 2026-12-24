@@ -7,7 +7,7 @@ permalink: /careers/01/first-orbit/
 # Step 5: the first orbit (Orbiter 1), the lost Orbiter 2, and Science Orbiter 1
 
 - **Flown:** Y1 D01, partly: the first orbit reached and a science sounding flight recovered; Orbiter 2 was lost at touchdown
-- **Craft flown:** [Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-1-v1.craft); [Orbiter 2, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-2-v1.craft); [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Orbiter-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/); [Orbiter 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/); [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in a live flight, Y1 D01 02:26 to Y1 D01 05:47
 - **Before this:** [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)
@@ -127,8 +127,6 @@ Science went from 16.1 to 81.9 (+65.8). Funds K$326,579 to K$317,494 (the craft 
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-05-science-orbiter-1-vab-side.png" alt="Science Orbiter 1 in the Vehicle Assembly Building, seen from the side">
   <figcaption>Science Orbiter 1 in the Vehicle Assembly Building, side view.</figcaption>
 </figure>
-
-Craft files: [Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-1.craft) (save it as `Orbiter 1.craft` in your save's `Ships/VAB` folder); [Orbiter-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-2.craft) (save it as `Orbiter 2.craft` in your save's `Ships/VAB` folder); [Science-Orbiter-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Orbiter-1.craft) (save it as `Science Orbiter 1.craft` in your save's `Ships/VAB` folder).
 
 ### Program funds, from the server's record
 

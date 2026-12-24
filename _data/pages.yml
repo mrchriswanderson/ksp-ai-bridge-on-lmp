@@ -43,6 +43,9 @@
     - {url: /careers/01/crafts/test-hop-1/, title: "Test Hop 1", what: "Uncrewed hop craft flown three times for part-test contracts"}
     - {url: /careers/01/crafts/science-hop-1/, title: "Science Hop 1", what: "Uncrewed science hop on a Hammer booster, recovered"}
     - {url: /careers/01/crafts/td12-test-sounding/, title: "TD-12 Test Sounding", what: "Sounding flight that staged a TD-12 decoupler at 146 km"}
+    - {url: /careers/01/crafts/b3u4/, title: "B3U4", what: "Uncrewed twin of the crewed Mun lander, flown once"}
+    - {url: /careers/01/crafts/minmus-lander-probe-2/, title: "Minmus Lander Probe 2", what: "Uncrewed lander that made the first landing on Minmus"}
+    - {url: /careers/01/crafts/minmus-lander-probes-4-5/, title: "Minmus Lander Probes 4 and 5", what: "Two identical uncrewed landers on the Greater Flats and Highlands"}
     - {url: /careers/01/crafts/orbiter-1/, title: "Orbiter 1", what: "First craft of Career 1 in Kerbin orbit, still there"}
     - {url: /careers/01/crafts/orbiter-2/, title: "Orbiter 2", what: "Orbiter with a reaction wheel, lost at touchdown"}
     - {url: /careers/01/crafts/science-orbiter-1/, title: "Science Orbiter 1", what: "Sounding probe that carried three instruments to 265 km"}

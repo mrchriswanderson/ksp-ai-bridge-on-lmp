@@ -7,7 +7,7 @@ permalink: /careers/01/mun-lander-proof/
 # Step 12: the uncrewed Mun lander proof (B3U4)
 
 - **Flown:** partly: the whole profile flew (Mun landing, return and splashdown) and the craft was recovered, but the descent stage ran dry and was dropped at about 3 km
-- **Craft flown:** [B3U4, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/B3U4-v1.craft) (save it as `B3U4.craft` in your save's `Ships/VAB` folder), the uncrewed twin of the crewed lander B3C3 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** B3U4, v1, the uncrewed twin of the crewed lander B3C3 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Jack G, in a live flight; rolled out at Y1 D39 01:40 and recovered at Y1 D41 05:25
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) and [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
@@ -97,7 +97,7 @@ MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and 
 | 36,550 | Landing | Stopped 7 m from the aim and descended | Y1 D40 05:50 |
 | 36,639 | World first | Landing (Mun): K$31,200, 2 science, 5 reputation | Y1 D40 05:51 |
 | 36,644 | Program ended | Landed at -1.73, 130.2901, 3,660 m above sea level, 0 m from the aim; first ground contact was the return engine | Y1 D40 05:51 |
-| 36,656 | Program: `ksp_ascent` to 15 km | Lift-off from the Mun; one 10-times warp of 1 min 27 s | Y1 D40 05:51 |
+| 36,656 | Program: `ksp_ascent` to 15 km | Lift-off from the Mun | Y1 D40 05:51 |
 | 36,806 | Program ended | Orbit 15.6 by 14.0 km, inclination 1.73 degrees | Y1 D40 05:54 |
 | 36,813 | Program: execute maneuver node | Return node, 312.2 m/s, in 1,342 s | Y1 D40 05:54 |
 | 36,821 to 38,074 | Warp | 100 times, 21 min of Kerbin time | Y1 D40 05:54 to Y1 D41 00:15 |

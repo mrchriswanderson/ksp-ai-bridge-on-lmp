@@ -7,7 +7,7 @@ permalink: /careers/01/hammer-hop/
 # Step 2: the Hammer hop to space (this also does step 3)
 
 - **Flown:** Y1 D01, success: 80.1 km, back safely, 2 contracts completed
-- **Craft flown:** [Hammer Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Hammer Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in a live flight, Y1 D01 01:40 to Y1 D01 01:49
 - **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
@@ -80,8 +80,6 @@ What the runs taught:
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-1-vab-3q.png" alt="Hammer Hop 1 in the Vehicle Assembly Building, seen from the side and slightly above">
   <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
-
-Craft file: [Hammer-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-Hop-1.craft). Save it as `Hammer Hop 1.craft` in your save's `Ships/VAB` folder.
 
 ## What it takes to build it
 

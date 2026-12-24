@@ -7,7 +7,7 @@ permalink: /careers/01/test-hops/
 # Step 4: the uncrewed test hops (Test Hop 1, three flights, and Science Hop 1)
 
 - **Flown:** Y1 D01, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown
-- **Craft flown:** [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-1-v1.craft); [Science Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Hop-1-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/); [Science Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Jack G, in a live flight, Y1 D01 02:04 to Y1 D01 03:43
 - **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
@@ -93,8 +93,6 @@ What the runs taught:
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-science-hop-1-vab-3q.png" alt="Science Hop 1 in the Vehicle Assembly Building, seen from the side and slightly above">
   <figcaption>Science Hop 1, three-quarter view.</figcaption>
 </figure>
-
-Craft files: [Test-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-1.craft) (save it as `Test Hop 1.craft` in your save's `Ships/VAB` folder); [Science-Hop-1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Hop-1.craft) (save it as `Science Hop 1.craft` in your save's `Ships/VAB` folder).
 
 ## What it takes to build them
 

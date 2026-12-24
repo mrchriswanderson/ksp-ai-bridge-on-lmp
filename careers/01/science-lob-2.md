@@ -7,7 +7,7 @@ permalink: /careers/01/science-lob-2/
 # Step 11: Science Sounding 2
 
 - **Flown:** success: recovered at Y1 D13 05:03 with +58.6 science; 2 contracts completed
-- **Craft flown:** [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Margaret H, in a live flight; lift-off at Y1 D13 04:46 and recovery at Y1 D13 05:03
 - **Before this:** [Step 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
@@ -53,8 +53,6 @@ Earn new science from subjects no earlier flight had taken, and finish two part-
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-11-science-lob-2-vab-side.png" alt="Science Sounding 2 in the Vehicle Assembly Building, seen from the side">
   <figcaption>Science Sounding 2 in the Vehicle Assembly Building, side view.</figcaption>
 </figure>
-
-Craft file: [Science-Lob-2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2.craft) (save it as `Science Lob 2.craft` in your save's `Ships/VAB` folder). (The craft kept its first name in the save's files, from before we called these flights soundings.)
 
 ## What it takes to build it
 

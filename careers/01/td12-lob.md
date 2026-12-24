@@ -7,7 +7,7 @@ permalink: /careers/01/td12-lob/
 # Step 4b: the TD-12 test sounding
 
 - **Flown:** Y1 D05, success: contract completed, recovered
-- **Craft flown:** [TD-12 Test Sounding, v1](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob-v1.craft) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [TD-12 Test Sounding, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Jack G, in a live flight, Y1 D05 01:38 to Y1 D05 01:57
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) (the same sounding-flight profile)
@@ -36,8 +36,6 @@ Complete the contract **Test [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-vab-3q.png" alt="TD-12 Test Sounding in the Vehicle Assembly Building, seen from the side and slightly above">
   <figcaption>The same craft, three-quarter view.</figcaption>
 </figure>
-
-Craft file: [TD12-Lob.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob.craft) (save it as `TD12 Lob.craft` in your save's `Ships/VAB` folder). (The craft kept its first name in the save's files, from before we called these flights soundings.)
 
 ## What it takes to build it
 
