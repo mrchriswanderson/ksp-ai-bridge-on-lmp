@@ -4,17 +4,17 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D201 02:01.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D201 03:01.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D201 02:01. Nobody warped in the last hour, and nobody was on the career server. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D201 03:01. Nobody warped in the last hour, and nobody was on the career server. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Back at the Space Center; next flight being planned. Last flew the adjusted orbit of **Sat Probe 6** (Y1 D201 00:06) and accepted two new satellite contracts, one for Kerbin and one for Minmus; both need new probes | Kerbal Space Center |
-| Jack G | Back at the Space Center; next flight being planned. No career flight yet | Kerbal Space Center |
-| Don E, Junior Flight Director | The three-seat Mun lander **B5D2** (148.85 t, possible with Launch Pad 3) passed its climb in the simulator: 2,403 m/s in the descent stage in Kerbin orbit against a target of 2,250, and 1,257 m/s in the pod stage against 1,100. Next: the crew abort cases and a whole crewed Mun mission, with a Mun stone brought home for a contract | Simulator |
+| Margaret H | Preparing in the simulator two small part tests on one pad craft (a decoupler test at the launch site and one landed at Kerbin) and the two new satellite contracts, one for a keosynchronous orbit of Kerbin and one for a synchronous orbit of Minmus; both need new probes. Last flew the adjusted orbit of **Sat Probe 6** (Y1 D201 00:06) | Kerbal Space Center |
+| Jack G | Preparing in the simulator a flight to bring a Mun stone home for a contract, with the one-seat Mun lander [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) and [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), the corps' least-experienced pilot, on a first flight to a region of the Mun not yet visited. No career flight yet | Kerbal Space Center |
+| Don E, Junior Flight Director | The three-seat Mun lander **B5D2** (148.85 t, possible with Launch Pad 3) passed its climb in the simulator (2,403 m/s in the descent stage in Kerbin orbit against a target of 2,250, and 1,257 m/s in the pod stage against 1,100) and then its pad abort, with the crew g budget read at 2,212 of 51,000. Next: the climb aborts and a whole crewed Mun mission | Simulator |
 
 ## The astronauts now
 
@@ -70,7 +70,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 - **Launch Pad level 3 was bought** at Y1 D189 01:58 for K$282,000 (the highest level, with no mass limit), and three research nodes at the same moment, 160 science each: Specialized Construction, Advanced Electrics and Advanced Exploration (a bigger docking port, solar panels, the mobile science lab). Science fell from 543.29 to 63.29.
 - **Earlier:** the first crewed landing on Minmus, with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, recovered at Y1 D189 00:58 (see [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)); two astronauts hired at Y1 D189 00:59; the uncrewed proof B4J-UD, recovered at Y1 D166 02:56 (see [mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)).
 
-Program totals by the server's record at Y1 D201 02:01: funds K$2,228,693, science 84.3, reputation 476.7, unchanged since the new contracts were accepted at Y1 D201 00:07. At Y1 D201 00:01 they were funds K$2,098,944, science 84.3 and reputation 475.0.
+Program totals by the server's record at Y1 D201 03:01: funds K$2,228,693, science 84.3, reputation 476.7, unchanged since the new contracts were accepted at Y1 D201 00:07. At Y1 D201 00:01 they were funds K$2,098,944, science 84.3 and reputation 475.0.
 
 ## Decided (crew safety)
 
@@ -84,7 +84,7 @@ Program totals by the server's record at Y1 D201 02:01: funds K$2,228,693, scien
 
 ## Next
 
-- New probes for the two new satellite contracts; the three-seat Mun lander (B5D2) through its abort cases and a whole crewed Mun mission in the simulator, then its flights from the new Launch Pad 3.
+- The Mun stone flight with Matgel Kerman, the two part tests and the two new probes for the satellite contracts, each rehearsed in the simulator first; the three-seat Mun lander (B5D2) through its climb aborts and a whole crewed Mun mission in the simulator, then its flights from the new Launch Pad 3.
 - The research just bought (the bigger docking port, the mobile science lab) put to use.
 
 ## Open bugs found in the automated AI systems
