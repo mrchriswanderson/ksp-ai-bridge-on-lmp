@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D01 04:41"
 ---
 
-*Jack G flew [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) empty to orbit and home, proving the whole trip before a kerbal rode it.*
+*Senior Flight Director Jack G flew [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) empty to orbit and home, proving the whole trip before a kerbal rode it.*
 
 | | |
 | --- | --- |

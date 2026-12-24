@@ -4,7 +4,7 @@ title: "Valentina Kerman"
 permalink: /careers/01/kerbals/valentina-kerman/
 ---
 
-**Valentina Kerman** is a pilot, one of the four kerbals on the roster when Career 1 began, and the first kerbal in space in the career. Valentina Kerman flew [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) straight up to 80.1 km on Y1 D01, on a flight run by Margaret H, and came down by parachute at 5.6 m/s.
+**Valentina Kerman** is a pilot, one of the four kerbals on the roster when Career 1 began, and the first kerbal in space in the career. Valentina Kerman flew [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) straight up to 80.1 km on Y1 D01, on a flight run by Flight Director Margaret H, and came down by parachute at 5.6 m/s.
 
 | Valentina Kerman | |
 | --- | --- |

@@ -4,7 +4,7 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D121 02:29.** A short report, refreshed every hour while the run goes on: what Jack G, Margaret H and the reserve test pilot Don E are working on, what is next, and what is in the way.
+**Updated: Y1 D121 02:29.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what is next, and what is in the way.
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D121 02:29. In the last hour Jack G warped thirteen times, 59,396 s in all (about 2.7 Kerbin days), on the way to the Mun and back; Margaret H stayed off the server. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
@@ -14,7 +14,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest 
 | --- | --- | --- |
 | Margaret H | Launches **Sat Probe 8** next, for a satellite contract in a retrograde orbit of Minmus. The flight was rehearsed end to end in the simulator | Live flight, next |
 | Jack G | Writing the report on the return entry of the crewed Mun flight | Between flights |
-| Don E, the reserve test pilot | Idle | Simulator |
+| Don E, Junior Flight Director | Idle | Simulator |
 
 ## Just finished
 

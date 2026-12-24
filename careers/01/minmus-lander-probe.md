@@ -9,7 +9,7 @@ permalink: /careers/01/minmus-lander-probe/
 - **Flown:** Y1 D38 04:18, success: landed on Minmus 1 m from the chosen spot at 1.5 m/s, two readings sent, two first-time awards (Suborbit and Landing of Minmus), +K$63,800, +9 reputation
 - **Craft flown:** [Minmus Lander Probe 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Margaret H, in a live flight, Y1 D14 02:00 to Y1 D39 01:29; the flight itself: lift-off Y1 D14 02:00, landing Y1 D38 04:18
+- **Flown by:** Flight Director Margaret H, in a live flight, Y1 D14 02:00 to Y1 D39 01:29; the flight itself: lift-off Y1 D14 02:00, landing Y1 D38 04:18
 - **Before this:** [Step 11: the second science sounding](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 

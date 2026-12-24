@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D13 04:46"
 ---
 
-*Margaret H's [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) took four new readings and completed two part-test contracts on one flight.*
+*Flight Director Margaret H's [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) took four new readings and completed two part-test contracts on one flight.*
 
 | | |
 | --- | --- |

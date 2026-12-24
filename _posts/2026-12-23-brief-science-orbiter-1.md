@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D01 05:28"
 ---
 
-*Margaret H's [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) flew a sounding flight to 265 km and returned 65.8 new science.*
+*Flight Director Margaret H's [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) flew a sounding flight to 265 km and returned 65.8 new science.*
 
 | | |
 | --- | --- |

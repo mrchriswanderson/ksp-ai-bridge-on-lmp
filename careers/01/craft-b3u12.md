@@ -4,7 +4,7 @@ title: "B3U12"
 permalink: /careers/01/crafts/b3u12/
 ---
 
-**B3U12** was the uncrewed twin of the crewed Mun lander B3C6: a 60-part, multi-stage lander with a probe core in place of the crew, built to prove with no one aboard, after a redesign, the whole profile that a crewed lander will fly. Flown by Jack G in a live flight, rolled out on Y1 D109 01:54 and recovered on Y1 D114 04:27, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot on a 7.6 degree slope, stood on its legs with the descent stage still attached, lifted off to a low orbit, came home and splashed down at sea under parachutes. Every bar was met. (K$ is the Kerbal dollar.)
+**B3U12** was the uncrewed twin of the crewed Mun lander B3C6: a 60-part, multi-stage lander with a probe core in place of the crew, built to prove with no one aboard, after a redesign, the whole profile that a crewed lander will fly. Flown by Senior Flight Director Jack G in a live flight, rolled out on Y1 D109 01:54 and recovered on Y1 D114 04:27, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot on a 7.6 degree slope, stood on its legs with the descent stage still attached, lifted off to a low orbit, came home and splashed down at sea under parachutes. Every bar was met. (K$ is the Kerbal dollar.)
 
 | B3U12 | |
 | --- | --- |

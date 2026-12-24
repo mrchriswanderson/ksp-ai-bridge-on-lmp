@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D14 01:12"
 ---
 
-*Margaret H's Shield Sounding 1 splashed down a 1.875 m heat shield at 4.0 m/s and completed its contract.*
+*Flight Director Margaret H's Shield Sounding 1 splashed down a 1.875 m heat shield at 4.0 m/s and completed its contract.*
 
 | | |
 | --- | --- |

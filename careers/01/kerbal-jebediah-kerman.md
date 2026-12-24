@@ -4,7 +4,7 @@ title: "Jebediah Kerman"
 permalink: /careers/01/kerbals/jebediah-kerman/
 ---
 
-**Jebediah Kerman** is a pilot, one of the four kerbals on the roster when Career 1 began, and the first kerbal to fly in the career. Jebediah Kerman flew [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) to 9,841 meters on Y1 D01, and later the same day flew [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) on the first crewed orbit of the career. Both flights were flown by Jack G, and both ended with a safe landing and a recovered craft.
+**Jebediah Kerman** is a pilot, one of the four kerbals on the roster when Career 1 began, and the first kerbal to fly in the career. Jebediah Kerman flew [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) to 9,841 meters on Y1 D01, and later the same day flew [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) on the first crewed orbit of the career. Both flights were flown by Senior Flight Director Jack G, and both ended with a safe landing and a recovered craft.
 
 | Jebediah Kerman | |
 | --- | --- |

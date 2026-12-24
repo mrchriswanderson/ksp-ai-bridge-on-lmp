@@ -9,7 +9,7 @@ permalink: /careers/01/mun-lander-proof-b3u12/
 - **Flown:** yes, success: the whole profile flew (Mun landing on a 7.6 degree slope, lift-off, return and an aimed splashdown at sea) with every bar met, and the craft was recovered
 - **Craft flown:** [B3U12, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/), the uncrewed twin of the crewed lander B3C6 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight; rolled out at Y1 D109 01:54 and recovered at Y1 D114 04:27
+- **Flown by:** Senior Flight Director Jack G, in a live flight; rolled out at Y1 D109 01:54 and recovered at Y1 D114 04:27
 - **Before this:** [Step 12: the uncrewed Mun lander proof (B3U4)](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/), the first uncrewed proof, after which the lander was redesigned
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 

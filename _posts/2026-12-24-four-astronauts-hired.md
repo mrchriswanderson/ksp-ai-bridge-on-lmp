@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D118 02:56"
 ---
 
-**KERBAL SPACE CENTER, Y1 D118 (Career 1 News)** The program has hired four new astronauts, taking the corps from four to eight. Jack G signed them at [Y1 D118 02:56](/ksp-ai-bridge-on-lmp/careers/01/timeline/), seconds after the [Astronaut Complex](/ksp-ai-bridge-on-lmp/careers/01/buildings/) was raised to level 2.
+**KERBAL SPACE CENTER, Y1 D118 (Career 1 News)** The program has hired four new astronauts, taking the corps from four to eight. Senior Flight Director Jack G signed them at [Y1 D118 02:56](/ksp-ai-bridge-on-lmp/careers/01/timeline/), seconds after the [Astronaut Complex](/ksp-ai-bridge-on-lmp/careers/01/buildings/) was raised to level 2.
 
 The new recruits, in the order they were hired:
 

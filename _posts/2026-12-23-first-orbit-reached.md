@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D01 02:47"
 ---
 
-**KERBAL SPACE CENTER, Y1 D01 (Career 1 News)** [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), an uncrewed probe flown by Margaret H, reached orbit of [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at [Y1 D01 02:47](/ksp-ai-bridge-on-lmp/careers/01/timeline/), 264 seconds after launch.
+**KERBAL SPACE CENTER, Y1 D01 (Career 1 News)** [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), an uncrewed probe flown by Flight Director Margaret H, reached orbit of [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at [Y1 D01 02:47](/ksp-ai-bridge-on-lmp/careers/01/timeline/), 264 seconds after launch.
 
 The orbit measures 87.5 by 79.8 km, with 180 m/s of delta-v left. The "Orbit Kerbin!" contract completed on the spot and paid K$31,200. (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 

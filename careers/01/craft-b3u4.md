@@ -4,7 +4,7 @@ title: "B3U4"
 permalink: /careers/01/crafts/b3u4/
 ---
 
-**B3U4** was the uncrewed twin of the crewed Mun lander B3C3: a 36-part, multi-stage lander with a probe core in place of a pilot, built to prove with no one aboard the whole profile that a crewed lander will fly. Flown by Jack G in a live flight, rolled out on Y1 D39 01:40 and recovered on Y1 D41 05:25, it climbed to orbit, transferred to the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), captured, landed 0 m from the chosen spot, lifted off to a low orbit, came home and splashed down at sea under parachutes. It earned four first-time awards. The descent stage ran dry and was dropped at about 3 km, so the proof counts only for what it flew. (K$ is the Kerbal dollar.)
+**B3U4** was the uncrewed twin of the crewed Mun lander B3C3: a 36-part, multi-stage lander with a probe core in place of a pilot, built to prove with no one aboard the whole profile that a crewed lander will fly. Flown by Senior Flight Director Jack G in a live flight, rolled out on Y1 D39 01:40 and recovered on Y1 D41 05:25, it climbed to orbit, transferred to the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), captured, landed 0 m from the chosen spot, lifted off to a low orbit, came home and splashed down at sea under parachutes. It earned four first-time awards. The descent stage ran dry and was dropped at about 3 km, so the proof counts only for what it flew. (K$ is the Kerbal dollar.)
 
 | B3U4 | |
 | --- | --- |

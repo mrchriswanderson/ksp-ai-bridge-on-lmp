@@ -9,7 +9,7 @@ permalink: /careers/01/mun-lander-proof/
 - **Flown:** partly: the whole profile flew (Mun landing, return and splashdown) and the craft was recovered, but the descent stage ran dry and was dropped at about 3 km
 - **Craft flown:** [B3U4, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), the uncrewed twin of the crewed lander B3C3 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight; rolled out at Y1 D39 01:40 and recovered at Y1 D41 05:25
+- **Flown by:** Senior Flight Director Jack G, in a live flight; rolled out at Y1 D39 01:40 and recovered at Y1 D41 05:25
 - **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) and [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 

@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D01 02:20"
 ---
 
-*Jack G's second live flight of [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) completed two part-test contracts and the probe came home at 0.3 m/s.*
+*Senior Flight Director Jack G's second live flight of [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) completed two part-test contracts and the probe came home at 0.3 m/s.*
 
 | | |
 | --- | --- |

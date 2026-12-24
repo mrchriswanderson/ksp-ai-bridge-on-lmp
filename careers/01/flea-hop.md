@@ -9,7 +9,7 @@ permalink: /careers/01/flea-hop/
 - **Flown:** Y1 D01, success: recovered, 2 contracts completed
 - **Craft flown:** [Flea Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)
-- **Flown by:** Jack G, in a live flight, Y1 D01 01:00 to Y1 D01 01:11
+- **Flown by:** Senior Flight Director Jack G, in a live flight, Y1 D01 01:00 to Y1 D01 01:11
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 

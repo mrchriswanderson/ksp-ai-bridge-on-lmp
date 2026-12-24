@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D01 03:20"
 ---
 
-*Jack G's [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) took the first upper-atmosphere readings over the Grasslands and came home with 33.3 science.*
+*Senior Flight Director Jack G's [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) took the first upper-atmosphere readings over the Grasslands and came home with 33.3 science.*
 
 | | |
 | --- | --- |

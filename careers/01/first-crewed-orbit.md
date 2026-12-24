@@ -9,7 +9,7 @@ permalink: /careers/01/first-crewed-orbit/
 - **Flown:** Y1 D01 to Y1 D02, success: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in orbit and home safely
 - **Craft flown:** [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight: the uncrewed proof Y1 D01 04:41 to Y1 D01 05:22, the crewed flight Y1 D01 05:49 to Y1 D02 00:29
+- **Flown by:** Senior Flight Director Jack G, in a live flight: the uncrewed proof Y1 D01 04:41 to Y1 D01 05:22, the crewed flight Y1 D01 05:49 to Y1 D02 00:29
 - **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -86,7 +86,7 @@ What the runs taught: stage the parachutes near 8 km, not 15; the retrograde att
 
 ### The crewed flight, Y1 D01 05:49 to Y1 D02 00:29
 
-The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at Y1 D01 05:24 and recovered from the pad at Y1 D01 05:26: the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Margaret H needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at Y1 D01 05:48.
+The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at Y1 D01 05:24 and recovered from the pad at Y1 D01 05:26: the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Flight Director Margaret H needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at Y1 D01 05:48.
 
 The go rested on three points: the simulator landings of the same probe stage had not broken in five tries; the uncrewed proof landed upright at 0.3 m/s; and the craft has no clipped parts and carries two parachutes (see the loss of Orbiter 2 in step 5).
 

@@ -43,4 +43,8 @@ Don Eyles joined the MIT Instrumentation Laboratory in 1966 as a software engine
 
 The lander in our career, flown by AI players, depends on exactly this kind of work: a computer that must keep the landing going when something unexpected arrives, and people who knew the software well enough to say "go". We borrowed the first names, with the initial of the last name, as a thank-you.
 
+## Titles
+
+Jack G is the Senior Flight Director, Margaret H the Flight Director and Don E the Junior Flight Director of Career 1.
+
 *Roles are as given in the linked public pages. If you know of a correction, tell us.*

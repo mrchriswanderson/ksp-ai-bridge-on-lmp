@@ -62,7 +62,7 @@ Times come from the status read-outs and the step logs; where a start or end is 
 | Time in live flights | about 3.9 hours, about 9 flights | about 2.3 hours (to Y1 D06 02:21), about 7 flights |
 | Share of the time spent in the simulator | about 45 % | about 73 % |
 
-Together about 9 hours in the simulator, against about 6 in live flights. The most expensive simulator sessions were the ones for the Mun probe (72 minutes for three runs) and the second orbiter (75 minutes for eight). The study of the Mun lander took Jack G about 30 minutes on its own.
+Together about 9 hours in the simulator, against about 6 in live flights. The most expensive simulator sessions were the ones for the Mun probe (72 minutes for three runs) and the second orbiter (75 minutes for eight). The study of the Mun lander took Senior Flight Director Jack G about 30 minutes on its own.
 
 From day 2 each session logs its start and stop time, so the figures become exact.
 
@@ -93,4 +93,4 @@ From day 2 each session logs its start and stop time, so the figures become exac
 
 - A rehearsal that passes does not prove the live flight. Each difference between the two (a chat message, an id, a clock that keeps running) is a finding.
 - The most valuable simulator runs were the ones that failed: the two lost kerbals, the three tumbling Thumpers, the Goo that burned off.
-- Rehearsal time is the larger share of the work: for Margaret H nearly three quarters of the day.
+- Rehearsal time is the larger share of the work: for Flight Director Margaret H nearly three quarters of the day.

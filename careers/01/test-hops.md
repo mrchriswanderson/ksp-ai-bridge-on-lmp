@@ -9,7 +9,7 @@ permalink: /careers/01/test-hops/
 - **Flown:** Y1 D01, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown
 - **Craft flown:** [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/); [Science Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight, Y1 D01 02:04 to Y1 D01 03:43
+- **Flown by:** Senior Flight Director Jack G, in a live flight, Y1 D01 02:04 to Y1 D01 03:43
 - **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 

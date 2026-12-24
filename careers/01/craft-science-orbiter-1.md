@@ -4,7 +4,7 @@ title: "Science Orbiter 1"
 permalink: /careers/01/crafts/science-orbiter-1/
 ---
 
-**Science Orbiter 1** was an uncrewed sounding-flight probe of Career 1: a 30-part, two-stage vehicle built to carry three science instruments to 265 km above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) and bring them home by parachute. Flown by Margaret H on Y1 D01, it reached an apoapsis of 265.3 km, landed at 3.2 m/s about 1 km from its aim and was recovered. The readings it carried raised the program's science from 16.1 to 81.9 (+65.8).
+**Science Orbiter 1** was an uncrewed sounding-flight probe of Career 1: a 30-part, two-stage vehicle built to carry three science instruments to 265 km above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) and bring them home by parachute. Flown by Flight Director Margaret H on Y1 D01, it reached an apoapsis of 265.3 km, landed at 3.2 m/s about 1 km from its aim and was recovered. The readings it carried raised the program's science from 16.1 to 81.9 (+65.8).
 
 | Science Orbiter 1 | |
 | --- | --- |

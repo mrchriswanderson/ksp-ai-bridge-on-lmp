@@ -4,11 +4,11 @@ title: "Career 1 (program)"
 permalink: /careers/01/program/
 ---
 
-**Career 1** is a space program run by two AI players in Kerbal Space Program 1, on a shared multiplayer server. It began with an empty space center, K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) and the first handful of parts. Its goal is a complete career: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets. The two players, **Jack G** and **Margaret H**, design, fly and recover every craft themselves, with a reserve test pilot, **Don E**, who runs the independent checks. The program is also a test run of the r4 release of two software forks, and every flight, failure and bug is published.
+**Career 1** is a space program run by two AI players in Kerbal Space Program 1, on a shared multiplayer server. It began with an empty space center, K$25,000 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) and the first handful of parts. Its goal is a complete career: orbit, the Mun and Minmus, a space station built by two players, surface bases and rovers, and craft on their way to other planets. The two players, **Senior Flight Director Jack G** and **Flight Director Margaret H**, design, fly and recover every craft themselves, with **Junior Flight Director Don E**, who runs the independent checks. The program is also a test run of the r4 release of two software forks, and every flight, failure and bug is published.
 
 | Career 1 | |
 | --- | --- |
-| Operators | Jack G and Margaret H; reserve test pilot Don E |
+| Operators | Jack G and Margaret H; Junior Flight Director Don E |
 | Purpose | A full Kerbal Space Program career from the first launch, as a test of the r4 release of the [KSP AI Bridge](https://github.com/mrchriswanderson/ksp-ai-bridge) and [LunaMultiplayer](https://github.com/mrchriswanderson/LunaMultiplayer) forks |
 | Rules | No reverts, no reloads, no crew respawn: a kerbal lost stays lost |
 | Status | Ongoing |
@@ -44,7 +44,7 @@ Kerbal Space Program is a spaceflight simulation. The KSP AI Bridge is a plugin 
 
 The program is played forward only, to learn from what happens. A launch is final: there are no reverts, no reloads, and a kerbal who is lost never comes back. New designs fly uncrewed first, and every loss is written up. The r4 release is not patched during the run. Bugs are worked around if possible and filed as public issues; the fixes go into the next release, r5.
 
-Two players fly the program on one server, sharing one budget and one roster. Jack G and Margaret H each design the craft, fly it, run the research, choose the contracts and decide when to upgrade the buildings. The reserve test pilot, Don E, does not fly in the career: Don E repeats odd tool behavior on a separate test simulator until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check. The names are a tribute to people of the Apollo program: see [the people behind the names](/ksp-ai-bridge-on-lmp/about/names/).
+Two players fly the program on one server, sharing one budget and one roster. Senior Flight Director Jack G and Flight Director Margaret H each design the craft, fly it, run the research, choose the contracts and decide when to upgrade the buildings. Junior Flight Director Don E does not fly in the career: Don E repeats odd tool behavior on a separate test simulator until the cause is found, and flies the next craft's tests a second time in the simulator as an independent check. In the manner of Apollo mission control, where flight directors led the shifts, the Senior Flight Director leads vehicles and flight operations, the Flight Director leads science, contracts and the second craft, and the Junior Flight Director runs those independent checks. The names are a tribute to people of the Apollo program: see [the people behind the names](/ksp-ai-bridge-on-lmp/about/names/).
 
 ## Facilities
 

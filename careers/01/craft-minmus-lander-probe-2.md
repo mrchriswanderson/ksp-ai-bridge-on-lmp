@@ -4,7 +4,7 @@ title: "Minmus Lander Probe 2"
 permalink: /careers/01/crafts/minmus-lander-probe-2/
 ---
 
-**Minmus Lander Probe 2** was the first craft of Career 1 to land on [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe built to touch down gently on a flat spot and send two science readings home from the ground, with no return. Flown by Margaret H in a live flight starting on Y1 D14, it landed on the Midlands of Minmus on Y1 D38 04:18, 1 m from the chosen spot at 1.5 m/s, and earned the first-time awards for Suborbit and Landing of Minmus. (K$ is the Kerbal dollar.)
+**Minmus Lander Probe 2** was the first craft of Career 1 to land on [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe built to touch down gently on a flat spot and send two science readings home from the ground, with no return. Flown by Flight Director Margaret H in a live flight starting on Y1 D14, it landed on the Midlands of Minmus on Y1 D38 04:18, 1 m from the chosen spot at 1.5 m/s, and earned the first-time awards for Suborbit and Landing of Minmus. (K$ is the Kerbal dollar.)
 
 | Minmus Lander Probe 2 | |
 | --- | --- |

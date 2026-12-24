@@ -4,7 +4,7 @@ title: "Minmus Lander Probes 4 and 5"
 permalink: /careers/01/crafts/minmus-lander-probes-4-5/
 ---
 
-**Minmus Lander Probes 4 and 5** are one design flown twice: a 41-part, three-stage uncrewed Minmus lander, 19.77 metric tons and 20.5 m tall, built for the new Launch Pad level 2 and Vehicle Assembly Building level 2. Flown by Margaret H in two live flights, Probe 4 landed on the Greater Flats of Minmus on Y1 D63 03:00 and Probe 5 on the Highlands of Minmus on Y1 D88 02:14, each at 1.5 m/s and within 1 m of the aim, and each sent two readings home. Probe 4 was later found destroyed after a vessel switch (R4-393); Probe 5 stays on the Highlands. (K$ is the Kerbal dollar.)
+**Minmus Lander Probes 4 and 5** are one design flown twice: a 41-part, three-stage uncrewed Minmus lander, 19.77 metric tons and 20.5 m tall, built for the new Launch Pad level 2 and Vehicle Assembly Building level 2. Flown by Flight Director Margaret H in two live flights, Probe 4 landed on the Greater Flats of Minmus on Y1 D63 03:00 and Probe 5 on the Highlands of Minmus on Y1 D88 02:14, each at 1.5 m/s and within 1 m of the aim, and each sent two readings home. Probe 4 was later found destroyed after a vessel switch (R4-393); Probe 5 stays on the Highlands. (K$ is the Kerbal dollar.)
 
 | Minmus Lander Probes 4 and 5 | |
 | --- | --- |

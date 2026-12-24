@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D13 05:29"
 ---
 
-*Margaret H's Sounding Flight 1 climbed to 60 km, completed two contracts and recovered four new readings.*
+*Flight Director Margaret H's Sounding Flight 1 climbed to 60 km, completed two contracts and recovered four new readings.*
 
 | | |
 | --- | --- |

@@ -6,7 +6,7 @@ categories: brief
 kerbin_date: "Y1 D14 00:42"
 ---
 
-*Margaret H's Biome Sounding 2 flew a 265 km sounding flight and landed on the Highlands for 22.1 science.*
+*Flight Director Margaret H's Biome Sounding 2 flew a 265 km sounding flight and landed on the Highlands for 22.1 science.*
 
 | | |
 | --- | --- |

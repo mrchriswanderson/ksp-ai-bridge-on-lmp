@@ -6,7 +6,7 @@ categories: news
 kerbin_date: "Y1 D13 04:10"
 ---
 
-**KERBAL SPACE CENTER, Y1 D13 (Career 1 News)** [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), an uncrewed probe flown by Margaret H, is in a 25 km polar orbit of [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds). The capture burn finished at [Y1 D13 04:10](/ksp-ai-bridge-on-lmp/careers/01/timeline/), and science rose by 89.9.
+**KERBAL SPACE CENTER, Y1 D13 (Career 1 News)** [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), an uncrewed probe flown by Flight Director Margaret H, is in a 25 km polar orbit of [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds). The capture burn finished at [Y1 D13 04:10](/ksp-ai-bridge-on-lmp/careers/01/timeline/), and science rose by 89.9.
 
 The probe sent two sets of readings home, one from high above Minmus and one from the low orbit, and collected three first-time awards: the flyby, science and orbit of Minmus.
 

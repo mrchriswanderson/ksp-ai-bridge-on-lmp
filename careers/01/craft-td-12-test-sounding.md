@@ -4,7 +4,7 @@ title: "TD-12 Test Sounding"
 permalink: /careers/01/crafts/td12-test-sounding/
 ---
 
-**TD-12 Test Sounding** was an uncrewed, 30-part [sounding flight](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying) craft built to stage a [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) between 140 and 150 km on a sub-orbital path, for a contract. Flown by Jack G on Y1 D05, it staged the decoupler at 146 km, completed the contract, landed under a symmetric pair of parachutes at 3.2 m/s and was recovered. It reused a flight profile already proven in a live flight, with the decoupler under test placed as the probe's own decoupler.
+**TD-12 Test Sounding** was an uncrewed, 30-part [sounding flight](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#flying) craft built to stage a [TD-12 Decoupler](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) between 140 and 150 km on a sub-orbital path, for a contract. Flown by Senior Flight Director Jack G on Y1 D05, it staged the decoupler at 146 km, completed the contract, landed under a symmetric pair of parachutes at 3.2 m/s and was recovered. It reused a flight profile already proven in a live flight, with the decoupler under test placed as the probe's own decoupler.
 
 | TD-12 Test Sounding | |
 | --- | --- |

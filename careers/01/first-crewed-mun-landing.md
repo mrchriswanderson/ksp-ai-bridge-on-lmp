@@ -9,7 +9,7 @@ permalink: /careers/01/first-crewed-mun-landing/
 - **Flown:** yes, in a live flight: the whole profile flew (orbit, transfer, capture, landing, surface walk, flag, lift-off, return and splashdown) and the crew and craft were recovered
 - **Craft flown:** [B3C6, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed twin of the uncrewed lander B3U12, proved in [Step 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Flown by:** Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard; rolled out and lifted off at Y1 D118 03:02, splashed down at Y1 D121 02:28 and recovered at Y1 D121 02:29
+- **Flown by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard; rolled out and lifted off at Y1 D118 03:02, splashed down at Y1 D121 02:28 and recovered at Y1 D121 02:29
 - **Before this:** [Step 13: the second uncrewed Mun lander proof (B3U12)](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/)
 - **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
 
@@ -41,7 +41,7 @@ By the craft file the 59 parts are:
 | Two Rockomax X200-32 tanks, two RE-I5 "Skipper" engines, two adapters, a TD-25 decoupler | The first climb stages |
 | Four BACC "Thumper" boosters on radial decouplers, eight Basic Fins, ten truss pieces | The boosters and the structure around the stack |
 
-**Why this craft.** B3C6 is what the simulator and the uncrewed proof left standing. The uncrewed run had dropped its descent stage early because the fuel was split badly between the stages; B3C6 has a larger descent stage with the Terrier straight on the X200-16 tank (no adapter between them), and the batteries sit on the pod-stage tank. It has no probe core: the pod flies it. Jack G flew it uncrewed on the server first, as the twin B3U12 (the same stack plus a probe core), and every bar was met there before any crew flew. Before this flight, B3C6 passed six of six abort tests at the launch pad (three by Jack G, three by the reserve test pilot Don E) and aborts on the climb at 35 and 50 km, in the simulator, with a crew G budget under the bar of 51,000 each time (see below).
+**Why this craft.** B3C6 is what the simulator and the uncrewed proof left standing. The uncrewed run had dropped its descent stage early because the fuel was split badly between the stages; B3C6 has a larger descent stage with the Terrier straight on the X200-16 tank (no adapter between them), and the batteries sit on the pod-stage tank. It has no probe core: the pod flies it. Jack G flew it uncrewed on the server first, as the twin B3U12 (the same stack plus a probe core), and every bar was met there before any crew flew. Before this flight, B3C6 passed six of six abort tests at the launch pad (three by Jack G, three by Junior Flight Director Don E) and aborts on the climb at 35 and 50 km, in the simulator, with a crew G budget under the bar of 51,000 each time (see below).
 
 ## What it takes to build it
 
@@ -92,9 +92,9 @@ MET is in seconds after lift-off of B3C6. This flight ran 13 warps, one flight p
 | 610 | Program ended | Ascent finished: 79.9 by 78.5 km, inclination 0.1 degrees | Y1 D118 03:12 |
 | 624 | Program: execute maneuver node | Transfer node; per the workaround for R4-394 the node was set 5 min ahead and run with `execute_node warp=false` | Y1 D118 03:13 |
 | 1,019 | Program ended | Burn done: 857.5 m/s planned, 870.4 flown, residual 0.099 m/s | Y1 D118 03:19 |
-| 1,027 to 22,523 | Warp | 10,000 times on rails; the shared clock moved forward by 26,745 s of Kerbin time, to the Mun's sphere of influence | Y1 D118 03:19 to Y1 D119 04:45 |
+| 1,027 to 27,765 | Warp | 10,000 times on rails; the shared clock moved forward by 26,745 s of Kerbin time, to the Mun's sphere of influence | Y1 D118 03:19 to Y1 D119 04:45 |
 | 27,765 | Situation | Enters the Mun's sphere of influence | Y1 D119 04:45 |
-| 27,782 to 32,574 | Warp | 1,000 times; the shared clock moved forward by 5,294 s of Kerbin time | Y1 D119 04:45 to Y1 D120 00:14 |
+| 27,782 to 33,076 | Warp | 1,000 times; the shared clock moved forward by 5,294 s of Kerbin time | Y1 D119 04:45 to Y1 D120 00:14 |
 | 33,085 | Program: execute maneuver node | Capture node, retrograde | Y1 D120 00:14 |
 | 33,409 | Program ended | Capture done: 274.6 m/s, residual 0.019. Orbit 30.0 by 29.9 km, inclination 2.31 degrees | Y1 D120 00:19 |
 | 33,426 | Program: `ksp_land` 0.94, -30.36 | Landing program started | Y1 D120 00:19 |
@@ -114,7 +114,7 @@ MET is in seconds after lift-off of B3C6. This flight ran 13 warps, one flight p
 | 50,227 | Situation | Enters Kerbin's sphere of influence; path home | Y1 D120 04:59 |
 | 50,239 to 50,838 | Program: execute maneuver node | Aim burn, 2.25 m/s, to the sea corridor at 38.2 km periapsis | Y1 D120 05:00 to Y1 D120 05:10 |
 | 50,847 | Program: atmospheric landing | Landing program started | Y1 D120 05:10 |
-| 50,849 to 61,680 | Warp | 1,000 times; the shared clock moved forward by 11,348 s of Kerbin time | Y1 D120 05:10 to Y1 D121 02:19 |
+| 50,849 to 62,197 | Warp | 1,000 times; the shared clock moved forward by 11,348 s of Kerbin time | Y1 D120 05:10 to Y1 D121 02:19 |
 | 62,209 | Staging | The landing program dropped what is below the parachutes, stage 1 (10 parts) | Y1 D121 02:19 |
 | 62,234 to 62,304 | Warp | 3x physics warp into the atmosphere, 1 min 09 s of Kerbin time | Y1 D121 02:19 to Y1 D121 02:21 |
 | 62,234 | Entry | Entered the atmosphere at 2,978 m/s, one pass | Y1 D121 02:19 |

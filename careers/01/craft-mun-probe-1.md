@@ -4,7 +4,7 @@ title: "Mun Probe 1"
 permalink: /careers/01/crafts/mun-probe-1/
 ---
 
-**Mun Probe 1** was the uncrewed probe of Career 1 that flew past the Mun on a free return and came home to deliver two science readings taken in space high over the Mun. A 30-part, three-stage vehicle with a vacuum engine on its third stage, it was flown by Margaret H, launching on Y1 D02. It left [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), passed the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), returned to Kerbin's atmosphere, landed upright at 3.3 m/s about 28 km west of the prediction and was recovered.
+**Mun Probe 1** was the uncrewed probe of Career 1 that flew past the Mun on a free return and came home to deliver two science readings taken in space high over the Mun. A 30-part, three-stage vehicle with a vacuum engine on its third stage, it was flown by Flight Director Margaret H, launching on Y1 D02. It left [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), passed the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), returned to Kerbin's atmosphere, landed upright at 3.3 m/s about 28 km west of the prediction and was recovered.
 
 | Mun Probe 1 | |
 | --- | --- |
