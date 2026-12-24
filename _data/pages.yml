@@ -34,6 +34,11 @@
     - {url: /careers/01/minmus-lander-probe/, title: "Mission 17: the first Minmus landing", what: "An uncrewed probe lands on Minmus one meter from its chosen spot"}
     - {url: /careers/01/minmus-lander-probes-4-5/, title: "Mission 18: Minmus Lander Probes 4 and 5", what: "Two uncrewed Minmus landers on the Greater Flats and Highlands; one lost afterward"}
     - {url: /careers/01/first-crewed-minmus-landing/, title: "Mission 19: the first crewed Minmus landing (B4J-D)", what: "Three kerbals land on Minmus; Robal Kerman brings home a Green Sandstone"}
+    - {url: /careers/01/minmus-lander-probe-6/, title: "Mission 20: Minmus Lander Probe 6, the science landing", what: "An uncrewed lander on the Lesser Flats of Minmus, after a first craft broke apart on the pad"}
+    - {url: /careers/01/sat-probe-3/, title: "Mission 21: Sat Probe 3, a polar satellite", what: "An uncrewed satellite in a polar orbit of Kerbin, two contracts completed"}
+    - {url: /careers/01/sounding-flight-1/, title: "Mission 22: Sounding Flight 1", what: "A sounding flight to the edge of space, two contracts completed, recovered"}
+    - {url: /careers/01/shield-sounding-1/, title: "Mission 23: Shield Sounding 1", what: "A heat shield tested at a splashdown in the sea"}
+    - {url: /careers/01/first-docking/, title: "Mission 24: the first docking, Dock Target 1 and Dock Chaser 2", what: "Two uncrewed craft rendezvous and dock in orbit, after the first target broke apart on the pad"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}
