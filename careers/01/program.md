@@ -14,7 +14,7 @@ permalink: /careers/01/program/
 | Status | Ongoing |
 | Announced | Before the server started (Kerbin date not read yet) |
 | First flight | [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), Y1 D01 01:00 |
-| Live flights | 20 by Y1 D14 01:23 (3 crewed, 17 uncrewed) |
+| Roll-outs to the pad | 52 by Y1 D217 (every craft placed on the pad, from the server's record, including craft that broke apart there and the pad test) |
 | Craft lost | 1 uncrewed ([Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/)) |
 | Kerbals lost | None |
 | Launch site | Kerbal Space Center, Kerbin |

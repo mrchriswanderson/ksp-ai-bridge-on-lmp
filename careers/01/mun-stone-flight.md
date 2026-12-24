@@ -7,7 +7,7 @@ permalink: /careers/01/mun-stone-flight/
 # Mission 25: Matgel Kerman's first flight, the Mun stone
 
 - **Flown:** yes, in a live flight: orbit, transfer, capture, a landing in the Lowlands of the Mun (a region nobody had visited), a flag, a walk of 296 m to a Mun stone, lift-off, return and splashdown; the crew and craft were recovered
-- **Craft flown:** [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the one-seat Mun lander proven at [Missions 12 to 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), rolled out again (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the one-seat Mun lander proven at [Missions 13 and 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), rolled out again (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) aboard on a first flight; rolled out at Y1 D214 00:54, lifted off at Y1 D214 00:55, splashed down at Y1 D217 00:41 and recovered at Y1 D217 00:41
 - **Before this:** [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/)
