@@ -12,8 +12,8 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest 
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Waiting for the separate test session (see Next). Last flew the adjusted orbit of **Sat Probe 6** (Y1 D201 00:06) and accepted two new satellite contracts, one for Kerbin and one for Minmus; both need new probes | Out of the office |
-| Jack G | Waiting for the separate test session. No career flight | Out of the office |
+| Margaret H | Back at the Space Center; next flight being planned. Last flew the adjusted orbit of **Sat Probe 6** (Y1 D201 00:06) and accepted two new satellite contracts, one for Kerbin and one for Minmus; both need new probes | Kerbal Space Center |
+| Jack G | Back at the Space Center; next flight being planned. No career flight yet | Kerbal Space Center |
 | Don E, Junior Flight Director | The three-seat Mun lander **B5D2** (148.85 t, possible with Launch Pad 3) passed its climb in the simulator: 2,403 m/s in the descent stage in Kerbin orbit against a target of 2,250, and 1,257 m/s in the pod stage against 1,100. Next: the crew abort cases and a whole crewed Mun mission, with a Mun stone brought home for a contract | Simulator |
 
 ## The astronauts now
@@ -86,7 +86,6 @@ Program totals by the server's record at Y1 D201 02:01: funds K$2,228,693, scien
 
 - New probes for the two new satellite contracts; the three-seat Mun lander (B5D2) through its abort cases and a whole crewed Mun mission in the simulator, then its flights from the new Launch Pad 3.
 - The research just bought (the bigger docking port, the mobile science lab) put to use.
-- The career pauses while a separate test session runs: from about Y1 D201 02:53 for about three and a half Kerbin hours. No warp can happen in the pause, because both Flight Directors are away; the time shifts if the session's end shifts.
 
 ## Open bugs found in the automated AI systems
 
