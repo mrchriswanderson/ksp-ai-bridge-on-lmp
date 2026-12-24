@@ -10,10 +10,10 @@ permalink: /careers/01/kerbals/valentina-kerman/
 | --- | --- |
 | Role | Pilot |
 | Traits (read at Y1 D06 02:21) | Courage 0.55, stupidity 0.4; "badass" flag set; veteran |
-| Experience (read at Y1 D06 02:21) | Level 0, 1 experience (next level at 2) |
-| Flights | 1 |
+| Experience (as of Y1 D138 05:10) | Level 1 |
+| Flights | 2 |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, as of Y1 D06 02:21 |
+| Status | Available at the Space Center, as of Y1 D138 05:10 |
 
 ## Contents
 
@@ -39,12 +39,13 @@ Valentina Kerman was on the roster when Career 1 began, so there was no hire, no
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
 | 1: [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), [step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | Apex 80.1 km, above the 70 km line; back by parachute at about 5.6 m/s; 0.9 % of the pilot's g budget used | Y1 D01 01:40 to Y1 D01 01:49 |
+| 2: [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), [step 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/) | The second crewed Mun landing, flown by Senior Flight Director Jack G with Valentina Kerman aboard: landed in East Farside Crater on the far side of the Mun, 1 m from the aim at 1.5 m/s; jetpack descent, surface sample, EVA report and a flag; back by splashdown and recovered | Lift-off Y1 D135 05:08; landing Y1 D137 03:41; down and recovered Y1 D138 05:10 |
 
 The flight gave 1 experience point. The crew report, a thermometer scan and a Mystery Goo sample were taken at 77.7 km.
 
 ## Career
 
-Valentina Kerman's flight was the second of the career and the first above 70 km. It completed two contracts at once, "Escape the atmosphere!" and the Mk16 parachute haul, which also made the planned step 3 unnecessary. As of Y1 D06 02:21 Valentina Kerman is level 0 with 1 experience, and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table.
+Valentina Kerman's first flight was the second of the career and the first above 70 km. It completed two contracts at once, "Escape the atmosphere!" and the Mk16 parachute haul, which also made the planned step 3 unnecessary. Before the second landing, as of Y1 D06 02:21, Valentina Kerman was level 0 with 1 experience. On the second crewed Mun landing ([step 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)) Valentina Kerman landed B3C6 in East Farside Crater, on the far side of the Mun and a region not visited before, at Y1 D137 03:41, and planted the flag "Jack-G Farside Crater site"; after the flight Valentina Kerman is level 1 with 2 flights, and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table.
 
 ## Backstory (fiction)
 

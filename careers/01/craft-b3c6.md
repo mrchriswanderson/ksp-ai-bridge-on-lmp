@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/b3c6/
 | Crew | 1: Jebediah Kerman, pilot |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 2 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 |
-| Launch history | 1 live flight (Y1 D118); the abort tests and the surface-walk rehearsal were flown in the simulator, and the same stack with a probe core flew uncrewed as B3U12 |
+| Launch history | 2 live flights (Y1 D118 and Y1 D135); the abort tests and the surface-walk rehearsal were flown in the simulator, and the same stack with a probe core flew uncrewed as B3U12 |
 | Outcome | Whole profile flown: landing 1 m from the aim at 1.5 m/s, surface walk, flag, lift-off, return and splashdown; crew and craft recovered |
 | Flown in | [Step 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) |
 
@@ -100,7 +100,7 @@ The Astronaut Complex level 2 (K$75,000), Research and Development level 2 (K$45
 
 ## Fate
 
-Recovered after splashdown, with Jebediah Kerman. The crew and craft came home after the first crewed Mun landing and return. Jebediah Kerman afterward stood at level 1 with experience 7 of the 8 needed for level 2, available for another flight. The craft file is kept as the record of the design; the next lander gets a ladder.
+Recovered after splashdown, with Jebediah Kerman. The crew and craft came home after the first crewed Mun landing and return. Jebediah Kerman afterward stood at level 1 with experience 7 of the 8 needed for level 2, available for another flight. B3C6 flew a second time with Valentina Kerman aboard (step 15), landing in East Farside Crater at Y1 D137 03:41 and recovered at Y1 D138 05:10. The craft file is kept as the record of the design; the next lander gets a ladder.
 
 ## Versions
 

@@ -51,6 +51,10 @@ The moments that matter, each with its Earth time and its Kerbin date.
 | The first flag on the Mun | UTC 2026-12-24 01:18:33<br>PST 2026-12-23 17:18:33 | Y1 D120 00:55 |
 | B3C6 splashes down on Kerbin | UTC 2026-12-24 01:46:09<br>PST 2026-12-23 17:46:09 | Y1 D121 02:28 |
 | B3C6 recovered: Jebediah Kerman is home | UTC 2026-12-24 01:46:57<br>PST 2026-12-23 17:46:57 | Y1 D121 02:29 |
+| B3C6 lifts off for the second crewed Mun landing, flown by Jack G with Valentina Kerman | UTC 2026-12-24 04:51:53<br>PST 2026-12-23 20:51:53 | Y1 D135 05:08 |
+| B3C6 lands in East Farside Crater, on the far side of the Mun | UTC 2026-12-24 05:14:31<br>PST 2026-12-23 21:14:31 | Y1 D137 03:41 |
+| The flag contract "Plant flag on the Mun" is completed | UTC 2026-12-24 05:17:48<br>PST 2026-12-23 21:17:48 | Y1 D137 03:45 |
+| B3C6 recovered: Valentina Kerman is home | UTC 2026-12-24 05:38:09<br>PST 2026-12-23 21:38:09 | Y1 D138 05:10 |
 
 ## Converting Earth time to a Kerbin date
 
