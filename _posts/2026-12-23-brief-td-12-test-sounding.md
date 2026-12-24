@@ -10,7 +10,7 @@ kerbin_date: "Y1 D05 01:38"
 
 | | |
 | --- | --- |
-| Mission | Step 4b, test a TD-12 decoupler between 140 and 150 km on a sub-orbital path |
+| Mission | Mission 4b, test a TD-12 decoupler between 140 and 150 km on a sub-orbital path |
 | Craft | [TD-12 Test Sounding, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) |
 | Directed by | Jack G, live sounding flight |
 | Launched | [Y1 D05 01:38](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
@@ -35,4 +35,4 @@ kerbin_date: "Y1 D05 01:38"
 
 **Next**: a Thumper test contract needs a craft of its own.
 
-*Related:* [Step 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

@@ -4,35 +4,35 @@ title: "The craft list"
 permalink: /careers/01/crafts/
 ---
 
-Every craft flown in Career 1, with the version that flew and the step that flew it. A craft file can be loaded in the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building): save it in your save's `Ships/VAB` folder under the name shown in the last column.
+Every craft flown in Career 1, with the version that flew and the mission that flew it. A craft file can be loaded in the [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building): save it in your save's `Ships/VAB` folder under the name shown in the last column.
 
-**Versions.** Each craft file carries a version. The first design that flew is **v1** and stays exactly as flown. If a design is changed, the changed craft is saved as **v2** with its own file and its own flight, and the step page names the version that flew. Nothing is overwritten, so a page always points to the craft as it was on that flight.
+**Versions.** Each craft file carries a version. The first design that flew is **v1** and stays exactly as flown. If a design is changed, the changed craft is saved as **v2** with its own file and its own flight, and the mission page names the version that flew. Nothing is overwritten, so a page always points to the craft as it was on that flight.
 
 The craft file for each craft is on its article page.
 
 | Craft | Version | Flown in | Save it as |
 | --- | --- | --- | --- |
-| [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) | v1 | [Step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | `Flea Hop 1.craft` |
-| [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) | v1 | [Steps 2 and 3](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | `Hammer Hop 1.craft` |
-| [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) | v1 | [Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) | `Test Hop 1.craft` |
-| [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) | v1 | [Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) | `Science Hop 1.craft` |
-| [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) | v1 | [Step 4b](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) | `TD12 Lob.craft` |
-| [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | v1 | [Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | `Orbiter 1.craft` |
-| [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/) | v1 | [Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | `Orbiter 2.craft` |
-| [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) | v1 | [Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | `Science Orbiter 1.craft` |
-| [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) | v1 | [Step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | `Crew Orbiter 1.craft` |
-| [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/) | v1 | [Step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) | `Mun Probe 1.craft` |
-| [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | v1 | [Step 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) | `Mun Orbiter A.craft` |
-| [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | v1 | [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) | `Minmus Orbiter M3.craft` |
-| [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) | v1 | [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | `Science Lob 2.craft` |
-| [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | v1 | [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | `B3U4.craft` |
-| [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | v1 | [Step 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) | `B3U12.craft` |
-| [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | v1 | [Step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) | `B3C6.craft` |
-| [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | v1 | [Step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | `B4J-UD.craft` |
-| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v1 | [Step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | `B4J-D.craft` |
-| [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | v1 | [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
-| [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 4.craft` |
-| [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 5.craft` |
+| [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) | v1 | [Mission 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | `Flea Hop 1.craft` |
+| [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) | v1 | [Missions 2 and 3](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | `Hammer Hop 1.craft` |
+| [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) | v1 | [Mission 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) | `Test Hop 1.craft` |
+| [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) | v1 | [Mission 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) | `Science Hop 1.craft` |
+| [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/) | v1 | [Mission 4b](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) | `TD12 Lob.craft` |
+| [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | v1 | [Mission 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | `Orbiter 1.craft` |
+| [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/) | v1 | [Mission 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | `Orbiter 2.craft` |
+| [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) | v1 | [Mission 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | `Science Orbiter 1.craft` |
+| [Crew Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) | v1 | [Mission 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | `Crew Orbiter 1.craft` |
+| [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/) | v1 | [Mission 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) | `Mun Probe 1.craft` |
+| [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | v1 | [Mission 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) | `Mun Orbiter A.craft` |
+| [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | v1 | [Mission 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) | `Minmus Orbiter M3.craft` |
+| [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) | v1 | [Mission 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | `Science Lob 2.craft` |
+| [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | v1 | [Mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | `B3U4.craft` |
+| [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | v1 | [Mission 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) | `B3U12.craft` |
+| [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | v1 | [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) | `B3C6.craft` |
+| [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | v1 | [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | `B4J-UD.craft` |
+| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v1 | [Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | `B4J-D.craft` |
+| [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | v1 | [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
+| [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 4.craft` |
+| [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 5.craft` |
 
 ## Fate of each craft
 

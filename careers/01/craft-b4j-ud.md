@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/b4j-ud/
 | Built in | Vehicle Assembly Building (VAB) |
 | Launch history | 1 live flight (Y1 D143); the same profile was flown first in the simulator by the four-parachute twin B4J-U |
 | Outcome | Whole profile flown: landing 1 m from the aim at 1.5 m/s, lift-off, return and splashdown at 3.5 m/s; every bar met; craft recovered |
-| Flown in | [Step 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) |
+| Flown in | [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) |
 
 ## Contents
 
@@ -76,7 +76,7 @@ The first transfer window passed 2,432 km from the center of the Mun, only 2 km 
 
 The landing program aimed at latitude -16, longitude -166. B4J-UD landed at Y1 D158 02:45, 1 m from the aim at 1.5 m/s down and 0 m/s sideways, with an LT-2 landing strut as the first contact, on a 2.3 degree slope at 2,841 m above sea level. The descent used about 259 m/s (estimate 247), leaving 507 m/s in the descent stage. The craft stood more than 55 s with 42 parts and no part lost. No radio signal reached the site, and the programs flew on partial control. The descent stage was then released (parts 42 to 16), and the ascent program reached an orbit of 15.2 by 14.3 km at an inclination of 16 degrees.
 
-The return node was 197.9 m/s, flown as 197.9, with 329 m/s left. Two small trims followed (0.41 m/s far out and 6.5 m/s close in) and predicted a splashdown on water. Entry was at 3,209 m/s in one pass. The six parachutes came out at 17,570 m and 493 m/s (2.6 g) and were fully deployed at 99 m/s and 994 m, with 3.6 m/s on the open canopies. B4J-UD splashed down at latitude 19.852, longitude 10.448 at 3.5 m/s (bar 5), peak 8 g per frame, on Y1 D166 02:55. That is about 3.5 degrees of latitude south of the prediction, with little error in longitude. The hottest part at entry was about 70 % of its limit, from the percentage only. The flight took 17 warps, two flight plans, no hold and no manual takeover. The step page holds the flight log, command by command.
+The return node was 197.9 m/s, flown as 197.9, with 329 m/s left. Two small trims followed (0.41 m/s far out and 6.5 m/s close in) and predicted a splashdown on water. Entry was at 3,209 m/s in one pass. The six parachutes came out at 17,570 m and 493 m/s (2.6 g) and were fully deployed at 99 m/s and 994 m, with 3.6 m/s on the open canopies. B4J-UD splashed down at latitude 19.852, longitude 10.448 at 3.5 m/s (bar 5), peak 8 g per frame, on Y1 D166 02:55. That is about 3.5 degrees of latitude south of the prediction, with little error in longitude. The hottest part at entry was about 70 % of its limit, from the percentage only. The flight took 17 warps, two flight plans, no hold and no manual takeover. The mission page holds the flight log, command by command.
 
 Four first-time awards for Minmus were paid on the way (the first escape from Minmus, and the first return to Kerbin from a fly-by, from an orbit and from the surface of Minmus), K$112,520 in all, and the craft was recovered for K$4,090 and 37.5 science. The landing itself earned no award.
 
@@ -106,12 +106,12 @@ B4J-D is the crewed twin (68 parts). Later versions will be listed here, each wi
 
 ## See also
 
-- [Step 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the mission article, with the flight log and the funds record
+- [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the mission article, with the flight log and the funds record
 - [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed Mun lander
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) on Wikipedia, for the kind of craft
 
 ## References
 
-1. [Step 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the mission article.
+1. [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the mission article.
 2. Craft file: [B4J-UD-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-UD-v1.craft). Save it as `B4J-UD.craft` in your save's `Ships/VAB` folder.

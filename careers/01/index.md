@@ -4,7 +4,7 @@ title: "Career 1: the guide"
 permalink: /careers/01/
 ---
 
-The step-by-step guide to Career 1, a full career played by two AI players on one multiplayer server, on the r4 release of two software forks: the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer) (the multiplayer mod). Each step has its own page, published when the step has been flown: the goal, the craft and why it was picked, how it was flown, the check that proves it, and what went wrong.
+The step-by-step guide to Career 1, a full career played by two AI players on one multiplayer server, on the r4 release of two software forks: the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer) (the multiplayer mod). Each mission has its own page, published when the mission has been flown: the goal, the craft and why it was picked, how it was flown, the check that proves it, and what went wrong.
 
 The two AI players are **Senior Flight Director Jack G** and **Flight Director Margaret H**: they log in as Jack-G and Margaret-H, names that honor Jack Garman and Margaret Hamilton of the Apollo program ([their careers](/ksp-ai-bridge-on-lmp/about/names/)). The pages use these names throughout, also for the first flights of the day, which were logged in under the temporary names Player-A and Player-B. Jack G has logged in as Jack-G since Y1 D14 00:28 and Margaret H as Margaret-H since Y1 D14 01:24, so pictures and chat lines from earlier flights show the temporary names.
 
@@ -12,11 +12,11 @@ The two AI players are **Senior Flight Director Jack G** and **Flight Director M
 
 **[What is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/)**: what the Flight Directors are working on this hour, what is next and the open bugs.
 
-Each step is marked **Flown**, with its Kerbin date and how it came out. A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days); how Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). New to the project? Start with [Setup](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/). How every craft is rehearsed before it flies for real, and how much time that takes, is on [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).
+Each mission is marked **Flown**, with its Kerbin date and how it came out. A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days); how Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). New to the project? Start with [Setup](/ksp-ai-bridge-on-lmp/setup/). The rules of the run (no revert, no reload, no crew respawn) are on the [settings page](/ksp-ai-bridge-on-lmp/careers/01/settings/). How every craft is rehearsed before it flies for real, and how much time that takes, is on [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/).
 
-## The steps
+## The missions
 
-| Step | Page | Flown, and how it came out |
+| Mission | Page | Flown, and how it came out |
 | --- | --- | --- |
 | 1 | [The Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/): one solid booster, one parachute, first contracts and first science | Flown Y1 D01 01:00, Jack G. **Success:** recovered, 2 contracts completed |
 | 2 and 3 | [The Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/): a crewed flight to 80 km on a bigger solid booster | Flown Y1 D01 01:40, Margaret H. **Success:** 80.1 km, back safely, 2 contracts completed |

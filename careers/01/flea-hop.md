@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Career 1, step 1: the Flea hop"
+title: "Career 1, mission 1: the Flea hop"
 permalink: /careers/01/flea-hop/
 ---
 
-# Step 1: the Flea hop
+# Mission 1: the Flea hop
 
 - **Flown:** Y1 D01, success: recovered, 2 contracts completed
 - **Craft flown:** [Flea Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) (the plugin with the tools an AI assistant uses to play Kerbal Space Program) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release) (the multiplayer mod; release 0.30.0r4)
 - **Directed by:** Senior Flight Director Jack G, in a live flight, Y1 D01 01:00 to Y1 D01 01:11
 - **Before this:** [Career 1 settings](/ksp-ai-bridge-on-lmp/careers/01/settings/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
@@ -133,7 +133,7 @@ Read from the flight data, after the recovery:
 | Experiments run | Crew Report and Goo on the pad; Goo in flight over Kerbin; Goo landed at the Shores |
 | Contracts | "Launch our first vessel!" and "Gather scientific data from Kerbin." both Completed. Their payments: K$2,080, 1 reputation, 1 science for the first; K$4,160, 2 reputation, 1 science for the second |
 | Program totals: funds, science and reputation | before the flight K$28,360 / 0 / 0; after recovery K$109,644 / 29.5 / 19 |
-| New contracts | "Escape the atmosphere!" (advance K$11,200; completed pays K$64,000 in all, 8 science, 16 reputation) and "Orbit Kerbin!" (advance K$16,800; K$96,000, 12 science, 20 reputation), accepted at the end of the step (2 of the 2 active slots) |
+| New contracts | "Escape the atmosphere!" (advance K$11,200; completed pays K$64,000 in all, 8 science, 16 reputation) and "Orbit Kerbin!" (advance K$16,800; K$96,000, 12 science, 20 reputation), accepted at the end of the mission (2 of the 2 active slots) |
 
 The funds rose by K$81,284 between the join and the recovery (the two new contracts' advances, K$11,200 and K$16,800, came later: K$109,644 to K$137,644). The server's record keeps a line for every change, with its reason. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
@@ -167,7 +167,7 @@ What the practice flights taught us:
 
 ## Anomalies in the live flight, and lessons learned
 
-No rule was broken and no bug turned up in this step. One thing cost time:
+No rule was broken and no bug turned up in this mission. One thing cost time:
 
 - **Descent time:** the descent took 10 minutes, because the server does not let a player skip it. We now plan hops of this size around that.
 

@@ -10,7 +10,7 @@ kerbin_date: "Y1 D01 02:20"
 
 | | |
 | --- | --- |
-| Mission | Step 4, the uncrewed test hops (flight 2 of 3) |
+| Mission | Mission 4, the uncrewed test hops (flight 2 of 3) |
 | Craft | [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/) |
 | Directed by | Jack G, live flight |
 | Launched | [Y1 D01 02:20](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
@@ -34,4 +34,4 @@ kerbin_date: "Y1 D01 02:20"
 
 **Next**: flight 3 flew at Y1 D01 02:48 for the drogue contract.
 
-*Related:* [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

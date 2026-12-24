@@ -1,23 +1,23 @@
 ---
 layout: page
-title: "Career 1, step 4: the uncrewed test hops"
+title: "Career 1, mission 4: the uncrewed test hops"
 permalink: /careers/01/test-hops/
 ---
 
-# Step 4: the uncrewed test hops (Test Hop 1, three flights, and Science Hop 1)
+# Mission 4: the uncrewed test hops (Test Hop 1, three flights, and Science Hop 1)
 
 - **Flown:** Y1 D01, partly: flight 1 missed its tests; flights 2 and 3 and the science hop completed three contracts; the Flea haul was not flown
 - **Craft flown:** [Test Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/); [Science Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight, Y1 D01 02:04 to Y1 D01 03:43
-- **Before this:** [Step 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 2: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
-Earn funds and science with no crew at risk. With the first probe core researched (the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), from Basic Science), the career can fly uncrewed. This step uses a single throw-away rocket stack, built from the parts the career has, to complete **part-test contracts**: contracts that pay when a named part is used in a named situation.
+Earn funds and science with no crew at risk. With the first probe core researched (the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), from Basic Science), the career can fly uncrewed. This mission uses a single throw-away rocket stack, built from the parts the career has, to complete **part-test contracts**: contracts that pay when a named part is used in a named situation.
 
 | Contract | What it asks | Pays on completion |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Earn funds and science with no crew at risk. With the first probe core researche
 | Test [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) Radial-Mount Parachute in flight over Kerbin | Stage the radial parachute at 8 to 11 km, at 180 to 270 m/s | K$28,125, 8 reputation, 4 science |
 | Test [Mk12-R](https://wiki.kerbalspaceprogram.com/wiki/Mk12-R_Radial-Mount_Drogue_Chute) Radial-Mount Drogue Chute in flight over Kerbin | Stage the drogue at 2,000 to 10,000 m, at 240 to 410 m/s | K$22,500, 6 reputation, 3 science |
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The step also carries science for the recovery, and ends with a second craft, [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), that carries a science instrument.
+(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The mission also carries science for the recovery, and ends with a second craft, [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), that carries a science instrument.
 
 It is done when the probe is recovered and the three part-test contracts in the table (the Hammer, the Mk2-R radial parachute and the Mk12-R drogue) read "Completed".
 
@@ -212,7 +212,7 @@ A third contract, "Conduct temperature surveys of Kerbin near Kerman's Dust" (th
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this mission's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
@@ -230,11 +230,11 @@ Every change of funds the server recorded for this step's flights, in order. The
 | Contract advance (the temperature survey, accepted and held) | +K$29,706 | Y1 D01 03:19 |
 | Rolling the craft out to the pad | -K$5,913 | Y1 D01 03:19 |
 | Recovering the craft | +K$3,867 | Y1 D01 03:43 |
-| **Net for the step** | **+K$113,502** | |
+| **Net for the mission** | **+K$113,502** | |
 
 ## What we learned in the simulator
 
-- **The Flea haul cannot be flown with this stack.** The practice runs showed that the stack tumbles whenever the top Hammer burns with the Flea group on it, so the haul was not flown in a live flight either. It is held until a launcher can steer (a reaction wheel, researched at the end of this step).
+- **The Flea haul cannot be flown with this stack.** The practice runs showed that the stack tumbles whenever the top Hammer burns with the Flea group on it, so the haul was not flown in a live flight either. It is held until a launcher can steer (a reaction wheel, researched at the end of this mission).
 - **A thin margin in the first design.** The run-7 staging was 6 m/s under the limit, so we staged the live flights at a height that leaves room.
 - **Staging is locked for 0.56 seconds** after each staging: a second call is refused with "Staging is locked right now". This is a rule of the flight software, not a fault, and we now keep calls at least one second apart.
 

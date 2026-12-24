@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Step 14: the first crewed Mun landing (B3C6)"
+title: "Mission 14: the first crewed Mun landing (B3C6)"
 permalink: /careers/01/first-crewed-mun-landing/
 ---
 
-# Step 14: the first crewed Mun landing (B3C6)
+# Mission 14: the first crewed Mun landing (B3C6)
 
 - **Flown:** yes, in a live flight: the whole profile flew (orbit, transfer, capture, landing, surface walk, flag, lift-off, return and splashdown) and the crew and craft were recovered
-- **Craft flown:** [B3C6, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed twin of the uncrewed lander B3U12, proved in [Step 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [B3C6, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed twin of the uncrewed lander B3U12, proved in [Mission 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard; rolled out and lifted off at Y1 D118 03:02, splashed down at Y1 D121 02:28 and recovered at Y1 D121 02:29
-- **Before this:** [Step 13: the second uncrewed Mun lander proof (B3U12)](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 13: the second uncrewed Mun lander proof (B3U12)](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). This flight took 2 Kerbin days and 23 hours, from lift-off to splashdown. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
@@ -27,7 +27,7 @@ Jack G chose the landing spot at latitude 0.94, longitude -30.36, where the terr
 
 ## The vehicle, and why
 
-**B3C6** (59 parts, 91.87 metric tons, K$37,401 paid at roll-out; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.74) is the crewed twin of B3U12, the uncrewed lander proved in Step 13. The design was reworked after the first uncrewed proof (B3U4, Step 12) so that the landing stays on its legs with the descent stage attached. On the server it was checked part for part against the design that had been tested in the simulator: same 59 parts, names, counts, stage numbers, escape-system thrust, parachute and decoupler settings and action groups.
+**B3C6** (59 parts, 91.87 metric tons, K$37,401 paid at roll-out; lift-off [thrust-to-weight](https://wiki.kerbalspaceprogram.com/wiki/Thrust-to-weight_ratio) 1.74) is the crewed twin of B3U12, the uncrewed lander proved in Mission 13. The design was reworked after the first uncrewed proof (B3U4, Mission 12) so that the landing stays on its legs with the descent stage attached. On the server it was checked part for part against the design that had been tested in the simulator: same 59 parts, names, counts, stage numbers, escape-system thrust, parachute and decoupler settings and action groups.
 
 By the craft file the 59 parts are:
 
@@ -171,7 +171,7 @@ The same profile was flown first in the simulator, and the rehearsal found what 
 - **The transfer needed a workaround.** Every maneuver node ran with an explicit warp to about 5 min before it and then `execute_node warp=false`, as the workaround for R4-394.
 - **Surface science offer after the flight.** The offers "Science data from surface of the Mun" and "Bring Green Sandstone back" appeared on the board only after the flight, so no award was lost; the flight completed none of the offers that were open before it.
 - **Warp turns and alarms worked for Jack G.** The shared clock named Jack G in each warp turn and in the burn alarm set before every burn.
-- No new numbered issue was filed for this step in the records read.
+- No new numbered issue was filed for this mission in the records read.
 
 **What comes next:** Jebediah Kerman needs 1 more experience for level 2; the four new astronauts have not flown; the next lander gets a ladder.
 

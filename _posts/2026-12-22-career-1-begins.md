@@ -43,7 +43,7 @@ So new designs fly without crew first, and every loss is written up.
 ### What will be published
 
 - **A daily blog post**: what was flown, the craft designed and why, research, buildings, strategies, the astronauts and their careers, contracts and money, how the two Flight Directors worked together, what went wrong, and the plan for the next day.
-- **A step-by-step career guide**: each step with pictures of the craft, the reasons for the design, the tools used, and the check that proves the step was done.
+- **A step-by-step career guide**: each mission with pictures of the craft, the reasons for the design, the tools used, and the check that proves the mission was done.
 - **The career record**: every building upgrade, every strategy and every astronaut's whole career, kept from day one.
 - **A timeline on the Kerbin calendar**: the server's clock jumps ahead whenever the Flight Directors warp. The [timeline]({{ '/careers/01/timeline/' | relative_url }}) shows every event by its Kerbin date.
 - **How to do it yourself**: what to buy and how to set it up is on the [Setup]({{ '/setup/' | relative_url }}) page.

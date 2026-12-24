@@ -1,23 +1,23 @@
 ---
 layout: page
-title: "Career 1, step 10: the first Mun orbiter"
+title: "Career 1, mission 10: the first Mun orbiter"
 permalink: /careers/01/mun-orbiter/
 ---
 
-# Step 10: the first Mun orbiter (Mun Orbiter A)
+# Mission 10: the first Mun orbiter (Mun Orbiter A)
 
 - **Flown:** success: in orbit of the Mun, contract completed
 - **Craft flown:** [Mun Orbiter A, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight; lift-off at Y1 D05 02:05 and the last read-out at Y1 D06 02:22
-- **Before this:** [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
-Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of [step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/). (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The orbiter stays at the Mun: it is not meant to come back.
+Put an uncrewed probe into a low [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) around the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) (both ends of the orbit under 60 km) and send its science home. The contract is **Science data from space around the Mun** (advance K$19,125; K$70,550 in all with 3 science and 5.5 reputation), which appeared right after the [flyby](https://en.wikipedia.org/wiki/Flyby_%28spaceflight%29) of [mission 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/). (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) The orbiter stays at the Mun: it is not meant to come back.
 
 It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/buildings/): the [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) at level 1 is enough.
 
@@ -33,7 +33,7 @@ It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/
 | 4 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries, on the Terrier tank | 410 units of electric charge: the radio is the hungry part |
 | [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler, 2 x FL-T400, LV-T45 Swivel | The second stage |
 | TD-12 decoupler, BACC Thumper (limited to 85 %) | The first stage |
-| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | Stability, as in step 9 |
+| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | Stability, as in mission 9 |
 
 **Why this craft.** [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/)'s ascent used about 4,010 m/s and left 1,139 m/s in orbit. This craft has about 1,950 m/s in orbit. A Mun orbit needs the transfer (857 m/s), a correction (about 25) and the capture (about 300): about 1,180 m/s, with about 770 m/s of margin. All the parts were already in hand.
 
@@ -119,14 +119,14 @@ After the sends, the Science Jr. and the Goo are "inoperable (needs a scientist 
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this mission's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Rolling the craft out to the pad | -K$14,360 | Y1 D05 02:05 |
 | First-time award (orbit of the Mun) | +K$24,960 | Y1 D06 02:19 |
 | Contract reward (Science data from space around the Mun; its advance of K$19,125 was paid at Y1 D05 01:37, when the contract was accepted) | +K$51,425 | Y1 D06 02:19 |
-| **Net for the step** | **+K$62,025** | |
+| **Net for the mission** | **+K$62,025** | |
 
 ## What we learned in the simulator
 
@@ -139,7 +139,7 @@ The simulator run and the battery test are described above. They showed that the
 - **The transfer made two nodes**, and the plane correction was fixed with `ksp_plan` `correct` after the burn.
 - **2.0 science unexplained** in the totals.
 - **Pictures:** only the pad and the orbiter, no map view and no set with the panel hidden.
-- No new numbered issue came from this step.
+- No new numbered issue came from this mission.
 
 **What comes next:** the Mun lander, and the 315 science for its four research nodes (Landing 90, General Construction 45, Heavy Rocketry 90, Fuel Systems 90); with 185 science, 130 are missing.
 

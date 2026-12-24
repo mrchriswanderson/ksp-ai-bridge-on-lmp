@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/minmus-lander-probes-4-5/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 (41 parts of 255; 4.1 m by 20.5 m of 28 m by 36 m) |
 | Launch history | 2 live flights (Probe 4 on Y1 D41, Probe 5 on Y1 D63), simulator climbs and a full Minmus trip |
 | Outcome | Probe 4: Greater Flats, 0 m from the aim, 255 m/s left, two readings sent (+63.8 science). Probe 5: Highlands, 1 m from the aim, 5.1 degree slope, 272 m/s left, two readings sent (+63.7 science) |
-| Flown in | [Step 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) |
+| Flown in | [Mission 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-18-minmus-lander-probe-4-vab-side.png" alt="Minmus Lander Probe 4 in the Vehicle Assembly Building, seen from the side">
@@ -46,7 +46,7 @@ permalink: /careers/01/crafts/minmus-lander-probes-4-5/
 
 ## Background
 
-[Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) had landed on the Midlands of Minmus. The aim of this step was to land two more uncrewed probes, each in a Minmus biome that no lander had reached on the live career server, and to send two science readings home from the ground each time. A reading is worth about 64 science per biome (Materials Study 43.8 and Temperature Scan 20 when sent), the best science for the funds that the board offered: the craft cost about K$22,000.
+[Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) had landed on the Midlands of Minmus. The aim of this mission was to land two more uncrewed probes, each in a Minmus biome that no lander had reached on the live career server, and to send two science readings home from the ground each time. A reading is worth about 64 science per biome (Materials Study 43.8 and Temperature Scan 20 when sent), the best science for the funds that the board offered: the craft cost about K$22,000.
 
 The new buildings were part of the aim. Launch Pad level 2 and Vehicle Assembly Building level 2 lift the limits that held Probe 2 to 30 parts and 18 metric tons, so the craft could carry more fuel and charge. Probe 4 was the first craft built for them. Probe 4 was aimed at the Greater Flats (latitude 0, longitude 0), which Probe 2 had been sent to in the plan but missed. Probe 5 was the same craft again, to a third biome chosen in orbit from three predicted spots.
 
@@ -106,7 +106,7 @@ Probe 5 landed in the dark (the sun stood 2.1 degrees below the horizon) at lati
 | Rolling Probe 5 out to the pad | -K$21,895 | Y1 D63 03:03 |
 | Contract advance (Science data from surface of Minmus) | +K$25,875 | Y1 D88 02:17 |
 | Contract reward (+7 reputation, +3 science) | +K$63,250 | Y1 D88 02:18 |
-| **Net for the step** | **+K$45,335** | |
+| **Net for the mission** | **+K$45,335** | |
 
 ## Fate
 
@@ -123,14 +123,14 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/), the mission article, with the flight logs and the funds record
+- [Mission 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/), the mission article, with the flight logs and the funds record
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/), the craft before these, flown in [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
+- [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/), the craft before these, flown in [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
 - [Lander](https://en.wikipedia.org/wiki/Lander_%28spacecraft%29) and [Space probe](https://en.wikipedia.org/wiki/Space_probe) on Wikipedia, for the kind of craft
 
 ## References
 
-1. [Step 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/), the mission article.
+1. [Mission 18: two more Minmus landings](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file for Probe 4: [Minmus-Lander-Probe-4-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Lander-Probe-4-v1.craft). Save it as `Minmus Lander Probe 4.craft` in your save's `Ships/VAB` folder.
 4. Craft file for Probe 5: [Minmus-Lander-Probe-5-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Lander-Probe-5-v1.craft). Save it as `Minmus Lander Probe 5.craft` in your save's `Ships/VAB` folder.

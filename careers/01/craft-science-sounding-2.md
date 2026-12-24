@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/science-sounding-2/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1, at its limit of 30 parts |
 | Launch history | 1 live flight (Y1 D13), 2 simulator flights |
 | Outcome | Recovered; +58.6 science; two contracts completed |
-| Flown in | [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) |
+| Flown in | [Mission 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-11-science-lob-2-vab-side.png" alt="Science Sounding 2 in the Vehicle Assembly Building, seen from the side">
@@ -117,14 +117,14 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), the mission article, with the flight log
+- [Mission 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), the mission article, with the flight log
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), the craft before this one, flown in [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
+- [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), the craft before this one, flown in [Mission 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 - [Science Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) and [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/), the two crafts it was changed from
 
 ## References
 
-1. [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), the mission article.
+1. [Mission 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. [R4-390](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/5), the public issue for the flight plan step of type `science`.
 4. Craft file: [Science-Lob-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Lob-2-v1.craft). Save it as `Science Lob 2.craft` in your save's `Ships/VAB` folder.

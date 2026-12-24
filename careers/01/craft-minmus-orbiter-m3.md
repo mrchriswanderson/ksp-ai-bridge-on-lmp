@@ -4,7 +4,7 @@ title: "Minmus Orbiter M3"
 permalink: /careers/01/crafts/minmus-orbiter-m3/
 ---
 
-**Minmus Orbiter M3** was the first craft of Career 1 to orbit [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe that sent two sets of science home, one from high above Minmus and one from a low orbit. Directed by Flight Director Margaret H in a live flight starting on Y1 D06, it entered an orbit of 25.04 by 24.99 km with 716 m/s of delta-v left and earned three first-time awards (flyby, science and orbit of Minmus). It was chosen over the earlier designs M and M2, which are described on the step page. (K$ is the Kerbal dollar.)
+**Minmus Orbiter M3** was the first craft of Career 1 to orbit [Minmus](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds): a 30-part, three-stage uncrewed probe that sent two sets of science home, one from high above Minmus and one from a low orbit. Directed by Flight Director Margaret H in a live flight starting on Y1 D06, it entered an orbit of 25.04 by 24.99 km with 716 m/s of delta-v left and earned three first-time awards (flyby, science and orbit of Minmus). It was chosen over the earlier designs M and M2, which are described on the mission page. (K$ is the Kerbal dollar.)
 
 | Minmus Orbiter M3 | |
 | --- | --- |
@@ -20,9 +20,9 @@ permalink: /careers/01/crafts/minmus-orbiter-m3/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 1 (17.39 metric tons of 18) |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 (30 parts) |
-| Launch history | 1 live flight (Y1 D06), 1 simulator flight of M3; the earlier designs M and M2 are on the step page |
+| Launch history | 1 live flight (Y1 D06), 1 simulator flight of M3; the earlier designs M and M2 are on the mission page |
 | Outcome | In orbit of Minmus at 25.04 by 24.99 km; two sets of science sent; +89.9 science |
-| Flown in | [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) |
+| Flown in | [Mission 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10b-minmus-orbiter-m3-vab-side.png" alt="Minmus Orbiter M3 in the Vehicle Assembly Building, seen from the side">
@@ -129,14 +129,14 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), the mission article, with the flight log
+- [Mission 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), the mission article, with the flight log
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), the craft before this one, flown in [Step 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
-- [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/), the craft after this one, flown in [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
+- [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), the craft before this one, flown in [Mission 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
+- [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/), the craft after this one, flown in [Mission 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
 
 ## References
 
-1. [Step 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), the mission article.
+1. [Mission 10b: the first Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. [R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10), the public issue for the twice-paid flyby award.
 4. Craft file: [Minmus-Orbiter-M3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Orbiter-M3-v1.craft). Save it as `Minmus Orbiter M3.craft` in your save's `Ships/VAB` folder.

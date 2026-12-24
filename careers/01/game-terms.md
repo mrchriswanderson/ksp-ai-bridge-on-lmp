@@ -4,7 +4,7 @@ title: "Terms and parts"
 permalink: /careers/01/game-terms/
 ---
 
-A reader's index of the Kerbal Space Program words used in the Career 1 pages, each with a plain one-line meaning and a link to the Kerbal Space Program wiki. The step pages link a word to this page or to the wiki the first time it appears.
+A reader's index of the Kerbal Space Program words used in the Career 1 pages, each with a plain one-line meaning and a link to the Kerbal Space Program wiki. The mission pages link a word to this page or to the wiki the first time it appears.
 
 ## Worlds
 

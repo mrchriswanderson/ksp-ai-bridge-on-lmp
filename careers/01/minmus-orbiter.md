@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Career 1, step 10b: the first Minmus orbiter"
+title: "Career 1, mission 10b: the first Minmus orbiter"
 permalink: /careers/01/minmus-orbiter/
 ---
 
-# Step 10b: the first Minmus orbiter (Minmus Orbiter M3)
+# Mission 10b: the first Minmus orbiter (Minmus Orbiter M3)
 
 - **Flown:** success: in orbit of Minmus, two sets of science sent, three first-time awards (Flyby, Science and Orbit of Minmus), +89.9 science
 - **Craft flown:** [Minmus Orbiter M3, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight; the flight itself: lift-off at Y1 D06 03:28, capture at Y1 D13 04:10
-- **Before this:** [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D06 03:28: year 1, day 6, 03:28 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). This flight took about 7 Kerbin days. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up.
 
@@ -37,7 +37,7 @@ It needs no new research and no new [building](/ksp-ai-bridge-on-lmp/careers/01/
 | 6 x [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) batteries, on the Terrier tank | 610 units of electric charge with the core's own 10: the radio is the hungry part |
 | [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler, 2 x FL-T400, LV-T45 [Swivel](https://wiki.kerbalspaceprogram.com/wiki/LV-T45_%22Swivel%22_Liquid_Fuel_Engine) | The second stage |
 | TD-12 decoupler, BACC [Thumper](https://wiki.kerbalspaceprogram.com/wiki/BACC_%22Thumper%22_Solid_Fuel_Booster) | The first stage |
-| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | Stability, as in steps [9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) and [10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) |
+| 10 AV-T1 [winglets](https://wiki.kerbalspaceprogram.com/wiki/AV-T1_Winglet) | Stability, as in missions [9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) and [10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) |
 
 **Why this craft.** A Science Jr. can be read once: after a send it is "inoperable (needs a scientist to restore)". Two sets of readings, one high above Minmus and one in the low orbit, therefore need two Science Jr. The thermometer stays ready after a send, so one is enough. The radio is the limit: the first set (Materials Study, Goo and Temperature Scan) cost 267.6 units of charge in the simulator, and a second one did not fit in 410 units. So M3 drops the two [Mystery Goo](https://wiki.kerbalspaceprogram.com/wiki/Mystery_Goo%E2%84%A2_Containment_Unit) (the worst science per unit of charge) and uses their two part slots for two more batteries.
 
@@ -68,7 +68,7 @@ The Minmus trip needs about 1,100 m/s after the ascent (transfer about 920, a co
 | | Minmus Orbiter M3 |
 | --- | --- |
 | Total cost | K$15,520, paid at roll-out |
-| Research | None new: the same parts as Mun Orbiter A (step 10) |
+| Research | None new: the same parts as Mun Orbiter A (mission 10) |
 | Buildings | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 1 (30 parts); Launch Pad level 1 (17.39 metric tons of 18). [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) and [Tracking Station](https://wiki.kerbalspaceprogram.com/wiki/Tracking_Station) level 2 for the [maneuver nodes](https://wiki.kerbalspaceprogram.com/wiki/Maneuver_node) |
 | Also needed | No crew. The antenna must be extended before the first send (`ksp_part_action` with `do=Extend`), and `ksp_comms` should say `can_transmit` is true |
 
@@ -138,7 +138,7 @@ Every change of funds the server recorded for this flight, in order. The two Fli
 | The same award a second time, from the server's own session (R4-391: paid twice) | +K$29,000 | Y1 D13 01:39 |
 | First-time award (science at Minmus) | +K$13,920 | Y1 D13 01:49 |
 | First-time award (orbit of Minmus) | +K$27,840 | Y1 D13 04:10 |
-| **Net for the step** | **+K$84,240** | |
+| **Net for the mission** | **+K$84,240** | |
 
 Of the net, K$29,000 is the double payment. After the flight, at Y1 D13 04:14, Margaret H accepted two new contracts (advances of K$7,881 and K$1,800) and one contract paid K$20,228; they are not part of this flight.
 

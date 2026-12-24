@@ -10,7 +10,7 @@ kerbin_date: "Y1 D13 04:46"
 
 | | |
 | --- | --- |
-| Mission | Step 11, new science and two part-test contracts |
+| Mission | Mission 11, new science and two part-test contracts |
 | Craft | [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) |
 | Directed by | Margaret H, live sounding flight |
 | Launched | [Y1 D13 04:46](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
@@ -35,4 +35,4 @@ kerbin_date: "Y1 D13 04:46"
 
 **Next**: 45 science went into General Construction at Y1 D13 05:03.
 
-*Related:* [Step 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 11: Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

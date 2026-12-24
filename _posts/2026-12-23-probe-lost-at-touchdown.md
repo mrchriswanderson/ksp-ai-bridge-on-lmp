@@ -16,4 +16,4 @@ The new rule: returning craft carry parachutes in symmetric pairs, or one on the
 
 **What comes next.** There is no Orbiter 3. The round trip will be proven instead by an uncrewed flight of the crewed orbiter.
 
-*Related:* [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | [Orbiter 2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | [Orbiter 2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

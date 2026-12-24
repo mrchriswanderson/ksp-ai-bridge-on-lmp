@@ -1,23 +1,23 @@
 ---
 layout: page
-title: "Step 13: the second uncrewed Mun lander proof (B3U12)"
+title: "Mission 13: the second uncrewed Mun lander proof (B3U12)"
 permalink: /careers/01/mun-lander-proof-b3u12/
 ---
 
-# Step 13: the second uncrewed Mun lander proof (B3U12)
+# Mission 13: the second uncrewed Mun lander proof (B3U12)
 
 - **Flown:** yes, success: the whole profile flew (Mun landing on a 7.6 degree slope, lift-off, return and an aimed splashdown at sea) with every bar met, and the craft was recovered
 - **Craft flown:** [B3U12, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/), the uncrewed twin of the crewed lander B3C6 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight; rolled out at Y1 D109 01:54 and recovered at Y1 D114 04:27
-- **Before this:** [Step 12: the uncrewed Mun lander proof (B3U4)](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/), the first uncrewed proof, after which the lander was redesigned
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 12: the uncrewed Mun lander proof (B3U4)](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/), the first uncrewed proof, after which the lander was redesigned
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D109 01:54: year 1, day 109, 01:54 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). This flight took about 5 Kerbin days and 2 hours 30 minutes on the Kerbin clock, most of it warping and waiting on the shared clock. A Kerbin date in a flight log is the directing Flight Director's own clock. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs. Because the shared clock was moved forward and the craft was warped, MET runs far beyond the 637 seconds of the climb.
 
 ## Mission objective
 
-Prove again, with no one aboard, the whole profile that the crewed Mun lander B3C6 will fly: climb to orbit, transfer to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), capture, land on a checked slope, lift off again to a low orbit, come home and land at sea under parachutes. The first proof, B3U4 (step 12), flew the profile but dropped its descent stage at about 3 km, so it did not prove a landing on legs. B3U12 is the craft that followed the redesign, and the crewed lander flies only after this proof.
+Prove again, with no one aboard, the whole profile that the crewed Mun lander B3C6 will fly: climb to orbit, transfer to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), capture, land on a checked slope, lift off again to a low orbit, come home and land at sea under parachutes. The first proof, B3U4 (mission 12), flew the profile but dropped its descent stage at about 3 km, so it did not prove a landing on legs. B3U12 is the craft that followed the redesign, and the crewed lander flies only after this proof.
 
 Jack G chose the landing spot at latitude 0.98, longitude -30.36, about 8.1 km off the orbit's ground track, where the terrain tool and the landing read a slope of 7.5 and 7.6 degrees. A slope between 5 and 8 degrees was wanted, steep enough to test the new legs.
 
@@ -44,14 +44,14 @@ Jack G chose the landing spot at latitude 0.98, longitude -30.36, about 8.1 km o
 - B3U11 filled the descent tank to 100 % so that the climb leaves it nearly full, and put a battery on the pod. In two runs from the pad it landed on slopes of 6.3 and 7.6 degrees, stood, lifted off, returned and splashed down.
 - B3U12 is the build the server holds. The design called for a Brand Adapter 02 between the tank and the descent engine; it needs the Advanced Construction technology (90 science, with 85.3 held), so it is not researched, and the Terrier sits straight under the X200-16 tank instead. The batteries were moved from the pod to the pod-stage tank, so the long coast does not run the pod dry (in the simulator the pod's own 60 units of electric charge ran out at 6.5 km in a long entry) and the batteries leave before the entry heats the pod.
 
-The probe core is the OKTO, as in step 12: it was set to hibernate before every warp and the stability assist was left off in the coasts. By the build tool the stack tips over only on a slope steeper than 46.7 degrees full and 37.4 degrees empty (bar: 20), and its legs reach below the engine bell, so the first ground contact is a leg and not the engine.
+The probe core is the OKTO, as in mission 12: it was set to hibernate before every warp and the stability assist was left off in the coasts. By the build tool the stack tips over only on a slope steeper than 46.7 degrees full and 37.4 degrees empty (bar: 20), and its legs reach below the engine bell, so the first ground contact is a leg and not the engine.
 
 ## What it takes to build it
 
 | | B3U12 |
 | --- | --- |
 | Total cost | K$37,816, paid at roll-out |
-| Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 2 (limits 140 metric tons and 36 m) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 2 (255 parts), both bought for step 12; nothing new bought for this flight; see [the buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) |
+| Buildings | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) level 2 (limits 140 metric tons and 36 m) and [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building) level 2 (255 parts), both bought for mission 12; nothing new bought for this flight; see [the buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) |
 | Also needed | No crew. No contract |
 
 ## Flight profile
@@ -132,7 +132,7 @@ MET is in seconds after lift-off. This flight ran 13 warps, one flight plan and 
 ## Mission results
 
 - **The profile:** every phase flew: orbit, transfer, capture, Mun landing 1 m from the aim, lift-off to a 15 km orbit, return, aimed splashdown at sea and recovery.
-- **World firsts:** none. The landing and the return were paid to B3U4 in step 12; see [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds).
+- **World firsts:** none. The landing and the return were paid to B3U4 in mission 12; see [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds).
 - **Science:** 85.3 at the roll-out, 114.3 after the recovery: +5 at recovery and +24 from other Flight Directors' contracts (+9, +6 and +3 at Y1 D110 05:26, then +6 at Y1 D114 04:21).
 - **Reputation:** 289.2 before, 319.1 after (+29.9), all of it from other Flight Directors' contracts (+9.1, +4.9 and +15.9); the flight earned none of its own.
 - **Delta-v left:** 2,088 m/s after the landing, 975 m/s after the ascent, 650 m/s before the entry (22 % of the 2,888 m/s need; bar: at least 10 %).
@@ -179,6 +179,6 @@ The simulator also corrected an earlier habit. Entry tests that were started on 
 - **The aimed splashdown came down about 7 km west of the corrected prediction** (2.83 N, 22.16 W against 2.90 N, 21.51 W), the same chute drift as in earlier flights. Aim with that much slack.
 - **The pod's electric charge held.** With the batteries on the pod-stage tank, the hibernating OKTO and no stability assist in the coasts, the pod finished with 33.7 of 60 units. The fix from the simulator worked.
 - **The craft was recovered about 2 minutes of Kerbin time after the splashdown** and paid K$1,684 and 5 science, less than B3U4's recovery (K$2,211 and 30 science), because the instruments stayed on the Mun.
-- No numbered issue was filed for this step in the records read.
+- No numbered issue was filed for this mission in the records read.
 
 **What comes next:** the crewed twin B3C6 flies the same profile, after its abort tests and a rehearsal of the first walk on the Mun in the simulator.

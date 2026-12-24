@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Step 18: Minmus Lander Probes 4 and 5"
+title: "Mission 18: Minmus Lander Probes 4 and 5"
 permalink: /careers/01/minmus-lander-probes-4-5/
 ---
 
-# Step 18: two more Minmus landings (Minmus Lander Probes 4 and 5)
+# Mission 18: two more Minmus landings (Minmus Lander Probes 4 and 5)
 
 - **Flown:** Y1 D41 05:41 to Y1 D88 02:18, success: two uncrewed landers rolled out for the new Launch Pad 2 and Vehicle Assembly Building 2. Probe 4 landed on the Greater Flats of Minmus 0 m from the aim at 1.5 m/s, with 255 m/s left, and sent two readings (+63.8 science). Probe 5 landed on the Minmus Highlands 1 m from the aim on a 5.1 degree slope at 1.5 m/s, with 272 m/s left, and sent two readings (+63.7 science). A science contract paid +K$89,125. Probe 4 was lost later, after a Flight Director switched to it and away within seconds while it still read sub-orbital (R4-393)
 - **Craft flown:** [Minmus Lander Probe 4, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) and [Minmus Lander Probe 5, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), the same design flown twice (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in two live flights. Probe 4: rolled out Y1 D41 05:41, lift-off Y1 D41 05:41, landing Y1 D63 03:00. Probe 5: rolled out Y1 D63 03:03, lift-off Y1 D63 03:03, landing Y1 D88 02:14
-- **Before this:** [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
@@ -19,11 +19,11 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they ma
 
 ## Mission objective
 
-Land two more uncrewed [space probes](https://en.wikipedia.org/wiki/Space_probe) on [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), each in a Minmus biome that no lander had reached on the live career server, and send two science readings home from the ground each time. [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) had landed Minmus Lander Probe 2 on the Midlands. A reading is worth about 64 science per biome (Materials Study 43.8 and Temperature Scan 20 when sent), the best science for the funds that the board offered: the craft cost about K$22,000.
+Land two more uncrewed [space probes](https://en.wikipedia.org/wiki/Space_probe) on [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), each in a Minmus biome that no lander had reached on the live career server, and send two science readings home from the ground each time. [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) had landed Minmus Lander Probe 2 on the Midlands. A reading is worth about 64 science per biome (Materials Study 43.8 and Temperature Scan 20 when sent), the best science for the funds that the board offered: the craft cost about K$22,000.
 
 The new [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) were part of the aim. The program's Launch Pad 2 and Vehicle Assembly Building 2 lift the limits that held Probe 2 to 30 parts and 18 metric tons, so the craft could carry more fuel and charge. Probe 4 was the first craft built for them.
 
-- **Probe 4:** the Greater Flats, the equator flats of Minmus (aim: latitude 0, longitude 0). Probe 2 had been sent there in the plan but missed it (step 17), so it was a new biome for the live flights.
+- **Probe 4:** the Greater Flats, the equator flats of Minmus (aim: latitude 0, longitude 0). Probe 2 had been sent there in the plan but missed it (mission 17), so it was a new biome for the live flights.
 - **Probe 5:** the same craft again, to a third biome. The spot was chosen in orbit from three predicted ones (see the flight profile).
 
 First-time awards for Suborbit and Landing of Minmus had been paid to Probe 2, so none was expected here. The funds were read before the warp to Minmus and at the entry to its [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence), and did not change, so no award was paid twice.
@@ -193,8 +193,8 @@ MET is in seconds after lift-off. Each flight ran programs and single calls, and
 - **Probe 4:** Minmus, Greater Flats, latitude 0, longitude 0.0005, altitude 6 m, slope 0. Touchdown 1.5 m/s, 0 m from the chosen spot, 0 degrees from upright, all four legs down, 255 m/s of delta-v left. A new biome for the live flights. Science 107.8 before, 171.6 after: +63.8 (43.8 and 20.0). Charge 610 at landing, 414 after the sends.
 - **Probe 5:** Minmus, Highlands, latitude -8.0005, longitude 40.0005, altitude 4,716 m, slope 5.1 degrees, in the dark. Touchdown 1.5 m/s, 1 m from the chosen spot, 272 m/s of delta-v left. A new biome. Science 81.6 before (after the research), 145.3 after: +63.7. Charge 608.7 at landing, 403.2 after the sends.
 - **The bars:** a safe landing on a spot under 8 degrees of slope at 3 m/s or less; at least 265 units of charge before the first send (1.2 times the 204 the two sends need, plus a floor of 20 units); at least 1.3 times (landing need plus 30) in delta-v before the landing; and the climb's heat under 85 percent. All were met in both flights. The charge floor that Probe 2 broke (3.4 units left) held: 414 and 403 units were left.
-- **Minmus biomes landed in this step:** Midlands (Probe 2), Greater Flats (Probe 4) and Highlands (Probe 5).
-- **Science after the step:** 58.3. The two landings sent +127.5; the two research nodes, Advanced Flight Control and Miniaturization, cost 90 each; the contract paid +3.
+- **Minmus biomes landed in this mission:** Midlands (Probe 2), Greater Flats (Probe 4) and Highlands (Probe 5).
+- **Science after the mission:** 58.3. The two landings sent +127.5; the two research nodes, Advanced Flight Control and Miniaturization, cost 90 each; the contract paid +3.
 - **Reputation:** 215.6 to 222.6 (+7, from the contract). The landings paid none.
 - **Fate of the craft:** Probe 5 stays on Minmus. Probe 4 stood on the Greater Flats until it was destroyed (see the anomalies).
 
@@ -208,7 +208,7 @@ Every change of funds the server recorded for these two flights, in order. The t
 | Rolling Probe 5 out to the pad | -K$21,895 | Y1 D63 03:03 |
 | Contract advance (Science data from surface of Minmus) | +K$25,875 | Y1 D88 02:17 |
 | Contract reward | +K$63,250 | Y1 D88 02:18 |
-| **Net for the step** | **+K$45,335** (K$645,129 to K$690,464) | |
+| **Net for the mission** | **+K$45,335** (K$645,129 to K$690,464) | |
 
 The landings themselves paid no funds: the first-time awards for Minmus had gone to Probe 2. The funds were unchanged at both entries to Minmus's sphere of influence, so nothing was paid twice.
 
@@ -216,7 +216,7 @@ The landings themselves paid no funds: the first-time awards for Minmus had gone
 
 - **The big tank was the wrong answer.** A bigger Terrier tank (an FL-T800) made the upper stage so heavy that the Swivel stage ended low and slow, and the climb ended in a flat skim at 38 km with the Stayputnik at 80 percent of its heat limit. Splitting the tank in two (FL-T400 plus FL-T200) kept the weight low and gave the fuel. Both live climbs then peaked at 72.7 and 71.9 percent, the same as the simulator's 70.1 percent within about 2.6 points.
 - **The climb is the hard part.** The Thumper and the Swivel have to carry the bigger upper stage; the extra winglets (16 against 10) kept the nose within 2.1 degrees of the airflow in the simulator, against a bar of 15.
-- **The arrival plane decides the landing.** In the simulator's window the arrival at Minmus was steep (inclination 67 degrees) and the best the planner could do was a spot 24 km off the track, costing 58.6 m/s to reach it. The live window gave 10.1 degrees for Probe 4, which put the equator flats 2 km from the track at a cost of 24 m/s. The lesson from step 17 held: read the live arrival orbit and choose the spot under it.
+- **The arrival plane decides the landing.** In the simulator's window the arrival at Minmus was steep (inclination 67 degrees) and the best the planner could do was a spot 24 km off the track, costing 58.6 m/s to reach it. The live window gave 10.1 degrees for Probe 4, which put the equator flats 2 km from the track at a cost of 24 m/s. The lesson from mission 17 held: read the live arrival orbit and choose the spot under it.
 - **Charge for the sends.** The two readings need about 156 and 48 units of charge (6.25 units of charge for each Mit of data: 25 Mits and 8 Mits), 204 in all; three Z-200 batteries and four panels held 610 units, so there is room.
 - **Another craft within 100 m of the aim stops the landing program.** The aim must be 100 m or more from any craft.
 - **A polar arrival** was not rehearsed, since the simulator's window differed from the live one. It turned out to be handy: every longitude comes under a polar track once per half turn, so the spot nearest the track can be chosen in orbit.

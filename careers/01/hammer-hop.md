@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Career 1, step 2: the Hammer hop to space"
+title: "Career 1, mission 2: the Hammer hop to space"
 permalink: /careers/01/hammer-hop/
 ---
 
-# Step 2: the Hammer hop to space (this also does step 3)
+# Mission 2: the Hammer hop to space (this also does mission 3)
 
 - **Flown:** Y1 D01, success: 80.1 km, back safely, 2 contracts completed
 - **Craft flown:** [Hammer Hop 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight, Y1 D01 01:40 to Y1 D01 01:49
-- **Before this:** [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). Y1 D01 00:00 was the start of the career's mission clock. A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 ## Mission objective
@@ -23,9 +23,9 @@ Cross the line into space, straight up, with a crew, and come back: a crewed hop
 
 It is done when the craft and its pilot are recovered and the two contracts above read "Completed".
 
-The plan said "step 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and step 3 is not flown separately.
+The plan said "mission 3" for the Escape contract. The hop at 40 % thrust reaches 80 km, so one flight does both and mission 3 is not flown separately.
 
-**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of step 1. Before this flight Senior Flight Director Jack G bought Mission Control level 2 (K$75,000, at Y1 D01 01:14): it allows seven. That is how the two contracts above could be accepted.
+**A contract slot first.** At level 1, [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) allows only two active contracts, and the two slots held the two contracts of mission 1. Before this flight Senior Flight Director Jack G bought Mission Control level 2 (K$75,000, at Y1 D01 01:14): it allows seven. That is how the two contracts above could be accepted.
 
 **Why a crew, and not a probe?** No probe core is unlocked yet. The first one, the [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik), is in the Basic Science node (45 science), behind Engineering 101 and Survivability. An uncrewed hop could not stage its parachute without a probe core. So this one flight is crewed, the exception to the rule that a new rocket flies without crew first. From Basic Science on, new launchers fly uncrewed first.
 
@@ -67,7 +67,7 @@ What the runs taught:
 
 - **Recovery pays full value; sending home does not.** A recovered crew report is worth 5 science, a recovered Mystery Goo 10, a thermometer scan 8. Sent by radio, the goo gives 3 and the thermometer 4. So the craft carries no antenna and the data comes home with the pilot.
 - **The decoupler is not optional**, and **a parachute step must never depend on one condition.** The two losses in the simulator came from this.
-- **The kerbal's g-force at the parachute's opening** (6.6 to 7.0 g for one frame) is above the 6 g target but the pilot's G budget used was about 1 %. As in [step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) we accept the one-frame peak.
+- **The kerbal's g-force at the parachute's opening** (6.6 to 7.0 g for one frame) is above the 6 g target but the pilot's G budget used was about 1 %. As in [mission 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) we accept the one-frame peak.
 - **The Mystery Goo's cover** is closed with "Toggle Cover" after its run, or the open door takes the heat of re-entry. The goo has to be run by name, because the generic science run skips it as "already holds data".
 - **A reading taken at 70.0 km was only 51 seconds from the apex and too near the line.** In the live flight the readings were taken later, at 77.7 km.
 
@@ -169,7 +169,7 @@ No kerbal was lost in the career. What the simulator taught:
 
 - **Two kerbals were lost in the simulator** (runs 1 and 3), and both losses taught us about the flight plan's parachute step. Rule since then: a parachute step needs an altitude to trigger on as well as a speed, a check that the parachute is in the stage, and never a speed-only optional wait.
 - **The pod has no antenna that can send science.** The pod's own antenna carries control only. A Communotron 16-S or 16 (Engineering 101, K$750 each) is needed, and the pod's 50 units of electric charge allow about one transmission. We carry data home by recovery.
-- **The peak g at the parachute's opening** was above the 6 g target in the practice runs and again in the live flight (6.7 g). We accepted it, as in step 1: one frame, 0.9 % of the pilot's budget.
+- **The peak g at the parachute's opening** was above the 6 g target in the practice runs and again in the live flight (6.7 g). We accepted it, as in mission 1: one frame, 0.9 % of the pilot's budget.
 - **Tool text:** `ksp_wait`'s `watch` rejects the name `speed` (use `surface_speed`); the goo's "Close" button is "Toggle Cover".
 
 ## Anomalies in the live flight, and lessons learned

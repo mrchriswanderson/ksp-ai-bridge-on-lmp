@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/b3u4/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 |
 | Launch history | 1 live flight (Y1 D39); the simulator runs were flown with the twins B3U3 and B3C3 |
 | Outcome | Whole profile flown and recovered; the descent stage was dropped at about 3 km, and the pod stage landed on the bell of its return engine at 0.5 m/s |
-| Flown in | [Step 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) |
+| Flown in | [Mission 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-12-b3u4-editor.png" alt="B3U4 in the Vehicle Assembly Building: a tall stack with a launch escape tower on top, the lander stages in the middle and two large tanks below">
@@ -74,7 +74,7 @@ Jack G launched B3U4 alone, on Y1 D39 01:40, with the ascent program to 80 km. T
 
 The transfer node was 855.2 m/s (859.6 flown). The craft entered the Mun's sphere of influence on Y1 D40 03:28, and the capture burn of 280.3 m/s gave an orbit of 15.7 by 15.7 km at an inclination of 2.16 degrees, with 2,393 m/s left against a bar of 2,062. The landing program aimed at latitude -1.73, longitude 130.29: a de-orbit burn of 48.0 m/s, then a braking burn from 21.6 km away at 557 m/s. The Terrier ran dry 20 seconds into the braking burn. The landing program fired the next stage, which carried the decoupler under the pod stage, and the descent stage with the legs and instruments came off at about 3 km. The pod stage landed on the bell of its own return engine on Y1 D40 05:51: 0 m from the aim at 0.5 m/s down and 0.1 m/s sideways, 1.3 degrees from upright, on a 2 degree slope, at 3,660 m above sea level, with 1,640 m/s left.
 
-The lift-off from the Mun reached an orbit of 15.6 by 14.0 km (679 m/s used, 961 m/s left). The return burn was 312.2 m/s. The planner's prediction before the burn put the landing on dry land (the Highlands), so an aim burn of 6.41 m/s moved it to the sea, with 643 m/s left (22 % of the 2,888 m/s need). Entry was at 2,972 m/s. The parachutes came out at 17.6 km and 358 m/s (2.3 g) and were fully open at 99 m/s and 998 m. B3U4 splashed down at 0.40 N, 68.52 W at 3.5 m/s, peak 7.6 g, on Y1 D41 05:23, and was recovered on Y1 D41 05:25. The hottest reading at entry was the heat shield skin at 58.5 % of its 3,300 K limit: 1,930 K = 1,657 °C = 3,014 °F, a direct reading (the limit is 3,300 K = 3,027 °C = 5,480 °F). The flight ran 13 warps, one flight plan and no manual takeover. The step page holds the flight log, command by command.
+The lift-off from the Mun reached an orbit of 15.6 by 14.0 km (679 m/s used, 961 m/s left). The return burn was 312.2 m/s. The planner's prediction before the burn put the landing on dry land (the Highlands), so an aim burn of 6.41 m/s moved it to the sea, with 643 m/s left (22 % of the 2,888 m/s need). Entry was at 2,972 m/s. The parachutes came out at 17.6 km and 358 m/s (2.3 g) and were fully open at 99 m/s and 998 m. B3U4 splashed down at 0.40 N, 68.52 W at 3.5 m/s, peak 7.6 g, on Y1 D41 05:23, and was recovered on Y1 D41 05:25. The hottest reading at entry was the heat shield skin at 58.5 % of its 3,300 K limit: 1,930 K = 1,657 °C = 3,014 °F, a direct reading (the limit is 3,300 K = 3,027 °C = 5,480 °F). The flight ran 13 warps, one flight plan and no manual takeover. The mission page holds the flight log, command by command.
 
 The four world firsts were Suborbit (Mun), Landing (Mun), Return from the surface (Mun) and Return from orbit (Mun). Science rose from 69.8 to 107.8 (+8 from the four firsts and +30 at recovery); reputation rose from 197.7 to 215.6 (+17.9). The instruments did not stay on the Mun with the craft, so no readings were taken there.
 
@@ -105,14 +105,14 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/), the mission article, with the flight log and the funds record
+- [Mission 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/), the mission article, with the flight log and the funds record
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), the first craft to orbit the Mun, flown in [Step 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
-- [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/), flown in [Step 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), the step before this one
+- [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/), the first craft to orbit the Mun, flown in [Mission 10](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/)
+- [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/), flown in [Mission 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/), the mission before this one
 - [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) on Wikipedia, for the kind of craft
 
 ## References
 
-1. [Step 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/), the mission article.
+1. [Mission 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [B3U4-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B3U4-v1.craft). Save it as `B3U4.craft` in your save's `Ships/VAB` folder.

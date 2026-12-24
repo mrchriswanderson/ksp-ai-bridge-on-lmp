@@ -23,7 +23,7 @@ permalink: /careers/01/crafts/crew-orbiter-1/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 2 live flights (uncrewed proof, then crewed), 1 short pad session, 2 practice round trips and 6 abort tests in the simulator |
 | Outcome | Success: in orbit at 82.2 by 77.8 km, landed on land at 0.2 m/s, no part lost, recovered |
-| Flown in | [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) |
+| Flown in | [Mission 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-06-crew-orbiter-1-vab-side.png" alt="Crew Orbiter 1 in the Vehicle Assembly Building, seen from the side">
@@ -85,7 +85,7 @@ Two practice round trips were flown in the simulator (the simulator keeps its ow
 
 An automatic abort watcher ran beside the ascent. It fired falsely at 82.3 seconds, about 30 km up: the nose was 16 degrees off the airflow at 4.12 kPa, which is inside the craft's normal swing in the gravity turn at Mach 3.5. The first step stopped the ascent, but the decoupling step failed, because it named the pod's decoupler by a part id read on the pad and part ids are new at every launch (R4-388, not a fault in the tool). Nothing separated and Jebediah stayed at 0.03 g. Jack G restarted the ascent at once from 43 km and dropped the watcher for the rest of the flight.
 
-The orbit was 82.2 by 77.8 km, reached 228 seconds after launch, with 227 m/s left. The de-orbit burn was 78.8 m/s, to a periapsis of 57.0 km. The entry heat peaked at 416 °C (781 °F, 689 K), 57.4 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the battery, and the sampled g was at most 2.72. The parachutes were staged at 8,205 m and 259 m/s and fully open 995 m above the ground, and the pod hung straight under the pair. The pod landed on land at -0.053 / -78.217 at 0.2 m/s, with 98.5 of 160 units of charge and 170.8 of 200 units of ablator left, and no part lost. It was recovered at Y1 D02 00:29. Jebediah Kerman was promoted to level 1 with 2 experience. The pilot's g budget used was 6.9 %, against the limit of 25 % that was set. The recovery paid K$2,599 (K$2,568 at the uncrewed recovery). The command-by-command record is in the flight log of Step 6.
+The orbit was 82.2 by 77.8 km, reached 228 seconds after launch, with 227 m/s left. The de-orbit burn was 78.8 m/s, to a periapsis of 57.0 km. The entry heat peaked at 416 °C (781 °F, 689 K), 57.4 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the battery, and the sampled g was at most 2.72. The parachutes were staged at 8,205 m and 259 m/s and fully open 995 m above the ground, and the pod hung straight under the pair. The pod landed on land at -0.053 / -78.217 at 0.2 m/s, with 98.5 of 160 units of charge and 170.8 of 200 units of ablator left, and no part lost. It was recovered at Y1 D02 00:29. Jebediah Kerman was promoted to level 1 with 2 experience. The pilot's g budget used was 6.9 %, against the limit of 25 % that was set. The recovery paid K$2,599 (K$2,568 at the uncrewed recovery). The command-by-command record is in the flight log of Mission 6.
 
 ## Fate
 
@@ -101,13 +101,13 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/), the mission article
+- [Mission 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 - [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), the career's first crewed craft
 
 ## References
 
-1. [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/), the mission article, with the simulator runs, the flight log and the funds record.
+1. [Mission 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/), the mission article, with the simulator runs, the flight log and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Crew-Orbiter-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Orbiter-1-v1.craft). Save it as `Crew Orbiter 1.craft` in your save's `Ships/VAB` folder.

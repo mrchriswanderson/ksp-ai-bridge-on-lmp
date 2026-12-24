@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Career 1, step 11: Science Sounding 2"
+title: "Career 1, mission 11: Science Sounding 2"
 permalink: /careers/01/science-lob-2/
 ---
 
-# Step 11: Science Sounding 2
+# Mission 11: Science Sounding 2
 
 - **Flown:** success: recovered at Y1 D13 05:03 with +58.6 science; 2 contracts completed
 - **Craft flown:** [Science Sounding 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight; lift-off at Y1 D13 04:46 and recovery at Y1 D13 05:03
-- **Before this:** [Step 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 10b: the Minmus orbiter](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D13 04:46: year 1, day 13, 04:46 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up.
 
@@ -134,7 +134,7 @@ Every change of funds the server recorded for this flight, in order. The two Fli
 | Contract reward (TD-12 landed at Kerbin) | +K$4,725 | Y1 D13 05:03 |
 | Recovering Science Sounding 2 | +K$6,926 | Y1 D13 05:03 |
 | Contract advance (the new contract, see below) | +K$1,800 | Y1 D13 05:03 |
-| **Net for the step** | **+K$3,491** | |
+| **Net for the mission** | **+K$3,491** | |
 
 New contract accepted after the recovery: **Test Heat Shield (1.25m) landed at Kerbin**. It needs a landing with the 1.25 m shield and its Run Test button there, which a science sounding flight flies.
 

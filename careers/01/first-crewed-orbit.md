@@ -1,23 +1,23 @@
 ---
 layout: page
-title: "Career 1, step 6: the first crewed orbit"
+title: "Career 1, mission 6: the first crewed orbit"
 permalink: /careers/01/first-crewed-orbit/
 ---
 
-# Step 6: the first crewed orbit (Crew Orbiter 1)
+# Mission 6: the first crewed orbit (Crew Orbiter 1)
 
 - **Flown:** Y1 D01 to Y1 D02, success: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in orbit and home safely
 - **Craft flown:** [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight: the uncrewed proof Y1 D01 04:41 to Y1 D01 05:22, the crewed flight Y1 D01 05:49 to Y1 D02 00:29
-- **Before this:** [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
-Put a kerbal in [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and bring the kerbal back alive: orbit above 70 km, a de-orbit burn, a landing on the target land with no part lost, and a recovered pod, with the pilot's g-forces and the [heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) under the limits we set. No contract of its own asked for it: the "Orbit [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)!" contract had already been completed by the uncrewed probe of [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/). The reasons are the career's: it is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1.
+Put a kerbal in [orbit](https://wiki.kerbalspaceprogram.com/wiki/Orbit) and bring the kerbal back alive: orbit above 70 km, a de-orbit burn, a landing on the target land with no part lost, and a recovered pod, with the pilot's g-forces and the [heat](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#heat-and-temperature) under the limits we set. No contract of its own asked for it: the "Orbit [Kerbin](https://wiki.kerbalspaceprogram.com/wiki/Kerbin)!" contract had already been completed by the uncrewed probe of [mission 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/). The reasons are the career's: it is the first step to bigger crews, and the first time a kerbal's life is at stake. A lost kerbal never comes back in Career 1.
 
 So the rule is: **the same craft flies uncrewed first, and a crew rides only a launcher that has already made the whole trip.**
 
@@ -32,7 +32,7 @@ The [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Compl
 | [Stayputnik](https://wiki.kerbalspaceprogram.com/wiki/Probodobodyne_Stayputnik) probe core | Lets the same craft fly uncrewed for the proof flight. It has no top attachment point, so the [Mk16](https://wiki.kerbalspaceprogram.com/wiki/Mk16_Parachute) parachute could not go on top |
 | Small Inline Reaction Wheel | Points the de-orbit burn and the entry attitude |
 | [Mk1 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1_Command_Pod), crew of one | The kerbal's seat |
-| 2 x [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) radial parachutes, at 0 and 180 degrees | Placed away from the pod's hatch, and **in a symmetric pair** (see [step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)) |
+| 2 x [Mk2-R](https://wiki.kerbalspaceprogram.com/wiki/Mk2-R_Radial-Mount_Parachute) radial parachutes, at 0 and 180 degrees | Placed away from the pod's hatch, and **in a symmetric pair** (see [mission 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/)) |
 | [Z-100](https://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) battery | Added after a practice run ended with 5 % of its electric charge at touchdown: the wheel, the probe and the pod all draw power |
 | 1.25 m [heat shield](https://wiki.kerbalspaceprogram.com/wiki/Heat_Shield_%281.25m%29), 200 units of ablator, then a [TD-12](https://wiki.kerbalspaceprogram.com/wiki/TD-12_Decoupler) decoupler | The pod separates from the rest before entry, shield first |
 | 5 x [FL-T200](https://wiki.kerbalspaceprogram.com/wiki/FL-T200_Fuel_Tank) tanks, 4 [Basic Fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin), the LV-T45 Swivel, a TD-12 decoupler | The second stage |
@@ -88,7 +88,7 @@ What the runs taught: stage the parachutes near 8 km, not 15; the retrograde att
 
 The pilot is **Jebediah Kerman**, level 0 with 1 experience. The craft was first rolled out at Y1 D01 05:24 and recovered from the pad at Y1 D01 05:26: the wait could pass half an hour, the probe core drains about 0.03 units of charge a second (a full hour costs about 100 of the 160), and Flight Director Margaret H needed the pad. Jebediah went back on the roster and the cost was refunded. The crewed flight went ahead at Y1 D01 05:48.
 
-The go rested on three points: the simulator landings of the same probe stage had not broken in five tries; the uncrewed proof landed upright at 0.3 m/s; and the craft has no clipped parts and carries two parachutes (see the loss of Orbiter 2 in step 5).
+The go rested on three points: the simulator landings of the same probe stage had not broken in five tries; the uncrewed proof landed upright at 0.3 m/s; and the craft has no clipped parts and carries two parachutes (see the loss of Orbiter 2 in mission 5).
 
 **An automatic abort watcher** ran beside the ascent: a second flight plan that waits for a part lost, or a turn rate above 25 degrees a second, or the nose more than 15 degrees off the airflow with dynamic pressure above 3 kPa below 30 km, and then stops the ascent, decouples the pod and opens the parachutes. **It fired falsely at 82.3 seconds** (about 30 km, the Swivel burning): the nose was 16 degrees off the airflow at 4.12 kPa, which is inside this craft's normal swing in the gravity turn at Mach 3.5. The first step stopped the ascent (throttle 0, stability assist on), the decouple step failed (see "Anomalies in the live flights, and lessons learned"), so nothing separated and Jebediah stayed at 0.03 g. Jack G restarted the ascent at once from 43 km ([apoapsis](https://wiki.kerbalspaceprogram.com/wiki/Orbit) 75.6 km), and dropped the watcher for the rest of the flight.
 
@@ -164,7 +164,7 @@ The uncrewed proof also earned a first-time award, "return from orbit".
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this mission's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
@@ -175,7 +175,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 | Recovering it from the pad (full refund) | +K$6,740 | Y1 D01 05:25 |
 | Rolling the craft out with Jebediah (the flight) | -K$6,740 | Y1 D01 05:48 |
 | Recovering the pod and Jebediah | +K$2,599 | Y1 D02 00:29 |
-| **Net for the step** | **+K$15,722** | |
+| **Net for the mission** | **+K$15,722** | |
 
 ## What we learned in the simulator
 
@@ -184,7 +184,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 ## Anomalies in the live flights, and lessons learned
 
 - **The abort watcher fired falsely.** Its limits (15 degrees off the airflow, 3 kPa) were copied from the tool's own example instead of from this craft's own swing in practice. No harm: the ascent was restarted. The decouple step also failed: it named the pod's decoupler by the **part id read on the pad at the first roll-out**, and part ids are new at every launch. In the simulator it was tested by name. **R4-388**: part ids are new at every launch, not a fault in the tool. Read them again after each roll-out, or choose the part by name. (The tool's message about this will be clearer in r5.)
-- **A no-go until the Orbiter 2 loss was understood** (**R4-387**, see step 5): the crewed launch was held from Y1 D01 04:43 to Y1 D01 05:48, then released on the three points above.
+- **A no-go until the Orbiter 2 loss was understood** (**R4-387**, see mission 5): the crewed launch was held from Y1 D01 04:43 to Y1 D01 05:48, then released on the three points above.
 - **`ksp_crew list` does not show the g-force setting** for a kerbal on the pad. It shows the budget only for a kerbal in flight.
 - **[R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4):** `ksp_land` with `predict=true` before the burn ignores the planned, unburned node and answers "does not come down into any air". After the burn it works. Read the prediction from the planner that made the node, then check it with `ksp_land` once the burn is done.
 

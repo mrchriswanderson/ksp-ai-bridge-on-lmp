@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/flea-hop-1/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 1 live flight (Y1 D01), 3 simulator flights |
 | Outcome | Recovered. Apex 9,841 m; touchdown at about 6.6 to 7 m/s |
-| Flown in | [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) |
+| Flown in | [Mission 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-01-flea-hop-1-vab-side.png" alt="Flea Hop 1 in the Vehicle Assembly Building, seen from the side">
@@ -62,11 +62,11 @@ The craft was flown three times in the simulator before the live flight, with th
 
 ### Live flight
 
-Jack G launched at Y1 D01 01:00. The booster burned for 22 seconds and the rocket reached its apex at 9,841 meters, 54 seconds after lift-off. The parachute was staged at the apex and fully open at about 4,000 meters above the ground. The pilot landed on land beside the pad at about 6.6 to 7 m/s, with a one-frame peak of 9.01 g at the parachute's opening and a sampled 5.4 g. The pilot's g budget used was 7.3 %. The descent took ten minutes, because a server does not allow warping to skip it. The craft was recovered at Y1 D01 01:11. "Launch our first vessel!" completed at lift-off, and "Gather scientific data from Kerbin." completed at the recovery. The recovery paid 3,500.57 funds. The command-by-command record is in the [flight log of Step 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/#flight-log-command-by-command).
+Jack G launched at Y1 D01 01:00. The booster burned for 22 seconds and the rocket reached its apex at 9,841 meters, 54 seconds after lift-off. The parachute was staged at the apex and fully open at about 4,000 meters above the ground. The pilot landed on land beside the pad at about 6.6 to 7 m/s, with a one-frame peak of 9.01 g at the parachute's opening and a sampled 5.4 g. The pilot's g budget used was 7.3 %. The descent took ten minutes, because a server does not allow warping to skip it. The craft was recovered at Y1 D01 01:11. "Launch our first vessel!" completed at lift-off, and "Gather scientific data from Kerbin." completed at the recovery. The recovery paid 3,500.57 funds. The command-by-command record is in the [flight log of Mission 1](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/#flight-log-command-by-command).
 
 ## Fate
 
-Recovered after its only live flight. The parts came back as funds. The craft file stays on the site as version 1 and is the model for the next craft, [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) (flown in [Step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)), which kept the pod and the parachute and swapped the booster.
+Recovered after its only live flight. The parts came back as funds. The craft file stays on the site as version 1 and is the model for the next craft, [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) (flown in [Mission 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)), which kept the pod and the parachute and swapped the booster.
 
 ## Versions
 
@@ -78,13 +78,13 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), the next craft, flown in [Step 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
+- [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), the next craft, flown in [Mission 2](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 - [Sounding rocket](https://en.wikipedia.org/wiki/Sounding_rocket) and [Sub-orbital spaceflight](https://en.wikipedia.org/wiki/Sub-orbital_spaceflight) on Wikipedia, for the kind of flight
 
 ## References
 
-1. [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/), the mission article, with the simulator runs, the flight log and the funds record.
+1. [Mission 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/), the mission article, with the simulator runs, the flight log and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Flea-Hop-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Flea-Hop-1-v1.craft). Save it as `Flea Hop 1.craft` in your save's `Ships/VAB` folder.

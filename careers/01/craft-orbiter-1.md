@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/orbiter-1/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 1 live flight (Y1 D01), simulator runs |
 | Outcome | Orbit 87.5 by 79.8 km, inclination 6.06 degrees, 180 m/s left; contract completed; the probe stays in orbit |
-| Flown in | [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) |
+| Flown in | [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-05-orbiter-1-vab-side.png" alt="Orbiter 1 in the Vehicle Assembly Building, seen from the side">
@@ -83,7 +83,7 @@ Margaret H launched at Y1 D01 02:42. The ascent program flew to 80 km with no fl
 
 The contract "Orbit Kerbin!" completed 264 seconds after launch, at Y1 D01 02:47, paying K$31,200 along with first-time awards for the orbit of Kerbin. The final orbit was 87.5 by 79.8 km at an inclination of 6.06 degrees, with 180 m/s left. Peak g was 7.22, when the Swivel started after the tumble.
 
-At 83 km the thermometer reading had a recovered value of 0 and a sent value of 0, yet it was sent, spending 48 units of charge for nothing. The Goo reading was worth 2.3 if recovered and nothing if sent, and the probe cannot come home. From then on the value of a reading is read before it is taken or sent, and only new subjects are taken. The command-by-command record is in the [flight log of Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/#flight-log-command-by-command).
+At 83 km the thermometer reading had a recovered value of 0 and a sent value of 0, yet it was sent, spending 48 units of charge for nothing. The Goo reading was worth 2.3 if recovered and nothing if sent, and the probe cannot come home. From then on the value of a reading is read before it is taken or sent, and only new subjects are taken. The command-by-command record is in the [flight log of Mission 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/#flight-log-command-by-command).
 
 ## Fate
 
@@ -99,12 +99,12 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article
+- [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/), the next craft, which added a reaction wheel to attempt a return
 
 ## References
 
-1. [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), with the simulator results, the flight log and the funds record.
+1. [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), with the simulator results, the flight log and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Orbiter-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-1-v1.craft). Save it as `Orbiter 1.craft` in your save's `Ships/VAB` folder.

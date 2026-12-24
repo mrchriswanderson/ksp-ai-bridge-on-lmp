@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/b3u12/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 |
 | Launch history | 1 live flight (Y1 D109); the simulator runs were flown with the twin B3U13 and the earlier build B3U11 |
 | Outcome | Whole profile flown with every bar met; landed 1 m from the aim at 1.5 m/s on a 7.6 degree slope; recovered |
-| Flown in | [Step 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) |
+| Flown in | [Mission 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) |
 
 ## Contents
 
@@ -81,7 +81,7 @@ The landing program aimed at latitude 0.98, longitude -30.36: a de-orbit burn of
 
 One stage command released the descent stage as designed (33 parts down to 11; 22 parts, with the legs and the instruments, stayed on the Mun). The ascent program reached an orbit of 15.6 by 14.0 km at an inclination of 1.15 degrees, with 975 m/s left. The return node was 322.6 m/s (322.6 flown); the first window already landed in water. An aim burn of 2.57 m/s (2.56 flown) set the aim to 3.2 N, 21.0 W, predicted 2.90 N, 21.51 W, in water, with 650 m/s left (22 % of the 2,888 m/s need; bar: at least 10 %).
 
-The landing program dropped the stack below the parachutes (both batteries and the pod stage) before the entry. Entry was at 2,980 m/s in one pass. The parachutes came out at 17.57 km and 343 m/s (2.3 g) and were fully open at 99 m/s and 994 m, with 4.2 m/s on the open canopies. B3U12 splashed down at 2.83 N, 22.16 W at 4.0 m/s, peak 7.5 g, on Y1 D114 04:25, and was recovered on Y1 D114 04:27 for K$1,684 and 5 science. The hottest reading at entry was the heat shield skin at 62.6 % of its 3,300 K limit: 2,066 K = 1,793 °C = 3,259 °F, a direct reading (the limit is 3,300 K = 3,027 °C = 5,480 °F). No part that stayed with the craft passed 80 %. The pod held 33.7 of 60 units of electric charge at splashdown, so control lasted to the end. The flight ran 13 warps, one flight plan and no manual takeover. The step page holds the flight log, command by command.
+The landing program dropped the stack below the parachutes (both batteries and the pod stage) before the entry. Entry was at 2,980 m/s in one pass. The parachutes came out at 17.57 km and 343 m/s (2.3 g) and were fully open at 99 m/s and 994 m, with 4.2 m/s on the open canopies. B3U12 splashed down at 2.83 N, 22.16 W at 4.0 m/s, peak 7.5 g, on Y1 D114 04:25, and was recovered on Y1 D114 04:27 for K$1,684 and 5 science. The hottest reading at entry was the heat shield skin at 62.6 % of its 3,300 K limit: 2,066 K = 1,793 °C = 3,259 °F, a direct reading (the limit is 3,300 K = 3,027 °C = 5,480 °F). No part that stayed with the craft passed 80 %. The pod held 33.7 of 60 units of electric charge at splashdown, so control lasted to the end. The flight ran 13 warps, one flight plan and no manual takeover. The mission page holds the flight log, command by command.
 
 The splashdown came down about 7 km west of the corrected prediction (2.83 N, 22.16 W against 2.90 N, 21.51 W), the same parachute drift as in earlier flights. Five booster pieces were destroyed shortly after the Thumpers were dropped; the flight data gave no cause, and the climb was not affected.
 
@@ -93,7 +93,7 @@ No experiment was run, and the instruments stayed on the Mun with the descent st
 | Recovery of B3U12 | +K$1,684 | Y1 D114 04:27 |
 | **Net of this flight (roll-out and recovery)** | **-K$36,132** | |
 
-Other changes of funds arrived during the flight from the other Flight Director's contracts; they are not earnings of this flight and are listed on the step page.
+Other changes of funds arrived during the flight from the other Flight Director's contracts; they are not earnings of this flight and are listed on the mission page.
 
 ## Fate
 
@@ -109,15 +109,15 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/), the mission article, with the flight log and the funds record
-- [Step 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), flown with the crewed twin
+- [Mission 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/), the mission article, with the flight log and the funds record
+- [Mission 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), flown with the crewed twin
 - [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed twin
-- [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), the first uncrewed proof, flown in [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)
+- [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), the first uncrewed proof, flown in [Mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) on Wikipedia, for the kind of craft
 
 ## References
 
-1. [Step 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/), the mission article.
+1. [Mission 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [B3U12-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B3U12-v1.craft). Save it as `B3U12.craft` in your save's `Ships/VAB` folder.

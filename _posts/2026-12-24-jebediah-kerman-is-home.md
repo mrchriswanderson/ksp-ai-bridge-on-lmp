@@ -16,4 +16,4 @@ The flight ran from Y1 D118 03:02 to Y1 D121 02:29, with 13 time warps along the
 
 **What comes next.** Flight Director Margaret H directs Sat Probe 8 for a retrograde satellite orbit of Minmus. The program will look at the crew's levels after the flight and choose the next research.
 
-*Related:* [The first crewed Mun landing](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/) | [Step 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)
+*Related:* [The first crewed Mun landing](/ksp-ai-bridge-on-lmp/news/first-crewed-mun-landing/) | [Mission 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)

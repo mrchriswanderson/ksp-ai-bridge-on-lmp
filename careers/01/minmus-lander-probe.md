@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Career 1, step 17: the first Minmus landing"
+title: "Career 1, mission 17: the first Minmus landing"
 permalink: /careers/01/minmus-lander-probe/
 ---
 
-# Step 17: the first Minmus landing (Minmus Lander Probe 2)
+# Mission 17: the first Minmus landing (Minmus Lander Probe 2)
 
 - **Flown:** Y1 D38 04:18, success: landed on Minmus 1 m from the chosen spot at 1.5 m/s, two readings sent, two first-time awards (Suborbit and Landing of Minmus), +K$63,800, +9 reputation
 - **Craft flown:** [Minmus Lander Probe 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight, Y1 D14 02:00 to Y1 D39 01:29; the flight itself: lift-off Y1 D14 02:00, landing Y1 D38 04:18
-- **Before this:** [Step 11: the second science sounding](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 11: the second science sounding](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 (K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.)
 
@@ -21,7 +21,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they ma
 
 Land an uncrewed [space probe](https://en.wikipedia.org/wiki/Space_probe) on [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), as a [lander](https://en.wikipedia.org/wiki/Lander_%28spacecraft%29) that touches down gently on a flat spot, and send two science readings home from the ground. The probe stays on Minmus: it is not meant to come back.
 
-Two first-time awards were in reach: Suborbit (Minmus), paid when the descent begins, and Landing (Minmus), paid at touchdown. [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) had already given the flyby and the orbit of Minmus, so the entry to Minmus's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) paid nothing this time.
+Two first-time awards were in reach: Suborbit (Minmus), paid when the descent begins, and Landing (Minmus), paid at touchdown. [Mission 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/) had already given the flyby and the orbit of Minmus, so the entry to Minmus's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) paid nothing this time.
 
 The planned site was the Greater Flats of Minmus (latitude -32.58, longitude 19.10), a flat plain that had been rehearsed in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/). A go/no-go gate stood before the landing: land only with a 15 percent fuel margin over the landing burn that the planner predicted. The gate ruled that site out in the live flight (see the flight profile), and the probe landed on the Midlands at latitude 0, longitude 160 instead.
 
@@ -45,7 +45,7 @@ No contract was offered for a landing, so none was accepted for this flight.
 
 By stage the build tool gave 863, 1,631 and 2,829 m/s. Mass of each part: not recorded.
 
-**Why this craft.** It is the one-way Minmus orbiter of step 10b ([Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/)) with a lander's changes. The three legs and two solar panels take the place of the second Science Jr. and four of the batteries, and the Mystery Goo of M3 is not carried. One Science Jr. can be read once: after its Materials Study is sent it is "inoperable (needs a scientist to restore)", so the landed probe gives one Materials Study and one Temperature Scan, and the 2HOT stays ready. Charge is the limit on the ground: the batteries are the only supply at night, and the panels give 0.7 units a second in daylight. A third battery would need a free part slot, and all 30 are used.
+**Why this craft.** It is the one-way Minmus orbiter of mission 10b ([Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/)) with a lander's changes. The three legs and two solar panels take the place of the second Science Jr. and four of the batteries, and the Mystery Goo of M3 is not carried. One Science Jr. can be read once: after its Materials Study is sent it is "inoperable (needs a scientist to restore)", so the landed probe gives one Materials Study and one Temperature Scan, and the 2HOT stays ready. Charge is the limit on the ground: the batteries are the only supply at night, and the panels give 0.7 units a second in daylight. A third battery would need a free part slot, and all 30 are used.
 
 **The options we tried in the simulator** (a separate save, with every part unlocked):
 
@@ -160,7 +160,7 @@ Every change of funds the server recorded for this flight, in order. The two Fli
 | Rolling the craft out to the pad | -K$16,270 | Y1 D14 02:00 |
 | First-time award (Suborbit of Minmus) | +K$29,000 | Y1 D38 04:16 |
 | First-time award (Landing on Minmus) | +K$34,800 | Y1 D38 04:18 |
-| **Net for the step** | **+K$47,530** | |
+| **Net for the mission** | **+K$47,530** | |
 
 Both awards were paid once.
 
@@ -180,7 +180,7 @@ Both awards were paid once.
 - **One rule was broken: the charge floor.** The program asks for at least 20 units of charge at the end. Margaret H did not read the charge cost of each send first. The Materials Study cost about 60 units and the Temperature Scan about 146 (149.3 to 3.4), far more than expected. Nothing failed: the probe sits at rest on the ground, in night, and recharges by its panels at sunrise (about 12,500 s of Kerbin time). The Flight Director reported the breach. The lesson: ask the tool what a send costs (the "needs about N units" reply) and send one reading per sunrise if the charge is short.
 - **The situation flickered after each warp on the ground.** Right after a warp the readout showed "sub-orbital" for 1 to 3 seconds, then "landed" again. It paid no second Suborbit award: no funds, science or reputation changed.
 - **Every warp stops 60 seconds before a shared alarm.** Each `ksp_execute_node` with warp therefore needs a short wait more. Alarms were set before each burn on the career server's shared clock.
-- **[R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) did not recur.** In step 10b the flyby award was paid twice. Here the two first-time awards were each paid once, as the server's record shows.
+- **[R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) did not recur.** In mission 10b the flyby award was paid twice. Here the two first-time awards were each paid once, as the server's record shows.
 - **Pictures:** one in the Vehicle Assembly Building with the panel hidden, and two on the ground (panel shown and hidden). The pad shot has no hidden twin.
 
 **What comes next:** the probe stays on Minmus with 96 m/s left. A study for a third lander follows.

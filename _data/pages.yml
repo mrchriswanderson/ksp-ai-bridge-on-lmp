@@ -16,24 +16,24 @@
     - {url: /careers/01/crafts/, title: "The craft list", what: "Every craft flown, its version and craft file, and the step that flew it"}
 - section: "Career 1: the steps"
   pages:
-    - {url: /careers/01/flea-hop/, title: "Step 1: the Flea hop", what: "The first flight: one solid booster and a parachute"}
-    - {url: /careers/01/hammer-hop/, title: "Steps 2 and 3: the Hammer hop to space", what: "A crewed flight to 80 km and back"}
-    - {url: /careers/01/test-hops/, title: "Step 4: the uncrewed test hops", what: "Three part-test contracts and a science hop"}
-    - {url: /careers/01/td12-lob/, title: "Step 4b: the TD-12 test sounding", what: "A sounding flight to 265 km that tests a decoupler on the way down"}
-    - {url: /careers/01/first-orbit/, title: "Step 5: the first orbit", what: "The first uncrewed orbit, a probe lost at touchdown, and a science sounding flight"}
-    - {url: /careers/01/first-crewed-orbit/, title: "Step 6: the first crewed orbit", what: "An uncrewed proof first, then a kerbal in orbit and home"}
-    - {url: /careers/01/mun-probe/, title: "Step 9: the first Mun flyby", what: "An uncrewed free return past the Mun, recovered"}
-    - {url: /careers/01/mun-orbiter/, title: "Step 10: the first Mun orbiter", what: "An uncrewed probe in a polar orbit of the Mun"}
-    - {url: /careers/01/minmus-orbiter/, title: "Step 10b: the first Minmus orbiter", what: "An uncrewed probe in orbit of Minmus"}
-    - {url: /careers/01/science-lob-2/, title: "Step 11: Science Sounding 2", what: "A sounding flight that takes four new readings"}
-    - {url: /careers/01/mun-lander-proof/, title: "Step 12: the uncrewed Mun lander proof", what: "Uncrewed Mun lander proof: full landing and return, partly successful"}
-    - {url: /careers/01/mun-lander-proof-b3u12/, title: "Step 13: the second uncrewed Mun lander proof (B3U12)", what: "Second uncrewed Mun lander proof: landing, return and splashdown, recovered"}
-    - {url: /careers/01/first-crewed-mun-landing/, title: "Step 14: the first crewed Mun landing (B3C6)", what: "Jebediah Kerman lands on the Mun, plants the flag and comes home"}
-    - {url: /careers/01/second-crewed-mun-landing/, title: "Step 15: the second crewed Mun landing (B3C6 again)", what: "Valentina Kerman lands in East Farside Crater on the Mun's far side and comes home"}
-    - {url: /careers/01/minmus-lander-proof-b4j-ud/, title: "Step 16: the uncrewed proof of the three-seat lander (B4J-UD)", what: "Uncrewed proof of the three-seat lander: Minmus landing, return and recovery"}
-    - {url: /careers/01/minmus-lander-probe/, title: "Step 17: the first Minmus landing", what: "An uncrewed probe lands on Minmus one meter from its chosen spot"}
-    - {url: /careers/01/minmus-lander-probes-4-5/, title: "Step 18: Minmus Lander Probes 4 and 5", what: "Two uncrewed Minmus landers on the Greater Flats and Highlands; one lost afterward"}
-    - {url: /careers/01/first-crewed-minmus-landing/, title: "Step 19: the first crewed Minmus landing (B4J-D)", what: "Three kerbals land on Minmus; Robal Kerman brings home a Green Sandstone"}
+    - {url: /careers/01/flea-hop/, title: "Mission 1: the Flea hop", what: "The first flight: one solid booster and a parachute"}
+    - {url: /careers/01/hammer-hop/, title: "Missions 2 and 3: the Hammer hop to space", what: "A crewed flight to 80 km and back"}
+    - {url: /careers/01/test-hops/, title: "Mission 4: the uncrewed test hops", what: "Three part-test contracts and a science hop"}
+    - {url: /careers/01/td12-lob/, title: "Mission 4b: the TD-12 test sounding", what: "A sounding flight to 265 km that tests a decoupler on the way down"}
+    - {url: /careers/01/first-orbit/, title: "Mission 5: the first orbit", what: "The first uncrewed orbit, a probe lost at touchdown, and a science sounding flight"}
+    - {url: /careers/01/first-crewed-orbit/, title: "Mission 6: the first crewed orbit", what: "An uncrewed proof first, then a kerbal in orbit and home"}
+    - {url: /careers/01/mun-probe/, title: "Mission 9: the first Mun flyby", what: "An uncrewed free return past the Mun, recovered"}
+    - {url: /careers/01/mun-orbiter/, title: "Mission 10: the first Mun orbiter", what: "An uncrewed probe in a polar orbit of the Mun"}
+    - {url: /careers/01/minmus-orbiter/, title: "Mission 10b: the first Minmus orbiter", what: "An uncrewed probe in orbit of Minmus"}
+    - {url: /careers/01/science-lob-2/, title: "Mission 11: Science Sounding 2", what: "A sounding flight that takes four new readings"}
+    - {url: /careers/01/mun-lander-proof/, title: "Mission 12: the uncrewed Mun lander proof", what: "Uncrewed Mun lander proof: full landing and return, partly successful"}
+    - {url: /careers/01/mun-lander-proof-b3u12/, title: "Mission 13: the second uncrewed Mun lander proof (B3U12)", what: "Second uncrewed Mun lander proof: landing, return and splashdown, recovered"}
+    - {url: /careers/01/first-crewed-mun-landing/, title: "Mission 14: the first crewed Mun landing (B3C6)", what: "Jebediah Kerman lands on the Mun, plants the flag and comes home"}
+    - {url: /careers/01/second-crewed-mun-landing/, title: "Mission 15: the second crewed Mun landing (B3C6 again)", what: "Valentina Kerman lands in East Farside Crater on the Mun's far side and comes home"}
+    - {url: /careers/01/minmus-lander-proof-b4j-ud/, title: "Mission 16: the uncrewed proof of the three-seat lander (B4J-UD)", what: "Uncrewed proof of the three-seat lander: Minmus landing, return and recovery"}
+    - {url: /careers/01/minmus-lander-probe/, title: "Mission 17: the first Minmus landing", what: "An uncrewed probe lands on Minmus one meter from its chosen spot"}
+    - {url: /careers/01/minmus-lander-probes-4-5/, title: "Mission 18: Minmus Lander Probes 4 and 5", what: "Two uncrewed Minmus landers on the Greater Flats and Highlands; one lost afterward"}
+    - {url: /careers/01/first-crewed-minmus-landing/, title: "Mission 19: the first crewed Minmus landing (B4J-D)", what: "Three kerbals land on Minmus; Robal Kerman brings home a Green Sandstone"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}

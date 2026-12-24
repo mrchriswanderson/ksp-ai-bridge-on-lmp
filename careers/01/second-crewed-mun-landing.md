@@ -1,31 +1,31 @@
 ---
 layout: page
-title: "Step 15: the second crewed Mun landing (B3C6 again)"
+title: "Mission 15: the second crewed Mun landing (B3C6 again)"
 permalink: /careers/01/second-crewed-mun-landing/
 ---
 
-# Step 15: the second crewed Mun landing (B3C6 again)
+# Mission 15: the second crewed Mun landing (B3C6 again)
 
 - **Flown:** yes, in a live flight: the whole profile flew again (orbit, transfer, capture, landing in a new region of the Mun, a spacewalk by jetpack, a flag, lift-off, return and splashdown) and the crew and craft were recovered
-- **Craft flown:** [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the same design as in [Step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), rolled out again (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the same design as in [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), rolled out again (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) aboard; rolled out and lifted off at Y1 D135 05:08, splashed down at Y1 D138 05:10 and recovered at Y1 D138 05:10
-- **Before this:** [Step 14: the first crewed Mun landing (B3C6)](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 14: the first crewed Mun landing (B3C6)](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). This flight took 3 Kerbin days and 2 minutes, from lift-off to splashdown. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
 ## Mission objective
 
-Fly the proven crewed Mun profile a second time, with a crew member who has never flown, and land in a region of the Mun that nobody has visited. Step 14 was a first, so it went to the most experienced pilot. The program rule is that every flight after a first goes to the least-experienced astronaut: Valentina Kerman, a pilot at level 0 when the craft lifted off, was the only astronaut assigned. Jack G directed the craft from the ground.
+Fly the proven crewed Mun profile a second time, with a crew member who has never flown, and land in a region of the Mun that nobody has visited. Mission 14 was a first, so it went to the most experienced pilot. The program rule is that every flight after a first goes to the least-experienced astronaut: Valentina Kerman, a pilot at level 0 when the craft lifted off, was the only astronaut assigned. Jack G directed the craft from the ground.
 
-The landing site was East Farside Crater on the far side of the Mun, at latitude 0, longitude -140. The standing rules for a site were: a region not visited before, a ground slope of at most 7 degrees, the Sun up at the arrival, a touchdown of at most 2 m/s, and the craft standing for 60 seconds. The crater met them all (predicted slope 4.2 degrees, Sun 32.2 degrees above the horizon at the arrival). The site lies only about 0.1 km off the ground track of the Mun orbit, so the de-orbit burn was 17.1 m/s, against 48 m/s at step 14.
+The landing site was East Farside Crater on the far side of the Mun, at latitude 0, longitude -140. The standing rules for a site were: a region not visited before, a ground slope of at most 7 degrees, the Sun up at the arrival, a touchdown of at most 2 m/s, and the craft standing for 60 seconds. The crater met them all (predicted slope 4.2 degrees, Sun 32.2 degrees above the horizon at the arrival). The site lies only about 0.1 km off the ground track of the Mun orbit, so the de-orbit burn was 17.1 m/s, against 48 m/s at mission 14.
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) Two contracts were open for this flight: "Plant flag on the Mun" and "Science data from surface of the Mun". Both paid, and no first-time award was earned: the first landing, the first surface walk and the first flag on the Mun were all done at step 14.
+(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) Two contracts were open for this flight: "Plant flag on the Mun" and "Science data from surface of the Mun". Both paid, and no first-time award was earned: the first landing, the first surface walk and the first flag on the Mun were all done at mission 14.
 
 ## The vehicle, and why
 
-**B3C6** (59 parts, 91.87 metric tons, K$37,401 paid at roll-out) is the same design as at step 14: a Mk1 Command Pod with a launch escape system, a Terrier pod stage, a descent stage with five landing legs and three instruments, a transfer stage and the Skipper and booster stages below. The full parts list is on the [B3C6 page](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) and in [Step 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/). The craft file on the server was read back before the roll-out and was equal to the one flown at step 14.
+**B3C6** (59 parts, 91.87 metric tons, K$37,401 paid at roll-out) is the same design as at mission 14: a Mk1 Command Pod with a launch escape system, a Terrier pod stage, a descent stage with five landing legs and three instruments, a transfer stage and the Skipper and booster stages below. The full parts list is on the [B3C6 page](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) and in [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/). The craft file on the server was read back before the roll-out and was equal to the one flown at mission 14.
 
 **Why this craft again.** The program rule for a second landing is to change one thing at a time. The craft stayed the same, so the one new thing was the crew: a level 0 pilot in a pod that has no probe core. At level 0 the stock stability aid is the only hold mode the pod will take, and the bridge's own steering does the pointing. That was checked first, in the simulator (see below), before the live flight.
 
@@ -34,7 +34,7 @@ The landing site was East Farside Crater on the far side of the Mun, at latitude
 | | B3C6, second flight |
 | --- | --- |
 | Total cost | K$37,401, paid at roll-out |
-| Buildings | None bought for this flight; the [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) stayed as at step 14 |
+| Buildings | None bought for this flight; the [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) stayed as at mission 14 |
 | Crew | Valentina Kerman, pilot, level 0 at lift-off. Read before the roll-out: [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) level 1, every other astronaut level 0 (see [the astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)) |
 | Also needed | A roll-out check: the structure read "sound" (worst part 2.5 percent) and all 59 of 59 parts present, right after the launch call |
 
@@ -121,9 +121,9 @@ MET is in seconds after lift-off of B3C6. Jack G's warps in this flight (20 on t
 
 - **The profile:** every phase flew: orbit, transfer, capture, a landing 1 m from the aim in a region of the Mun not visited before, a spacewalk down by jetpack, a flag, lift-off to a 15 km orbit, return, an aimed one-pass entry, splashdown at sea and recovery.
 - **Valentina Kerman afterward:** level 1 from the Flight Director's reading, available for another flight. Valentina Kerman was a level 0 pilot at lift-off, so this flight also shows what a level 0 pilot can do in a pod with no probe core (see the findings below). See [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
-- **No first-time awards:** the landing, the surface walk and the flag were all earned at step 14 (see [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
+- **No first-time awards:** the landing, the surface walk and the flag were all earned at mission 14 (see [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
 - **Contracts:** "Plant flag on the Mun" completed at Y1 D137 03:45 (+K$182,596, +16.19 reputation); "Science data from surface of the Mun" completed at the recovery at Y1 D138 05:10 (+K$49,887, +3 science, +6.56 reputation).
-- **Science:** 99.65 at lift-off, 446.79 after the recovery: +344.14 at recovery for seven results, plus +3 from the second contract. The six main results are the surface sample (120), the materials study (100), Mystery Goo (40), the temperature scan (32), the EVA report (32) and the crew report taken at East Farside Crater (20); the seventh, the recovery of a craft that had stood on the Mun, added 0.14 (a repeat of the step 14 recovery).
+- **Science:** 99.65 at lift-off, 446.79 after the recovery: +344.14 at recovery for seven results, plus +3 from the second contract. The six main results are the surface sample (120), the materials study (100), Mystery Goo (40), the temperature scan (32), the EVA report (32) and the crew report taken at East Farside Crater (20); the seventh, the recovery of a craft that had stood on the Mun, added 0.14 (a repeat of the mission 14 recovery).
 - **Reputation:** 371.6 at lift-off, 387.8 after the flag contract, 394.4 after the second contract.
 - **Delta-v left:** 2,160 m/s after the landing; 972 m/s in the 15 km orbit; 657 m/s after the return burn.
 - **Crew G budget:** 2,074 on the entry (3.5 % of the 60,000 limit; bar 51,000), peak 8.12 g per frame. Climb: budget 0, peak 2.78 g.
@@ -142,7 +142,7 @@ Every change of funds the server recorded around this flight, in order. A minus 
 | Recovery of B3C6 | +K$1,626 | Y1 D138 05:10 |
 | **Net for the flight** | **+K$196,708** | |
 
-Funds were K$1,430,162 before the roll-out, K$1,392,762 at lift-off, K$1,575,357 after the flag contract and K$1,626,870 after the recovery. The warps, the capture and the landing changed nothing. There were no first-time awards and no purchases. Right after the recovery the program accepted the contract "Position satellite in keosynchronous orbit of Kerbin" (advance +K$61,122, Y1 D138 05:11), which belongs to a later step.
+Funds were K$1,430,162 before the roll-out, K$1,392,762 at lift-off, K$1,575,357 after the flag contract and K$1,626,870 after the recovery. The warps, the capture and the landing changed nothing. There were no first-time awards and no purchases. Right after the recovery the program accepted the contract "Position satellite in keosynchronous orbit of Kerbin" (advance +K$61,122, Y1 D138 05:11), which belongs to a later mission.
 
 ## What we learned in the simulator
 
@@ -153,17 +153,17 @@ The same profile was flown first in the simulator, with a level 0 pilot and with
 - **The spacewalk.** The jetpack was switched on at once after letting go of the hatch ladder: no fall. The kerbal came to rest on the lander's own structure, then flew to a landing leg and stood on the ground; the surface sample, EVA report and flag followed, and the kerbal boarded again by jetpack. About 2 minutes outside.
 - **The aborts, with level 0 pilots.** A pad abort with the escape system at 80 % thrust gave a crew G budget of 40,250 (bar 51,000); an abort without the escape system at 35 km gave 2,322. Both landed safely.
 - **One miss.** The return came down on land, 5.3 degrees of longitude (about 55 km) west of the prediction, because the aim was not corrected again close in. The fix for the live flight: run the aim correction a second time about 3,000 s before the air.
-- **The site.** East Farside Crater lies on the far side of the Mun, with no radio signal. The simulator read the crew's results as coming home in the pod, as at step 14.
+- **The site.** East Farside Crater lies on the far side of the Mun, with no radio signal. The simulator read the crew's results as coming home in the pod, as at mission 14.
 
 ## Anomalies in the live flight, and lessons learned
 
 - **A new roll-out check (R4-392).** Before this flight, crewed launches were held for a while because another craft lost parts at the moment of its roll-out on a test simulator, in 6 of 6 tries. B3C6 with a crew then rolled out clean in 10 of 10 tries there, run by Junior Flight Director Don E, and the hold was lifted for B3C6 only. A new check was added for every launch: read the structure ("sound") and that all parts are present right after the launch call. On this flight it read "sound", worst part 2.5 percent, 59 of 59 parts.
-- **The jetpack flight to a landing leg needed two tries.** The first `ksp_eva fly` to a leg parked Valentina Kerman on the lander's structure 5.2 m from the leg. After a `stop`, a second call naming the leg's part number brought Valentina Kerman down. There was no fall and no tumble, unlike the one tumble at step 14.
+- **The jetpack flight to a landing leg needed two tries.** The first `ksp_eva fly` to a leg parked Valentina Kerman on the lander's structure 5.2 m from the leg. After a `stop`, a second call naming the leg's part number brought Valentina Kerman down. There was no fall and no tumble, unlike the one tumble at mission 14.
 - **The splashdown fell 55 km west of the prediction.** The close-in correction predicted latitude 1.124, longitude -95.217; the craft came down at latitude 0.992, longitude -100.391, about 5.2 degrees of longitude (about 55 km) to the west, on water. The same offset showed in the simulator. The cause is not found; the advice is to keep 55 km of sea to the west of the aim, aim about 5 degrees east, and always re-correct about 3,000 s before the air.
 - **Two return windows landed on land.** The search for a sea window at 13,500 s and 17,000 s ahead gave land; the third, 8,136 s ahead, gave water at latitude 1.23, longitude -94.96.
 - **A level 0 pilot can fly this craft.** Only the stock "Prograde" mode was refused; every flown call used the bridge's attitude command or a program. Valentina Kerman reads level 1 afterward, so the next flight has the prograde and retrograde modes.
 - **The far side has no radio signal.** At East Farside Crater the pod kept full control, and all six results came home in the pod, to be recovered.
-- **Surface science offer paid.** The contract "Science data from surface of the Mun", offered after step 14, was completed at the recovery.
-- No new numbered issue was filed for this step in the records read, apart from the check noted above (R4-392).
+- **Surface science offer paid.** The contract "Science data from surface of the Mun", offered after mission 14, was completed at the recovery.
+- No new numbered issue was filed for this mission in the records read, apart from the check noted above (R4-392).
 
 **What comes next:** Valentina Kerman is now level 1; the next repeat flight goes to the least-experienced astronaut again.

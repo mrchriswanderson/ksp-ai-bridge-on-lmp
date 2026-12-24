@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/td12-test-sounding/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 1 live flight (Y1 D05), 1 simulator run |
 | Outcome | Contract completed; TD-12 staged at 146 km; landed at 3.2 m/s; recovered |
-| Flown in | [Step 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) |
+| Flown in | [Mission 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04b-td12-lob-vab-side.png" alt="TD-12 Test Sounding in the Vehicle Assembly Building, seen from the side">
@@ -89,7 +89,7 @@ The test plan waited until the altitude was below 146,000 m and the vertical spe
 
 The craft entered the atmosphere at 1,536 m/s. The parachutes opened partly at 12.3 km and 404 m/s (7.9 g) and were fully open 999 m above the ground at 82 m/s. The hottest part was the Mystery Goo, at 23.7 km on the way down: 660 °C (1,221 °F, 934 K), which is 77.8 % of the part's limit of 927 °C (1,700 °F). The temperature is worked out from the logged percentage. No part was lost. Peak g at entry was 12.23, and maximum dynamic pressure was 37.5 kPa.
 
-The craft landed at 0.181 / -77.747 at 3.2 m/s at Y1 D05 01:57, and was recovered at about Y1 D05 01:57, returning K$5,382. The flight plan's command-by-command record is in the [flight log of Step 4b](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/#flight-log-command-by-command).
+The craft landed at 0.181 / -77.747 at 3.2 m/s at Y1 D05 01:57, and was recovered at about Y1 D05 01:57, returning K$5,382. The flight plan's command-by-command record is in the [flight log of Mission 4b](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/#flight-log-command-by-command).
 
 One fault was found in the live flight, filed as [R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4): the prediction tool ignores a planned but unburned maneuver node. The prediction was read again after the burn.
 
@@ -107,12 +107,12 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/), the mission article
+- [Mission 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), the first craft of the career
 
 ## References
 
-1. [Step 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/), with the flight log and the funds record.
+1. [Mission 4b: the TD-12 test sounding](/ksp-ai-bridge-on-lmp/careers/01/td12-lob/), with the flight log and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [TD12-Lob-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/TD12-Lob-v1.craft). Save it as `TD12 Lob.craft` in your save's `Ships/VAB` folder.

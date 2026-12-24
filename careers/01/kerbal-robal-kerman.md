@@ -33,7 +33,7 @@ Robal Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprog
 
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
-| 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), [step 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | The first crewed landing on Minmus, directed by Jack G with Jebediah Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer). Landed on the Great Flats of Minmus. Robal Kerman went out on EVA, picked up a Green Sandstone, took a surface sample and made an EVA report; the first surface walk on Minmus award paid +K$13,920, +1 science and +1.75 reputation. Recovered with the sandstone | Lift-off Y1 D166 03:32; landed Y1 D182 01:40; EVA Y1 D182 01:42 to 01:49; lift-off from Minmus Y1 D182 01:50; recovered Y1 D189 00:58 |
+| 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | The first crewed landing on Minmus, directed by Jack G with Jebediah Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer). Landed on the Great Flats of Minmus. Robal Kerman went out on EVA, picked up a Green Sandstone, took a surface sample and made an EVA report; the first surface walk on Minmus award paid +K$13,920, +1 science and +1.75 reputation. Recovered with the sandstone | Lift-off Y1 D166 03:32; landed Y1 D182 01:40; EVA Y1 D182 01:42 to 01:49; lift-off from Minmus Y1 D182 01:50; recovered Y1 D189 00:58 |
 
 After the flight the Flight Director's report gives Robal Kerman level 1.
 
@@ -63,4 +63,4 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 
 1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster record, with the hires read at Y1 D118 02:59.
 2. [Career 1: buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/), the Astronaut Complex and Research and Development levels.
-3. [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article with the flight log.
+3. [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article with the flight log.

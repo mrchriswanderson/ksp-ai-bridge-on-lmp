@@ -16,4 +16,4 @@ The craft used all 30 parts that level 1 [buildings](/ksp-ai-bridge-on-lmp/caree
 
 **What comes next.** [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/) carries a reaction wheel and is meant to fly the whole trip down and be recovered.
 
-*Related:* [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | [Orbiter 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | [Orbiter 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

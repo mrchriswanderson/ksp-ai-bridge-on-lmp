@@ -8,10 +8,10 @@ permalink: /careers/01/offline-practice/
 
 ## The process
 
-Career 1 is a stock career on a multiplayer server where nothing can be undone: no reverts, no quick-loads, no crew respawn. Every live flight is the real one; everything before it is practice in the simulator. A step goes through six stages.
+Career 1 is a stock career on a multiplayer server where nothing can be undone: no reverts, no quick-loads, no crew respawn. Every live flight is the real one; everything before it is practice in the simulator. A mission goes through six stages.
 
-1. **Study (no flying).** The Flight Director who leads the step designs the craft for the goal and writes down what it needs: research nodes, buildings, part count and mass against the buildings' limits (30 parts and 18 metric tons on the first pad), delta-v for each stage against what the mission needs, and electric charge for the whole trip. The study ends with a recommendation and its open questions. Research and building purchases are decided only from a study, because both are final.
-2. **Simulator run.** The Flight Director flies the whole profile in the simulator, with the exact tool calls it will use in the live flight, and records each result against its target: delta-v left after each burn, peak heat as a share of each part's limit, charge at each point, the landing point against the prediction, the touchdown speed. A new design, and every risky segment (the first ascent of a launcher, the first landing, the first capture at a moon, the first entry of a capsule), is flown here first.
+1. **Study (no flying).** The Flight Director who leads the mission designs the craft for the goal and writes down what it needs: research nodes, buildings, part count and mass against the buildings' limits (30 parts and 18 metric tons on the first pad), delta-v for each stage against what the mission needs, and electric charge for the whole trip. The study ends with a recommendation and its open questions. Research and building purchases are decided only from a study, because both are final.
+2. **Simulator run.** The Flight Director runs the whole profile in the simulator, with the exact tool calls it will use in the live flight, and records each result against its target: delta-v left after each burn, peak heat as a share of each part's limit, charge at each point, the landing point against the prediction, the touchdown speed. A new design, and every risky segment (the first ascent of a launcher, the first landing, the first capture at a moon, the first entry of a capsule), is flown here first.
 3. **Acceptance.** The run is read and one of three things happens: it is accepted, a changed run is ordered, or the design is dropped. Accepted means every target was met, the calls are written down in order, and the numbers the live flight will be held to are known.
 4. **Go for launch.** It carries the whole envelope: each target with the simulator's number beside it ("delta-v left at least 1,600; simulator 1,703"), which target wins when two conflict, the contracts to accept before the first time warp, and the standing rules (no revert, how to wait for an event, part ids, pictures, times). Before the launch, `ksp_multiplayer parts` checks every part against the server's list, and a line in the multiplayer chat tells the other Flight Director that a flight is coming.
 5. **Live flight.** The Flight Director checks each target as the craft flies. If a target cannot be met, the rule is to **hold and report, never to widen the target**: a correction from outside usually arrives too late, because the craft has moved on, so the envelope has to be complete beforehand. A crew rides only a design that has already flown the same profile **uncrewed** in a live flight.
@@ -53,7 +53,7 @@ Parts the career has not researched may be unlocked there, so a design is built 
 
 ## Time spent, day 1
 
-Times come from the status read-outs and the step logs; where a start or end is not logged, the figure is an estimate and says so.
+Times come from the status read-outs and the mission logs; where a start or end is not logged, the figure is an estimate and says so.
 
 | | Jack G | Margaret H |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ From day 2 each session logs its start and stop time, so the figures become exac
 
 ## What was tested, and what it decided
 
-| Step | Simulator runs | What they decided |
+| Mission | Simulator runs | What they decided |
 | --- | --- | --- |
 | [1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | 3 | The default parachute deploy altitude (1,000 m) opens too late: 5,000 m was set. The one-frame g-spike at the parachute's opening cannot be softened by altitude: the target was restated |
 | [2 and 3: the Hammer hop](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | 7 | A decoupler is needed to drop the dead booster, and a parachute step must also trigger on altitude (two kerbals were lost, in the simulator only). The Hammer is limited to 40 %. The pod's own antenna cannot send science |

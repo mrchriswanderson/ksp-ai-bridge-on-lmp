@@ -16,4 +16,4 @@ Jebediah Kerman is now level 2, and Robal Kerman and Gwenwise Kerman are level 1
 
 **What comes next.** Within a minute of the recovery the program accepted four new contracts and hired two more astronauts, Nelfield Kerman, a scientist, and Tangel Kerman, an engineer, taking the corps to ten.
 
-*Related:* [The uncrewed proof, step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | [B4J-UD, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)
+*Related:* [The uncrewed proof, mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | [B4J-UD, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)

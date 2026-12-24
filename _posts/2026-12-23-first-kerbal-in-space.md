@@ -16,4 +16,4 @@ The craft was nine parts and 4.63 metric tons, with an RT-10 Hammer booster limi
 
 **What comes next.** The science and funds go to the Basic Science node, with its first probe core, and to [Tracking Station](/ksp-ai-bridge-on-lmp/careers/01/buildings/) level 2.
 
-*Related:* [Step 2: the Hammer hop](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | [Hammer Hop 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 2: the Hammer hop](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) | [Hammer Hop 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

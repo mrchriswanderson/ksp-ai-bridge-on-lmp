@@ -16,4 +16,4 @@ The probe carried a Materials Study and a Temperature Scan. Both readings came h
 
 **What comes next:** Every returning probe now gets two extra batteries on the probe core. The Mun orbiter followed the same day.
 
-*Related:* [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) | [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/) | [All craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) | [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/) | [All craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

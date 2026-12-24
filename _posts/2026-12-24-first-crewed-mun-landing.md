@@ -21,4 +21,4 @@ The flight began at Y1 D118 03:02, minutes after the [Astronaut Complex](/ksp-ai
 
 **What comes next.** The pod has to come home. A splashdown at sea, at about 0 degrees latitude and 168 degrees east, is planned, and the program will report where the flight stands at the next update.
 
-*Related:* [Step 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/) | [What is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/)
+*Related:* [Mission 12: the uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/) | [What is happening now](/ksp-ai-bridge-on-lmp/careers/01/now/)

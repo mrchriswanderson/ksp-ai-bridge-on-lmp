@@ -47,4 +47,4 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 ## References
 
 1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster record, with the hires read at Y1 D189 00:59.
-2. [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the flight after which the corps grew.
+2. [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the flight after which the corps grew.

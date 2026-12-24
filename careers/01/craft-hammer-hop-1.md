@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/hammer-hop-1/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 1 live flight (Y1 D01), 7 simulator flights |
 | Outcome | Recovered. Apex 80.1 km; space reached 130 s after lift-off; touchdown at about 5.6 m/s. Two contracts completed |
-| Flown in | [Steps 2 and 3: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) |
+| Flown in | [Missions 2 and 3: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-02-hammer-hop-1-vab-side.png" alt="Hammer Hop 1 in the Vehicle Assembly Building, seen from the side">
@@ -48,7 +48,7 @@ permalink: /careers/01/crafts/hammer-hop-1/
 
 The mission needed more than 70 km straight up with a crew that survives, far more than the apex of 9.8 km that the first rocket, [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), reached. That asked for a bigger solid booster and a way to throw the spent booster away. No probe core was unlocked yet, and an uncrewed hop could not stage its parachute without one, so this one flight was crewed.
 
-Two contracts were flown for. "Escape the atmosphere!" needed a flight above 70 km. "Haul Mk16 Parachute into flight above Kerbin." needed the Mk16 parachute flying between 6,000 and 9,000 meters at 200 to 280 m/s, which the fall back from space passes through. The plan had called the first contract "step 3", but the hop at 40 % thrust reaches 80 km, so one flight did both. Before the flight, Jack G bought [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 for K$75,000 at Y1 D01 01:14, because level 1 allows only two active contracts and both slots were held by the contracts of Step 1.
+Two contracts were flown for. "Escape the atmosphere!" needed a flight above 70 km. "Haul Mk16 Parachute into flight above Kerbin." needed the Mk16 parachute flying between 6,000 and 9,000 meters at 200 to 280 m/s, which the fall back from space passes through. The plan had called the first contract "mission 3", but the hop at 40 % thrust reaches 80 km, so one flight did both. Before the flight, Jack G bought [Mission Control](https://wiki.kerbalspaceprogram.com/wiki/Mission_Control) level 2 for K$75,000 at Y1 D01 01:14, because level 1 allows only two active contracts and both slots were held by the contracts of Mission 1.
 
 ## Design
 
@@ -91,11 +91,11 @@ On the way down the Mk16 contract was met at 329 seconds, passing 9,000 meters a
 
 The one-frame peak was 6.70 g at the parachute's full opening (141 m/s, 996 meters above the ground), above the 6 g target but only 0.9 % of the pilot's g budget; the sampled entry load was about 4 to 5 g. The hottest instrument was the thermometer's skin, which peaked at 225 °C (437 °F), 41.5 % of the part's limit of 927 °C (1,700 °F), 63 seconds after lift-off, just after the decoupler dropped the fins. On the way down it peaked at 189 °C (372 °F), 38.5 % of its limit, at 871 m/s and 23 km. The pod's own skin peaked at 15.5 % of its limit. At touchdown 47 of 50 units of electric charge were left.
 
-Recovery brought 23 science (crew report 5, temperature scan 8, Mystery Goo 10) and K$2,690. "Escape the atmosphere!" paid K$20,800, 8 reputation and 4 science, and the Mk16 parachute haul paid K$21,094, 5 reputation and 2 science. The command-by-command record is in the [flight log of Steps 2 and 3](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/#flight-log-command-by-command).
+Recovery brought 23 science (crew report 5, temperature scan 8, Mystery Goo 10) and K$2,690. "Escape the atmosphere!" paid K$20,800, 8 reputation and 4 science, and the Mk16 parachute haul paid K$21,094, 5 reputation and 2 science. The command-by-command record is in the [flight log of Missions 2 and 3](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/#flight-log-command-by-command).
 
 ## Fate
 
-Recovered after its only live flight. The craft file stays on the site as version 1. The next craft, [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/), kept the Hammer and the decoupler but became an uncrewed stack of three Hammers (flown in [Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)).
+Recovered after its only live flight. The craft file stays on the site as version 1. The next craft, [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/), kept the Hammer and the decoupler but became an uncrewed stack of three Hammers (flown in [Mission 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)).
 
 ## Versions
 
@@ -107,7 +107,7 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Steps 2 and 3: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/), the mission article
+- [Missions 2 and 3: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), the craft before this one
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
@@ -115,6 +115,6 @@ Later versions will be listed here, each with its own craft file.
 
 ## References
 
-1. [Steps 2 and 3: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/), the mission article, with the simulator runs, the flight log and the funds record.
+1. [Missions 2 and 3: the Hammer hop to space](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/), the mission article, with the simulator runs, the flight log and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Hammer-Hop-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Hammer-Hop-1-v1.craft). Save it as `Hammer Hop 1.craft` in your save's `Ships/VAB` folder.

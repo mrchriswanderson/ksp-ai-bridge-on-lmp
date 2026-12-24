@@ -16,4 +16,4 @@ The program's science stood at 162.0 and funds at K$2,037,835 afterward.
 
 **What comes next.** B4J-UD is the proof for B4J-D, the crewed version, which will carry three kerbals to Minmus for the contract "Bring Green Sandstone back". The crewed lander is being cross-checked in the simulator first.
 
-*Related:* [Step 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | [Step 17: the first landing on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | [Mission 17: the first landing on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/mun-probe-1/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 1 live flight (Y1 D02), 3 simulator runs |
 | Outcome | Success: flew past the Mun, returned, landed upright 28 km off the aim, recovered; science rose by 79.0 |
-| Flown in | [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) |
+| Flown in | [Mission 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-09-mun-probe-1-vab-side.png" alt="Mun Probe 1 in the Vehicle Assembly Building, seen from the side">
@@ -81,9 +81,9 @@ Margaret H launched at Y1 D02 01:02, with Jack G working in the simulator. Every
 
 The orbit was 79.7 by 78.5 km, with 1,139 m/s left; the ascent heat peaked at 128 °C (262 °F, 401 K), 33.4 % of the part's limit (limit 927 °C / 1,700 °F), from the percentage, on the Science Jr. A transfer burn of 856.9 m/s and a free-return correction of 22 m/s sent the probe to the Mun at a pass of 2,148 to 2,151 km, with an exit periapsis of 66 km. In space high over the Mun, both readings were taken and the instrument door was closed. The probe entered the Mun's sphere of influence at Y1 D03 03:25 and left it at Y1 D03 04:23. A radial entry trim of 24 m/s set the periapsis to 41.9 km, outside the planned corridor of 32 to 40 km: a tight corridor and a tight aim could not both be had, so the corridor had been widened to 44 km.
 
-The pod separated before entry and entered the atmosphere at 2,982 m/s at Y1 D05 01:20. The entry heat peaked at 1,697 °C (3,086 °F, 1,970 K), 59.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage, on the heat shield, with 2.63 g sampled. The parachutes came out at 17,583 m and 357 m/s (2.4 g) and were fully open 998 m above the ground. At 10.2 km the probe's own electric charge ran out (0 of 10 units) and the landing program could no longer steer, so the probe could not hold the aimed attitude to the ground. It landed at Y1 D05 01:31 at -0.094 / -80.341, at 3.3 m/s, upright, on land in the highlands west of the Grasslands, 28 km west of the prediction and outside the grassland window planned. It was recovered at Y1 D05 01:31, about 18.5 hours of Kerbin time after launch. The command-by-command record is in the flight log of Step 9.
+The pod separated before entry and entered the atmosphere at 2,982 m/s at Y1 D05 01:20. The entry heat peaked at 1,697 °C (3,086 °F, 1,970 K), 59.7 % of the part's limit (limit 3,027 °C / 5,480 °F), from the percentage, on the heat shield, with 2.63 g sampled. The parachutes came out at 17,583 m and 357 m/s (2.4 g) and were fully open 998 m above the ground. At 10.2 km the probe's own electric charge ran out (0 of 10 units) and the landing program could no longer steer, so the probe could not hold the aimed attitude to the ground. It landed at Y1 D05 01:31 at -0.094 / -80.341, at 3.3 m/s, upright, on land in the highlands west of the Grasslands, 28 km west of the prediction and outside the grassland window planned. It was recovered at Y1 D05 01:31, about 18.5 hours of Kerbin time after launch. The command-by-command record is in the flight log of Mission 9.
 
-The readings, all recovered, were the Materials Study (50, or 17.5 if sent home) and the Temperature Scan (16, or 8 if sent home). Science rose by 79.0 (47.6 to 126.6) at the recovery. The recovery paid K$4,452, and the step's funds record shows +K$127,092 net, including the first-time awards.
+The readings, all recovered, were the Materials Study (50, or 17.5 if sent home) and the Temperature Scan (16, or 8 if sent home). Science rose by 79.0 (47.6 to 126.6) at the recovery. The recovery paid K$4,452, and the mission's funds record shows +K$127,092 net, including the first-time awards.
 
 One weakness showed in the flight: the pod has 10 units of charge of its own and no battery once the Terrier tank has gone. A battery on the pod, or solar panels once Electrics is researched, would fix it. No Goo reading was taken, because the Goo was left off the craft after run 2.
 
@@ -101,13 +101,13 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/), the mission article
+- [Mission 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 - [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/), the career's first craft
 
 ## References
 
-1. [Step 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/), the mission article, with the simulator runs, the free-return recipe, the flight log and the funds record.
+1. [Mission 9: the first Mun flyby](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/), the mission article, with the simulator runs, the free-return recipe, the flight log and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Mun-Probe-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Probe-1-v1.craft). Save it as `Mun Probe 1.craft` in your save's `Ships/VAB` folder.

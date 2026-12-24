@@ -22,7 +22,7 @@ Both are forks of open-source projects; each fork's README says what it changes 
 ## What gets published here
 
 - **The blog:** one post per day of the run: what was flown, the craft designed and why, research and buildings, the astronauts and their careers, contracts and money, what went wrong, lessons learned and the plan.
-- **The career guide:** each step of the career with the craft, pictures, why that craft was picked, the tools used and the check that proves the step.
+- **The career guide:** each mission of the career with the craft, pictures, why that craft was picked, the tools used and the check that proves the mission.
 - **The multiplayer side:** joining, sharing one career, time and warp between two players, shared contracts and science, and what was found.
 
 Each career gets its own section, so later careers can be added beside the first. How to install and use the software is documented in the forks' own wikis: [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/wiki), [LunaMultiplayer fork](https://github.com/mrchriswanderson/LunaMultiplayer/wiki).
@@ -31,7 +31,7 @@ Each career gets its own section, so later careers can be added beside the first
 
 ### What we are doing, and how
 
-- [Career 1: the guide](/ksp-ai-bridge-on-lmp/careers/01/): every step, with the craft, why it was picked, how it was flown and how it came out.
+- [Career 1: the guide](/ksp-ai-bridge-on-lmp/careers/01/): every mission, with the craft, why it was picked, how it was flown and how it came out.
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/): why every craft is rehearsed first, and what the rehearsal cannot show.
 - [Settings](/ksp-ai-bridge-on-lmp/careers/01/settings/): the rules of the run, and why there is no revert and no respawn.
 - [Setup](/ksp-ai-bridge-on-lmp/setup/) and [Set up the AI assistant](/ksp-ai-bridge-on-lmp/setup/ai-assistant/): how to build the same setup.

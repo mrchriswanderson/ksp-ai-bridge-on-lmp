@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/b4j-d/
 | Built in | Vehicle Assembly Building (VAB) |
 | Launch history | 1 live flight (Y1 D166); the abort set, a crewed touchdown trial and the whole crewed Minmus mission were flown first in the simulator |
 | Outcome | Crewed landing on the Great Flats of Minmus on Y1 D182 01:40; craft recovered on Y1 D189 00:58 |
-| Flown in | [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) |
+| Flown in | [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) |
 
 ## Contents
 
@@ -36,7 +36,7 @@ permalink: /careers/01/crafts/b4j-d/
 
 ## Background
 
-B4J-D is the crewed twin of [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed lander proved in [Step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/). The mission is the crewed landing on Minmus and the return of Green Sandstone, which needs a crew of three. The lander therefore had to be larger than the one-seat Mun lander [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/). The crewed flight came only after the uncrewed proof: the whole profile was flown first with no one aboard.
+B4J-D is the crewed twin of [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed lander proved in [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/). The mission is the crewed landing on Minmus and the return of Green Sandstone, which needs a crew of three. The lander therefore had to be larger than the one-seat Mun lander [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/). The crewed flight came only after the uncrewed proof: the whole profile was flown first with no one aboard.
 
 The first three-seat design, B4H, was turned down in the simulator. Its descent stage had only 917 m/s in orbit, because the same tank also did the orbit insertion, against about 1,340 m/s needed after orbit. A run in the simulator with the descent stage refueled in Minmus orbit (marked as a test shortcut) then set the real need: at least 1,650 m/s in the descent stage after orbit and at least 550 m/s in the return stage. The redesign B4J keeps the lander unchanged from B4H and moves the lander onto a bigger launcher (Jumbo-64 tank, Mainsail engine, Thumper boosters).
 
@@ -65,17 +65,17 @@ The abort set was flown in the simulator by a second pilot with a level 0 crew o
 
 A crewed touchdown trial with the six canopies came down at 3.6 m/s in the simulator. The whole crewed Minmus mission was then flown in the simulator, including the Green Sandstone pickup, before the live flight.
 
-The uncrewed twin B4J-UD flew the same profile in a live flight with no one aboard: see its [craft article](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) and [Step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/).
+The uncrewed twin B4J-UD flew the same profile in a live flight with no one aboard: see its [craft article](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) and [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/).
 
 ### Live flight
 
-Jack G launched B4J-D once, with Jebediah Kerman, Robal Kerman and Gwenwise Kerman aboard, rolled out on Y1 D166 03:32 for K$51,810. The craft landed on the Great Flats of Minmus on Y1 D182 01:40 and was recovered on Y1 D189 00:58. The flight log, the funds record and the Green Sandstone result are on the [step page](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/). The hottest part temperature on the climb and at the entry is not recorded here.
+Jack G launched B4J-D once, with Jebediah Kerman, Robal Kerman and Gwenwise Kerman aboard, rolled out on Y1 D166 03:32 for K$51,810. The craft landed on the Great Flats of Minmus on Y1 D182 01:40 and was recovered on Y1 D189 00:58. The flight log, the funds record and the Green Sandstone result are on the [mission page](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/). The hottest part temperature on the climb and at the entry is not recorded here.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Rolling B4J-D out to the pad | -K$51,810 | Y1 D166 03:32 |
 
-The awards and the recovery payment are not recorded here; the step page holds the funds record.
+The awards and the recovery payment are not recorded here; the mission page holds the funds record.
 
 ## Fate
 
@@ -91,8 +91,8 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article
-- [Step 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), flown with the uncrewed twin
+- [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article
+- [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), flown with the uncrewed twin
 - [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed twin
 - [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the crewed Mun lander
 - [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/), the crew aboard
@@ -101,6 +101,6 @@ Later versions will be listed here, each with its own craft file.
 
 ## References
 
-1. [Step 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article.
-2. [Step 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the proof flight.
+1. [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article.
+2. [Mission 16: the uncrewed proof of the three-seat lander](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/), the proof flight.
 3. Craft file: [B4J-D-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B4J-D-v1.craft). Save it as `B4J-D.craft` in your save's `Ships/VAB` folder.

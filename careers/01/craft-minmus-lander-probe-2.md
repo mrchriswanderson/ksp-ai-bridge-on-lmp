@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/minmus-lander-probe-2/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 (30 parts of 30) |
 | Launch history | 1 live flight (Y1 D14), 2 simulator climbs |
 | Outcome | Landed on the Midlands of Minmus at latitude 0, longitude 160, with 96 m/s left; two readings sent |
-| Flown in | [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) |
+| Flown in | [Mission 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-17-minmus-lander-probe-2-vab-side.png" alt="Minmus Lander Probe 2 in the Vehicle Assembly Building, seen from the side">
@@ -92,14 +92,14 @@ The landing at latitude 0, longitude 160 used a de-orbit of 13.6 m/s and a braki
 
 The radio link was down on the ground: Kerbin was below the horizon of Minmus at longitude 160. Two warps (51 minutes and 1 hour 59 minutes of Kerbin time) brought it round, with a signal of 0.79. The readings were sent one at a time, the higher value first: the Materials Study (worth 125 if recovered, 43.8 sent) on Y1 D39 01:26, then the Temperature Scan (worth 40, 20 sent) on Y1 D39 01:27. Science rose from 2.1 to 69.8 (+67.7: the two sends gave 63.8 and the two awards 4.0). Reputation rose from 188.7 to 197.7 (+9).
 
-The charge ended at 3.4 of 210 units, below the floor of 20 that the program sets. The Materials Study cost about 60 units and the Temperature Scan about 146 (149.3 to 3.4), far more than expected. Nothing failed: the probe sits at rest on the ground, in night, and recharges by its panels at sunrise (about 12,500 s of Kerbin time). Right after each warp on the ground the readout showed "sub-orbital" for 1 to 3 seconds, then "landed" again, and no second Suborbit award was paid. The step page holds the flight log, command by command.
+The charge ended at 3.4 of 210 units, below the floor of 20 that the program sets. The Materials Study cost about 60 units and the Temperature Scan about 146 (149.3 to 3.4), far more than expected. Nothing failed: the probe sits at rest on the ground, in night, and recharges by its panels at sunrise (about 12,500 s of Kerbin time). Right after each warp on the ground the readout showed "sub-orbital" for 1 to 3 seconds, then "landed" again, and no second Suborbit award was paid. The mission page holds the flight log, command by command.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Rolling the craft out to the pad | -K$16,270 | Y1 D14 02:00 |
 | First-time award (Suborbit of Minmus) | +K$29,000 | Y1 D38 04:16 |
 | First-time award (Landing on Minmus) | +K$34,800 | Y1 D38 04:18 |
-| **Net for the step** | **+K$47,530** | |
+| **Net for the mission** | **+K$47,530** | |
 
 ## Fate
 
@@ -115,14 +115,14 @@ Later versions will be listed here, each with its own craft file. The redesigned
 
 ## See also
 
-- [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/), the mission article, with the flight log and the funds record
+- [Mission 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/), the mission article, with the flight log and the funds record
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), the craft this design grew from, flown in [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
-- [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), the next Minmus landers, flown in [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)
+- [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), the craft this design grew from, flown in [Mission 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
+- [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), the next Minmus landers, flown in [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/)
 - [Lander](https://en.wikipedia.org/wiki/Lander_%28spacecraft%29) and [Space probe](https://en.wikipedia.org/wiki/Space_probe) on Wikipedia, for the kind of craft
 
 ## References
 
-1. [Step 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/), the mission article.
+1. [Mission 17: the first Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Minmus-Lander-Probe-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Lander-Probe-2-v1.craft). Save it as `Minmus Lander Probe 2.craft` in your save's `Ships/VAB` folder.

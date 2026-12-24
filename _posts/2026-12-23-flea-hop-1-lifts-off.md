@@ -16,4 +16,4 @@ The craft was six parts and 2.59 metric tons: a Mk1 Command Pod, a Mk16 Parachut
 
 **What comes next.** The science bought three tech nodes, and Flight Director Margaret H directs [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/) toward the edge of space at Y1 D01 01:40.
 
-*Related:* [Step 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | [Flea Hop 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 1: the Flea hop](/ksp-ai-bridge-on-lmp/careers/01/flea-hop/) | [Flea Hop 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

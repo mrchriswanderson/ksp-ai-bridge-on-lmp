@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/orbiter-2/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 1 live flight (Y1 D01), simulator runs |
 | Outcome | Orbit 79.9 by 78.5 km; de-orbit burn and entry worked; lost at touchdown at 4.3 m/s (R4-387) |
-| Flown in | [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) |
+| Flown in | [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-05-orbiter-2-vab-side.png" alt="Orbiter 2 in the Vehicle Assembly Building, seen from the side">
@@ -90,7 +90,7 @@ What is known about the cause:
 - The wheel is rated to survive 9 m/s, above the touchdown speed.
 - The flight was not warping, and the server's clock was steady to the last second.
 
-Eight tries to repeat the loss in the simulator and on a second multiplayer server did not break it. It is filed as R4-387: an uncrewed probe destroyed at a 4.3 m/s parachute touchdown, not reproduced, cause not found. It is open for the next release and will be looked at again if a second landing is lost. The command-by-command record is in the [flight log of Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/#flight-log-command-by-command).
+Eight tries to repeat the loss in the simulator and on a second multiplayer server did not break it. It is filed as R4-387: an uncrewed probe destroyed at a 4.3 m/s parachute touchdown, not reproduced, cause not found. It is open for the next release and will be looked at again if a second landing is lost. The command-by-command record is in the [flight log of Mission 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/#flight-log-command-by-command).
 
 ## Fate
 
@@ -106,13 +106,13 @@ Later versions will be listed here. No Orbiter 3 was built: the round trip is pr
 
 ## See also
 
-- [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article
+- [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), the craft it was based on, which stays in orbit
-- [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/), where the round trip was proven instead
+- [Mission 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/), where the round trip was proven instead
 
 ## References
 
-1. [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), with the simulator results, the flight log and the funds record.
+1. [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), with the simulator results, the flight log and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Orbiter-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Orbiter-2-v1.craft). Save it as `Orbiter 2.craft` in your save's `Ships/VAB` folder.

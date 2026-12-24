@@ -1,18 +1,18 @@
 ---
 layout: page
-title: "Step 19: the first crewed Minmus landing (B4J-D)"
+title: "Mission 19: the first crewed Minmus landing (B4J-D)"
 permalink: /careers/01/first-crewed-minmus-landing/
 ---
 
-# Step 19: the first crewed Minmus landing (B4J-D)
+# Mission 19: the first crewed Minmus landing (B4J-D)
 
 - **Flown:** yes, success: the whole profile flew with a crew of three (orbit, transfer, correction, capture at Minmus, a landing 1 m from the aim on the Great Flats, a spacewalk to a Green Sandstone, lift-off, return and an aimed splashdown at sea), and the crew and craft were recovered
-- **Craft flown:** [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the crewed three-seat lander, whose uncrewed twin [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) proved the profile at step 16 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the crewed three-seat lander, whose uncrewed twin [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) proved the profile at mission 16 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) (pilot), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) (scientist) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) (engineer) aboard; rolled out and lifted off at Y1 D166 03:32, touched down on Minmus at Y1 D182 01:40, splashed down at Y1 D189 00:57 and recovered at Y1 D189 00:58
-- **Before this:** [Step 16: the uncrewed proof of the three-seat lander (B4J-UD)](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)
+- **Before this:** [Mission 16: the uncrewed proof of the three-seat lander (B4J-UD)](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)
 - **News story:** [the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/news/first-crewed-minmus-landing/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). This flight took 22 Kerbin days and 3 hours, from the roll-out to the recovery, almost all of it warping. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs. Because the clock was warped forward, MET runs far beyond the 277 seconds of the climb.
 
@@ -24,11 +24,11 @@ The crew came from the program rule for a first of its kind: the most experience
 
 The landing site was set by the standing rules for a site: a ground slope of at most 7 degrees, the Sun at least 20 degrees above the horizon at the arrival, a touchdown of at most 2 m/s and the craft standing for 60 seconds. At the first reading the Sun was under 5 degrees at all three Green Sandstone regions, and at the Lowlands it was setting (the Sun would be 27.8 degrees below the horizon at the arrival). The craft waited in Minmus orbit for daylight, in three warps. The Great Flats (latitude -17.88, longitude -79.91) then read a ground slope of 0 and the Sun 52.7 degrees above the horizon at the arrival, and were approved before the de-orbit burn.
 
-(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) One contract was open for this flight, "Bring Green Sandstone back", and it paid. The flight earned one first-time award, for the first surface walk on Minmus. The landing itself earned none: the first landing on Minmus was done at [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) (see also [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) and [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
+(K$ is the Kerbal dollar; funds appear with a √ sign on the mission displays.) One contract was open for this flight, "Bring Green Sandstone back", and it paid. The flight earned one first-time award, for the first surface walk on Minmus. The landing itself earned none: the first landing on Minmus was done at [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) (see also [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) and [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
 
 ## The vehicle, and why
 
-**B4J-D** (68 parts, 128.92 metric tons, K$51,810 paid at roll-out) is the crewed three-seat lander. It is [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) of [Step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) without the OKTO probe core above the pod: 69 parts there, 68 here. The craft file on the server was compared with the frozen design part by part before the roll-out and matched line for line, once the numbers that the editor gives each part were set aside. From the top:
+**B4J-D** (68 parts, 128.92 metric tons, K$51,810 paid at roll-out) is the crewed three-seat lander. It is [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) of [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) without the OKTO probe core above the pod: 69 parts there, 68 here. The craft file on the server was compared with the frozen design part by part before the roll-out and matched line for line, once the numbers that the editor gives each part were set aside. From the top:
 
 | Part | Role |
 | --- | --- |
@@ -41,14 +41,14 @@ The landing site was set by the standing rules for a site: a ground slope of at 
 
 The build tool on the server gave a tip-over slope of 49.2 degrees full and 42.0 degrees empty (bar: 25), with the Mainsail's bell the lowest part, so the climb stands on it on the pad. The stage table (vacuum delta-v, in m/s) for the six stages from the bottom is 1,433 for the Mainsail and boosters, 603 for the Mainsail alone, 1,568 for the Skipper, 1,787 for the descent Terrier and 610 for the return stage.
 
-**Why this craft.** The program rule is that a crewed flight comes only after the same craft has flown the whole profile with no one aboard. B4J-UD did that at step 16 with every bar met. B4J-D is the same craft with seats filled, so the one new thing at this step was the crew. The first three-seat design, B4H, was turned down earlier because its descent stage had too little delta-v after reaching orbit, and the redesign on the larger launcher parts (B4J) fixed that; the whole story is in [Step 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/). The bars for the crewed twin were the same ones: the descent stage at least 1,650 m/s in orbit, the return stage at least 550 m/s, and a crew G budget of at most 51,000 in every abort. Six parachutes, not four, bring the crewed pod down: the crewed entry trial in the simulator gave a touchdown of 3.6 m/s, against about 4.8 m/s estimated for four.
+**Why this craft.** The program rule is that a crewed flight comes only after the same craft has flown the whole profile with no one aboard. B4J-UD did that at mission 16 with every bar met. B4J-D is the same craft with seats filled, so the one new thing at this mission was the crew. The first three-seat design, B4H, was turned down earlier because its descent stage had too little delta-v after reaching orbit, and the redesign on the larger launcher parts (B4J) fixed that; the whole story is in [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/). The bars for the crewed twin were the same ones: the descent stage at least 1,650 m/s in orbit, the return stage at least 550 m/s, and a crew G budget of at most 51,000 in every abort. Six parachutes, not four, bring the crewed pod down: the crewed entry trial in the simulator gave a touchdown of 3.6 m/s, against about 4.8 m/s estimated for four.
 
 ## What it takes to build it
 
 | | B4J-D |
 | --- | --- |
 | Total cost | K$51,810, paid at roll-out |
-| Buildings | None bought for this flight; the [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) stayed as at the earlier steps |
+| Buildings | None bought for this flight; the [buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/) stayed as at the earlier missions |
 | Crew | Jebediah Kerman (pilot, level 1), Robal Kerman (scientist, level 0), Gwenwise Kerman (engineer, level 0), read before the roll-out; three crew aboard read back at the roll-out |
 | Also needed | A roll-out check: the structure read "sound" (worst part 2.5 percent) and all 68 of 68 parts present, right after the launch call, with the clocks in step (last jump 94 s before). The crewed aborts, a whole crewed run and a 1 km abort with a wait for the apex, all in the simulator first (see below) |
 
@@ -140,7 +140,7 @@ MET is in seconds after lift-off of B4J-D. The server's record shows 22 warps by
 
 - **The profile:** every phase flew with the crew aboard: orbit, transfer, correction, capture, a landing 1 m from the aim at 1 m/s on a ground slope of 0 in a Green Sandstone region, a spacewalk of about 175 to 177 m each way, lift-off to a 15 km orbit, return, an aimed one-pass entry, splashdown at sea and recovery. The bars were met: the touchdown at most 2 m/s (1), the slope at most 7 degrees (0), the Sun at least 20 degrees up (52.7 at the arrival), the splashdown at most 7 m/s (3.5), the climb's heat at most 85 % (44 %) and the crew G budget at most 51,000 (2,709).
 - **The first Minmus surface walk:** Robal Kerman, outside from Y1 D182 01:42 to Y1 D182 01:49 (the record shows two stretches, 01:42 to 01:45 and 01:46 to 01:49, with the pickup between them), walked about 175 to 177 m to a Green Sandstone and back. The pickup button appeared only with the jetpack off and the kerbal facing the rock. Award: +K$13,920, +1 science and +1.75 reputation at Y1 D182 01:42.
-- **No other awards:** the landing, a flag and the return earned nothing. No flag was planted at this landing, and the first returns from Minmus were paid at step 16.
+- **No other awards:** the landing, a flag and the return earned nothing. No flag was planted at this landing, and the first returns from Minmus were paid at mission 16.
 - **The contract:** "Bring Green Sandstone back" completed at the recovery at Y1 D189 00:58: +K$150,938 and +2.14 reputation.
 - **Science:** 172.04 on the surface, 543.29 after the recovery: +371.25 for five results, which are the crew report (+25), the surface sample (+150), the EVA report (+40), the Green Sandstone (+150) and the recovery of a craft returned from the surface of Minmus (+6.25). Earlier in the flight, another Flight Director's contract and the surface-walk award added +9 and +1, from 162 at lift-off.
 - **Reputation:** 428.8 at lift-off, 441.2 after the recovery.
@@ -169,7 +169,7 @@ Funds were K$1,964,140 at lift-off, after the roll-out, K$2,067,579 after the su
 
 ## What we learned in the simulator
 
-The crewed twin was flown first in the simulator by Junior Flight Director Don E with a level 0 crew of three, with the simulator's experience and G-limit settings switched on, and the uncrewed twin had flown the profile live at step 16.
+The crewed twin was flown first in the simulator by Junior Flight Director Don E with a level 0 crew of three, with the simulator's experience and G-limit settings switched on, and the uncrewed twin had flown the profile live at mission 16.
 
 | Phase | In the simulator (B4J-D, Don E) | Live (B4J-D) |
 | --- | --- | --- |
@@ -195,13 +195,13 @@ The simulator flew a different site, a different encounter and a different retur
 
 ## Anomalies in the live flight, and lessons learned
 
-- **The roll-out check passed again (R4-392).** The check added at step 15 (the structure read "sound" and all parts present right after the launch call) read "sound", worst part 2.5 percent, 68 of 68 parts, three crew aboard, with the last clock jump 94 s before. B4J-D stands on the Mainsail's bell, the lowest part, as the layout rule asks.
+- **The roll-out check passed again (R4-392).** The check added at mission 15 (the structure read "sound" and all parts present right after the launch call) read "sound", worst part 2.5 percent, 68 of 68 parts, three crew aboard, with the last clock jump 94 s before. B4J-D stands on the Mainsail's bell, the lowest part, as the layout rule asks.
 - **The pickup needed the jetpack off.** With the jetpack on, no "Pickup" button appeared at 0.4 to 1.2 m from the Green Sandstone and facing away. With the jetpack off, a new walk to 0.3 m with the kerbal facing the rock brought the button, and the sample read "holding data" after 9 s. The same recipe holds for the next Green Sandstone.
 - **Another Flight Director's burns shaped the warps.** Two burns by another Flight Director fell inside the coast to Minmus. Every warp stopped before that Flight Director's alarm, and this flight waited with no warp until each burn was done, so no burn was disturbed.
 - **The wait for daylight.** The Sun was under 5 degrees at all three Green Sandstone regions at the first reading, so the craft waited in Minmus orbit for three warps, about 4 h 32 min of Kerbin time, and the site was approved once the Sun read 52.7 degrees at the arrival.
 - **The landing needed more than the program's estimate.** The descent used about 279 m/s against an estimate of 251, a difference of 28 m/s; it left 497 m/s in the descent stage.
 - **The splashdown fell north and west of the prediction.** The close-in check predicted latitude -32.8, longitude -66.8 on water; the craft came down at latitude -25.968, longitude -69.939, about 6.8 degrees north and 3.1 degrees west of that point, on water. The close-in check asked for no trim, so the aim was left as the far-out trim set it (about 4 degrees north and 5 degrees east of the first prediction). The cause of the drift of aimed entries is not found; it is filed as R4-396 (low).
 - **The warps were cut 60 s before every alarm and went on by themselves.** No extra command was needed after an alarm.
-- No new numbered issue was filed for this step in the records read, apart from the check (R4-392) and the drift (R4-396) noted above.
+- No new numbered issue was filed for this mission in the records read, apart from the check (R4-392) and the drift (R4-396) noted above.
 
-**What comes next:** after the recovery at Y1 D189 00:59 the program accepted four more contracts and hired two more kerbals, Nelfield Kerman and Tangel Kerman, which belong to later steps.
+**What comes next:** after the recovery at Y1 D189 00:59 the program accepted four more contracts and hired two more kerbals, Nelfield Kerman and Tangel Kerman, which belong to later missions.

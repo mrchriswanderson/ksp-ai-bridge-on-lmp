@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/science-hop-1/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 1 live flight (Y1 D01), simulator practice (number of runs not recorded) |
 | Outcome | Recovered. Apex 32,319 m; touchdown at 0.6 m/s; 33.3 science from the recovered readings |
-| Flown in | [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) |
+| Flown in | [Mission 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-science-hop-1-vab-side.png" alt="Science Hop 1 in the Vehicle Assembly Building, seen from the side, with the Science Jr. under the probe core">
@@ -74,7 +74,7 @@ Jack G launched at Y1 D01 03:20, with the 30 parts at 7.49 metric tons. The seco
 
 The drogue staged at 10,482 m and 205 m/s (1.3 g) at Y1 D01 03:23, and the radials 2.4 seconds later at 10,000 m and 180 m/s (2.5 g). The drogue was fully deployed at 65 m/s and 5,703 m and the radial pair at 27 m/s and 3,205 m. The probe landed at 0.6 m/s and was recovered at Y1 D01 03:43 for +K$3,867 and the science aboard.
 
-"Materials Study" brought 22.5 science and "Atmospheric Pressure Scan" 10.8, 33.3 in all, because they were recovered; sent by radio they would have given 7.9 and 5.4. After the flight the program had K$313,771, 67.1 science and 104 reputation. The command-by-command record is in the [flight log of Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/#flight-log-command-by-command).
+"Materials Study" brought 22.5 science and "Atmospheric Pressure Scan" 10.8, 33.3 in all, because they were recovered; sent by radio they would have given 7.9 and 5.4. After the flight the program had K$313,771, 67.1 science and 104 reputation. The command-by-command record is in the [flight log of Mission 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/#flight-log-command-by-command).
 
 With the science, Jack G researched Flight Control (45 science), which brings the Small Inline Reaction Wheel, the part the uncrewed stacks had been missing; 22.1 science was left, and Stability (18) is next.
 
@@ -92,13 +92,13 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article
+- [Mission 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/), the craft this one was changed from, flown in the same step
+- [Test Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-1/), the craft this one was changed from, flown in the same mission
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 
 ## References
 
-1. [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article, with the flight logs and the funds record.
+1. [Mission 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article, with the flight logs and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Science-Hop-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Hop-1-v1.craft). Save it as `Science Hop 1.craft` in your save's `Ships/VAB` folder.

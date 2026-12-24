@@ -23,7 +23,7 @@ permalink: /careers/01/crafts/science-orbiter-1/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 (at its limit of 30 parts) |
 | Launch history | 1 live flight (Y1 D01), 2 simulator runs |
 | Outcome | Recovered about 1 km from the aim; +65.8 science |
-| Flown in | [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) |
+| Flown in | [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-05-science-orbiter-1-vab-side.png" alt="Science Orbiter 1 in the Vehicle Assembly Building, seen from the side">
@@ -47,7 +47,7 @@ permalink: /careers/01/crafts/science-orbiter-1/
 
 ## Background
 
-Science Orbiter 1 was the third craft of [Step 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), after [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), which reached the first orbit and stays there, and [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/), which was lost at touchdown. The program needed new science, and the readings already taken near Kerbin were worth nothing more. A sounding flight goes up to the edge of space on an arc with its instruments and comes down again without going into orbit.
+Science Orbiter 1 was the third craft of [Mission 5](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), after [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/), which reached the first orbit and stays there, and [Orbiter 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/), which was lost at touchdown. The program needed new science, and the readings already taken near Kerbin were worth nothing more. A sounding flight goes up to the edge of space on an arc with its instruments and comes down again without going into orbit.
 
 An orbiter of the Orbiter 2 line with a science instrument and winglets would have reached orbit with only 33 m/s left, too little for a higher apoapsis and a de-orbit burn. A straight sounding flight up to 265 km needs less delta-v, passes through "space low" and "space high" (which pays more), and lands near the space center by itself. The Stability research node (18 science) was bought for the winglets, because with only basic fins the same craft tumbled at Mach 1 in the simulator.
 
@@ -80,9 +80,9 @@ In both runs the parachutes were fully open about 1,000 m above the ground (997 
 
 ### Live flight
 
-Margaret H launched at Y1 D01 05:28. It was flown after the crewed orbit flight of Step 6 had landed, because the server's clock cannot be stopped and only one flight should be in the air at a time.
+Margaret H launched at Y1 D01 05:28. It was flown after the crewed orbit flight of Mission 6 had landed, because the server's clock cannot be stopped and only one flight should be in the air at a time.
 
-The Thumper dropped away at 49.5 seconds and the Swivel then burned at 70 % throttle until the apoapsis reached 265,000 m, cut off at 137 seconds with about 698 m/s left. After a 240-second coast, the science was run at the top and the instrument door and the Goo's cover were closed. A prograde burn of 85 m/s, placed 20 seconds ahead, aimed the fall at the space center. The probe then separated, held the shield forward, entered the atmosphere at 1,539 m/s and opened both parachutes at 12,280 m and 404 m/s (7.9 g). They were fully open at 1,661 m, at 83 m/s. The probe landed at Y1 D01 05:47, at -0.378 / -78.192, at 3.2 m/s with a peak of 12.3 g. It was recovered at Y1 D01 05:47. The command-by-command record is in the flight log of Step 5.
+The Thumper dropped away at 49.5 seconds and the Swivel then burned at 70 % throttle until the apoapsis reached 265,000 m, cut off at 137 seconds with about 698 m/s left. After a 240-second coast, the science was run at the top and the instrument door and the Goo's cover were closed. A prograde burn of 85 m/s, placed 20 seconds ahead, aimed the fall at the space center. The probe then separated, held the shield forward, entered the atmosphere at 1,539 m/s and opened both parachutes at 12,280 m and 404 m/s (7.9 g). They were fully open at 1,661 m, at 83 m/s. The probe landed at Y1 D01 05:47, at -0.378 / -78.192, at 3.2 m/s with a peak of 12.3 g. It was recovered at Y1 D01 05:47. The command-by-command record is in the flight log of Mission 5.
 
 The apoapsis was 265.3 km and the landing was aimed at -0.39 / -78.20. The parachutes were fully open 998 m above the ground.
 
@@ -112,13 +112,13 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article
+- [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 - Flea Hop 1, the career's first craft: [Flea Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/flea-hop-1/)
 
 ## References
 
-1. [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article, with the simulator runs, the flight log and the funds record.
+1. [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/), the mission article, with the simulator runs, the flight log and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Science-Orbiter-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Science-Orbiter-1-v1.craft). Save it as `Science Orbiter 1.craft` in your save's `Ships/VAB` folder.

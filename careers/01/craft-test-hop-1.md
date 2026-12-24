@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/test-hop-1/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 3 live flights (Y1 D01), 13 simulator flights |
 | Outcome | Recovered after each flight. Flight 1 missed its tests; flights 2 and 3 completed three part tests |
-| Flown in | [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) |
+| Flown in | [Mission 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-04-test-hop-1-vab-side.png" alt="Test Hop 1 in the Vehicle Assembly Building, seen from the side: three Hammer boosters under a small probe group">
@@ -97,11 +97,11 @@ The runs also set the staging height at about 32,250 m, since below 31.8 km the 
 
 **Flight 3.** Lift-off at Y1 D01 02:48, flown for the drogue contract accepted before it. The apex was 32,018 m, and the science ran at the top of the climb. The drogue was staged at 9,427 m and 253 m/s (1.3 g) at Y1 D01 02:51, completing "Test Mk12-R Radial-Mount Drogue Chute" (K$22,500), and the radials followed at 8,766 m and 219 m/s (2.7 g). The probe landed at 0.4 m/s and was recovered at Y1 D01 03:06 for +K$3,062.
 
-The command-by-command record of the three flights is in the [flight log of Step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/#flight-log-command-by-command).
+The command-by-command record of the three flights is in the [flight log of Mission 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/#flight-log-command-by-command).
 
 ## Fate
 
-Recovered after each of its three live flights. The craft file stays on the site as version 1. It is the model for [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), the same stack changed to carry a science instrument and flown in the same step.
+Recovered after each of its three live flights. The craft file stays on the site as version 1. It is the model for [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), the same stack changed to carry a science instrument and flown in the same mission.
 
 ## Versions
 
@@ -113,14 +113,14 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article
+- [Mission 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), the craft before this one, flown in [Steps 2 and 3](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
-- [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), the next craft, flown in the same step
+- [Hammer Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/hammer-hop-1/), the craft before this one, flown in [Missions 2 and 3](/ksp-ai-bridge-on-lmp/careers/01/hammer-hop/)
+- [Science Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-hop-1/), the next craft, flown in the same mission
 - [How we test: the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/)
 
 ## References
 
-1. [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article, with the simulator runs, the flight logs and the funds record.
+1. [Mission 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/), the mission article, with the simulator runs, the flight logs and the funds record.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Test-Hop-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Test-Hop-1-v1.craft). Save it as `Test Hop 1.craft` in your save's `Ships/VAB` folder.

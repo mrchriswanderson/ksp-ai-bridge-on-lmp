@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/b3c6/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 |
 | Launch history | 2 live flights (Y1 D118 and Y1 D135); the abort tests and the surface-walk rehearsal were flown in the simulator, and the same stack with a probe core flew uncrewed as B3U12 |
 | Outcome | Whole profile flown: landing 1 m from the aim at 1.5 m/s, surface walk, flag, lift-off, return and splashdown; crew and craft recovered |
-| Flown in | [Step 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) |
+| Flown in | [Mission 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) |
 
 ## Contents
 
@@ -36,7 +36,7 @@ permalink: /careers/01/crafts/b3c6/
 
 ## Background
 
-B3C6 is the crewed twin of [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/), the uncrewed lander proved in [Step 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/). The design was reworked after the first uncrewed proof (B3U4, [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)) so that the landing stays on its legs with the descent stage attached. The first proof, [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), had dropped its descent stage early because the fuel was split badly between the stages. The redesign was worked out in the simulator: a larger descent stage with the engine straight on the tank (no adapter between them), the legs on girder outriggers so that the feet stand wide, a battery pair moved onto the pod-stage tank, and a fuller descent tank. The long steps of that redesign (B3U5 to B3U11) are told on the [B3U12 craft article](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) and on [Step 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/).
+B3C6 is the crewed twin of [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/), the uncrewed lander proved in [Mission 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/). The design was reworked after the first uncrewed proof (B3U4, [Mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)) so that the landing stays on its legs with the descent stage attached. The first proof, [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), had dropped its descent stage early because the fuel was split badly between the stages. The redesign was worked out in the simulator: a larger descent stage with the engine straight on the tank (no adapter between them), the legs on girder outriggers so that the feet stand wide, a battery pair moved onto the pod-stage tank, and a fuller descent tank. The long steps of that redesign (B3U5 to B3U11) are told on the [B3U12 craft article](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) and on [Mission 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/).
 
 B3C6 has no probe core: the pod flies it. Jack G directed it uncrewed on the server first, as the twin [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) (the same stack plus a probe core), and every bar was met there before any crew flew. The two craft are the same design except for the probe core and the crew.
 
@@ -82,7 +82,7 @@ On the surface, four experiments were run from the pod and collected, then Jebed
 
 The first two return windows landed on land, so the third was taken, to the eastern sea: a burn of 336.1 m/s and an aim burn of 2.25 m/s. The landing program dropped the stack below the parachutes (10 parts). Entry was at 2,978 m/s in one pass, with no skip. The parachutes came out at 17.3 km and 497 m/s (2.4 g) and were fully open at 106 m/s and 995 m, with 4.2 m/s on the open canopies. B3C6 splashed down at latitude -0.056, longitude 166.033 at 3.9 m/s, peak 8.2 g per frame, on Y1 D121 02:28, about 18 km west of the aim (latitude -0.08, longitude 167.77), the same westward drift as in earlier flights. The crew and craft were recovered on Y1 D121 02:29 for K$756 and 344.8 science.
 
-The crew G budget on the entry was 2,199 (3.7 % of the 60,000 limit; bar 51,000). The hottest part was the heat shield at 62.3 % of its limit: 2,056 K = 1,783 °C = 3,242 °F, a direct reading, against a limit of 3,300 K = 3,027 °C = 5,480 °F. The pod skin reached about 540 K = 267 °C = 513 °F, 25 % of its 2,200 K limit. The pod held 50 of 50 units of electric charge on the surface before the walk, 117 of 250 across the pod and batteries afterward, and 48.4 of 50 at splashdown. The flight ran 13 warps, one flight plan and no manual takeover. The step page holds the flight log, command by command.
+The crew G budget on the entry was 2,199 (3.7 % of the 60,000 limit; bar 51,000). The hottest part was the heat shield at 62.3 % of its limit: 2,056 K = 1,783 °C = 3,242 °F, a direct reading, against a limit of 3,300 K = 3,027 °C = 5,480 °F. The pod skin reached about 540 K = 267 °C = 513 °F, 25 % of its 2,200 K limit. The pod held 50 of 50 units of electric charge on the surface before the walk, 117 of 250 across the pod and batteries afterward, and 48.4 of 50 at splashdown. The flight ran 13 warps, one flight plan and no manual takeover. The mission page holds the flight log, command by command.
 
 During the walk, after letting go of the ladder, Jebediah Kerman fell into one brief tumbling phase, a low-gravity drop off the structure 5.2 m from the stack. No damage was seen, and the kerbal got up and walked on. The TD-12 that carried the escape system stayed on the pod top through the whole flight and the entry, and survived with the shield on the pod.
 
@@ -100,7 +100,7 @@ The Astronaut Complex level 2 (K$75,000), Research and Development level 2 (K$45
 
 ## Fate
 
-Recovered after splashdown, with Jebediah Kerman. The crew and craft came home after the first crewed Mun landing and return. Jebediah Kerman afterward stood at level 1 with experience 7 of the 8 needed for level 2, available for another flight. B3C6 flew a second time with Valentina Kerman aboard (step 15), landing in East Farside Crater at Y1 D137 03:41 and recovered at Y1 D138 05:10. The craft file is kept as the record of the design; the next lander gets a ladder.
+Recovered after splashdown, with Jebediah Kerman. The crew and craft came home after the first crewed Mun landing and return. Jebediah Kerman afterward stood at level 1 with experience 7 of the 8 needed for level 2, available for another flight. B3C6 flew a second time with Valentina Kerman aboard (mission 15), landing in East Farside Crater at Y1 D137 03:41 and recovered at Y1 D138 05:10. The craft file is kept as the record of the design; the next lander gets a ladder.
 
 ## Versions
 
@@ -112,16 +112,16 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), the mission article, with the flight log and the funds record
-- [Step 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/), flown with the uncrewed twin
+- [Mission 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), the mission article, with the flight log and the funds record
+- [Mission 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/), flown with the uncrewed twin
 - [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/), the uncrewed twin
-- [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), the first uncrewed proof, flown in [Step 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)
+- [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), the first uncrewed proof, flown in [Mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)
 - [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), the pilot aboard
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) on Wikipedia, for the kind of craft
 
 ## References
 
-1. [Step 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), the mission article.
+1. [Mission 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [B3C6-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B3C6-v1.craft). Save it as `B3C6.craft` in your save's `Ships/VAB` folder.

@@ -10,7 +10,7 @@ kerbin_date: "Y1 D01 05:28"
 
 | | |
 | --- | --- |
-| Mission | Step 5, new science from high above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) |
+| Mission | Mission 5, new science from high above [Kerbin](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) |
 | Craft | [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) |
 | Directed by | Margaret H, live sounding flight |
 | Launched | [Y1 D01 05:28](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
@@ -35,4 +35,4 @@ kerbin_date: "Y1 D01 05:28"
 
 **Next**: the same profile was rebuilt as [TD-12 Test Sounding](/ksp-ai-bridge-on-lmp/careers/01/crafts/td12-test-sounding/).
 
-*Related:* [Step 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 5: the first orbit](/ksp-ai-bridge-on-lmp/careers/01/first-orbit/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

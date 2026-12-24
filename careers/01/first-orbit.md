@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Career 1, step 5: the first orbit, a lost probe, and a science sounding flight"
+title: "Career 1, mission 5: the first orbit, a lost probe, and a science sounding flight"
 permalink: /careers/01/first-orbit/
 ---
 
-# Step 5: the first orbit (Orbiter 1), the lost Orbiter 2, and Science Orbiter 1
+# Mission 5: the first orbit (Orbiter 1), the lost Orbiter 2, and Science Orbiter 1
 
 - **Flown:** Y1 D01, partly: the first orbit reached and a science sounding flight recovered; Orbiter 2 was lost at touchdown
 - **Craft flown:** [Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/); [Orbiter 2, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-2/); [Science Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-orbiter-1/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight, Y1 D01 02:26 to Y1 D01 05:47
-- **Before this:** [Step 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 4: the uncrewed test hops](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29); how they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). A Kerbin date is written Y1 D05 02:05: year 1, day 5, 02:05 on the Kerbin clock (a Kerbin day has 6 hours and a year 426 days). A Kerbin date in a flight log is the directing Flight Director's own clock; elsewhere it is the newest time on the server. The two agree, except for the moments after another Flight Director's warp before this Flight Director has caught up. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs.
 
@@ -51,7 +51,7 @@ Flown in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/), th
 | TD-12 decoupler, BACC Thumper | The first stage, fired alone |
 | 12 [Basic Fins](https://wiki.kerbalspaceprogram.com/wiki/Basic_Fin) | Keep the long thin stack straight |
 
-**How it was flown.** `ksp_ascent` to 80 km (`max_q_kpa` 30, `turn_start_speed` 80, no warp). Every `ksp_wait` also carried a condition that a server message cannot satisfy (see [step 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)). The build tool called the stack aerodynamically unstable, and so it was: at Mach 1.28 it was 14 degrees off the airflow and recovered, and in the coast at 52 km it tumbled by 59 degrees. The circularization burn turned the craft 134 degrees off for 5 seconds with the engine's steering, and still worked. No part was lost.
+**How it was flown.** `ksp_ascent` to 80 km (`max_q_kpa` 30, `turn_start_speed` 80, no warp). Every `ksp_wait` also carried a condition that a server message cannot satisfy (see [mission 4](/ksp-ai-bridge-on-lmp/careers/01/test-hops/)). The build tool called the stack aerodynamically unstable, and so it was: at Mach 1.28 it was 14 degrees off the airflow and recovered, and in the coast at 52 km it tumbled by 59 degrees. The circularization burn turned the craft 134 degrees off for 5 seconds with the engine's steering, and still worked. No part was lost.
 
 **Mission results.** Orbit **87.5 by 79.8 km**, inclination 6.06 degrees, 180 m/s left; peak g 7.22 (the Swivel starting after the tumble); the contract completed 264 seconds after launch (Y1 D01 02:47). The probe has no reaction wheel to point a de-orbit burn, so it **stays in orbit**.
 
@@ -76,7 +76,7 @@ Flown in [the simulator](/ksp-ai-bridge-on-lmp/careers/01/offline-practice/), th
 
 **Eight tries to repeat it, none broke:** the simulator (vertical set-downs from 500 m at 4.5 to 4.8 m/s, with parts clipped and not clipped, a spawn at 58 degrees pitch, a control with two chutes, the real craft as flown, probe stage only) and a run of the real craft on a second multiplayer server (hanging 57 degrees off vertical, landed intact at 4.6 to 4.7 m/s). The loss is filed as **R4-387**: an uncrewed probe was destroyed at a 4.3 m/s parachute touchdown, not reproduced in eight tries, cause not found. It is open for the next release, r5, and will be looked at again if a second landing is lost.
 
-**What we changed.** Returning craft now carry parachutes **in symmetric pairs, or one on the center line**, never a single off-center parachute, and no part is clipped into another (the build tool's warning is read). Landings are aimed with the planner's prediction at ground where earlier hops have landed, or at water. There is no Orbiter 3: the round trip is proven instead by the uncrewed proof flight of the crewed orbiter ([step 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
+**What we changed.** Returning craft now carry parachutes **in symmetric pairs, or one on the center line**, never a single off-center parachute, and no part is clipped into another (the build tool's warning is read). Landings are aimed with the planner's prediction at ground where earlier hops have landed, or at water. There is no Orbiter 3: the round trip is proven instead by the uncrewed proof flight of the crewed orbiter ([mission 6](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/)).
 
 Funds: K$313,771 before launch, K$300,011 after.
 
@@ -130,7 +130,7 @@ Science went from 16.1 to 81.9 (+65.8). Funds K$326,579 to K$317,494 (the craft 
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this step's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
+Every change of funds the server recorded for this mission's flights, in order. The two Flight Directors share one budget, so the total in the read-outs also moves with the other Flight Director's flights. A minus is funds spent and a plus is funds earned: a craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
@@ -143,7 +143,7 @@ Every change of funds the server recorded for this step's flights, in order. The
 | Rolling Orbiter 2 out to the pad (lost at touchdown: nothing recovered) | -K$7,055 | Y1 D01 04:05 |
 | Rolling Science Orbiter 1 out to the pad | -K$14,455 | Y1 D01 05:28 |
 | Recovering Science Orbiter 1 | +K$5,370 | Y1 D01 05:47 |
-| **Net for the step** | **+K$98,895** | |
+| **Net for the mission** | **+K$98,895** | |
 
 ## Flight log, command by command
 

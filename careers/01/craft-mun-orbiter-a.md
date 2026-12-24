@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/mun-orbiter-a/
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 1 |
 | Launch history | 1 live flight (Y1 D05), 1 simulator flight |
 | Outcome | In orbit of the Mun at 40.4 by 40.3 km, with 812 m/s left; contract completed |
-| Flown in | [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) |
+| Flown in | [Mission 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-10-mun-orbiter-a-vab-side.png" alt="Mun Orbiter A in the Vehicle Assembly Building, seen from the side">
@@ -78,7 +78,7 @@ Margaret H launched Mun Orbiter A alone. The craft was rolled out to the pad at 
 
 The transfer burn was 857.7 m/s with a plane correction of 14.1 m/s, aimed at a Mun periapsis of 40 km. After the burn, a re-aimed correction of 14.5 m/s gave a Mun periapsis of 40.2 km. The probe entered the Mun's sphere of influence at Y1 D06 00:45. The capture burn of 269.5 m/s retrograde put the craft into orbit at Y1 D06 02:19, earning the first-time award for the orbit of the Mun. The final orbit was 40.4 by 40.3 km, polar (inclination 84.93 degrees), with a period of 2,900 s and 812 m/s left.
 
-The first science was sent at Y1 D06 02:19, which completed the contract. Before sending, the values read in the Midlands were: Materials Study 75 if recovered or 26.2 if sent; Temperature Scan 24 and 12; Goo 30 and 9. The sends went in the order Materials Study, Goo, Temperature Scan, using 267.5 units of the 390.6 available and leaving 123. Science rose by 52.2 in all (47.2 sent and 3 for the contract; 2.0 is not explained). The step page holds the flight log, command by command.
+The first science was sent at Y1 D06 02:19, which completed the contract. Before sending, the values read in the Midlands were: Materials Study 75 if recovered or 26.2 if sent; Temperature Scan 24 and 12; Goo 30 and 9. The sends went in the order Materials Study, Goo, Temperature Scan, using 267.5 units of the 390.6 available and leaving 123. Science rose by 52.2 in all (47.2 sent and 3 for the contract; 2.0 is not explained). The mission page holds the flight log, command by command.
 
 The flight showed that sending pays little: a sent reading is worth 35 % (Materials Study), 50 % (Temperature Scan) or 30 % (Goo) of its recovered value. After the sends, the Science Jr. and the Goo were "inoperable (needs a scientist to restore)", and only the thermometer stayed ready, so a probe that does not return can send one set of readings and no more.
 
@@ -103,13 +103,13 @@ Later versions will be listed here, each with its own craft file.
 
 ## See also
 
-- [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/), the mission article, with the flight log and the funds record
+- [Mission 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/), the mission article, with the flight log and the funds record
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
-- [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), the craft before this one, flown in [Step 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
-- [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), the craft after this one, flown in [Step 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
+- [Mun Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-probe-1/), the craft before this one, flown in [Mission 9](/ksp-ai-bridge-on-lmp/careers/01/mun-probe/)
+- [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/), the craft after this one, flown in [Mission 10b](/ksp-ai-bridge-on-lmp/careers/01/minmus-orbiter/)
 
 ## References
 
-1. [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/), the mission article.
+1. [Mission 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Mun-Orbiter-A-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Orbiter-A-v1.craft). Save it as `Mun Orbiter A.craft` in your save's `Ships/VAB` folder.

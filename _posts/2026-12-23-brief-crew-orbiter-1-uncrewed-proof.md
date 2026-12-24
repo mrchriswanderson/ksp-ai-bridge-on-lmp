@@ -10,7 +10,7 @@ kerbin_date: "Y1 D01 04:41"
 
 | | |
 | --- | --- |
-| Mission | Step 6, the first crewed orbit (uncrewed proof) |
+| Mission | Mission 6, the first crewed orbit (uncrewed proof) |
 | Craft | [Crew Orbiter 1, v1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-orbiter-1/) |
 | Directed by | Jack G, live flight |
 | Launched | [Y1 D01 04:41](/ksp-ai-bridge-on-lmp/careers/01/timeline/) |
@@ -34,4 +34,4 @@ kerbin_date: "Y1 D01 04:41"
 
 **Next**: the crewed flight with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) launched at Y1 D01 05:49.
 
-*Related:* [Step 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 6: the first crewed orbit](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-orbit/) | [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

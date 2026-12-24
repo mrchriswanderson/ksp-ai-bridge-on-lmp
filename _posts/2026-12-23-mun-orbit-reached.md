@@ -16,4 +16,4 @@ The flight began at Y1 D05 02:05 and used four warps. They covered 349 minutes o
 
 **What comes next:** The lander's four research nodes cost 315 science in all. The career had 185 at the time.
 
-*Related:* [Step 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | [All craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+*Related:* [Mission 10: the first Mun orbiter](/ksp-ai-bridge-on-lmp/careers/01/mun-orbiter/) | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | [All craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/)

@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Step 16: the uncrewed proof of the three-seat lander (B4J-UD)"
+title: "Mission 16: the uncrewed proof of the three-seat lander (B4J-UD)"
 permalink: /careers/01/minmus-lander-proof-b4j-ud/
 ---
 
-# Step 16: the uncrewed proof of the three-seat lander (B4J-UD)
+# Mission 16: the uncrewed proof of the three-seat lander (B4J-UD)
 
 - **Flown:** yes, success: the whole profile flew (orbit, transfer, correction, capture at Minmus, a landing 1 m from the aim in a Green Sandstone region, lift-off, return and an aimed splashdown at sea) with every bar met, and the craft was recovered
 - **Craft flown:** [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed version of the three-seat lander B4J-D (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; rolled out at Y1 D143 04:50, lift-off at Y1 D143 04:51, splashed down at Y1 D166 02:55 and recovered at Y1 D166 02:56
-- **Before this:** [Step 15: the second crewed Mun landing (B3C6 again)](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)
-- **Guide:** [all steps](/ksp-ai-bridge-on-lmp/careers/01/)
+- **Before this:** [Mission 15: the second crewed Mun landing (B3C6 again)](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)
+- **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). This flight took 22 Kerbin days and 4 hours, from the roll-out to the recovery, almost all of it warping. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds in the flight logs. Because the clock was warped forward, MET runs far beyond the 277 seconds of the climb.
 
@@ -132,7 +132,7 @@ MET is in seconds after lift-off of B4J-UD. The flight record shows 17 warps by 
 ## Mission results
 
 - **The profile:** every phase flew: orbit, transfer, correction, capture, a landing 1 m from the aim at 1.5 m/s on a 2.3 degree slope in a Green Sandstone region, lift-off to a 15 km orbit, return, an aimed one-pass entry, splashdown at sea and recovery. All bars were met: the touchdown at most 2 m/s (1.5), the slope at most 7 degrees (2.3), the Sun at least 20 degrees up (73.6), the splashdown at most 5 m/s (3.5), the climb's nose off the airflow at most 15 degrees (13.7) and heat at most 85 % (43.2 %).
-- **First-time awards:** four, all for Minmus. For the first escape from Minmus: +K$20,880, +1 science and +2.72 reputation at Y1 D159 00:31. Then, for the first return to Kerbin from a fly-by, from an orbit and from the surface of Minmus (the server's lines do not say which amount belongs to which): +K$34,800, +2 science and +4.51 reputation, +K$29,000, +2 and +3.59, and +K$27,840, +2 and +3.57 at Y1 D166 02:55. In all +K$112,520, +7 science and +14.39 reputation. The landing itself earned no award: the first landing on Minmus was done at [Step 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) (see also [Step 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) and [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
+- **First-time awards:** four, all for Minmus. For the first escape from Minmus: +K$20,880, +1 science and +2.72 reputation at Y1 D159 00:31. Then, for the first return to Kerbin from a fly-by, from an orbit and from the surface of Minmus (the server's lines do not say which amount belongs to which): +K$34,800, +2 science and +4.51 reputation, +K$29,000, +2 and +3.59, and +K$27,840, +2 and +3.57 at Y1 D166 02:55. In all +K$112,520, +7 science and +14.39 reputation. The landing itself earned no award: the first landing on Minmus was done at [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) (see also [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) and [the worlds and firsts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds)).
 - **Science:** 50.8 at lift-off, 162 after the recovery: +37.5 at recovery, +7 from the awards, and +66.8 from other Flight Directors' contracts and readings (+43.8, +3 and +20).
 - **Reputation:** 406.7 at lift-off, 428.8 after the recovery: +14.39 from the awards and +7.7 from other Flight Directors' contracts (+5.9 and +1.8).
 - **Delta-v left:** 1,256 m/s after the landing (507 in the descent stage, 749 in the return stage); 329 m/s after the return burn.
@@ -193,6 +193,6 @@ The simulator flew a different Minmus site (Great Flats) and a different encount
 - **The warps were cut 60 s before every alarm and went on by themselves.** No extra command was needed after an alarm. The flight also waited without a warp while another Flight Director's burn alarm came up, so that Flight Director's burn was not disturbed.
 - **Three awards showed twice on the Flight Director's side at the splashdown.** The Flight Director's flight record shows the three later first-time awards twice, with a correction of -K$56,840 between them. The server recorded each award once, and the totals in this page are the server's.
 - **The craft was recovered 24 s of Kerbin time after the splashdown** and paid K$4,090 and 37.5 science.
-- No numbered issue was filed for this step in the records read, apart from the drift noted above (R4-396).
+- No numbered issue was filed for this mission in the records read, apart from the drift noted above (R4-396).
 
 **What comes next:** the crewed twin B4J-D flies the same profile with a crew of three, after its aborts and a whole crewed run in the simulator.
