@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 2 (so far) | 2026-12-24 (read at 01:15:42 UTC) | Y1 D120 00:52 (UT 2,573,539) | 714 h 52 min 19 s (2,573,539 s) | 22 h 22 min 07 s since the start (80,527 s) | 693 h 10 min 12 s since the start (2,493,012 s) | Four astronauts hired, the corps of eight, the first crewed Mun landing under way |
+| Run day 2 (so far) | 2026-12-24 (read at 17:08:30 UTC) | Y1 D239 02:56 (UT 5,151,379) | 1,430 h 56 min 19 s (5,151,379 s) | 38 h 14 min 55 s since the start (137,695 s) | 1,392 h 41 min 24 s since the start (5,013,684 s) | Three crewed Mun landings and one crewed Minmus landing done, fifteen satellites in orbit, launch clamps made the standard, the uncrewed three-seat Mun lander on its way to the Mun |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
 

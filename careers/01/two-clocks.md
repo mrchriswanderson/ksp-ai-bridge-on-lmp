@@ -49,11 +49,16 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 24 December at 16:11:52 UTC (08:11:52 on 24 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 24 December at 17:09:54 UTC (09:09:54 on 24 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y1 D229 01:14 | 24 Dec 16:11:52 UTC<br>24 Dec 08:11:52 PST | 4,929,245 | the time this table was refreshed |
+| Y1 D239 02:57 | 24 Dec 17:09:54 UTC<br>24 Dec 09:09:54 PST | 5,151,463 | the time this table was refreshed |
+| Y1 D239 02:39 | 24 Dec 17:00:00 UTC<br>24 Dec 09:00:00 PST | 5,150,367 | hour mark |
+| Y1 D239 01:50 | 24 Dec 16:32:17 UTC<br>24 Dec 08:32:17 PST | 5,147,440 | warp +16,517 s (0.8 Kerbin days) |
+| Y1 D238 03:11 | 24 Dec 16:28:24 UTC<br>24 Dec 08:28:24 PST | 5,130,690 | warp +9,391 s (0.4 Kerbin days) |
+| Y1 D238 00:30 | 24 Dec 16:28:00 UTC<br>24 Dec 08:28:00 PST | 5,121,004 | warp +152,886 s (7.1 Kerbin days) |
+| Y1 D230 05:56 | 24 Dec 16:22:45 UTC<br>24 Dec 08:22:45 PST | 4,967,803 | warp +36,429 s (1.7 Kerbin days) |
 | Y1 D229 01:08 | 24 Dec 16:06:36 UTC<br>24 Dec 08:06:36 PST | 4,928,929 | warp +246,578 s (11.4 Kerbin days) |
 | Y1 D217 04:13 | 24 Dec 16:00:00 UTC<br>24 Dec 08:00:00 PST | 4,680,801 | hour mark |
 | Y1 D217 04:11 | 24 Dec 15:57:58 UTC<br>24 Dec 07:57:58 PST | 4,680,679 | warp +12,442 s (0.6 Kerbin days) |

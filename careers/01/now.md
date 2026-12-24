@@ -4,17 +4,17 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D229 01:10.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D239 02:56.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D229 01:10. In the last hour Jack G warped twelve times, 60,346 s in all, and Margaret H three times, 260,173 s in all: together 320,519 s, about 14.8 Kerbin days. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D239 02:56. In the last hour Margaret H warped six times, 216,970 s in all, and Jack G fifteen times, 1,766 s in all: together 218,735 s, about 10.1 Kerbin days. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Moved **Sat Probe 7** into an adjusted orbit of the Mun (Y1 D217 04:37), accepted three more contracts and warped on toward the burn of **Sat Probe 6**, due at Y1 D229 01:13 | Live flights |
-| Jack G | Finished [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/)'s first flight in [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/): a flag and a Mun stone brought home from a region of the Mun not visited before (see below). Spent the science on research. Now preparing the uncrewed proof flight of the three-seat Mun lander **B5D2-U**, first in the simulator | Space Center and simulator |
-| Don E, Junior Flight Director | The three-seat Mun lander [**B5D2**](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) (148.85 t, possible with Launch Pad 3) passed every crew check in the simulator, the worst at 4.3 % of the crew limit, and a whole crewed Mun mission with a Mun stone. Its probe-core version **B5D2-U** passed its climb. Both are frozen for an uncrewed flight on the career server next | Simulator |
+| Margaret H | Finished the adjusted orbit of **Sat Probe 6** and flew the new **Sat Probe 15** to an equatorial orbit of Minmus. At Y1 D239 02:53 rolled out another probe, which is climbing now | Live flights |
+| Jack G | Directing the uncrewed three-seat Mun lander **B5D2-U** on the career server: lifted off at Y1 D239 02:06, reached Kerbin orbit and made the transfer burn toward the Mun. It flew the whole trip in the simulator first | Live flight |
+| Don E, Junior Flight Director | Building the first of the launch-clamp versions ("v2") of the program's craft, starting with the three-seat Mun lander [**B5D2**](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/), each to be tested in the simulator before its next live launch | Simulator |
 
 ## The astronauts now
 
@@ -39,6 +39,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
+| On the way to the Mun | B5D2-U (uncrewed, in flight) | in Kerbin orbit, 11,391.0 by 78.8 km, after the transfer burn |
 | Around Kerbin | [Sat Probe 14](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 3,100.5 by 2,627.7 km, inclination 2.1 |
 | Around Kerbin | [Orbiter 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/orbiter-1/) | 87.5 by 79.8 km, inclination 6.1 |
 | Around Kerbin | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) (the first station core) | 100.7 by 98.7 km, inclination 0.1 |
@@ -46,7 +47,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | Around Kerbin | [Sat Probe 9](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 3,371.7 by 2,345.9 km, inclination 19.8 |
 | Around Kerbin | [Sat Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 4,386.0 by 3,076.0 km, inclination 5.0 |
 | Around Kerbin | [Sat Probe 11](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 3,936.1 by 1,790.5 km, inclination 20.0 |
-| Around Kerbin | [Sat Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 20,500.1 by 18,776.6 km, inclination 0.1 |
+| Around Kerbin | [Sat Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 22,715.4 by 18,776.6 km, inclination 0.1 |
 | Around Kerbin | [Sat Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 33,429.7 by 21,146.1 km, inclination 90.0 |
 | Around the Mun | [Mun Orbiter A](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-orbiter-a/) | 40.4 by 40.3 km, inclination 84.9 |
 | Around the Mun | [Sat Probe 12](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 194.6 by 188.9 km, inclination 180.0 |
@@ -54,6 +55,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | Around the Mun | [Sat Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 284.9 by 284.8 km, inclination 90.0 |
 | Around the Mun | [Sat Probe 10](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 487.5 by 399.5 km, inclination 25.6 |
 | Around the Mun | [Sat Probe 7](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 1,270.2 by 1,110.8 km, inclination 48.0 |
+| Around Minmus | Sat Probe 15 | 332.2 by 324.5 km, inclination 178.9 |
 | Around Minmus | [Sat Probe 13](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 430.4 by 286.3 km, inclination 145.0 |
 | Around Minmus | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | 25.0 by 25.0 km, inclination 83.2 |
 | Around Minmus | [Sat Probe 8](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 343.2 by 343.1 km, inclination 176.6 |
@@ -66,6 +68,9 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 
 ## Just finished
 
+- **B5D2-U, the uncrewed three-seat Mun lander, is on its way to the Mun.** It rolled out at Y1 D239 02:06 (K$55,724), lifted off the same minute and reached Kerbin orbit at Y1 D239 02:22 (79.7 by 78.5 km). The transfer burn ran from Y1 D239 02:39 to 02:45 (898.5 m/s), and a trim followed. Its orbit is now 11,391.0 by 78.8 km. In the simulator it flew the whole trip first: a landing in Northwest Crater at 1 m/s on a 5 degree slope, back to orbit and home, with the one-pass entry at 70.6 % of the heat limit and a splashdown at 3.2 m/s.
+- **Sat Probe 15 completed the equatorial orbit of Minmus** at Y1 D239 01:55 (+K$102,500, +7.3 reputation, no science). It rolled out at Y1 D229 01:15 (K$21,885), reached Kerbin orbit at Y1 D229 01:21, left on a burn of 46 s at Y1 D229 01:48 and was captured at Minmus at Y1 D238 03:13. Its orbit is 332.2 by 324.5 km at an inclination of 178.9.
+- **Sat Probe 6 completed its second adjusted-orbit contract** at Y1 D229 01:13 (+K$17,737, +1.07 reputation) with a burn of 9 s. Its orbit is now 22,715.4 by 18,776.6 km.
 - **Matgel Kerman's first flight, in B3C6 ([mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/)), is done.** B3C6 rolled out at Y1 D214 00:54 (K$37,401), lifted off at Y1 D214 00:55 and landed on the Lowlands of the Mun at Y1 D215 05:13, a region not visited before, 0 m from the aim at 1.5 m/s. The flag contract was completed at Y1 D215 05:14 (+K$159,500, +11.93 reputation) with the flag "Jack-G Lowlands site"; Matgel Kerman walked out to a Mun stone and was back aboard by Y1 D215 05:24. The pod splashed down at 3.7 m/s at Y1 D217 00:41 and was recovered; "Bring Mun Stone back with you" completed (+K$135,143, +2.24 reputation) and the recovery brought +464.02 science. The net of the flight was +K$257,994. There was no first-time award: the landing, the walk and the flag on the Mun were firsts of mission 14. The Flight Director reads Matgel Kerman at level 1.
 - **Research was bought** at Y1 D217 00:42: Nuclear Propulsion (300 science), Precision Engineering (160) and Propulsion Systems (90). Science fell from 576.99 to 26.99.
 - **Sat Probe 7 completed its adjusted-orbit contract** at Y1 D217 04:37 (+K$33,825, +2.42 reputation) with two burns, of 11 s and 9 s. Its orbit is now 1,270.2 by 1,110.8 km at an inclination of 48.0. Three more contracts were accepted at Y1 D217 00:43, with advances of K$110,369 in all.
@@ -79,22 +84,23 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 - **Launch Pad level 3 was bought** at Y1 D189 01:58 for K$282,000 (the highest level, with no mass limit), and three research nodes at the same moment, 160 science each: Specialized Construction, Advanced Electrics and Advanced Exploration (a bigger docking port, solar panels, the mobile science lab). Science fell from 543.29 to 63.29.
 - **Earlier:** the first crewed landing on Minmus, with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, recovered at Y1 D189 00:58 (see [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)); two astronauts hired at Y1 D189 00:59; the uncrewed proof B4J-UD, recovered at Y1 D166 02:56 (see [mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/)).
 
-Program totals by the server's record at Y1 D229 01:10: funds K$3,104,962, science 27.0, reputation 519.6. At Y1 D214 01:08 they were funds K$2,665,373, science 113.0 and reputation 503.0.
+Program totals by the server's record at Y1 D239 02:56: funds K$3,125,705, science 27.0, reputation 527.9. At Y1 D229 01:10 they were funds K$3,104,962, science 27.0 and reputation 519.6.
 
-## Decided (crew safety)
+## Decided (crew and craft safety)
 
+- Every craft is held on the pad by launch clamps (the TT18-A Launch Stability Enhancer), released at ignition, as a real rocket is; each design gets its clamps in a new version and one simulator climb before its next live launch. Standing on an engine nozzle and the structure check right after roll-out stay as the second line of defence. Decided at Y1 D239 02:21; the story is in [How the program came to launch clamps](/ksp-ai-bridge-on-lmp/news/how-the-program-came-to-launch-clamps/).
 - The [launch escape system](https://en.wikipedia.org/wiki/Launch_escape_system) (LES) fires at 80 % thrust on the pad but at 65 % once airborne: at 10 km, full thrust in the airstream put the crew over the G limit.
 - In flight the parachutes are armed only below 250 m/s.
 - The old 500 m height bar for a pad abort is dropped. The escape motor lifts the pod 57 to 93 m in under a second, and every pad abort landed safely.
 - Six clean pad aborts from the real pad were required before a crew flies, and they are done.
 - First crewed flights of a new kind go to the most experienced pilot; every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
-- Every craft stands on an engine nozzle or a strong part, and its structure is read "sound" right after it reaches the pad, or there is no ignition (a crew aborts).
 - The crew limit is the crew G budget: at most 51,000, which is 85 % of the limit of 60,000. The highest momentary g is recorded on every flight but is not a limit: every abort and entry reads 7 to 9 g for an instant as the parachutes open, while the budget stays far below its limit.
 
 ## Next
 
-- The burn of Sat Probe 6 (the adjusted-orbit contract), then probes for the contracts that need new ones, each rehearsed in the simulator first.
-- The uncrewed proof flight of the three-seat Mun lander (B5D2-U) on the career server, then the crewed B5D2, from the new Launch Pad 3.
+- B5D2-U's capture at the Mun, its landing at a lit, untouched site and its return, then the crewed B5D2 from the new Launch Pad 3.
+- The probe just rolled out, and probes for the contracts that still need new ones, each rehearsed in the simulator first.
+- The launch-clamp versions ("v2") of the program's craft, built and tested in the simulator.
 - The research just bought (nuclear propulsion, precision engineering, propulsion systems) and the earlier docking port and science lab put to use.
 
 ## Open bugs found in the automated AI systems
@@ -108,7 +114,7 @@ Program totals by the server's record at Y1 D229 01:10: funds K$3,104,962, scien
 | [R4-389](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/4) | The landing prediction ignores a planned, unburned node | medium |
 | [R4-390](https://github.com/mrchriswanderson/ksp-ai-bridge/issues/5) | A flight-plan `science` step only reads the status; `science_run` runs the experiment | low |
 | [R4-391](https://github.com/mrchriswanderson/LunaMultiplayer/issues/10) | An award paid twice when the server and a player both see a probe enter a moon's sphere of influence | medium |
-| R4-392 | A craft breaks apart on the launch pad at roll-out: first an uncrewed docking target, then a lander built from the Probe 5 design. The craft that broke stood on the tips of its lowest winglets, 0.43 m below its booster nozzle, and the same file broke in 11 of 11 roll-outs on a test simulator, while craft standing on their nozzle rolled out whole; but the same design also rolled out whole twice earlier (Y1 D41 05:41 and Y1 D63 03:03, mission 18). Cause not confirmed. The run's guard: craft stand on an engine nozzle or a strong part, and the structure must read sound before ignition | medium, high for crewed launches |
+| R4-392 | A craft breaks apart on the launch pad at roll-out: first an uncrewed docking target, then a lander built from the Probe 5 design. The craft that broke stood on the tips of its lowest winglets, 0.43 m below its booster nozzle, and the same file broke in 11 of 11 roll-outs on a test simulator, while craft standing on their nozzle rolled out whole; but the same design also rolled out whole twice earlier (Y1 D41 05:41 and Y1 D63 03:03, mission 18). Cause not confirmed. The run's guards: launch clamps on every craft, craft stand on an engine nozzle or a strong part, and the structure must read sound before ignition | medium, high for crewed launches |
 | R4-393 | A probe landed on Minmus was found destroyed after a player switched to it and away within seconds while it still read sub-orbital; being reproduced. The run's rule: wait for "landed" before switching away | medium |
 | R4-395 | A jetpack flight to a landing leg can leave the kerbal standing on the lander's frame (seen on the second crewed Mun landing and once in two tries in the simulator); cause not confirmed | low |
 | R4-396 | Landing predictions fall short to the west, more so at higher entry speeds; cause not confirmed | low |
