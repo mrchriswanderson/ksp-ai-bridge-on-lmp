@@ -5,6 +5,7 @@ permalink: /careers/01/crafts/minmus-lander-probe-6/
 ---
 
 **Minmus Lander Probe 6** is the design of [Minmus Lander Probes 4 and 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) with the lowest ring of winglets raised: a 41-part, three-stage uncrewed Minmus lander of 19.77 metric tons, built after the first craft of the mission broke apart on the pad before ignition. Directed by Flight Director Margaret H in a live flight starting on Y1 D135, it landed on the Lesser Flats of Minmus on Y1 D143 04:51 at 1.5 m/s with 159 m/s left, and sent two readings home that completed the contract "Science data from surface of Minmus".
+
 | Minmus Lander Probe 6 | |
 | --- | --- |
 | Function | Uncrewed Minmus lander; one way, no return |

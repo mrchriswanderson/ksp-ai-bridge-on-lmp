@@ -5,6 +5,7 @@ permalink: /careers/01/crafts/b4j-ud/
 ---
 
 **B4J-UD** was the uncrewed proof version of the three-seat Minmus lander B4J-D: a 69-part, multi-stage lander with an OKTO probe core above the Mk1-3 command pod in place of the crew, flown once by Senior Flight Director Jack G. Rolled out on Y1 D143 04:50 and lifted off at Y1 D143 04:51, it climbed to orbit, transferred to [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), captured, landed 1 m from the chosen spot in a lit Green Sandstone region, lifted off to a low orbit, came home and splashed down at sea under six parachutes. It was recovered on Y1 D166 02:56.
+
 | B4J-UD | |
 | --- | --- |
 | Function | Uncrewed proof of the three-seat Minmus lander: the whole profile from launch to recovery |

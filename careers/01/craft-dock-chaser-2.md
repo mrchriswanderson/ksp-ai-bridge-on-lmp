@@ -5,6 +5,7 @@ permalink: /careers/01/crafts/dock-chaser-2/
 ---
 
 **Dock Chaser 2** is the second chaser design of the program: an uncrewed craft of 38 parts, launched after the station core [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) to rendezvous with it in orbit and dock. Directed by Flight Director Margaret H, it rolled out on Y1 D88 03:20, earned the first-time award for the rendezvous on Y1 D89 02:20 and docked on Y1 D89 02:30, with two more first-time awards paid at the docking. It was then separated and de-orbited.
+
 | Dock Chaser 2 | |
 | --- | --- |
 | Function | Uncrewed chaser; rendezvous and docking with a station core |

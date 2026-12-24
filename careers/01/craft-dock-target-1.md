@@ -5,6 +5,7 @@ permalink: /careers/01/crafts/dock-target-1/
 ---
 
 **Dock Target 1** is the first station core of the program: an uncrewed craft parked in a 100 km orbit of Kerbin to be the target of the first rendezvous and docking. Directed by Flight Director Margaret H, its first roll-out on Y1 D88 03:06 broke apart on the pad (R4-392), and the second, on Y1 D88 03:13, climbed to orbit. [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) docked with it on Y1 D89 02:30, and it stays in orbit as a station.
+
 | Dock Target 1 | |
 | --- | --- |
 | Function | Uncrewed station core; the target for the first docking |

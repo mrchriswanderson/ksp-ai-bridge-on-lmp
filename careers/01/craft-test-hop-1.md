@@ -5,6 +5,7 @@ permalink: /careers/01/crafts/test-hop-1/
 ---
 
 **Test Hop 1** was the first uncrewed rocket of Career 1: a stack of three [RT-10 "Hammer"](https://wiki.kerbalspaceprogram.com/wiki/RT-10_%22Hammer%22_Solid_Fuel_Booster) boosters under a small probe group, built to complete part-test contracts. The Hammer was to be staged at about 32 km, then a radial parachute and a drogue chute staged on the way down, and the probe recovered. Directed by Senior Flight Director Jack G three times on Y1 D01, it was recovered each time. Flight 1 missed its tests; flights 2 and 3 completed the Hammer, Mk2-R and Mk12-R part tests.
+
 | Test Hop 1 | |
 | --- | --- |
 | Function | Uncrewed three-booster test stack for part-test contracts |

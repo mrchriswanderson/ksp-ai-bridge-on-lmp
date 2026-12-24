@@ -5,6 +5,7 @@ permalink: /careers/01/crafts/sounding-flight-1/
 ---
 
 **Sounding Flight 1** is a 30-part, two-stage uncrewed probe of 17.59 metric tons, built to lift an RT-5 Flea solid booster to the edge of space, test a 1.25 m heat shield after landing and return four landed readings. Directed by Flight Director Margaret H in a live flight, it lifted off on Y1 D13 05:29, reached an apoapsis of 60.83 km, landed on the Grasslands at 3.2 m/s and was recovered on Y1 D13 05:40 with +16.5 science. Two contracts were completed.
+
 | Sounding Flight 1 | |
 | --- | --- |
 | Function | Uncrewed sounding flight; science, a booster haul and a heat shield test |

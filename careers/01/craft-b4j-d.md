@@ -5,6 +5,7 @@ permalink: /careers/01/crafts/b4j-d/
 ---
 
 **B4J-D** was the crewed three-seat Minmus lander: a 68-part, multi-stage lander with the Mk1-3 command pod, flown once by Senior Flight Director Jack G with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D166 03:32 for K$51,810, it landed on the Great Flats of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) on Y1 D182 01:40 and was recovered on Y1 D189 00:58. The uncrewed twin [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) had proved the design first.
+
 | B4J-D | |
 | --- | --- |
 | Function | Crewed three-seat Minmus lander: the whole profile from launch to recovery, with the Green Sandstone pickup |
