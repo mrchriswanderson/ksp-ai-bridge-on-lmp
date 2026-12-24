@@ -7,7 +7,7 @@ permalink: /careers/01/minmus-lander-proof-b4j-ud/
 # Step 16: the uncrewed proof of the three-seat lander (B4J-UD)
 
 - **Flown:** yes, success: the whole profile flew (orbit, transfer, correction, capture at Minmus, a landing 1 m from the aim in a Green Sandstone region, lift-off, return and an aimed splashdown at sea) with every bar met, and the craft was recovered
-- **Craft flown:** B4J-UD, the uncrewed version of the three-seat lander B4J-D (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/), the uncrewed version of the three-seat lander B4J-D (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Flown by:** Senior Flight Director Jack G, in a live flight with no one aboard; rolled out at Y1 D143 04:50, lift-off at Y1 D143 04:51, splashed down at Y1 D166 02:55 and recovered at Y1 D166 02:56
 - **Before this:** [Step 15: the second crewed Mun landing (B3C6 again)](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/)
