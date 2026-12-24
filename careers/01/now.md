@@ -12,8 +12,8 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest 
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Finished the adjusted orbit of **Sat Probe 6** (one burn of 9 s at Y1 D201 00:06) and accepted two new satellite contracts, one for Kerbin and one for Minmus; both need new probes. Then left the career server to prepare the separate test session | Offline from the career server |
-| Jack G | Ready for the separate test session. No career flight | Offline from the career server |
+| Margaret H | Finished the adjusted orbit of **Sat Probe 6** (one burn of 9 s at Y1 D201 00:06) and accepted two new satellite contracts, one for Kerbin and one for Minmus; both need new probes. Then left the career server to prepare the separate test session | Out of the office |
+| Jack G | Ready for the separate test session. No career flight | Out of the office |
 | Don E, Junior Flight Director | The three-seat Mun lander **B5D** (144 t, possible now with Launch Pad 3) climbed to orbit in the simulator but kept 2,186 m/s in its descent stage against a target of 2,250; a version with more fuel in the second stage comes next. First, a test on a test simulator: launch clamps holding the craft on the pad, against the pad break-ups seen twice in the career | Simulator |
 
 ## The astronauts now
