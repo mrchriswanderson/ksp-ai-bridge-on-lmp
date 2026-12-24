@@ -58,6 +58,12 @@
     - {url: /careers/01/crafts/b3c6/, title: "B3C6", what: "The crewed Mun lander, flown twice: with Jebediah Kerman and with Valentina Kerman"}
     - {url: /careers/01/crafts/b4j-ud/, title: "B4J-UD", what: "Uncrewed proof of the three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/b4j-d/, title: "B4J-D", what: "The crewed three-seat lander, flown once to Minmus and back"}
+    - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}
+    - {url: /careers/01/crafts/sat-probe-3/, title: "Sat Probe 3", what: "An uncrewed satellite in a polar orbit of Kerbin"}
+    - {url: /careers/01/crafts/sounding-flight-1/, title: "Sounding Flight 1", what: "An uncrewed sounding craft, flown once and recovered"}
+    - {url: /careers/01/crafts/shield-sounding-1/, title: "Shield Sounding 1", what: "An uncrewed sounding craft for a heat shield splashdown test"}
+    - {url: /careers/01/crafts/dock-target-1/, title: "Dock Target 1", what: "The first station core, the target of the first docking"}
+    - {url: /careers/01/crafts/dock-chaser-2/, title: "Dock Chaser 2", what: "The chaser of the first docking"}
     - {url: /careers/01/crafts/minmus-lander-probe-2/, title: "Minmus Lander Probe 2", what: "Uncrewed lander that made the first landing on Minmus"}
     - {url: /careers/01/crafts/minmus-lander-probes-4-5/, title: "Minmus Lander Probes 4 and 5", what: "Two identical uncrewed landers on the Greater Flats and Highlands"}
     - {url: /careers/01/crafts/orbiter-1/, title: "Orbiter 1", what: "First craft of Career 1 in Kerbin orbit, still there"}

@@ -33,6 +33,7 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 | B4J-D lifts off for Minmus with Jebediah Kerman, Robal Kerman and Gwenwise Kerman, directed by Jack G | UTC 2026-12-24 08:28:18<br>PST 2026-12-24 00:28:18 | Y1 D166 03:32 |
 | B4J-UD is recovered, the first return from Minmus | UTC 2026-12-24 08:07:35<br>PST 2026-12-24 00:07:35 | Y1 D166 02:56 |
 | B4J-UD lands on the Lowlands of Minmus | UTC 2026-12-24 07:40:39<br>PST 2026-12-23 23:40:39 | Y1 D158 02:45 |
+| Minmus Lander Probe 6 lands on the Lesser Flats of Minmus (mission 20) | UTC 2026-12-24 07:04:58<br>PST 2026-12-23 23:04:58 | Y1 D143 04:51 |
 | B4J-UD lifts off for Minmus, directed by Jack G | UTC 2026-12-24 07:04:34<br>PST 2026-12-23 23:04:34 | Y1 D143 04:51 |
 | B3C6 recovered: Valentina Kerman is home | UTC 2026-12-24 05:38:09<br>PST 2026-12-23 21:38:09 | Y1 D138 05:10 |
 | The flag contract "Plant flag on the Mun" is completed | UTC 2026-12-24 05:17:48<br>PST 2026-12-23 21:17:48 | Y1 D137 03:45 |
@@ -46,11 +47,14 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 | B3C6 rolled out and lifted off with Jebediah Kerman: the first crewed Mun landing under way | UTC 2026-12-24 00:49:38 and 00:49:40<br>PST 2026-12-23 16:49:38 and 16:49:40 | Y1 D118 03:02 |
 | Astronaut Complex and Research and Development raised to level 2; four astronauts hired | UTC 2026-12-24 00:43:53 to 00:44:07<br>PST 2026-12-23 16:43:53 to 16:44:07 | Y1 D118 02:56 |
 | B3U12, the uncrewed proof of the crewed Mun lander, recovered | UTC 2026-12-24 00:02:36<br>PST 2026-12-23 16:02:36 | Y1 D114 04:27 |
+| Sat Probe 3 reaches its polar contract orbit, 3,421.7 by 547.9 km (mission 21) | UTC 2026-12-23 21:50:34<br>PST 2026-12-23 13:50:34 | Y1 D107 02:28 |
 | The first satellite contract completed (Sat Probe 1) | UTC 2026-12-23 20:37:45<br>PST 2026-12-23 12:37:45 | Y1 D105 02:10 |
 | The first rendezvous (award) and the first docking and station (awards) | UTC 2026-12-23 19:36:25 and 19:46:19<br>PST 2026-12-23 11:36:25 and 11:46:19 | Y1 D89 02:20 and Y1 D89 02:30 |
 | Minmus Lander Probe 5 lands on the Minmus Highlands | UTC 2026-12-23 18:13:48<br>PST 2026-12-23 10:13:48 | Y1 D88 02:14 |
 | B3U4 recovered after the first uncrewed Mun landing and return | UTC 2026-12-23 17:02:54<br>PST 2026-12-23 09:02:54 | Y1 D41 05:25 |
 | Minmus Lander Probe 2 lands on Minmus: the first landing there | UTC 2026-12-23 16:14:14<br>PST 2026-12-23 08:14:14 | Y1 D38 04:18 (UT 814,735) |
+| Shield Sounding 1 splashes down and is recovered (mission 23) | UTC 2026-12-23 15:10:25<br>PST 2026-12-23 07:10:25 | Y1 D14 01:23 |
+| Sounding Flight 1 recovered (mission 22) | UTC 2026-12-23 13:39:11<br>PST 2026-12-23 05:39:11 | Y1 D13 05:40 |
 | Science Sounding 2 recovered | UTC 2026-12-23 13:02:49<br>PST 2026-12-23 05:02:49 | Y1 D13 05:03 (UT 277,407) |
 | Minmus Orbiter M3 captured into orbit of Minmus, 25 km | UTC 2026-12-23 12:16:55<br>PST 2026-12-23 04:16:55 | Y1 D13 04:10 |
 | Minmus Orbiter M3 enters Minmus's sphere of influence after one warp of 38 h 29 min of Kerbin time; the flyby award is paid twice (R4-391) | UTC 2026-12-23 12:10:55<br>PST 2026-12-23 04:10:55 | Y1 D13 01:39 (UT about 265,150) |
