@@ -4,7 +4,7 @@ title: "B3C6"
 permalink: /careers/01/crafts/b3c6/
 ---
 
-**B3C6** was the crewed Mun lander: a 59-part, multi-stage lander with the Mk1 Command Pod, flown once by Senior Flight Director Jack G with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard. Rolled out and lifted off on Y1 D118 03:02, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot, and stood while Jebediah Kerman walked on the surface and planted a flag. It then lifted off to a low orbit, came home and splashed down at sea under parachutes on Y1 D121 02:28. It was the first crewed landing on the Mun and return, and it earned two first-time awards.
+**B3C6** was the crewed Mun lander: a 59-part, multi-stage lander with the Mk1 Command Pod, flown three times by Senior Flight Director Jack G: first with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) aboard (mission 14), then with Valentina Kerman (mission 15) and with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) (mission 25, see below). On its first flight, rolled out and lifted off on Y1 D118 03:02, it climbed to orbit, transferred to the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), captured, landed 1 m from the chosen spot, and stood while Jebediah Kerman walked on the surface and planted a flag. It then lifted off to a low orbit, came home and splashed down at sea under parachutes on Y1 D121 02:28. It was the first crewed landing on the Mun and return, and it earned two first-time awards.
 
 | B3C6 | |
 | --- | --- |
@@ -17,12 +17,12 @@ permalink: /careers/01/crafts/b3c6/
 | Cost | K$37,401, paid at roll-out |
 | Delta-v | 4,053 m/s left in the first orbit (79.9 by 78.5 km); total in a vacuum not recorded |
 | Stages | not recorded as a count: climb stages (two Skipper tanks and four boosters), transfer stage, descent stage, pod stage |
-| Crew | 1: Jebediah Kerman, pilot |
+| Crew | 1 per flight: Jebediah Kerman (mission 14), Valentina Kerman (mission 15) and Matgel Kerman (mission 25), all pilots |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 2 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 |
-| Launch history | 2 live flights (Y1 D118 and Y1 D135); the abort tests and the surface-walk rehearsal were flown in the simulator, and the same stack with a probe core flew uncrewed as B3U12 |
-| Outcome | Whole profile flown: landing 1 m from the aim at 1.5 m/s, surface walk, flag, lift-off, return and splashdown; crew and craft recovered |
-| Flown in | [Mission 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) |
+| Launch history | 3 live flights (Y1 D118, Y1 D135 and Y1 D214); the abort tests and the surface-walk rehearsal were flown in the simulator, and the same stack with a probe core flew uncrewed as B3U12 |
+| Outcome | Whole profile flown: landing 1 m from the aim at 1.5 m/s, surface walk, flag, lift-off, return and splashdown; crew and craft recovered. The flight of mission 25 landed in the Lowlands of the Mun 0 m from the aim at 1.5 m/s, planted a flag, brought a Mun stone home and splashed down at 3.7 m/s |
+| Flown in | [Mission 14: the first crewed Mun landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/); [Mission 25: Matgel Kerman's first flight, the Mun stone](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/) |
 
 ## Contents
 
@@ -98,15 +98,27 @@ Science rose from 137.3 before the recovery to 482.2 after it: +344.8 at recover
 
 The Astronaut Complex level 2 (K$75,000), Research and Development level 2 (K$451,000) and four new astronauts (K$298,543 in all) were bought just before the build and are not part of the net.
 
+### Live flight, mission 25
+
+B3C6 flew a third time in [mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/), directed by Senior Flight Director Jack G with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), pilot, on a first flight. The target was the Lowlands of the Mun, a region not visited before. B3C6 rolled out at Y1 D214 00:54 and lifted off at Y1 D214 00:55. It landed at Y1 D215 05:13 at 1.5 m/s, 0 m from the aim at latitude -0.02, longitude 149.93, and the flag "Jack-G Lowlands site" was planted there at Y1 D215 05:14. Matgel Kerman walked 296 m to a Mun stone (the Flight Director's figure) and was back aboard by Y1 D215 05:24. B3C6 lifted off the Mun at Y1 D215 05:25 and splashed down at Y1 D217 00:41 at 3.7 m/s, at about latitude -2.07, longitude 165.78, and was recovered at once.
+
+| What | Funds | Reputation | When (Kerbin) |
+| --- | --- | --- | --- |
+| Contract "Plant flag on The Mun" | +K$159,500 | +11.93 | Y1 D215 05:14 |
+| Contract "Bring Mun Stone back with you" | +K$135,143 | +2.24 | Y1 D217 00:41 |
+| **Net for the flight** | **+K$257,994** | | |
+
+Recovery science was +464.02 (science 112.96 to 576.99). No first-time award was paid. Funds stood at K$2,960,768 after the recovery. Matgel Kerman stood at level 1 after the flight, the Flight Director's reading; the kerbal file gives no level number.
+
 ## Fate
 
-Recovered after splashdown, with Jebediah Kerman. The crew and craft came home after the first crewed Mun landing and return. Jebediah Kerman afterward stood at level 1 with experience 7 of the 8 needed for level 2, available for another flight. B3C6 flew a second time with Valentina Kerman aboard (mission 15), landing in East Farside Crater at Y1 D137 03:41 and recovered at Y1 D138 05:10. The craft file is kept as the record of the design; the next lander gets a ladder.
+Recovered after splashdown, with Jebediah Kerman. The crew and craft came home after the first crewed Mun landing and return. Jebediah Kerman afterward stood at level 1 with experience 7 of the 8 needed for level 2, available for another flight. B3C6 flew a second time with Valentina Kerman aboard (mission 15), landing in East Farside Crater at Y1 D137 03:41 and recovered at Y1 D138 05:10. A third flight, with Matgel Kerman aboard (mission 25), landed in the Lowlands of the Mun at Y1 D215 05:13 and was recovered at Y1 D217 00:41. The craft file is kept as the record of the design; the next lander gets a ladder.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y1 D118 | The design as flown: 59 parts, Mk1 Command Pod, three Terrier stages, five landing legs, two Skipper engines and four Thumper boosters for the climb. The same design as B3U12 except for the probe core and the crew | 1 live |
+| v1 | Y1 D118 | The design as flown: 59 parts, Mk1 Command Pod, three Terrier stages, five landing legs, two Skipper engines and four Thumper boosters for the climb. The same design as B3U12 except for the probe core and the crew | 3 live |
 
 Later versions will be listed here, each with its own craft file.
 
@@ -116,7 +128,9 @@ Later versions will be listed here, each with its own craft file.
 - [Mission 13: the second uncrewed Mun lander proof](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/), flown with the uncrewed twin
 - [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/), the uncrewed twin
 - [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/), the first uncrewed proof, flown in [Mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)
+- [Mission 25: Matgel Kerman's first flight, the Mun stone](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/), the third flight of B3C6
 - [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), the pilot aboard
+- [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), the pilot of mission 25
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Apollo Lunar Module](https://en.wikipedia.org/wiki/Apollo_Lunar_Module) on Wikipedia, for the kind of craft
 

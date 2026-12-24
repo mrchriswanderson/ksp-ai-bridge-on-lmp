@@ -26,6 +26,9 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| B3C6 splashes down and is recovered: Matgel Kerman is home with a Mun stone (mission 25) | UTC 2026-12-24 15:55:38<br>PST 2026-12-24 07:55:38 | Y1 D217 00:41 |
+| B3C6 lands in the Lowlands of the Mun, 0 m from the aim, with Matgel Kerman (mission 25) | UTC 2026-12-24 15:23:56<br>PST 2026-12-24 07:23:56 | Y1 D215 05:13 |
+| B3C6 lifts off with Matgel Kerman on a first flight, directed by Senior Flight Director Jack G (mission 25) | UTC 2026-12-24 14:59:06<br>PST 2026-12-24 06:59:06 | Y1 D214 00:55 |
 | Two astronauts hired: Nelfield Kerman and Tangel Kerman; the corps is ten | UTC 2026-12-24 09:57:55 and 09:57:57<br>PST 2026-12-24 01:57:55 and 01:57:57 | Y1 D189 00:59 |
 | B4J-D recovered: the first crewed Minmus landing is complete | UTC 2026-12-24 09:56:33<br>PST 2026-12-24 01:56:33 | Y1 D189 00:58 |
 | The first surface walk on Minmus, by Robal Kerman | UTC 2026-12-24 09:23:12<br>PST 2026-12-24 01:23:12 | Y1 D182 01:42 |

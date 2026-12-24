@@ -27,7 +27,7 @@ The craft file for each craft is on its article page.
 | [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) | v1 | [Mission 11](/ksp-ai-bridge-on-lmp/careers/01/science-lob-2/) | `Science Lob 2.craft` |
 | [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | v1 | [Mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/) | `B3U4.craft` |
 | [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | v1 | [Mission 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) | `B3U12.craft` |
-| [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | v1 | [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/) | `B3C6.craft` |
+| [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | v1 | [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), [Mission 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/) and [Mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/) (3 flights) | `B3C6.craft` |
 | [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | v1 | [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | `B4J-UD.craft` |
 | [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v1 | [Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | `B4J-D.craft` |
 | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | v1 | [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
@@ -63,7 +63,7 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Science Sounding 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/science-sounding-2/) | Recovered |
 | [B3U4](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u4/) | Recovered after a full Mun landing and return |
 | [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | Recovered after a full Mun landing and return |
-| [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | Recovered after the first crewed Mun landing and return |
+| [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | Recovered after the first crewed Mun landing and return, and again after each of two later flights |
 | [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | Recovered after the first return from Minmus |
 | [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | Recovered after the first crewed Minmus landing |
 | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | Landed on the Minmus Midlands; stays there |

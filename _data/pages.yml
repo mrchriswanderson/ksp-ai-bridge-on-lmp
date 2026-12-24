@@ -39,6 +39,7 @@
     - {url: /careers/01/sounding-flight-1/, title: "Mission 22: Sounding Flight 1", what: "A sounding flight to the edge of space, two contracts completed, recovered"}
     - {url: /careers/01/shield-sounding-1/, title: "Mission 23: Shield Sounding 1", what: "A heat shield tested at a splashdown in the sea"}
     - {url: /careers/01/first-docking/, title: "Mission 24: the first docking, Dock Target 1 and Dock Chaser 2", what: "Two uncrewed craft rendezvous and dock in orbit, after the first target broke apart on the pad"}
+    - {url: /careers/01/mun-stone-flight/, title: "Mission 25: Matgel Kerman's first flight, the Mun stone", what: "A first-flight pilot lands on the Mun's Lowlands, plants a flag and brings home a Mun stone"}
 - section: "Career 1: the record"
   pages:
     - {url: /careers/01/timeline/, title: "Timeline", what: "Real time beside game time, day by day, with the events on both clocks"}
@@ -55,7 +56,7 @@
     - {url: /careers/01/crafts/td12-test-sounding/, title: "TD-12 Test Sounding", what: "Sounding flight that staged a TD-12 decoupler at 146 km"}
     - {url: /careers/01/crafts/b3u4/, title: "B3U4", what: "Uncrewed twin of the crewed Mun lander, flown once"}
     - {url: /careers/01/crafts/b3u12/, title: "B3U12", what: "Uncrewed proof of the crewed Mun lander, flown once and recovered"}
-    - {url: /careers/01/crafts/b3c6/, title: "B3C6", what: "The crewed Mun lander, flown twice: with Jebediah Kerman and with Valentina Kerman"}
+    - {url: /careers/01/crafts/b3c6/, title: "B3C6", what: "The one-seat crewed Mun lander, flown three times"}
     - {url: /careers/01/crafts/b4j-ud/, title: "B4J-UD", what: "Uncrewed proof of the three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/b4j-d/, title: "B4J-D", what: "The crewed three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/b5d2/, title: "B5D2", what: "The three-seat Mun lander, proven in the simulator, not yet flown live"}

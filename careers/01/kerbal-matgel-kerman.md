@@ -4,31 +4,46 @@ title: "Matgel Kerman"
 permalink: /careers/01/kerbals/matgel-kerman/
 ---
 
-**Matgel Kerman** is a pilot, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. As of Y1 D118 02:59 Matgel Kerman has not flown.
+**Matgel Kerman** is a pilot, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Matgel Kerman made a first flight in [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) ([mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/)), directed by Senior Flight Director Jack G: a landing in the Lowlands of the Mun, a flag, a walk to a Mun stone and a splashdown on Kerbin, recovered at Y1 D217 00:41.
 
 | Matgel Kerman | |
 | --- | --- |
 | Role | Pilot |
 | Traits (read at Y1 D118 02:59) | Courage 0.75, stupidity 0.87; "badass" flag not set; not a veteran |
-| Experience (read at Y1 D118 02:59) | Level 0, no experience |
-| Flights | None yet |
+| Experience (after flight 1) | Level 1, the Flight Director's reading; the kerbal file gives no level number |
+| Flights | 1: [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), [mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/), Y1 D214 00:55 to Y1 D217 00:41 |
 | Hired and cost | Y1 D118 02:56, K$86,345 |
-| Status | Available at the Space Center, as of Y1 D118 02:59 |
+| Status | Available at the Space Center, after the recovery at Y1 D217 00:41 |
 
 ## Contents
 
 1. [Selection](#selection)
-2. [Role in the program](#role-in-the-program)
-3. [Backstory (fiction)](#backstory-fiction)
-4. [See also](#see-also)
-5. [References](#references)
+2. [Flight experience](#flight-experience)
+3. [Career](#career)
+4. [Role in the program](#role-in-the-program)
+5. [Backstory (fiction)](#backstory-fiction)
+6. [See also](#see-also)
+7. [References](#references)
 
 ## Selection
 
 Matgel Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at Y1 D118 02:56 by Senior Flight Director Jack G, at a cost of K$86,345. The hire came seconds after the Astronaut Complex reached level 2 (bought at Y1 D118 02:56 for K$75,000), with Research and Development also at level 2 (Y1 D118 02:56, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
+
+## Flight experience
+
+| Flight | Craft (mission page) | Where to | What Matgel Kerman did | Experience gained | Level after |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) ([mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/)) | the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), landing in the Lowlands, a region not visited before | Pilot. Rolled out at Y1 D214 00:54 and lifted off at Y1 D214 00:55; landed at Y1 D215 05:13 at 1.5 m/s, 0 m from the aim (latitude -0.02, longitude 149.93); planted the flag "Jack-G Lowlands site" at Y1 D215 05:14; walked 296 m to a Mun stone (the Flight Director's figure) and was back aboard by Y1 D215 05:24; lifted off the Mun at Y1 D215 05:25; splashed down at 3.7 m/s at about latitude -2.07, longitude 165.78 at Y1 D217 00:41 and was recovered at once | not read | 1 |
+
+The flag contract "Plant flag on The Mun" paid +K$159,500 and +11.93 reputation at Y1 D215 05:14, and the contract "Bring Mun Stone back with you" paid +K$135,143 and +2.24 reputation at the recovery. Recovery science was +464.02 (science 112.96 to 576.99). The net of the flight was +K$257,994, leaving K$2,960,768 after the recovery. No first-time award was paid.
+
+## Career
+
+Flight 1 took Matgel Kerman from level 0 to level 1, as the Flight Director reads it; the kerbal file gives no level number. The flight was the first for Matgel Kerman and the first landing of B3C6 in the Lowlands of the Mun. Status now: available at the Space Center, as of Y1 D217 00:41.
+
 ## Role in the program
 
-A pilot is wanted for crewed flights where the craft must be steered: the first hops relied on the pilot's stability assist, and the crewed orbiter needed a pilot for the entry. The pilots so far are [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) and [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/). Matgel Kerman is level 0 with no experience.
+A pilot is wanted for crewed flights where the craft must be steered: the first hops relied on the pilot's stability assist, and the crewed orbiter needed a pilot for the entry. The pilots so far are [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) and [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/). Matgel Kerman is level 1 after one flight, the Mun stone flight of mission 25.
 
 ## Backstory (fiction)
 
@@ -36,6 +51,9 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 
 ## See also
 
+- [Mission 25: Matgel Kerman's first flight, the Mun stone](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/), the mission article
+- [Matgel Kerman brings home a Mun stone](/ksp-ai-bridge-on-lmp/news/matgel-kerman-brings-home-a-mun-stone/), the news story
+- [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/), the craft flown
 - [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/), a new scientist
 - [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/), the other new scientist
 - [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/), the new engineer
@@ -47,4 +65,5 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 ## References
 
 1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster record, with the hires read at Y1 D118 02:59.
+2. [Mission 25: Matgel Kerman's first flight, the Mun stone](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/), the flight and its funds record.
 2. [Career 1: buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/), the Astronaut Complex and Research and Development levels.
