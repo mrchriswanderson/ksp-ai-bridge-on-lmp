@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 3 (so far) | 2026-12-25 (read at 06:08:30 UTC) | Y1 D364 00:50 (UT 7,843,831) | 2,178 h 50 min 31 s (7,843,831 s) | 51 h 14 min 55 s since the start (184,495 s) | 2,127 h 35 min 36 s since the start (7,659,336 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
+| Run day 3 (so far) | 2026-12-25 (read at 07:08:30 UTC) | Y1 D384 05:47 (UT 8,293,664) | 2,303 h 47 min 44 s (8,293,664 s) | 52 h 14 min 55 s since the start (188,095 s) | 2,251 h 32 min 49 s since the start (8,105,569 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
 | Run day 2 | 2026-12-24 (ended 00:00:00 UTC on 25 December) | Y1 D277 04:31 (UT 5,977,908) | 1,660 h 31 min 48 s (5,977,908 s) | 45 h 6 min 25 s (162,385 s) | 1,615 h 25 min 23 s (5,815,523 s) | Five crewed Mun landings and two crewed Minmus landings in all, with crews of three, the first surface science kits on Minmus and on the Mun, launch clamps made the standard, the first aircraft and its survey contract completed, sixteen satellites in orbit |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
@@ -27,6 +27,11 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| B4J-D v4 touches down on land at night and the crew of three is recovered: the first seismic sensor kit stays on Minmus (mission 43) | UTC 2026-12-25 07:03:34<br>PST 2026-12-24 23:03:34 | Y1 D383 03:14 |
+| Jetpack Drop 1 b lands at Greater Flats on Minmus, upright at 0.7 m/s, 93 m from Robal Kerman (mission 44) | UTC 2026-12-25 06:45:22<br>PST 2026-12-24 22:45:22 | Y1 D373 01:22 |
+| Jetpack Drop 1 b lifts off held by three launch clamps, directed by Flight Director Margaret H, with a spare jetpack for Minmus (mission 44) | UTC 2026-12-25 06:20:53<br>PST 2026-12-24 22:20:53 | Y1 D364 01:02 |
+| B4J-D v4 lands at Greater Flats on Minmus, 1 m from the aim, and Robal Kerman sets out the first seismic sensor kit (mission 43) | UTC 2026-12-25 05:16:00<br>PST 2026-12-24 21:16:00 | Y1 D363 05:58 |
+| B4J-D v4 lifts off held by six launch clamps, directed by Senior Flight Director Jack G, with a seismic sensor kit for Minmus (mission 43) | UTC 2026-12-25 04:52:09<br>PST 2026-12-24 20:52:09 | Y1 D335 04:41 |
 | The fourth Sat Probe 7 v2 reaches its polar orbit of Minmus and the satellite contract is paid (mission 42) | UTC 2026-12-25 04:39:47<br>PST 2026-12-24 20:39:47 | Y1 D335 04:29 |
 | The fourth Sat Probe 7 v2 lifts off held by four launch clamps, directed by Flight Director Margaret H (mission 42) | UTC 2026-12-25 04:19:10<br>PST 2026-12-24 20:19:10 | Y1 D321 00:26 |
 | B5D2 v2 touches down on land at night and is recovered with a crew of three, home from Farside Crater (mission 41) | UTC 2026-12-25 04:08:27<br>PST 2026-12-24 20:08:27 | Y1 D320 05:58 |
