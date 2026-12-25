@@ -46,6 +46,8 @@
     - {url: /careers/01/minmus-science-kit/, title: "Mission 29: B4J-D v3, the first science kit on Minmus", what: "A spacewalk over Minmus, a landing at Lesser Flats and the first science kit set out on the ground"}
     - {url: /careers/01/dust-drone-3/, title: "Mission 30: Dust Drone 3, the first survey by aircraft", what: "An uncrewed jet drone flies 843 km to Kerman's Dust and reads two of three survey points"}
     - {url: /careers/01/dust-drone-3-second-flight/, title: "Mission 31: the second Dust Drone 3, the survey completed", what: "A second drone reads the third survey point and completes the contract"}
+    - {url: /careers/01/mun-highlands-science-kit/, title: "Mission 32: B5D2 v3, the second science kit, on the Mun Highlands", what: "Three kerbals land in the Mun Highlands, set out a science kit, plant a flag and come home"}
+    - {url: /careers/01/test-hop-2/, title: "Mission 33: Test Hop 2, three part tests on one small rocket", what: "A small rocket held by clamps completes three part-test contracts and splashes down"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -69,6 +71,7 @@
     - {url: /careers/01/crafts/b4j-d/, title: "B4J-D", what: "The crewed three-seat lander, flown once to Minmus and back"}
     - {url: /careers/01/crafts/b5d2/, title: "B5D2", what: "The three-seat Mun lander: flown uncrewed and then with a crew of three to the Mun and back"}
     - {url: /careers/01/crafts/td-25-hop-1/, title: "TD-25 Hop 1", what: "A nine-part probe for a part test, held by launch clamps from its first version"}
+    - {url: /careers/01/crafts/test-hop-2/, title: "Test Hop 2", what: "An 18-part rocket for three part tests, held by two launch clamps"}
     - {url: /careers/01/crafts/dust-drone-3/, title: "Dust Drone 3", what: "A 20-part uncrewed jet drone: the first aircraft of the career"}
     - {url: /careers/01/crafts/manifold-probe-3/, title: "Manifold Probe 3", what: "A 33-part probe built around a pair of radial decouplers for a part test at the Mun"}
     - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}

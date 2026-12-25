@@ -4,25 +4,25 @@ title: "B5D2"
 permalink: /careers/01/crafts/b5d2/
 ---
 
-**B5D2** is the three-seat Mun lander of the program: a 68-part, multi-stage craft of 148.85 metric tons with the Mk1-3 command pod, possible only with Launch Pad level 3. Its probe-core version B5D2-U has flown once live, uncrewed, in [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/): a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), a return and a splashdown at sea, with every bar met. In the simulator it was directed by Junior Flight Director Don E through its climb, its abort set and a whole crewed Mun mission with a Mun stone brought home. A second version, v2, holds the craft on the pad with six launch clamps (74 parts); it climbed to orbit and passed a pad abort with the clamps on in the simulator, and is the current version. B5D2 v2 flew live with a crew of three in [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/): a landing at East Crater on the Mun, a flag, a return and a splashdown at sea, with every bar met.
+**B5D2** is the three-seat Mun lander of the program: a 68-part, multi-stage craft of 148.85 metric tons with the Mk1-3 command pod, possible only with Launch Pad level 3. Its probe-core version B5D2-U has flown once live, uncrewed, in [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/): a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), a return and a splashdown at sea, with every bar met. In the simulator it was directed by Junior Flight Director Don E through its climb, its abort set and a whole crewed Mun mission with a Mun stone brought home. A second version, v2, holds the craft on the pad with six launch clamps (74 parts); it climbed to orbit and passed a pad abort with the clamps on in the simulator, and was the version of the first crewed flight. B5D2 v2 flew live with a crew of three in [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/): a landing at East Crater on the Mun, a flag, a return and a splashdown at sea, with every bar met. A third version, v3, adds two cargo boxes with a surface-deployed science kit (76 parts) and is the current version. B5D2 v3 flew live once, with a crew of three, in [Mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/): a landing in the Mun Highlands, the second science kit set out on the ground, a flag, a return and a touchdown on land, with every bar met.
 
 | B5D2 | |
 | --- | --- |
 | Function | Crewed three-seat Mun lander: the whole profile from launch to splashdown, with a Mun stone pickup |
-| Version | v2 (current; v1 is the design without launch clamps) |
+| Version | v3 (current; v2 adds the clamps, v1 is the design without launch clamps) |
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | 148.85 metric tons on Launch Pad level 3 |
 | Height | not recorded |
-| Parts | 74 in v2 (68 in v1, 69 for B5D2-U, which adds a probe core); v2 adds six launch clamps |
-| Cost | K$55,274 at roll-out (K$55,724 for B5D2-U) |
+| Parts | 76 in v3 (74 in v2, 68 in v1, 69 for B5D2-U, which adds a probe core); v2 adds six launch clamps and v3 adds two cargo boxes with a science kit |
+| Cost | K$59,379 at roll-out for v3 (K$56,579 for v2, K$55,724 for B5D2-U) |
 | Delta-v | Stage table from the build tool: 1,184 m/s (Mainsail and boosters), 445 (Mainsail alone), 1,582 (Skipper), 2,654 (descent stage) and 1,096 (pod stage). In Kerbin orbit after the climb in the simulator: 2,403 m/s in the descent stage (target 2,250) and 1,257 m/s in the pod stage (target 1,100) |
 | Stages | 5 in the build tool's stage table |
-| Crew | 3: Jebediah Kerman, Nelfield Kerman and Tangel Kerman flew v2 in Mission 28 |
+| Crew | 3: Jebediah Kerman, Nelfield Kerman and Tangel Kerman flew v2 in Mission 28; Matgel Kerman, Nelfield Kerman and Lisa Kerman flew v3 in Mission 32 |
 | Launch site | Launch Pad, level 3 |
 | Built in | Vehicle Assembly Building (VAB) |
-| Launch history | 2 live flights: the probe-core version B5D2-U (Y1 D239 02:06) and the crewed v2 (Y1 D251 01:41); the climb, the abort set and a whole crewed Mun mission were flown in the simulator |
-| Outcome | B5D2-U landed on the Mun, returned, splashed down at about 3.0 m/s and was recovered; B5D2 v2 landed at East Crater with a crew of three, returned, splashed down at 3.1 m/s and was recovered |
-| Flown in | [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/) (B5D2-U) and [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/) (v2, crewed) |
+| Launch history | 3 live flights: the probe-core version B5D2-U (Y1 D239 02:06), the crewed v2 (Y1 D251 01:41) and the crewed v3 with the science kit (Y1 D275 00:07); the climb, the abort set and a whole crewed Mun mission were flown in the simulator |
+| Outcome | B5D2-U landed on the Mun, returned, splashed down at about 3.0 m/s and was recovered; B5D2 v2 landed at East Crater with a crew of three, returned, splashed down at 3.1 m/s and was recovered; B5D2 v3 landed in the Mun Highlands with a crew of three, set out a science kit, returned, touched down on land at 3.3 m/s and was recovered |
+| Flown in | [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/) (B5D2-U), [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/) (v2, crewed) and [Mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/) (v3, crewed, with the science kit) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-b5d2-pad-simulator.png" alt="The three-seat Mun lander B5D2 standing on the launch pad in daylight">
@@ -73,6 +73,8 @@ B5D2 v2 adds six launch clamps (TT18-A Launch Stability Enhancers), which hold t
   <figcaption>B5D2 v2 with its six launch clamps in the Vehicle Assembly Building, in the simulator.</figcaption>
 </figure>
 
+B5D2 v3 adds two cargo boxes low on the descent stage, which carry an experiment control station, a Mystery Goo monitor and two solar panels, with the kerbal's jetpack and parachute. It has 76 parts and weighs 149.86 t. It was built to set out the second surface-deployed science kit, after the same boxes flew on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v3.
+
 B5D2-U is B5D2 with an OKTO probe core between the pod and the tower decoupler. It has 69 parts, weighs 149.14 t and costs K$55,724. The tower and the escape system leave and the probe core stays on the pod. Nothing else changed.
 
 ## Testing and outcomes
@@ -103,9 +105,11 @@ The crew g budget over the whole mission was 2,154 against the 51,000 bar. The p
 
 **B5D2 v2, Mission 28.** Directed by Senior Flight Director Jack G, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in command and [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) aboard, the first crew of three on the Mun. The craft rolled out and lifted off at Y1 D251 01:41 (K$56,579); the six launch clamps let go at ignition (74 parts to 68) and were recovered for K$1,200. It reached an orbit of 79.7 by 78.5 km at Y1 D251 01:59 with 2,411 m/s in the descent stage and 1,257 m/s in the pod stage. The transfer burn flew 897.4 m/s (Y1 D251 02:11 to 02:16) and the capture burn 275.6 m/s (93 s, Y1 D252 05:18 to 05:19) into 30.3 by 30.2 km. After a wait in Mun orbit for the Sun, the landing program began at Y1 D255 02:53 and the craft touched down at East Crater at Y1 D255 03:33, 0 m from the aim at 1 m/s on a 0.8 degree slope, with 1,639 m/s left. Nelfield Kerman took a surface sample and an EVA report, Tangel Kerman planted the flag "Jack-G East Crater site", and Jebediah Kerman stayed aboard. It lifted off at Y1 D255 03:37 into orbit at Y1 D255 03:42, flew a return burn of 322.8 m/s at Y1 D255 04:16, entered Kerbin's air at Y1 D257 05:00 in one pass at 71.6 % of the heat limit, and splashed down at Y1 D257 05:10 near latitude -0.634, longitude -105.035 at 3.1 m/s. The crew g budget was 2,064 against the 51,000 bar. The recovery paid K$5,776; the flight earned K$138,497 net with two contracts. The numbers matched the simulator run within a few percent.
 
+**B5D2 v3, Mission 32.** Directed by Senior Flight Director Jack G, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) in command and [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) aboard. The craft rolled out and lifted off at Y1 D275 00:07 (K$59,379); the six launch clamps let go at ignition and were recovered for K$1,200. It reached an orbit of 79.6 by 78.5 km at Y1 D275 00:28 with 2,257 m/s in the descent stage and 1,257 m/s in the pod stage. The transfer burn flew 895.6 m/s (Y1 D275 00:33 to 00:39) and the capture burn 275.6 m/s into 30.2 by 30.1 km, finished at Y1 D276 03:43. The craft touched down in the Mun Highlands at Y1 D276 04:36, 0 m from the aim at 1 m/s on a 3.3 degree slope, with 1,419 m/s left. Nelfield Kerman set out the science kit and took a surface sample and an EVA report, and Lisa Kerman planted the flag "Jack-G Highlands site". It lifted off at Y1 D276 04:42 into orbit at Y1 D276 04:50, flew a return burn of 327 m/s at Y1 D276 05:10, entered Kerbin's air at Y1 D277 04:00 in one pass at 73.3 % of the heat limit, and touched down on land at Y1 D277 04:12 at 3.3 m/s. The crew g budget was 2,769 against the 51,000 bar. The recovery paid K$3,587; the flight cost K$54,591 net, with nothing paid on the Mun. The numbers matched the simulator run within a few percent.
+
 ## Fate
 
-B5D2-U was recovered after its splashdown at Y1 D251 00:36. B5D2 v2 was recovered with its crew of three after its splashdown at Y1 D257 05:10, and is ready for another flight.
+B5D2-U was recovered after its splashdown at Y1 D251 00:36. B5D2 v2 was recovered with its crew of three after its splashdown at Y1 D257 05:10, and was ready for another flight. B5D2 v3 was recovered with its crew of three after its touchdown on land at Y1 D277 04:12, and is ready for another flight; its science kit stays in the Mun Highlands.
 
 ## Versions
 
@@ -113,6 +117,7 @@ B5D2-U was recovered after its splashdown at Y1 D251 00:36. B5D2 v2 was recovere
 | --- | --- | --- | --- |
 | v1 | not recorded | The design as frozen: 68 parts, Jumbo-64 tank at 75 %, 148.85 t. The version B5D2-U adds a probe core (69 parts). Craft file: [B5D2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v1.craft) | 1 live (B5D2-U, [Mission 26](/ksp-ai-bridge-on-lmp/careers/01/b5d2-u-mun-proof/)) |
 | v2 | Y1 D251 | Six launch clamps added; a climb to orbit and a pad abort with the clamps on, both in the simulator; 74 parts | 1 live (crewed, [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/)) |
+| v3 | Y1 D275 | Two cargo boxes with a surface-deployed science kit added low on the descent stage; a whole run in the simulator first; 76 parts. Craft file: [B5D2-v3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v3.craft) | 1 live (crewed, with the kit, [Mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/)) |
 
 Later versions will be listed here, each with its own craft file.
 
@@ -126,4 +131,4 @@ Later versions will be listed here, each with its own craft file.
 ## References
 
 1. [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/), with the craft of the program.
-2. Craft files: [B5D2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v1.craft) (68 parts) and [B5D2-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v2.craft) (74 parts, six launch clamps; the current version).
+2. Craft files: [B5D2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v1.craft) (68 parts) and [B5D2-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v2.craft) (74 parts, six launch clamps) and [B5D2-v3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/B5D2-v3.craft) (76 parts, six launch clamps and two cargo boxes with a science kit; the current version).

@@ -4,16 +4,16 @@ title: "Nelfield Kerman"
 permalink: /careers/01/kerbals/nelfield-kerman/
 ---
 
-**Nelfield Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D189, one of two kerbals hired together when the corps grew to ten. Nelfield Kerman flew for the first time on [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/), the first crew of three on the Mun, and took the surface sample at East Crater.
+**Nelfield Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D189, one of two kerbals hired together when the corps grew to ten. Nelfield Kerman flew for the first time on [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/), the first crew of three on the Mun, and took the surface sample at East Crater. A second flight followed on [Mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/): Nelfield Kerman set out the career's second surface-deployed science kit in the Mun Highlands.
 
 | Nelfield Kerman | |
 | --- | --- |
 | Role | Scientist |
 | Traits (read at Y1 D189 01:10) | Courage 0.70, stupidity 0.31; "badass" flag not set; not a veteran |
-| Experience Level | 1 (the Flight Directors' reading, as of Y1 D257 05:10) |
-| Flights | 1 |
+| Experience Level | 1 (the Flight Directors' reading, as of Y1 D277 04:12) |
+| Flights | 2 |
 | Hired and cost | Y1 D189 00:59, K$93,027 |
-| Status | Available at the Space Center, as of Y1 D257 05:10 |
+| Status | Available at the Space Center, as of Y1 D277 04:12 |
 
 ## Contents
 
@@ -33,12 +33,15 @@ Nelfield Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspacep
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
 | 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/) | Scientist, with Jebediah Kerman in command and Tangel Kerman aboard, directed by Jack G. Landed at East Crater at Y1 D255 03:33, went out on the surface, took a surface sample and an EVA report and walked 25 m east before boarding again; lifted off at Y1 D255 03:37 and came home; splashdown at 3.1 m/s | Rolled out and lifted off Y1 D251 01:41; recovered Y1 D257 05:10 |
+| 2: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v3, [mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/) | Scientist, with Matgel Kerman in command and Lisa Kerman aboard, directed by Jack G. Landed in the Mun Highlands at Y1 D276 04:36, went out on the surface, set out the second surface-deployed science kit (a control station, a Mystery Goo monitor and two solar panels, powered and sending its data by itself), took a surface sample and an EVA report, and was back aboard about three minutes after leaving the ladder; lifted off at Y1 D276 04:42 and came home; touchdown on land at 3.3 m/s | Rolled out and lifted off Y1 D275 00:07; recovered Y1 D277 04:12 |
 
 The flight raised Nelfield Kerman from level 0 to level 1, the Flight Directors' reading. The EVA report was filed from just above the crater, because it was run while the kerbal was still floating, so the program now runs it only when the kerbal stands on the ground.
 
+The second flight left Nelfield Kerman at level 1, the Flight Directors' reading. After letting go from the ladder the kerbal came to rest lying down, and the station had to be placed away from the lander's girders. On the ground the surface sample earned 120 science and the EVA report 32.
+
 ## Role in the program
 
-A scientist is wanted for surface science and for the first science stations, which come later in the plan. Nelfield Kerman is level 1 with one flight, and is available for the next crewed flight that needs a scientist. [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) is the scientist who flew first, on the first crewed landing on Minmus.
+A scientist is wanted for surface science and for the first science stations, which come later in the plan. Nelfield Kerman is level 1 with two flights, set out the second science kit, and is available for the next crewed flight that needs a scientist. [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) is the scientist who flew first, on the first crewed landing on Minmus.
 
 ## Backstory (fiction)
 
@@ -58,3 +61,4 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster record, with the hires read at Y1 D189 00:59.
 2. [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the flight after which the corps grew.
 3. [Mission 28: B5D2 v2, the first crew of three on the Mun](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/), the first flight.
+4. [Mission 32: B5D2 v3, the second science kit, on the Mun Highlands](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/), the second flight.

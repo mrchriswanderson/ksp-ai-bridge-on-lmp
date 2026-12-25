@@ -4,31 +4,41 @@ title: "Lisa Kerman"
 permalink: /careers/01/kerbals/lisa-kerman/
 ---
 
-**Lisa Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. As of Y1 D118 02:59 Lisa Kerman has not flown.
+**Lisa Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Lisa Kerman flew for the first time on [Mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/), the second science kit on the Mun Highlands, and planted the flag "Jack-G Highlands site".
 
 | Lisa Kerman | |
 | --- | --- |
 | Role | Scientist |
 | Traits (read at Y1 D118 02:59) | Courage 0.86, stupidity 0.56; "badass" flag not set; not a veteran |
-| Experience (read at Y1 D118 02:59) | Level 0, no experience |
-| Flights | None yet |
+| Experience Level | 1 (the Flight Directors' reading, as of Y1 D277 04:12; level 0 at Y1 D118 02:59) |
+| Flights | 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v3, [mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/), Y1 D275 00:07 to Y1 D277 04:12 |
 | Hired and cost | Y1 D118 02:56, K$62,113 |
-| Status | Available at the Space Center, as of Y1 D118 02:59 |
+| Status | Available at the Space Center, as of Y1 D277 04:12 |
 
 ## Contents
 
 1. [Selection](#selection)
-2. [Role in the program](#role-in-the-program)
-3. [Backstory (fiction)](#backstory-fiction)
-4. [See also](#see-also)
-5. [References](#references)
+2. [Flight experience](#flight-experience)
+3. [Role in the program](#role-in-the-program)
+4. [Backstory (fiction)](#backstory-fiction)
+5. [See also](#see-also)
+6. [References](#references)
 
 ## Selection
 
 Lisa Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at Y1 D118 02:56 by Senior Flight Director Jack G, at a cost of K$62,113. The hire came seconds after the Astronaut Complex reached level 2 (bought at Y1 D118 02:56 for K$75,000), with Research and Development also at level 2 (Y1 D118 02:56, K$451,000). The program decided with the hires that every level adds skills, so it trains its astronauts from the start: the first crewed flight of a new kind (a new craft, a new world, the first surface walk there) goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
+
+## Flight experience
+
+| Flight and craft | Result | When (Kerbin) |
+| --- | --- | --- |
+| 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v3, [mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/) | Scientist, on a first flight, with Matgel Kerman in command and Nelfield Kerman aboard, directed by Jack G. Landed in the Mun Highlands at Y1 D276 04:36, went out on the surface, walked 6 m and planted the flag "Jack-G Highlands site", with no science run; boarding from the north-west side failed twice, and a walk of 9 m to the north-east side let the kerbal board; lifted off at Y1 D276 04:42 and came home; touchdown on land at 3.3 m/s | Rolled out and lifted off Y1 D275 00:07; recovered Y1 D277 04:12 |
+
+The flight raised Lisa Kerman from level 0 to level 1, the Flight Directors' reading. The flag had no contract and paid nothing.
+
 ## Role in the program
 
-A scientist is wanted for surface science and for the first science stations, which come later in the plan. The flights so far were uncrewed or needed a pilot, so no flight has yet used a scientist. [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) is the other scientist on the roster, and Lisa Kerman is level 0 with no experience.
+A scientist is wanted for surface science and for the science stations. Lisa Kerman flew the second science kit mission in the seat beside the pilot that goes to the least-experienced astronaut. [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) set out the kit on that flight, and [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) is the other scientist on the roster. Lisa Kerman is level 1 with one flight.
 
 ## Backstory (fiction)
 
@@ -46,4 +56,5 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 ## References
 
 1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster record, with the hires read at Y1 D118 02:59.
-2. [Career 1: buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/), the Astronaut Complex and Research and Development levels.
+2. [Mission 32: B5D2 v3, the second science kit, on the Mun Highlands](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/), the first flight.
+3. [Career 1: buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/), the Astronaut Complex and Research and Development levels.
