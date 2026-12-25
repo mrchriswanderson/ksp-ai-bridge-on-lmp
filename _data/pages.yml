@@ -71,6 +71,8 @@
     - {url: /careers/01/dust-drone-3-fourth-flight/, title: "Mission 53: Dust Drone 3 again, one more survey point", what: "A fourth jet drone flies 850 km and takes a landed temperature reading for a survey contract"}
     - {url: /careers/01/dust-drone-3-fifth-flight/, title: "Mission 54: Dust Drone 3 again, three more survey points", what: "A fifth jet drone takes three temperature readings in flight for a survey contract and lands by parachute"}
     - {url: /careers/01/minmus-lowlands-flag/, title: "Mission 55: B4J-D v2 lands at the Lowlands of Minmus and plants a flag", what: "A crew of three lands at the Lowlands of Minmus, plants a flag and brings home surface science"}
+    - {url: /careers/01/minmus-polar-satellite-v5/, title: "Mission 56: Sat Probe 7 v5, a polar satellite at Minmus, on the second try", what: "A first probe misses its capture at Minmus through a software fault; a second reaches the polar orbit a contract names"}
+    - {url: /careers/01/mun-retrograde-satellite-v3/, title: "Mission 57: Sat Probe 7 v3 in a retrograde orbit of the Mun", what: "A satellite reaches the retrograde orbit of the Mun that a contract names"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -127,4 +129,7 @@
     - {url: /careers/01/kerbals/gwenwise-kerman/, title: "Gwenwise Kerman", what: "Engineer hired when the corps grew to eight"}
     - {url: /careers/01/kerbals/matgel-kerman/, title: "Matgel Kerman", what: "Pilot hired when the corps grew to eight"}
     - {url: /careers/01/kerbals/nelfield-kerman/, title: "Nelfield Kerman", what: "Scientist hired when the corps grew to ten"}
+    - {url: /careers/01/kerbals/thompdous-kerman/, title: "Thompdous Kerman", what: "Scientist hired when the corps grew to thirteen"}
+    - {url: /careers/01/kerbals/photon-kerman/, title: "Photon Kerman", what: "Engineer hired when the corps grew to thirteen"}
+    - {url: /careers/01/kerbals/triger-kerman/, title: "Triger Kerman", what: "Pilot hired when the corps grew to thirteen"}
     - {url: /careers/01/kerbals/tangel-kerman/, title: "Tangel Kerman", what: "Engineer hired when the corps grew to ten"}

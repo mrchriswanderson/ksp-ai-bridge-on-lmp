@@ -10,7 +10,9 @@ Every building of the Kerbal Space Center, its level now, and a dated row for ea
 
 Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/): the Kerbin date. Kerbin time is the server's clock in seconds since the start (UT); a Kerbin day is 21,600 s.
 
-**Last read:** Y1 D118 02:59 (UT 2,537,986). Six buildings have been upgraded. Funds after the two newest upgrades, at Y1 D118 02:56: K$1,157,620. The levels of the Runway, the Space Plane Hangar and the Administration Building were last read at Y1 D06 02:21 (UT 116,507).
+Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+
+**Last read:** Y1 D445 01:49. The Astronaut Complex and Research and Development were both raised to level 3 at Y1 D445 01:48, no flight involved; funds after the purchases at the Space Center were about K$6,017,590, from K$8,263,456. Before this, the read at Y1 D118 02:59 (UT 2,537,986): six buildings had been upgraded, and funds after the two upgrades at Y1 D118 02:56 were K$1,157,620. The levels of the Runway, the Space Plane Hangar and the Administration Building were last read at Y1 D06 02:21 (UT 116,507).
 
 ## Levels now
 
@@ -22,11 +24,11 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 | Space Plane Hangar | 1 | 30 parts | K$225,000 | 255 parts |
 | Tracking Station | **2** | patched conics (2 patches ahead), 8 tracked objects, maneuver nodes (with Mission Control 2) | level 3: cost not read yet | 3 patches ahead, no limit on tracked objects, finds asteroids and comets |
 | Mission Control | **2** | 7 active contracts, flight planning | level 3: cost not read yet | No limit on active contracts |
-| Astronaut Complex | **2** | room for 12 kerbals, spacewalks, flags beyond Kerbin | level 3: cost not read yet | not read yet |
-| Research and Development | **2** | surface samples, research nodes over 100 science | level 3: cost not read yet | not read yet |
+| Astronaut Complex | **3** | room for more than 12 kerbals (13 on the roster), spacewalks, flags beyond Kerbin | the highest level | |
+| Research and Development | **3** | surface samples, research nodes over 100 science, the advanced research bought at Y1 D445 01:48 | the highest level | |
 | Administration Building | 1 | 1 strategy, commitment up to 25 % | K$150,000 | 3 strategies, commitment up to 60 % |
 
-**Next wanted:** nothing is decided. The Astronaut Complex (K$75,000) and Research and Development (K$451,000) were bought at level 2 at Y1 D118 02:56, before the first crewed Mun landing, for the spacewalk, the flag and the surface samples.
+**Next wanted:** nothing is decided. The Astronaut Complex (K$282,000) and Research and Development (K$1,690,000) were bought at level 3 at Y1 D445 01:48, for the corps and for the advanced research. They were first bought at level 2 at Y1 D118 02:56, before the first crewed Mun landing, for the spacewalk, the flag and the surface samples.
 
 ## Every upgrade, in order
 
@@ -40,3 +42,16 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 | Y1 D118 02:56 | Astronaut Complex | 1 | 2 | K$75,000 | Spacewalks and flags beyond Kerbin; room for 12 kerbals | Bought before the first crewed Mun landing, for the spacewalk and the flag, and to hire four astronauts. Funds went from K$1,683,620 to K$1,608,620 |
 | Y1 D118 02:56 | Research and Development | 1 | 2 | K$451,000 | Surface samples; research nodes over 100 science | Bought three seconds after the Astronaut Complex. Funds went to K$1,157,620 |
 | Y1 D189 01:58 | Launch Pad | 2 | 3 | K$282,000 | No mass limit (the highest level) | The three-seat Mun lander would not fit a level 2 pad: the first draft weighed 139.0 metric tons, 1 under the limit of 140, with too thin a fuel margin in its descent stage, and the fix, a longer upper stage, made the design 149.6 metric tons. Bought after the first crewed Minmus landing was recovered, together with three research nodes. It also opens the pad for the later stations and the Eve lander in the buildings plan |
+| Y1 D445 01:48 | Research and Development | 2 | 3 | K$1,690,000 | The remaining advanced research: the program's note lists radio relays for links past Minmus, very large rockets, fuel cells and large tanks. Four nodes were bought the same minute (see below) | The remaining advanced research needed level 3, and 1,471.5 science points stood unspent. No flight was involved |
+| Y1 D445 01:48 | Astronaut Complex | 2 | 3 | K$282,000 | Room for more than 12 kerbals; the corps went to 13 | The corps had reached its 12-kerbal limit and the program trains new kerbals on every flight. Two kerbals were recruited at the old level first, a third after the upgrade (Y1 D445 01:49). No flight was involved |
+
+## Research bought at the Space Center, Y1 D445 01:48 to 01:49
+
+Four research nodes were bought right after the upgrades, 1,310 science in all. What each one unlocks is the program's note, not a server reading.
+
+| Node | Science | Science left | The program's note lists |
+| --- | --- | --- | --- |
+| Automation | 550 | 921.5 (from 1,471.5) | relay antennas and the long-range dish |
+| Advanced MetalWorks | 300 | 621.5 | station docking parts |
+| Specialized Control | 160 | 461.5 | control thrusters and a large reaction wheel |
+| Scanning Tech | 300 | 161.5 | survey scanners |

@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 3 (so far) | 2026-12-25 (read at 14:08:30 UTC) | Y1 D445 00:52 (UT 9,593,527) | 2,664 h 52 min 7 s (9,593,527 s) | 59 h 14 min 55 s since the start (213,295 s) | 2,605 h 37 min 12 s since the start (9,380,232 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
+| Run day 3 (so far) | 2026-12-25 (read at 15:08:30 UTC) | Y1 D475 05:23 (UT 10,257,800) | 2,849 h 23 min 20 s (10,257,800 s) | 60 h 14 min 55 s since the start (216,895 s) | 2,789 h 8 min 25 s since the start (10,040,905 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
 | Run day 2 | 2026-12-24 (ended 00:00:00 UTC on 25 December) | Y1 D277 04:31 (UT 5,977,908) | 1,660 h 31 min 48 s (5,977,908 s) | 45 h 6 min 25 s (162,385 s) | 1,615 h 25 min 23 s (5,815,523 s) | Five crewed Mun landings and two crewed Minmus landings in all, with crews of three, the first surface science kits on Minmus and on the Mun, launch clamps made the standard, the first aircraft and its survey contract completed, sixteen satellites in orbit |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
@@ -27,6 +27,22 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| Sat Probe 7 v3 reaches a retrograde orbit of the Mun, 462.3 by 322.4 km at inclination 156.1: the contract completes, +K$124,305.50, +14 science and +3.15 reputation (mission 57) | UTC 2026-12-25 15:06:08<br>PST 2026-12-25 07:06:08 | Y1 D475 05:20 |
+| Sat Probe 7 v3 lifts off held by four launch clamps, directed by Flight Director Margaret H (mission 57) | UTC 2026-12-25 14:49:15<br>PST 2026-12-25 06:49:15 | Y1 D468 05:25 |
+| Sat Probe 7 v3 rolls out to the pad, -K$28,685 (mission 57) | UTC 2026-12-25 14:49:05<br>PST 2026-12-25 06:49:05 | Y1 D468 05:25 |
+| The second Sat Probe 7 v5 reaches a polar orbit of Minmus, 351.5 by 307.4 km at inclination 90.5: the contract completes, +K$107,625, +9 science and +2.59 reputation (mission 56) | UTC 2026-12-25 14:48:07<br>PST 2026-12-25 06:48:07 | Y1 D468 05:24 |
+| The second Sat Probe 7 v5 lifts off held by four launch clamps (mission 56) | UTC 2026-12-25 14:28:17<br>PST 2026-12-25 06:28:17 | Y1 D460 04:11 |
+| The second Sat Probe 7 v5 rolls out to the pad, -K$30,885 (mission 56) | UTC 2026-12-25 14:28:09<br>PST 2026-12-25 06:28:09 | Y1 D460 04:11 |
+| A part-test contract for a radial parachute completes in the climb of the first Sat Probe 7 v5: +K$16,875, +2 science and +1.05 reputation (mission 56) | UTC 2026-12-25 14:14:52<br>PST 2026-12-25 06:14:52 | Y1 D445 01:50 |
+| The first Sat Probe 7 v5 lifts off at night held by four launch clamps; it later passes Minmus without stopping (mission 56) | UTC 2026-12-25 14:14:21<br>PST 2026-12-25 06:14:21 | Y1 D445 01:50 |
+| The first Sat Probe 7 v5 rolls out to the pad, -K$30,885 (mission 56) | UTC 2026-12-25 14:14:08<br>PST 2026-12-25 06:14:08 | Y1 D445 01:49 |
+| Four research nodes are bought, 1,310 science in all: Automation, Advanced MetalWorks, Specialized Control and Scanning Tech | UTC 2026-12-25 14:13:24 to 14:13:28<br>PST 2026-12-25 06:13:24 to 06:13:28 | Y1 D445 01:49 |
+| Triger Kerman, a pilot, is recruited for K$115,268; the corps is thirteen | UTC 2026-12-25 14:13:24<br>PST 2026-12-25 06:13:24 | Y1 D445 01:49 |
+| The Astronaut Complex is raised to level 3, K$282,000 | UTC 2026-12-25 14:13:23<br>PST 2026-12-25 06:13:23 | Y1 D445 01:48 |
+| Research and Development is raised to level 3, K$1,690,000 | UTC 2026-12-25 14:13:21<br>PST 2026-12-25 06:13:21 | Y1 D445 01:48 |
+| Sat Probe 12 is moved to an adjusted orbit of the Mun, 191.8 by 143.7 km at inclination 169.8: the contract completes, +K$56,580 and +1.36 reputation, no science (mission 56) | UTC 2026-12-25 14:12:51<br>PST 2026-12-25 06:12:51 | Y1 D445 01:48 |
+| Photon Kerman, an engineer, is recruited for K$110,260 | UTC 2026-12-25 14:12:40<br>PST 2026-12-25 06:12:40 | Y1 D445 01:48 |
+| Thompdous Kerman, a scientist, is recruited for K$104,918 | UTC 2026-12-25 14:12:38<br>PST 2026-12-25 06:12:38 | Y1 D445 01:48 |
 | B4J-D v2 and the crew of three are recovered, home from the Lowlands of Minmus: +K$858.00 and +215 science (mission 55) | UTC 2026-12-25 14:05:22<br>PST 2026-12-25 06:05:22 | Y1 D445 00:48 |
 | The pod of B4J-D v2 touches down on land at night at about 4.1 m/s (mission 55) | UTC 2026-12-25 14:04:56<br>PST 2026-12-25 06:04:56 | Y1 D445 00:48 |
 | B4J-D v2 lifts off Minmus and reaches its 15 km orbit, 15.1 by 14.4 km (mission 55) | UTC 2026-12-25 13:54:24<br>PST 2026-12-25 05:54:24 | Y1 D435 03:21 |
