@@ -4,16 +4,16 @@ title: "Bob Kerman"
 permalink: /careers/01/kerbals/bob-kerman/
 ---
 
-**Bob Kerman** is a scientist, one of the four kerbals on the roster when Career 1 began. As of Y1 D06 02:21 Bob Kerman has not flown: the flights so far were uncrewed or needed a pilot, and the program is waiting for a mission where a scientist is wanted.
+**Bob Kerman** is a scientist, one of the four kerbals on the roster when Career 1 began. Bob Kerman flew for the first time on [Mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/), the first flag on Minmus, as the scientist of the crew of three in [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, directed by Senior Flight Director Jack G, and took a surface sample and an EVA report at Greater Flats. Before that flight the program waited for a mission where a scientist was wanted.
 
 | Bob Kerman | |
 | --- | --- |
 | Role | Scientist |
 | Traits (read at Y1 D06 02:21) | Courage 0.3, stupidity 0.1; veteran; "badass" flag not set |
-| Experience (read at Y1 D06 02:21) | Level 0, no experience |
-| Flights | None yet |
+| Experience (after flight 1) | Level 2, the Flight Directors' reading, as of Y1 D297 02:33 (level 0 before the flight) |
+| Flights | 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, [mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/), Y1 D280 02:31 to Y1 D297 02:33 |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, as of Y1 D06 02:21 |
+| Status | Available at the Space Center, after the recovery at Y1 D297 02:33 |
 
 ## Contents
 
@@ -38,13 +38,13 @@ Bob Kerman was on the roster when Career 1 began, so there was no hire, no hire 
 
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
-| None yet as of Y1 D06 02:21 | Not flown | Not applicable |
+| 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, [mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/) | Scientist, with Matgel Kerman in command and Tangel Kerman aboard, directed by Jack G. Landed at Greater Flats on [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) at Y1 D289 00:00, went out on the surface and took a surface sample and an EVA report, then was back aboard by jetpack; lifted off Minmus at Y1 D289 00:02; splashdown at sea at 3.6 m/s | Rolled out and lifted off Y1 D280 02:31; recovered Y1 D297 02:33 |
 
-The crewed flights of the first day needed a pilot: the first hops relied on the pilot's stability assist, and the crewed orbiter needed a pilot for the entry. A scientist is wanted for surface science and for the first science stations, which come later in the plan.
+The flight paid +150 science for the surface sample and +40 for the EVA report at the recovery. It raised Bob Kerman from level 0 to level 2, the Flight Directors' reading. The crewed flights of the first day needed a pilot: the first hops relied on the pilot's stability assist, and the crewed orbiter needed a pilot for the entry.
 
 ## Career
 
-Nothing is recorded yet. Bob Kerman is level 0 with no experience, and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) will show the first flight when it happens. The pilots so far are [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) and [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
+Flight 1 took Bob Kerman from level 0 to level 2, as the Flight Directors read it, on a first flight. Status now: available at the Space Center, as of Y1 D297 02:33. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) shows the flight. The pilots so far are [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) and [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
 
 ## Backstory (fiction)
 

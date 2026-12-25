@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 3 (so far) | 2026-12-25 (read at 01:08:30 UTC) | Y1 D297 02:28 (UT 6,402,521) | 1,778 h 28 min 41 s (6,402,521 s) | 46 h 14 min 55 s since the start (166,495 s) | 1,732 h 13 min 46 s since the start (6,236,026 s) warped | A satellite in a retrograde orbit of the Mun, the first flag on Minmus, the Minmus lander coming down to Kerbin with a crew of three |
+| Run day 3 (so far) | 2026-12-25 (read at 02:08:30 UTC) | Y1 D303 05:28 (UT 6,542,893) | 1,817 h 28 min 13 s (6,542,893 s) | 47 h 14 min 55 s since the start (170,095 s) | 1,770 h 13 min 18 s since the start (6,372,798 s) warped | Three satellites in new orbits, the first flag on Minmus, the first crewed docking, with a crew of three |
 | Run day 2 | 2026-12-24 (ended 00:00:00 UTC on 25 December) | Y1 D277 04:31 (UT 5,977,908) | 1,660 h 31 min 48 s (5,977,908 s) | 45 h 6 min 25 s (162,385 s) | 1,615 h 25 min 23 s (5,815,523 s) | Five crewed Mun landings and two crewed Minmus landings in all, with crews of three, the first surface science kits on Minmus and on the Mun, launch clamps made the standard, the first aircraft and its survey contract completed, sixteen satellites in orbit |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
@@ -27,6 +27,13 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| Sat Probe 7 v3 reaches its equatorial orbit of Kerbin and the satellite contract is paid (mission 37) | UTC 2026-12-25 01:48:29<br>PST 2026-12-24 17:48:29 | Y1 D301 02:08 |
+| Sat Probe 7 v3 lifts off held by four launch clamps, directed by Flight Director Margaret H (mission 37) | UTC 2026-12-25 01:34:19<br>PST 2026-12-24 17:34:19 | Y1 D300 01:45 |
+| The second Sat Probe 7 v2 reaches its circular orbit of the Mun and the satellite contract is paid (mission 36) | UTC 2026-12-25 01:32:29<br>PST 2026-12-24 17:32:29 | Y1 D300 01:43 |
+| The second Sat Probe 7 v2 lifts off held by four launch clamps, directed by Flight Director Margaret H (mission 36) | UTC 2026-12-25 01:16:03<br>PST 2026-12-24 17:16:03 | Y1 D297 02:36 |
+| B4J-D v2 splashes down at sea and is recovered with a crew of three, home from the first flag on Minmus (mission 35) | UTC 2026-12-25 01:13:29<br>PST 2026-12-24 17:13:29 | Y1 D297 02:33 |
+| B4J-D v2 touches down at Greater Flats on Minmus with Matgel Kerman, Bob Kerman and Tangel Kerman, 0 m from the aim (mission 35) | UTC 2026-12-25 00:55:23<br>PST 2026-12-24 16:55:23 | Y1 D289 00:00 |
+| B4J-D v2 lifts off, held by six launch clamps and directed by Senior Flight Director Jack G, bound for the first flag on Minmus (mission 35) | UTC 2026-12-25 00:29:52<br>PST 2026-12-24 16:29:52 | Y1 D280 02:31 |
 | Sat Probe 7 v2 reaches its retrograde orbit of the Mun and the satellite contract is paid (mission 34) | UTC 2026-12-25 00:17:55<br>PST 2026-12-24 16:17:55 | Y1 D279 03:28 |
 | Sat Probe 7 v2 lifts off held by four launch clamps, directed by Flight Director Margaret H (mission 34) | UTC 2026-12-24 23:59:04<br>PST 2026-12-24 15:59:04 | Y1 D277 04:30 |
 | Test Hop 2 splashes down at sea after firing its booster on the way up, and three part-test contracts are paid (mission 33) | UTC 2026-12-24 23:55:12<br>PST 2026-12-24 15:55:12 | Y1 D277 04:26 |
