@@ -4,17 +4,17 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D384 05:47.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D385 05:54.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D384 05:47. In the last hour there were 13 warps, 446,232.5 s in all, about 20.7 Kerbin days: Margaret H eight times (224,779.9 s) and Jack G five times (221,452.6 s). How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D385 05:54. In the last hour Margaret H warped nine times, 18,382.1 s in all; Jack G did not warp. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Flew [mission 44](/ksp-ai-bridge-on-lmp/careers/01/jetpack-drop-1-b/), an uncrewed lander with a spare jetpack for Robal Kerman at Minmus, and is now crashing the old probe Sat Probe 13 into Minmus so that the seismometer can record | Live flight |
-| Jack G | Finished [mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/): the career's first seismic sensor kit was set out on Minmus, and the crew of three is home | Space Center |
-| Don E, Junior Flight Director | Designed and tested in the simulator the rescue lander of mission 44 | Simulator |
+| Margaret H | Crashed two old satellites into Minmus so that the seismometer of [mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/) could record, which paid the seismic contract, and flew [mission 45](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/), a third Dust Drone 3, for two more temperature-survey points. Accepted five new contracts | Space Center |
+| Jack G | Planning the next crewed Mun landing in the simulator | Simulator |
+| Don E, Junior Flight Director | Tested in the simulator a Mun lander version for a seismic kit, with a third low box holding a spare jetpack, after the lesson of mission 43 | Simulator |
 
 ## The astronauts now
 
@@ -50,7 +50,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | Around the Mun | [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 36) | 203.6 by 203.5 km, inclination 177.8 |
 | Around the Mun | [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 34) | 522.1 by 379.9 km, inclination 137.0 |
 | Around Kerbin | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) (the first station core) | 101.0 by 98.5 km, inclination 0.1 |
-| On Kerbin | Two Dust Drone 3 craft | parked near Kerman's Dust at latitude -51.65, longitude 0.87 (mission 30) and latitude -51.78, longitude 0.68 (mission 31) |
+| On Kerbin | Three Dust Drone 3 craft | parked near Kerman's Dust at latitude -51.65, longitude 0.87 (mission 30), latitude -51.78, longitude 0.68 (mission 31) and latitude -51.66, longitude 1.22 (mission 45) |
 | On Minmus | The science kit of mission 29: an experiment control station, a Mystery Goo monitor and two solar panels | four separate objects at latitude 10.00, longitude -170.00 |
 | On Minmus | The flag "Greater Flats" | latitude 0.00, longitude -16.00 |
 | On the Mun | The second science kit (mission 32): a control station, a Mystery Goo monitor and two solar panels | four separate objects at latitude 10.00, longitude 110.00 |
@@ -69,9 +69,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | Around the Mun | [Sat Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 284.9 by 233.4 km, inclination 90.0 |
 | Around the Mun | [Sat Probe 10](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 487.5 by 399.5 km, inclination 25.6 |
 | Around the Mun | [Sat Probe 7](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 1,270.2 by 1,110.8 km, inclination 48.0 |
-| Around Minmus | [Sat Probe 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 387.0 by 342.3 km, inclination 166.5 |
 | Around Minmus | [Sat Probe 15](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 332.2 by 324.4 km, inclination 169.0 |
-| Around Minmus | [Sat Probe 13](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 430.4 by 286.3 km, inclination 145.0 |
 | Around Minmus | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | 25.0 by 25.0 km, inclination 83.2 |
 | Around Minmus | [Sat Probe 8](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 343.2 by 343.1 km, inclination 176.6 |
 | On Minmus | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | latitude 0, longitude 160 |
@@ -82,6 +80,9 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 
 ## Just finished
 
+- **Mission 45: a third Dust Drone 3 flew two more temperature-survey points ([mission 45](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/)).** It rolled out on the runway at Y1 D385 04:22 (K$11,620). A temperature reading in flight at 6,000 m paid K$5,500 at Y1 D385 05:09, and after a parachute landing at a second area a surface reading paid K$4,400 at Y1 D385 05:32. Both survey contracts then named a further point, so neither has finished. The drone stays parked. The net of the flight was -K$1,720.
+- **The seismic sensor on Minmus has paid ([the story](/ksp-ai-bridge-on-lmp/careers/01/seismic-sensor-on-minmus/)).** The seismometer set out at mission 43 records only impacts, so Margaret H crashed two old satellites into Minmus on purpose: Sat Probe 13 at Y1 D385 00:42 and Sat Probe 16 at Y1 D385 03:17. After a warp for the station to send its data, "Collect 50% of the Surface Deployed Seismic Sensor science on Minmus" paid +K$241,230 and +0.72 reputation, with +400 science, at Y1 D385 04:20. Two satellites fewer circle Minmus.
+- **Another science contract was completed with no launch:** Orbiter 1, already in orbit, sent a temperature reading and "Science data from space around Kerbin" paid +K$18,700 (+3 science, +1.72 reputation) at Y1 D385 05:34. Five new contracts were accepted, with advances of K$228,484 in all.
 - **Mission 44 is done: a spare jetpack landed at Minmus ([mission 44](/ksp-ai-bridge-on-lmp/careers/01/jetpack-drop-1-b/)).** Jetpack Drop 1 b, a small uncrewed lander with a spare jetpack and parachute in a low cargo box, rolled out at Y1 D364 01:02 (K$16,350; three launch clamps recovered for K$600) and landed at Greater Flats at Y1 D373 01:22, upright, 93 m from Robal Kerman. It was not needed in the end, and it stays there as a spare for later crews. The net of the flight was -K$15,750.
 - **Mission 43 is done: the first seismic sensor kit on Minmus, and a lost jetpack ([mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/)).** B4J-D v4, held by six launch clamps, rolled out at Y1 D335 04:41 (K$58,810) with Valentina Kerman, Robal Kerman and Gwenwise Kerman aboard and landed at Greater Flats at about Y1 D363 05:58. Robal Kerman set out the career's first seismic sensor kit (a control station, a Grand Slam seismometer and two solar panels). His jetpack and parachute had been stored in the crew pod, out of reach on the ground, so a spare jetpack was sent (mission 44). When the Flight Director reconnected to the server, Robal Kerman had a jetpack again: a fault in the software, which the program used to get him aboard. The crew lifted off from Minmus, made a one-pass entry (78.5 % of the heat limit) and came down on land at night at Y1 D383 03:14, at about 4 m/s. The recovery paid K$6,309. The kit's contract has not paid yet: it needs an old probe to be crashed into Minmus, so that the seismometer can record. The net of the flight was -K$51,301.
 - **Mission 42 is done: a fourth Sat Probe 7 v2 is in a polar orbit of Minmus ([mission 42](/ksp-ai-bridge-on-lmp/careers/01/minmus-polar-satellite/)).** It rolled out at Y1 D321 00:26 (K$22,685), reached orbit by Y1 D321 00:35, made its transfer burn at Y1 D321 00:52, entered the sphere of influence of Minmus by Y1 D334 01:04 and was captured at Y1 D334 03:29. "Position satellite in a polar orbit of Minmus" was completed at Y1 D335 04:29 (+K$134,531, +11 science, +4.26 reputation) in an orbit of 482.1 by 440.7 km at an inclination of 90.5. Before it, Sat Probe 2 and Sat Probe 5 each made one small burn (8 and 10.4 m/s) and completed "Position Sat Probe 2 in an adjusted orbit of The Mun" (+K$16,400) and "Position Sat Probe 5 in an adjusted orbit of The Mun" (+K$17,051) at Y1 D321 00:16 and 00:23.
@@ -96,7 +97,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 - **Mission 35 is done: the first flag on Minmus ([mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/)).** B4J-D v2 landed at Greater Flats at Y1 D289 00:00, where Tangel Kerman planted the first flag on Minmus (+K$199,375), and splashed down at sea at Y1 D297 02:33. The net of the flight was +K$180,353.
 - **Earlier missions:** see [all missions](/ksp-ai-bridge-on-lmp/careers/01/).
 
-Program totals by the server's record at Y1 D384 05:47: funds K$6,179,336, science 259.2, reputation 660.0. At Y1 D364 00:50 they were funds K$6,188,777, science 259.2 and reputation 660.0.
+Program totals by the server's record at Y1 D385 05:54: funds K$6,666,029, science 666.2, reputation 663.1. At Y1 D384 05:47 they were funds K$6,179,336, science 259.2 and reputation 660.0.
 
 ## Decided (crew and craft safety)
 
@@ -110,8 +111,8 @@ Program totals by the server's record at Y1 D384 05:47: funds K$6,179,336, scien
 
 ## Next
 
-- The crash of Sat Probe 13 into Minmus, which is meant to give the seismometer its data for the contract "Collect 50% of the Surface Deployed Seismic Sensor science on Minmus". It has not happened yet.
-- The temperature surveys near Kerbin with a Dust Drone 3 route that has been rehearsed in the simulator, and the next satellites.
+- The last survey points near Kerman's Dust for the two open temperature surveys, and the new contracts: a polar satellite at the Mun, a part test of a decoupler landed at Kerbin, a flag and a seismic kit on the Mun, and a science contract at the Mun.
+- The next crewed Mun landing, after its rehearsal in the simulator.
 - The launch-clamp versions ("v2") of the rest of the program's craft.
 
 ## Open bugs found in the automated AI systems

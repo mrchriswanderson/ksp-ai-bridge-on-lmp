@@ -29,7 +29,7 @@ The craft file for each craft is on its article page.
 | [B3U12](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3u12/) | v1 | [Mission 13](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof-b3u12/) | `B3U12.craft` |
 | [B3C6](/ksp-ai-bridge-on-lmp/careers/01/crafts/b3c6/) | v2 (current, with launch clamps); v1 | [Mission 14](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-mun-landing/), [Mission 15](/ksp-ai-bridge-on-lmp/careers/01/second-crewed-mun-landing/) and [Mission 25](/ksp-ai-bridge-on-lmp/careers/01/mun-stone-flight/) (v1, 3 flights; v2 not yet flown live) | `B3C6-v2.craft` (v1: `B3C6-v1.craft`) |
 | [B4J-UD](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-ud/) | v1 | [Mission 16](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-proof-b4j-ud/) | `B4J-UD.craft` |
-| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v4 (current, v3 with a seismic sensor kit in the two cargo boxes, 76 parts); v3 (a science kit with a Mystery Goo monitor); v2 (clamps, 74 parts); v1 as flown | [Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) (v1), [Mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) (v3, flown once), [Mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/) (v2, flown once) and [Mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/) (v4, flown once) | `B4J-D-v3.craft` (v4: not published yet; v2: `B4J-D-v2.craft`; v1: `B4J-D-v1.craft`) |
+| [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) | v4 (current, v3 with a seismic sensor kit in the two cargo boxes, 76 parts); v3 (a science kit with a Mystery Goo monitor); v2 (clamps, 74 parts); v1 as flown | [Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) (v1), [Mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) (v3, flown once), [Mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/) (v2, flown once) and [Mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/) (v4, flown once) | `B4J-D-v4.craft` (v3: `B4J-D-v3.craft`; v2: `B4J-D-v2.craft`; v1: `B4J-D-v1.craft`) |
 | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | v1 | [Mission 17](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe/) | `Minmus Lander Probe 2.craft` |
 | [Minmus Lander Probe 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 4.craft` |
 | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | v1 | [Mission 18](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probes-4-5/) | `Minmus Lander Probe 5.craft` |
@@ -45,7 +45,7 @@ The craft file for each craft is on its article page.
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | v1 | [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | `Dock Target 1.craft` |
 | [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | v1 | [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | `Dock Chaser 2.craft` |
 | [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) | v2 (52 parts, with six launch clamps), flown once; v1 (46 parts) in the simulator only | [Mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) | `Crew Ferry 1 v2.craft` (file `Crew-Ferry-1-v2.craft`) |
-| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | v1 (20 parts, no launch clamps), 2 flights | [Missions 30](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/) and [31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/) | `Dust-Drone-3-v1.craft` |
+| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | v1 (20 parts, no launch clamps), 3 flights | [Missions 30](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/), [31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/) and [45](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/) | `Dust-Drone-3-v1.craft` |
 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/manifold-probe-3/) | v1 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/manifold-probe-3/) | `Manifold Probe 3.craft` (file `Manifold-Probe-3-v1.craft`) |
 
 ## Fate of each craft
@@ -77,7 +77,7 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | Landed on the Minmus Highlands; stays there |
 | [Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | Landed on the Lesser Flats of Minmus; stays there |
 | [Sat Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-3/) | In a polar orbit of Kerbin |
-| [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | All sixteen in orbit: seven around Kerbin, five around the Mun, four around Minmus |
+| [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | Fourteen in orbit: seven around Kerbin, five around the Mun, two around Minmus; Sat Probe 13 and Sat Probe 16 were crashed into Minmus on purpose at Y1 D385 for the seismometer |
 | [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | B5D2-U flew uncrewed in Mission 26; B5D2 v2 flew with a crew of three in Mission 28 and again in Mission 41 (the first spacewalk at the Mun) and was recovered both times; B5D2 v3 flew with a crew of three and a science kit in Mission 32 and was recovered; the kit stays in the Mun Highlands |
 | [Test Hop 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/test-hop-2/) | Recovered after its only live flight, with three part-test contracts completed |
 | [TD-25 Hop 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/td-25-hop-1/) | Recovered after its only live flight, with the TD-25 broken at touchdown |
@@ -87,7 +87,7 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | In orbit around Kerbin at 100 km, as the first station |
 | [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | De-orbited after the first docking |
 | [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) | Docked with Dock Target 1 with a crew of three in Mission 38, undocked, and was recovered from the sea after a night splashdown |
-| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | Two flights, each landed under three parachutes beside the survey sites near Kerman's Dust; the contract completed; neither recovered |
+| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | Three flights, each landed under three parachutes near Kerman's Dust; the first contract completed; none recovered |
 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/manifold-probe-3/) | Left Kerbin's sphere of influence and went on to orbit the Sun; not recovered |
 
 Three craft kept their first names in the program's files and in their file names (TD12 Lob, Science Lob 2 and Sounding Lob 1), from before we called these flights soundings.

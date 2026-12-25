@@ -59,6 +59,8 @@
     - {url: /careers/01/minmus-polar-satellite/, title: "Mission 42: a fourth Sat Probe 7 v2, a polar orbit of Minmus", what: "A satellite reaches a polar orbit of Minmus that a contract names; two older satellites at the Mun are moved first"}
     - {url: /careers/01/minmus-seismic-kit/, title: "Mission 43: B4J-D v4, the first seismic sensor kit on Minmus, and a lost jetpack", what: "A crew sets out a seismic sensor kit on Minmus; one kerbal is left outside without a jetpack and gets aboard after a software fault"}
     - {url: /careers/01/jetpack-drop-1-b/, title: "Mission 44: Jetpack Drop 1 b, a spare jetpack for Minmus", what: "An uncrewed rescue lander carries a spare jetpack to Minmus and lands on target; it is not needed in the end"}
+    - {url: /careers/01/seismic-sensor-on-minmus/, title: "The seismic sensor on Minmus: two satellites crashed to make it record", what: "Two old satellites are crashed into Minmus on purpose so the seismic sensor of Mission 43 records, and its contract pays"}
+    - {url: /careers/01/dust-drone-3-third-flight/, title: "Mission 45: Dust Drone 3 again, two more survey points", what: "A third jet drone takes one temperature reading in flight and one on the ground for two survey contracts"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

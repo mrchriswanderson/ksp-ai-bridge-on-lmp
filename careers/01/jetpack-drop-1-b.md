@@ -17,7 +17,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Rescue Robal Kerman at Minmus. At the end of [Mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/), Robal Kerman stood on the ground at Greater Flats while the jetpack and the parachute were still stored in the crew pod of B4J-D v4, out of reach. The ladder of the pod was too high to jump to, and a kerbal can take an item from a container only within 5 m. The plan was a spare: land an uncrewed lander with a spare jetpack in a low box 80 to 120 m from the stranded crew, let Robal Kerman walk to the box, take the jetpack and fly to the pod.
+Rescue Robal Kerman at Minmus. At the end of [Mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/), Robal Kerman stood on the ground at Greater Flats while the jetpack and the parachute were still stored in the crew pod of B4J-D v4, out of reach. The ladder of the pod was too high to jump to, and a kerbal can take an item from a container only within 5 m. The plan was a spare: land an uncrewed lander with a spare jetpack in a low box about 94 m from the lander (an accepted distance of 40 to 120 m), let Robal Kerman walk to the box, take the jetpack and fly to the pod.
 
 Two ways with no new flight were tried first, in the simulator, and both failed. A jump beside the pod rose only 0.6 m, and a take from the air was refused at 6.5 m. A second kerbal on the ladder was 6.2 m from the nearest box, and a kerbal cannot carry a spare jetpack down the ladder.
 
@@ -85,7 +85,7 @@ MET is in seconds after lift-off of Jetpack Drop 1 b.
 ## Mission results
 
 - **The landing:** at latitude -14.9992 and longitude 9.9085, 2 m from the aim, upright, at 0.7 m/s. The bar for the flight was a touchdown at 2 m/s or less on a slope of 7 degrees or less.
-- **The distances:** 93 m from Robal Kerman and 96 m from B4J-D v4, inside the planned 40 to 120 m.
+- **The distances:** 93 m from Robal Kerman and 96 m from B4J-D v4, against an aim of about 94 m from the lander and an accepted distance of 40 to 120 m.
 - **The fuel:** 1,957 m/s of delta-v in the Kerbin orbit, 1,430 m/s used from there to the ground, 527 m/s left.
 - **The box:** the container stands about 0.6 m above the ground, which a kerbal reaches from 5 m. The reach was not measured on Minmus.
 - **No payment:** no contract paid for this flight.

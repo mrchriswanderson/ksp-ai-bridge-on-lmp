@@ -6,7 +6,7 @@ permalink: /careers/01/minmus-seismic-kit/
 
 # Mission 43: B4J-D v4, the first seismic sensor kit on Minmus, and a lost jetpack
 
-- **Flown:** yes, in a live flight, and the crew of three and the craft were recovered. The craft landed at Greater Flats on Minmus 1 m from the aim, and Robal Kerman set out the career's first seismic sensor kit, powered. One mistake left Robal Kerman standing on the ground beside the lander with no way aboard for about nine Kerbin days, until a software fault gave back a jetpack. The kit's contract is still open: the seismometer records only impacts, and none has happened yet
+- **Flown:** yes, in a live flight, and the crew of three and the craft were recovered. The craft landed at Greater Flats on Minmus 1 m from the aim, and Robal Kerman set out the career's first seismic sensor kit, powered. One mistake left Robal Kerman standing on the ground beside the lander with no way aboard for about nine Kerbin days, until a software fault gave back a jetpack. The kit's contract has since paid, at Y1 D385 04:20, after two satellites were crashed into Minmus so the seismometer could record ([the follow-up](/ksp-ai-bridge-on-lmp/careers/01/seismic-sensor-on-minmus/))
 - **Craft flown:** [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), version v4, the three-seat lander of [Mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) with a seismic sensor kit in its two cargo boxes, held on the pad by six launch clamps, flown once (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command, [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard; rolled out and lifted off at Y1 D335 04:41, landed on Minmus at Y1 D363 05:58, boarded again at about Y1 D373 01:27 and touched down on land at Y1 D383 03:14
@@ -92,9 +92,9 @@ Jack G's warps in this flight (16 on the server's record) moved the shared clock
 ## Mission results
 
 - **The profile:** every phase flew: orbit, a wait for the cheapest window, transfer, capture, a wait for daylight, a landing 1 m from the aim at 1 m/s, a kit set out and powered, lift-off, return, a one-pass entry and a touchdown on land. All bars were met.
-- **The first seismic sensor kit:** a control station, a Grand Slam seismometer and two solar panels, set out by Robal Kerman at Greater Flats and powered. The seismometer is joined to the station at a rate of 35 %, and its science limit is 400. Nothing has been made yet: the seismometer records only impacts.
-- **The contract is still open:** "Collect 50% of the Surface Deployed Seismic Sensor science on Minmus" is not paid. The plan is to crash an old probe, Sat Probe 13, into Minmus within range of the seismometer. That is a plan, not a result.
-- **No other pay:** no contract payment, no award, no reputation and no research came from this flight. The recovery paid K$6,309 and +0.03 science, and nothing else.
+- **The first seismic sensor kit:** a control station, a Grand Slam seismometer and two solar panels, set out by Robal Kerman at Greater Flats and powered. The seismometer is joined to the station at a rate of 35 %, and its science limit is 400. Nothing was made during this flight: the seismometer records only impacts.
+- **The contract has since paid:** "Collect 50% of the Surface Deployed Seismic Sensor science on Minmus" was not paid at the recovery. After two old satellites, Sat Probe 13 and Sat Probe 16, were crashed into Minmus within range of the seismometer, the station sent all of its data and the contract paid at Y1 D385 04:20. See [The seismic sensor on Minmus](/ksp-ai-bridge-on-lmp/careers/01/seismic-sensor-on-minmus/).
+- **No other pay:** no contract payment, no award, no reputation and no research came from this flight. The recovery paid K$6,309 and +0.03 science, and nothing else. Robal Kerman had taken a surface sample and an EVA report at Greater Flats and still held both while waiting outside, but they did not come home with the crew; the team is finding out why.
 - **The crew afterward:** all three are available. Valentina Kerman reads level 2; Robal Kerman and Gwenwise Kerman read level 1, each just short of level 2. See [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/).
 - **Delta-v left:** 1,312 m/s after the landing; 483 m/s in the pod stage in the 15 km orbit.
 - **Crew G budget:** 3,631 for each of the three on the entry (bar 51,000), 6.1 % of the bar.
@@ -112,7 +112,7 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 | Recovery of B4J-D v4 | +K$6,309 | Y1 D383 03:14 |
 | **Net for the flight** | **-K$51,301** | |
 
-Funds stood at K$6,179,336 after the recovery. The landing, the kit and the waits changed nothing by themselves. The kit pays only when an impact has been recorded.
+Funds stood at K$6,179,336 after the recovery. The landing, the kit and the waits changed nothing by themselves. The kit pays only when an impact has been recorded; its contract paid later, as the [follow-up page](/ksp-ai-bridge-on-lmp/careers/01/seismic-sensor-on-minmus/) tells.
 
 ## What we learned in the simulator
 
@@ -142,7 +142,7 @@ The same profile was flown first in the simulator, with a stand-in crew of the s
 - **Two ways without a new flight, tried in the simulator, did not work.** A jump and a grab in the air under the pod left the pod 6.5 m away, beyond the reach of 5 m. A second kerbal on the ladder was 6.2 m from the nearest box. So an uncrewed lander with a spare jetpack in a low box was sent ([Mission 44](/ksp-ai-bridge-on-lmp/careers/01/jetpack-drop-1-b/)); it stood about 93 m from the craft and was never needed.
 - **The fix, by a fault.** When the Flight Director reconnected to the server, Robal Kerman had a jetpack again: a fault in the software, which the program used to get him aboard. Boarding then took a walk of 2.6 m and a jetpack switched on.
 - **What changed.** Kerbals now store their jetpack and parachute in a named low box while standing beside it, and kit landers carry a spare jetpack.
-- **Not a result.** The seismic kit has recorded nothing. Its contract waits for an impact.
+- **Not a result of this flight.** The seismic kit recorded nothing during it. Its contract was paid later, at Y1 D385 04:20, after two impacts; see [the follow-up](/ksp-ai-bridge-on-lmp/careers/01/seismic-sensor-on-minmus/).
 
 ## Pictures
 
@@ -171,4 +171,4 @@ The same profile was flown first in the simulator, with a stand-in crew of the s
   <figcaption>The touchdown on land at night, Y1 D383 03:14. The pod is the small dim shape at the bottom.</figcaption>
 </figure>
 
-**What comes next:** Sat Probe 13 is to be crashed into Minmus so the seismometer can record, and the contract waits for it. B4J-D v4 is recovered and can fly again.
+**What comes next:** B4J-D v4 is recovered and can fly again. The kit's contract has paid, after Sat Probe 13 and Sat Probe 16 were crashed into Minmus: [The seismic sensor on Minmus](/ksp-ai-bridge-on-lmp/careers/01/seismic-sensor-on-minmus/).
