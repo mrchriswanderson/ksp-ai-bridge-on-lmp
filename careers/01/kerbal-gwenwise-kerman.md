@@ -4,16 +4,16 @@ title: "Gwenwise Kerman"
 permalink: /careers/01/kerbals/gwenwise-kerman/
 ---
 
-**Gwenwise Kerman** is an engineer, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Gwenwise Kerman flew once, as the engineer on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the first crewed landing on Minmus. A second flight followed on [Mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the first crewed docking, as the engineer on [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v2, recovered at Y1 D303 05:48. A third flight followed on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v4 ([Mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/)), the first seismic sensor kit on Minmus, recovered at Y1 D383 03:14. Gwenwise Kerman is level 1 as last read (Y1 D383 03:14), just short of level 2, and available.
+**Gwenwise Kerman** is an engineer, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Gwenwise Kerman flew once, as the engineer on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the first crewed landing on Minmus. A second flight followed on [Mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the first crewed docking, as the engineer on [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v2, recovered at Y1 D303 05:48. A third flight followed on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v4 ([Mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/)), the first seismic sensor kit on Minmus, recovered at Y1 D383 03:14. A fourth flight followed on [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2 ([Mission 50](/ksp-ai-bridge-on-lmp/careers/01/canyons-far-side-landing/)), the first Mun landing for Gwenwise Kerman, at Canyons on the far side. Gwenwise Kerman is level 2 as last read (Y1 D411 05:29, the Flight Directors' reading), and available.
 
 | Gwenwise Kerman | |
 | --- | --- |
 | Role | Engineer |
 | Traits (read at Y1 D118 02:59) | Courage 0.47, stupidity 0.37; "badass" flag not set; not a veteran |
-| Experience Level (the Flight Director's report, as of Y1 D383 03:14) | Level 1, just short of level 2 |
-| Flights | 3 |
+| Experience Level (the Flight Directors' reading, as of Y1 D411 05:29) | Level 2 (the server keeps no level) |
+| Flights | 4 |
 | Hired and cost | Y1 D118 02:56, K$79,054 |
-| Status | Available at the Space Center, as of Y1 D383 03:14 |
+| Status | Available at the Space Center, as of Y1 D411 05:29 |
 
 ## Contents
 
@@ -36,8 +36,9 @@ Gwenwise Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspacep
 | 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | The first crewed landing on Minmus, directed by Jack G with Jebediah Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer). Landed on the Great Flats of Minmus and recovered | Lift-off Y1 D166 03:32; landed Y1 D182 01:40; lift-off from Minmus Y1 D182 01:50; recovered Y1 D189 00:58 |
 | 2: [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v2, [mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) | The first crewed docking, directed by Jack G with Matgel Kerman (pilot, in command), Nelfield Kerman (scientist) and Gwenwise Kerman (engineer). Docked with the station core Dock Target 1 at Y1 D303 05:27, undocked at Y1 D303 05:28, splashed down at sea at night and was recovered | Lift-off Y1 D303 00:36; docked Y1 D303 05:27; splashdown Y1 D303 05:47; recovered Y1 D303 05:48 |
 | 3: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v4, [mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/) | The first seismic sensor kit on Minmus, directed by Jack G with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) (scientist) aboard. Landed at Greater Flats and stayed aboard while Robal Kerman set out the kit, then through the wait for a jetpack. Touched down on land and recovered | Lift-off Y1 D335 04:41; landed Y1 D363 05:58; recovered Y1 D383 03:14 |
+| 4: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [mission 50](/ksp-ai-bridge-on-lmp/careers/01/canyons-far-side-landing/) | The first Mun landing for Gwenwise Kerman, directed by Jack G with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) aboard. Landed at Canyons on the far side of the Mun and stayed aboard while Robal Kerman took a surface sample and an EVA report. Touched down on land at night and recovered | Lift-off Y1 D406 01:38; landed by Y1 D409 04:16; recovered Y1 D411 05:29 |
 
-After the first flight the Flight Director's report gives Gwenwise Kerman level 1. The level was not read after the second flight; after the third, at Y1 D383 03:14, the reading is level 1.
+After the first flight the Flight Director's report gives Gwenwise Kerman level 1. The level was not read after the second flight; after the third, at Y1 D383 03:14, the reading is level 1; after the fourth, at Y1 D411 05:29, the Flight Directors read level 2.
 
 ## Role in the program
 
@@ -45,7 +46,7 @@ An engineer is wanted for station building, repairs and docking, which come late
 
 ## Career
 
-Gwenwise Kerman was one of the three kerbals who landed on Minmus at Y1 D182 01:40. The flight took the engineer from level 0 to level 1.
+Gwenwise Kerman was one of the three kerbals who landed on Minmus at Y1 D182 01:40. The flight took the engineer from level 0 to level 1. At the fourth flight, the first Mun landing, Gwenwise Kerman stayed aboard at Canyons on the far side while Robal Kerman went out; the Flight Directors read the engineer as level 2 after the flight.
 
 ## Backstory (fiction)
 
