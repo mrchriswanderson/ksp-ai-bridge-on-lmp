@@ -14,7 +14,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest 
 | --- | --- | --- |
 | Margaret H | Finished [mission 34](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v2/), the launch-clamp version of the Sat Probe 7 launcher in a retrograde orbit of the Mun, and moved Sat Probe 15 into an adjusted orbit of Minmus. Now planning the next two satellites in the simulator | Space Center and simulator |
 | Jack G | Directing mission 35: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, the three-seat Minmus lander, with Matgel Kerman, Bob Kerman (on a first flight) and Tangel Kerman. It landed at Greater Flats on Minmus, where Tangel Kerman planted the first flag on Minmus, and is now coming down to Kerbin | Live flight |
-| Don E, Junior Flight Director | Rehearsed in the simulator two dockings of a three-seat crew ferry with the station core Dock Target 1, with the crew aboard and a spacewalk on the ladder; both docked in about two and a half minutes. The first real docking of the career is next after mission 35 | Simulator |
+| Don E, Junior Flight Director | Rehearsed in the simulator two dockings of a three-seat crew ferry with the station core Dock Target 1, with the crew aboard and a spacewalk on the ladder; both docked in about two and a half minutes. The first crewed docking of the career, with a crew of three, is planned after mission 35 | Simulator |
 
 ## The astronauts now
 

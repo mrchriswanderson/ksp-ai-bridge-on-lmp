@@ -3,7 +3,7 @@ layout: page
 title: "Sat Probes 1 to 16"
 permalink: /careers/01/crafts/sat-probes-1-12/
 ---
-**Sat Probes 1 to 16** are the program's standard satellites, a series that grows: one probe is added for each new satellite contract. They share one 38-part uncrewed probe design with an OKTO probe core, an SC-9001 Science Jr., a Mystery Goo container and a Communotron 16 antenna, flown sixteen times so far, each on its own rocket with no carrier craft. Directed by Flight Director Margaret H, the sixteen flights placed probes in polar, circular, keosynchronous, equatorial, synchronous and retrograde orbits of Kerbin, the Mun and Minmus, and each completed at least one satellite contract.
+**Sat Probes 1 to 16** are the program's standard satellites, a series that grows: one probe is added for each new satellite contract. They share one 38-part uncrewed probe design with an OKTO probe core, an SC-9001 Science Jr., a Mystery Goo container and a Communotron 16 antenna, flown seventeen times so far (sixteen probes, and the launch-clamp version of the Sat Probe 7 launcher as a seventeenth flight), each on its own rocket with no carrier craft. Directed by Flight Director Margaret H, the flights placed probes in polar, circular, keosynchronous, equatorial, synchronous and retrograde orbits of Kerbin, the Mun and Minmus, and each completed at least one satellite contract.
 
 | Sat Probes 1 to 16 | |
 | --- | --- |
@@ -19,7 +19,7 @@ permalink: /careers/01/crafts/sat-probes-1-12/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad); level not recorded |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building); level not recorded |
-| Launch history | 16 live flights (from Y1 D105) |
+| Launch history | 17 live flights (from Y1 D105): sixteen probes and the launch-clamp version of Sat Probe 7 |
 | Outcome | All sixteen probes reached their contract orbits and stay in orbit; see the table of the probes |
 | Flown in | [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) and the missions of the other probes |
 
@@ -94,7 +94,7 @@ Sat Probe 1 was rehearsed in the simulator before its live flight. In the rehear
 
 ### Live flight
 
-Sixteen live flights, one probe each, with no anomaly recorded in the satellite flights themselves. Each launch waited for a window, because the contracts name where the orbit crosses the equator. Longer coasts to the Mun and Minmus were warped with the probe core hibernating, which saves charge; Sat Probe 2 kept only about 94 units of charge and was not woken for long.
+Seventeen live flights, one probe each (sixteen probes and the launch-clamp version of Sat Probe 7), with no anomaly recorded in the satellite flights themselves. Each launch waited for a window, because the contracts name where the orbit crosses the equator. Longer coasts to the Mun and Minmus were warped with the probe core hibernating, which saves charge; Sat Probe 2 kept only about 94 units of charge and was not woken for long.
 
 ## Fate
 
@@ -104,7 +104,7 @@ All sixteen probes stay in orbit and are parked: seven around Kerbin (Sat Probes
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y1 D105 onward | The standard satellite: 38 parts; variants with a thermometer in place of the goo | 16 live |
+| v1 | Y1 D105 onward | The standard satellite: 38 parts; variants with a thermometer in place of the goo | 16 live (the 17th flight is Sat Probe 7 v2, below) |
 | Sat Probe 7 v2 | Y1 D251 | The flown Sat Probe 7 with four launch clamps added and nothing else changed: 43 parts. Built and tested in the simulator by Junior Flight Director Don E: a climb to orbit. Flown live once, at [Mission 34](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v2/): 43 parts, four launch clamps, a retrograde orbit of the Mun of 522.1 by 379.9 km at inclination 137.0 | 1 live |
 
 <figure>
