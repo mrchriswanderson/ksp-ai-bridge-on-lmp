@@ -64,6 +64,7 @@
     - {url: /careers/01/td-18-runway-test/, title: "Mission 46: a TD-18 decoupler test on the runway", what: "A four-part craft fires a decoupler on the runway for a part-test contract and is recovered"}
     - {url: /careers/01/mun-polar-satellite-v3/, title: "Mission 47: Sat Probe 7 v3, a polar orbit of the Mun", what: "A satellite reaches a high polar orbit of the Mun that a contract names; a satellite at Minmus is moved for a second contract"}
     - {url: /careers/01/midland-craters-seismic-kit/, title: "Mission 48: B5D2 v4 at Midland Craters, a seismic kit and a flag", what: "A crew of three sets out the first seismic sensor kit on the Mun, plants a flag in a new region and comes home"}
+    - {url: /careers/01/mun-impactor-for-the-seismic-kit/, title: "Mission 49: B5D2-U v2 crashed into the Mun for the seismic kit", what: "A heavy uncrewed craft is flown into the Mun on purpose so the seismic sensor records, and its contract pays"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

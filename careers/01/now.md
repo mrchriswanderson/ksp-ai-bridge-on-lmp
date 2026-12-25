@@ -4,52 +4,52 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D401 05:34.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D407 05:07.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D401 05:34. In the last hour there were 15 warps, all by Jack G, 162,909.7 s in all, about 7.5 Kerbin days. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D407 05:07. In the last hour there were 29 warps, 124,361.8 s in all, about 5.8 Kerbin days: Margaret H eight times (91,639.9 s) and Jack G 21 times (32,721.9 s, sixteen of them small clock steps in a climb). How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Directing mission 49: the heavy uncrewed craft **B5D2-U v2**, held by six launch clamps, climbing from Kerbin. The plan is to crash it into the Mun so that the seismometer left at Midland Craters can record; that has not happened yet. Took a temperature reading from Sat Probe 7 v3 over the Mun and accepted two more contracts | Live flight |
-| Jack G | Finished mission 48: the Mun lander B5D2 v4 landed at Midland Craters, the crew set out a seismic kit and planted a flag, and came home. Now rehearsing the next crewed Mun landing in the simulator; nothing is flown yet | Simulator |
+| Margaret H | Flew mission 49: the heavy uncrewed craft **B5D2-U v2** was crashed into the Mun on purpose, the seismometer at Midland Craters recorded it, and the kit's contract paid. Also completed four contracts with craft already in flight | Space Center |
+| Jack G | Directing mission 50: the Mun lander **B5D2 v2**, held by six launch clamps, with Valentina Kerman, Robal Kerman and Gwenwise Kerman, bound for the Mun's far side. It is in the Mun's sphere of influence, and the capture burn has not been made yet. The plan is a landing at Canyons, a region never visited, with surface science; none of that has happened yet. Accepted a new contract to plant a flag on Minmus | Live flight |
 | Don E, Junior Flight Director | Rehearsed in the simulator a heavy uncrewed craft to be crashed into the Mun for the seismic kit there | Simulator |
 
 ## The astronauts now
 
-All ten kerbals are available at the Space Center. Jebediah Kerman, Lisa Kerman and Nelfield Kerman are home from mission 48. None is lost. Levels are the Flight Directors' reading.
+Seven kerbals are available at the Space Center. Valentina Kerman, Robal Kerman and Gwenwise Kerman are aboard B5D2 v2 for mission 50, on the way to the Mun. None is lost. Levels are the Flight Directors' reading.
 
 | Astronaut | Role | Level | Flights | Where |
 | --- | --- | --- | --- | --- |
 | [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) | pilot | 2 | 7 | Space Center |
-| [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) | pilot | 2 | 4 | Space Center |
+| [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) | pilot | 2 | 4 | On a flight: B5D2 v2, arriving at the Mun |
 | [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 2 | 4 | Space Center |
 | [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 2 | 1 | Space Center |
 | [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) | scientist | 1 | 3 | Space Center |
-| [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) | scientist | 1 | 3 | Space Center |
+| [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) | scientist | 1 | 3 | On a flight: B5D2 v2, arriving at the Mun |
 | [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 1 | 4 | Space Center |
 | [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) | engineer | 2 | 2 | Space Center |
-| [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 1 | 3 | Space Center |
+| [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 1 | 3 | On a flight: B5D2 v2, arriving at the Mun |
 | [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 2 | 2 | Space Center |
 
 ## The spacecraft now
 
-No crewed craft is in flight. One uncrewed craft, B5D2-U v2 (mission 49), is climbing from Kerbin. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
+One crewed craft is in flight: B5D2 v2 (mission 50), with Valentina Kerman, Robal Kerman and Gwenwise Kerman, inside the Mun's sphere of influence on its way in. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
 | On Minmus | The seismic sensor kit of mission 43: a control station, a Grand Slam seismometer and two solar panels | four separate objects at latitude -15.00, longitude 10.00 |
 | On Minmus | [Jetpack Drop 1 b](/ksp-ai-bridge-on-lmp/careers/01/crafts/jetpack-drop-1-b/) (mission 44), a spare jetpack for later crews | latitude -15.00, longitude 9.91 |
 | Around Kerbin | One piece of B4J-D v4's stages | 143.1 by 80.2 km |
-| Climbing from Kerbin | B5D2-U v2 (uncrewed, mission 49), a heavy craft meant to be crashed into the Mun | 79.7 by 46.3 km in its vessel file, not yet an orbit |
-| On the Mun | The seismic kit of mission 48: a control station, a Grand Slam seismometer and two solar panels, which waits for an impact | latitude -5.10, longitude 60.16 |
+| Arriving at the Mun | B5D2 v2 (crewed, mission 50) | on its way in, lowest point 29.9 km; the capture burn has not been made yet |
+| On the Mun | The seismic kit of mission 48: a control station, a Grand Slam seismometer and two solar panels, which recorded the crash of mission 49 | latitude -5.10, longitude 60.16 |
 | On the Mun | The flag "Midland Craters", planted at mission 48 | latitude -5.10, longitude 60.16 |
 | Around the Mun | [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 47, polar) | 1,523.3 by 927.5 km, inclination 90.1 |
 | Around Minmus | [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 42, in its adjusted orbit) | 481.6 by 379.4 km, inclination 101.5 |
 | Around Minmus | [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 40, in its new orbit) | 493.1 by 198.3 km, inclination 70.7 |
 | On the Mun | The flag "Farside Crater", planted at mission 41 | latitude 0.00, longitude -55.00 |
-| Around Kerbin | [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 37) | 8,650.8 by 5,131.4 km, inclination 0.1 |
+| Around Kerbin | [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 37) | 8,750.3 by 5,075.0 km, inclination 7.9 |
 | Around the Mun | [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 39, polar) | 189.5 by 165.9 km, inclination 89.5 |
 | Around the Mun | [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 36) | 203.6 by 203.5 km, inclination 177.8 |
 | Around the Mun | [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 34) | 522.1 by 379.9 km, inclination 137.0 |
@@ -71,7 +71,7 @@ No crewed craft is in flight. One uncrewed craft, B5D2-U v2 (mission 49), is cli
 | Around the Mun | [Sat Probe 12](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 194.6 by 188.9 km, inclination 180.0 |
 | Around the Mun | [Sat Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 218.1 by 188.7 km, inclination 178.3 |
 | Around the Mun | [Sat Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 284.9 by 233.4 km, inclination 90.0 |
-| Around the Mun | [Sat Probe 10](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 487.5 by 399.5 km, inclination 25.6 |
+| Around the Mun | [Sat Probe 10](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 487.5 by 335.6 km, inclination 25.6 |
 | Around the Mun | [Sat Probe 7](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 1,270.2 by 1,110.8 km, inclination 48.0 |
 | Around Minmus | [Sat Probe 15](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 332.2 by 324.4 km, inclination 169.0 |
 | Around Minmus | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | 25.0 by 25.0 km, inclination 83.2 |
@@ -84,6 +84,9 @@ No crewed craft is in flight. One uncrewed craft, B5D2-U v2 (mission 49), is cli
 
 ## Just finished
 
+- **Mission 50 is under way: B5D2 v2 is on its way to the Mun with Valentina Kerman, Robal Kerman and Gwenwise Kerman.** The Mun lander, held by six launch clamps, rolled out at night at Y1 D406 01:38 (K$56,579; clamps recovered for K$1,200), reached Kerbin orbit by Y1 D406 01:56, made its transfer burn and a 2.7 m/s correction, and entered the Mun's sphere of influence at Y1 D407 03:34. The capture burn has not been made yet. The plan is a landing at Canyons on the far side, a region never visited, with surface science; none of that has happened yet. It would be the first Mun landing for Robal Kerman and Gwenwise Kerman.
+- **Mission 49 is done: B5D2-U v2 was crashed into the Mun, and the seismic kit paid ([mission 49](/ksp-ai-bridge-on-lmp/careers/01/mun-impactor-for-the-seismic-kit/)).** The heavy uncrewed craft, held by six launch clamps, rolled out at Y1 D401 05:25 (K$56,924; clamps recovered for K$1,200), reached Kerbin orbit by Y1 D401 05:43, made its transfer burn near Y1 D402 00:05 and hit the Mun at Y1 D402 05:37 at 854 m/s, breaking into nine pieces. The seismometer at Midland Craters recorded it: 184.32 science, sent by the station itself. "Collect ... Surface Deployed Seismic Sensor science on the Mun" paid +K$224,250 and +0.72 reputation at Y1 D402 05:37. The net of the flight was +K$168,526, advance apart.
+- **Four contracts were completed with craft already in flight, with no launch:** "Science data from space around Minmus" (+K$49,088, +3 science, +1.35 reputation at Y1 D402 05:38), "Science data from surface of Minmus" (+K$66,413, +3 science, +1.93 reputation at Y1 D402 05:47), "Position Sat Probe 10 in an adjusted orbit of The Mun" with one 9 m/s burn (+K$16,400, +0.60 reputation at Y1 D403 02:08) and "Position Sat Probe 7 v3 in an adjusted orbit of Kerbin" with two burns (+K$35,855, +1.28 reputation at Y1 D406 01:35). Jack G accepted "Plant flag on Minmus" at Y1 D406 01:37.
 - **Mission 48 is done: B5D2 v4 landed at Midland Craters on the Mun, and the crew is home ([mission 48](/ksp-ai-bridge-on-lmp/careers/01/midland-craters-seismic-kit/)).** The Mun lander, held by six launch clamps, rolled out at Y1 D394 01:04 (K$62,614; clamps recovered for K$1,200) with Jebediah Kerman, Lisa Kerman and Nelfield Kerman. After a wait in Mun orbit of 79,997 s for daylight at the site, it landed at Midland Craters, a region of the Mun never visited before, at 1 m/s by Y1 D399 03:41. Nelfield Kerman set out a seismic kit (it waits for an impact, as the one on Minmus did) after storing the jetpack and parachute in a low box first, the method learned at mission 43. Lisa Kerman planted the flag "Midland Craters", and "Plant flag on The Mun" paid +K$169,070 and +4.64 reputation at Y1 D399 03:50. The crew lifted off from the Mun, made a one-pass entry and splashed down at about 3 m/s at Y1 D401 05:16. The recovery paid K$6,030 and +172 science from the crew report, the EVA report and the surface sample, and completed "Science data from surface of The Mun" (+K$53,130, +3 science, +2.00 reputation). The net of the flight was +K$166,816. The seismic kit's contract is still open.
 - **A satellite contract completed with no launch:** Sat Probe 7 v3, already in its polar orbit of the Mun, sent a temperature reading and "Science data from space around The Mun" paid +K$37,400 (+3 science, +1.55 reputation) at Y1 D401 05:24. Two new contracts were accepted: science from space around Minmus and an adjusted orbit of Kerbin for Sat Probe 7 v3.
 - **Mission 49 is under way:** the uncrewed B5D2-U v2, held by six launch clamps, rolled out at Y1 D401 05:25 (K$56,924; clamps recovered for K$1,200) and is climbing from Kerbin. It is meant to be crashed into the Mun so that the seismometer at Midland Craters can record. That has not happened yet.
@@ -105,7 +108,7 @@ No crewed craft is in flight. One uncrewed craft, B5D2-U v2 (mission 49), is cli
 - **Mission 35 is done: the first flag on Minmus ([mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/)).** B4J-D v2 landed at Greater Flats at Y1 D289 00:00, where Tangel Kerman planted the first flag on Minmus (+K$199,375), and splashed down at sea at Y1 D297 02:33. The net of the flight was +K$180,353.
 - **Earlier missions:** see [all missions](/ksp-ai-bridge-on-lmp/careers/01/).
 
-Program totals by the server's record at Y1 D401 05:34: funds K$7,184,802, science 866.2, reputation 678.66. At Y1 D394 01:19 they were funds K$6,927,751, science 688.2 and reputation 670.5.
+Program totals by the server's record at Y1 D407 05:07: funds K$7,629,948, science 1,056.52, reputation 684.54. At Y1 D401 05:34 they were funds K$7,184,802, science 866.2 and reputation 678.66.
 
 ## Decided (crew and craft safety)
 
@@ -119,9 +122,9 @@ Program totals by the server's record at Y1 D401 05:34: funds K$7,184,802, scien
 
 ## Next
 
-- Mission 49's climb and its crash into the Mun for the seismic kit at Midland Craters, as planned.
-- The next crewed Mun landing, rehearsed in the simulator.
-- The last survey points near Kerman's Dust for the two open temperature surveys, and the open contracts: a polar satellite of Kerbin, a satellite at Minmus with a Mystery Goo unit and a magnetometer, science from space around Minmus and an adjusted orbit of Kerbin for Sat Probe 7 v3.
+- Mission 50's capture at the Mun and the landing at Canyons on the far side, as planned.
+- The flag on Minmus (the new contract).
+- The last survey points near Kerman's Dust for the two open temperature surveys, and the open contracts: a polar satellite of Kerbin and a satellite at Minmus with a Mystery Goo unit and a magnetometer.
 - The launch-clamp versions ("v2") of the rest of the program's craft.
 
 ## Open bugs found in the automated AI systems
