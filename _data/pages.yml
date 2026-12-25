@@ -76,6 +76,8 @@
     - {url: /careers/01/dust-drone-3-sixth-flight/, title: "Mission 58: Dust Drone 3 again, one more survey point", what: "A sixth jet drone lands by parachute beside a survey point and takes a surface reading"}
     - {url: /careers/01/dust-drone-3-seventh-flight/, title: "Mission 59: Dust Drone 3 over the ocean, the last survey point", what: "A seventh jet drone flies out over the ocean for the last reading of a five-point survey and comes down in the sea"}
     - {url: /careers/01/northwest-crater-flag/, title: "Mission 60: B5D2 v2 lands at Northwest Crater and plants a flag", what: "A crew with two first-time flyers lands at Northwest Crater on the Mun and plants a flag; the escape tower stays on the pod all the way"}
+    - {url: /careers/01/minmus-specific-orbit-satellite-v3/, title: "Mission 61: Sat Probe 7 v3 in a specific orbit of Minmus", what: "A satellite with an accelerometer reaches the orbit of Minmus that a contract names"}
+    - {url: /careers/01/dust-drone-3-eighth-flight/, title: "Mission 62: Dust Drone 3 misses the last survey point", what: "A jet drone comes down too far from its survey point and rolls over; the reading does not count"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

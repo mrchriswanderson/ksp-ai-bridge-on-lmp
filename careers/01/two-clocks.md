@@ -49,11 +49,15 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 25 December at 17:16:31 UTC (09:16:31 on 25 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 25 December at 18:13:56 UTC (10:13:56 on 25 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y2 D62 05:57 | 25 Dec 17:16:31 UTC<br>25 Dec 09:16:31 PST | 10,540,645 | the time this table was refreshed |
+| Y2 D70 05:17 | 25 Dec 18:13:56 UTC<br>25 Dec 10:13:56 PST | 10,711,033 | the time this table was refreshed |
+| Y2 D70 05:14 | 25 Dec 18:11:47 UTC<br>25 Dec 10:11:47 PST | 10,710,850 | warp +9,301 s (0.4 Kerbin days) |
+| Y2 D70 02:38 | 25 Dec 18:11:33 UTC<br>25 Dec 10:11:33 PST | 10,701,535 | warp +118,662 s (5.5 Kerbin days) |
+| Y2 D64 05:39 | 25 Dec 18:09:36 UTC<br>25 Dec 10:09:36 PST | 10,582,755 | warp +36,443 s (1.7 Kerbin days) |
+| Y2 D63 01:11 | 25 Dec 18:00:00 UTC<br>25 Dec 10:00:00 PST | 10,545,101 | hour mark |
 | Y2 D62 05:56 | 25 Dec 17:15:06 UTC<br>25 Dec 09:15:06 PST | 10,540,560 | warp +10,843 s (0.5 Kerbin days) |
 | Y2 D62 02:53 | 25 Dec 17:12:52 UTC<br>25 Dec 09:12:52 PST | 10,529,584 | warp +4,281 s (0.2 Kerbin days) |
 | Y2 D62 01:39 | 25 Dec 17:11:21 UTC<br>25 Dec 09:11:21 PST | 10,525,185 | warp +8,982 s (0.4 Kerbin days) |
