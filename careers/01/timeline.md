@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 3 (so far) | 2026-12-25 (read at 20:08:30 UTC) | Y1 D508 05:05 (UT 10,969,540) | 3,047 h 5 min 40 s (10,969,540 s) | 65 h 14 min 55 s since the start (234,895 s) | 2,981 h 50 min 45 s since the start (10,734,645 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
+| Run day 3 (so far) | 2026-12-25 (read at 21:08:30 UTC) | Y1 D511 05:39 (UT 11,036,357) | 3,065 h 39 min 17 s (11,036,357 s) | 66 h 14 min 55 s since the start (238,495 s) | 2,999 h 24 min 22 s since the start (10,797,862 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
 | Run day 2 | 2026-12-24 (ended 00:00:00 UTC on 25 December) | Y1 D277 04:31 (UT 5,977,908) | 1,660 h 31 min 48 s (5,977,908 s) | 45 h 6 min 25 s (162,385 s) | 1,615 h 25 min 23 s (5,815,523 s) | Five crewed Mun landings and two crewed Minmus landings in all, with crews of three, the first surface science kits on Minmus and on the Mun, launch clamps made the standard, the first aircraft and its survey contract completed, sixteen satellites in orbit |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
@@ -27,6 +27,14 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| The Tracking Station is raised to level 3, -K$563,000, with no flight involved | UTC 2026-12-25 20:46:49<br>PST 2026-12-25 12:46:49 | Y1 D511 04:59 |
+| The research node Very Heavy Rocketry is bought for 550 science, with no flight involved | UTC 2026-12-25 20:46:47<br>PST 2026-12-25 12:46:47 | Y1 D511 04:59 |
+| B5D2 v2 and the crew of three are recovered, home from the Mun's Northern Basin: +K$6,366.29 and +172 science; the contract "Science data from surface of The Mun" completes in the same second, +K$50,600, +3 science and +1.48 reputation (mission 67) | UTC 2026-12-25 20:45:55<br>PST 2026-12-25 12:45:55 | Y1 D511 04:58 |
+| B5D2 v2 touches down on land in daylight, on grassland, at about 3.2 m/s, the Flight Director's figure (mission 67) | UTC 2026-12-25 20:45:31<br>PST 2026-12-25 12:45:31 | by Y1 D511 04:57 |
+| The contract "Plant flag on The Mun" completes at the flag "Northeast Basin": +K$145,000 and +4.43 reputation (mission 67) | UTC 2026-12-25 20:31:11<br>PST 2026-12-25 12:31:11 | Y1 D510 04:42 |
+| B5D2 v2 lands in the Mun's Northern Basin, 1 m from the aim at 1 m/s, the Flight Director's figures; the time is about, from the landing picture (mission 67) | UTC 2026-12-25 about 20:30:26<br>PST 2026-12-25 about 12:30:26 | by Y1 D510 04:40 |
+| B5D2 v2 lifts off held by six launch clamps, which are recovered, +K$1,200 (mission 67) | UTC 2026-12-25 19:56:42<br>PST 2026-12-25 11:56:42 | Y1 D508 04:46 |
+| B5D2 v2 rolls out to the pad, -K$56,578.72 (mission 67) | UTC 2026-12-25 19:56:27<br>PST 2026-12-25 11:56:27 | Y1 D508 04:45 |
 | The test craft of the TD-06 test is recovered, +K$530.00 (mission 66) | UTC 2026-12-25 19:46:00<br>PST 2026-12-25 11:46:00 | Y1 D508 04:35 |
 | The contract "Test TD-06 Decoupler landed at Kerbin" completes: +K$4,725, +1 science and +0.11 reputation (mission 66) | UTC 2026-12-25 19:45:39<br>PST 2026-12-25 11:45:39 | Y1 D508 04:34 |
 | The TD-06 test craft rolls out on the runway, -K$784.10 (mission 66) | UTC 2026-12-25 19:45:28<br>PST 2026-12-25 11:45:28 | Y1 D508 04:34 |

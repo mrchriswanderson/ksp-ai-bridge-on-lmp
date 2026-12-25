@@ -49,11 +49,18 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 25 December at 20:13:17 UTC (12:13:17 on 25 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 25 December at 21:16:20 UTC (13:16:20 on 25 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y2 D82 05:15 | 25 Dec 20:13:17 UTC<br>25 Dec 12:13:17 PST | 10,970,136 | the time this table was refreshed |
+| Y2 D85 05:47 | 25 Dec 21:16:20 UTC<br>25 Dec 13:16:20 PST | 11,036,827 | the time this table was refreshed |
+| Y2 D85 05:19 | 25 Dec 21:00:00 UTC<br>25 Dec 13:00:00 PST | 11,035,196 | hour mark |
+| Y2 D85 04:45 | 25 Dec 20:36:37 UTC<br>25 Dec 12:36:37 PST | 11,033,151 | warp +15,118 s (0.7 Kerbin days) |
+| Y2 D85 00:33 | 25 Dec 20:36:12 UTC<br>25 Dec 12:36:12 PST | 11,018,009 | warp +4,489 s (0.2 Kerbin days) |
+| Y2 D84 03:51 | 25 Dec 20:20:02 UTC<br>25 Dec 12:20:02 PST | 11,008,299 | warp +5,280 s (0.2 Kerbin days) |
+| Y2 D84 02:20 | 25 Dec 20:17:33 UTC<br>25 Dec 12:17:33 PST | 11,002,829 | warp +5,423 s (0.3 Kerbin days) |
+| Y2 D84 00:49 | 25 Dec 20:17:23 UTC<br>25 Dec 12:17:23 PST | 10,997,395 | warp +21,487 s (1.0 Kerbin days) |
+| Y2 D83 00:50 | 25 Dec 20:16:04 UTC<br>25 Dec 12:16:04 PST | 10,975,829 | warp +5,526 s (0.3 Kerbin days) |
 | Y2 D82 04:49 | 25 Dec 20:00:00 UTC<br>25 Dec 12:00:00 PST | 10,968,560 | hour mark |
 | Y2 D82 02:20 | 25 Dec 19:00:00 UTC<br>25 Dec 11:00:00 PST | 10,959,655 | hour mark |
 | Y2 D82 01:53 | 25 Dec 18:57:14 UTC<br>25 Dec 10:57:14 PST | 10,957,988 | warp +5,734 s (0.3 Kerbin days) |

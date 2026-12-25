@@ -94,7 +94,7 @@ Science from the flight: +2. Reputation: +0.55 (+0.22 and +0.33).
 ## Anomalies in the live flight, and lessons learned
 
 - **The touchdown figures come from the Flight Director's file; the server has none.** The parachutes were active at 80 m/s, half open and then fully open as the speed fell to about 75 m/s. The touchdown speed was about 4.2 m/s, though the file also notes readings of 6.6 and 7.1 m/s under the open canopies just before, so it is approximate. 106.8 units of liquid fuel were left.
-- **The flight guard stepped in once (from the Flight Director's file, which does not say clearly whether this was on the live flight or in a rehearsal).** Over high ground, during the descent from 5,600 m, the drone came within 354 m of the ground and the guard held 300 m of clearance by climbing. Lesson from the Flight Director's file: keep the 6,000 m cruise until nearer the point before the descent starts.
+- **The flight guard stepped in once, on the live flight (from the Flight Director's file).** On the way down, over the highlands before the point, in the descent from 5,600 m, the drone came within 354 m of the ground and its automatic guard climbed to keep 300 m of clearance. Lesson from the Flight Director's file: keep the 6,000 m cruise until nearer the point before the descent starts.
 - **No landing picture.** The picture of the runway at night was taken; no picture of the drone after its landing exists.
 
 ## Pictures
