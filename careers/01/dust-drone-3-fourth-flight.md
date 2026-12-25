@@ -116,4 +116,4 @@ No picture of the landing was taken.
 
 - The drone stays where it landed.
 - The survey's next point is 2.8 km away; it needs another craft.
-- Mission 54 is under way; not finished.
+- Mission 54 flew next: [a fifth Dust Drone 3 took three more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fifth-flight/).

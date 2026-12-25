@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 3 (so far) | 2026-12-25 (read at 13:08:30 UTC) | Y1 D420 04:04 (UT 9,065,094) | 2,518 h 4 min 54 s (9,065,094 s) | 58 h 14 min 55 s since the start (209,695 s) | 2,459 h 49 min 59 s since the start (8,855,399 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
+| Run day 3 (so far) | 2026-12-25 (read at 14:08:30 UTC) | Y1 D445 00:52 (UT 9,593,527) | 2,664 h 52 min 7 s (9,593,527 s) | 59 h 14 min 55 s since the start (213,295 s) | 2,605 h 37 min 12 s since the start (9,380,232 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
 | Run day 2 | 2026-12-24 (ended 00:00:00 UTC on 25 December) | Y1 D277 04:31 (UT 5,977,908) | 1,660 h 31 min 48 s (5,977,908 s) | 45 h 6 min 25 s (162,385 s) | 1,615 h 25 min 23 s (5,815,523 s) | Five crewed Mun landings and two crewed Minmus landings in all, with crews of three, the first surface science kits on Minmus and on the Mun, launch clamps made the standard, the first aircraft and its survey contract completed, sixteen satellites in orbit |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
@@ -27,6 +27,17 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| B4J-D v2 and the crew of three are recovered, home from the Lowlands of Minmus: +K$858.00 and +215 science (mission 55) | UTC 2026-12-25 14:05:22<br>PST 2026-12-25 06:05:22 | Y1 D445 00:48 |
+| The pod of B4J-D v2 touches down on land at night at about 4.1 m/s (mission 55) | UTC 2026-12-25 14:04:56<br>PST 2026-12-25 06:04:56 | Y1 D445 00:48 |
+| B4J-D v2 lifts off Minmus and reaches its 15 km orbit, 15.1 by 14.4 km (mission 55) | UTC 2026-12-25 13:54:24<br>PST 2026-12-25 05:54:24 | Y1 D435 03:21 |
+| Lisa Kerman plants the flag "Lowlands" and the contract "Plant flag on Minmus" completes: +K$211,496.99 and +4.13 reputation, no science (mission 55) | UTC 2026-12-25 13:52:52<br>PST 2026-12-25 05:52:52 | Y1 D435 03:20 |
+| B4J-D v2 lands at the Lowlands of Minmus, 1 m from the aim at 1 m/s (about, from the Flight Director's chat; mission 55) | UTC 2026-12-25 13:50:35<br>PST 2026-12-25 05:50:35 | Y1 D435 03:18 |
+| B4J-D v2 lifts off held by six launch clamps, directed by Senior Flight Director Jack G (mission 55) | UTC 2026-12-25 13:23:56<br>PST 2026-12-25 05:23:56 | Y1 D420 04:33 |
+| B4J-D v2 rolls out to the pad with Jebediah Kerman, Nelfield Kerman and Lisa Kerman (mission 55) | UTC 2026-12-25 13:23:46<br>PST 2026-12-25 05:23:46 | Y1 D420 04:33 |
+| Dust Drone 3 is paid for the third measuring point of the flight: +K$5,500, +2 science and +0.28 reputation (mission 54) | UTC 2026-12-25 13:09:55<br>PST 2026-12-25 05:09:55 | Y1 D420 04:13 |
+| Dust Drone 3 is paid for the second measuring point of the flight: +K$5,500, +2 science and +0.28 reputation (mission 54) | UTC 2026-12-25 13:05:45<br>PST 2026-12-25 05:05:45 | Y1 D420 04:02 |
+| Dust Drone 3 is paid for the first measuring point of the flight: +K$5,500, +2 science and +0.28 reputation (mission 54) | UTC 2026-12-25 13:01:39<br>PST 2026-12-25 05:01:39 | Y1 D420 03:51 |
+| A fifth Dust Drone 3 rolls out on the runway and takes off at night, directed by Flight Director Margaret H (mission 54) | UTC 2026-12-25 12:47:27<br>PST 2026-12-25 04:47:27 | Y1 D420 03:15 |
 | Dust Drone 3 lands by parachute 0.40 km from its survey point and a surface reading pays one measuring point: +K$4,400, +2 science and +0.28 reputation (mission 53) | UTC 2026-12-25 12:46:13<br>PST 2026-12-25 04:46:13 | Y1 D420 03:14 |
 | A fourth Dust Drone 3 rolls out on the runway and takes off at night, directed by Flight Director Margaret H (mission 53) | UTC 2026-12-25 12:13:53<br>PST 2026-12-25 04:13:53 | Y1 D420 02:08 |
 | Sat Probe 7 v3 reaches its polar orbit of Kerbin, 8,142.7 by 7,595.0 km at inclination 90.0, and completes the contract for a satellite in a polar orbit of Kerbin: +K$86,100 and +3.18 reputation, no science (mission 52) | UTC 2026-12-25 12:12:21<br>PST 2026-12-25 04:12:21 | Y1 D420 02:07 |
