@@ -45,7 +45,7 @@ The craft file for each craft is on its article page.
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | v1 | [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | `Dock Target 1.craft` |
 | [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | v1 | [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) | `Dock Chaser 2.craft` |
 | [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) | v2 (52 parts, with six launch clamps), flown once; v1 (46 parts) in the simulator only | [Mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) | `Crew Ferry 1 v2.craft` (file `Crew-Ferry-1-v2.craft`) |
-| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | v1 (20 parts, no launch clamps), 5 flights | [Missions 30](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/), [31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/), [45](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/), [53](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fourth-flight/) and [54](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fifth-flight/) | `Dust-Drone-3-v1.craft` |
+| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | v1 (20 parts, no launch clamps), 7 flights | [Missions 30](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/), [31](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/), [45](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/), [53](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fourth-flight/), [54](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fifth-flight/), [58](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-sixth-flight/) and [59](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/) | `Dust-Drone-3-v1.craft` |
 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/manifold-probe-3/) | v1 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/manifold-probe-3/) | `Manifold Probe 3.craft` (file `Manifold-Probe-3-v1.craft`) |
 
 ## Fate of each craft
@@ -87,7 +87,7 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) | In orbit around Kerbin at 100 km, as the first station |
 | [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) | De-orbited after the first docking |
 | [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) | Docked with Dock Target 1 with a crew of three in Mission 38, undocked, and was recovered from the sea after a night splashdown |
-| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | Five flights, each landed under three parachutes (the first four near Kerman's Dust, the fifth on other grassland); the first contract completed; none recovered |
+| [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) | Seven flights, each landed under three parachutes (the first four near Kerman's Dust, the fifth and the sixth on other grassland, the seventh in the sea); the first contract completed; none recovered |
 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/manifold-probe-3/) | Left Kerbin's sphere of influence and went on to orbit the Sun; not recovered |
 
 Three craft kept their first names in the program's files and in their file names (TD12 Lob, Science Lob 2 and Sounding Lob 1), from before we called these flights soundings.

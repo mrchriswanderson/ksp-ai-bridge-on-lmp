@@ -4,7 +4,7 @@ title: "Dust Drone 3"
 permalink: /careers/01/crafts/dust-drone-3/
 ---
 
-**Dust Drone 3** is a 20-part uncrewed jet airplane of 5.95 metric tons, built to fly a thermometer 843 km to the grasslands near Kerman's Dust, and the first aircraft of the career. Designed and directed by Flight Director Margaret H in a live flight on Y1 D274, it took off from the runway at night, cruised at 6,000 m and 250 m/s, landed under three parachutes beside the survey sites and was paid for two of the three survey points of the contract "Conduct temperature surveys of Kerbin near Kerman's Dust". A second drone of the same design flew in Mission 31 on Y1 D274 and Y1 D275, landed beside the third survey point and completed the contract. A third drone of the same design flew in Mission 45 on Y1 D385, took a temperature reading in flight and one on the ground for two further survey contracts, and landed at a second area. A fourth drone of the same design flew in Mission 53 on Y1 D420, took off at night, flew about 850 km, landed by parachute 0.40 km from a survey point and took a surface reading for one more point. A fifth drone of the same design flew in Mission 54 on Y1 D420, took off at night, flew over three survey zones, took a temperature reading at each for three measuring points in one flight and landed by parachute on grassland. The design has flown five times. None of the drones was recovered: five now stand landed on Kerbin.
+**Dust Drone 3** is a 20-part uncrewed jet airplane of 5.95 metric tons, built to fly a thermometer 843 km to the grasslands near Kerman's Dust, and the first aircraft of the career. Designed and directed by Flight Director Margaret H in a live flight on Y1 D274, it took off from the runway at night, cruised at 6,000 m and 250 m/s, landed under three parachutes beside the survey sites and was paid for two of the three survey points of the contract "Conduct temperature surveys of Kerbin near Kerman's Dust". A second drone of the same design flew in Mission 31 on Y1 D274 and Y1 D275, landed beside the third survey point and completed the contract. A third drone of the same design flew in Mission 45 on Y1 D385, took a temperature reading in flight and one on the ground for two further survey contracts, and landed at a second area. A fourth drone of the same design flew in Mission 53 on Y1 D420, took off at night, flew about 850 km, landed by parachute 0.40 km from a survey point and took a surface reading for one more point. A fifth drone of the same design flew in Mission 54 on Y1 D420, took off at night, flew over three survey zones, took a temperature reading at each for three measuring points in one flight and landed by parachute on grassland. A sixth drone of the same design flew in Mission 58 on Y1 D475, took off from the runway, landed by parachute about 140 m from a survey point and took a surface reading for one more point. A seventh drone of the same design flew in Mission 59 on Y1 D476, flew about 515 km out over the ocean, took the last reading of a survey, completing it, and was set down in the sea under its parachutes. The design has flown seven times. None of the drones was recovered: six stand landed on Kerbin and one came down in the sea.
 
 | Dust Drone 3 | |
 | --- | --- |
@@ -20,9 +20,9 @@ permalink: /careers/01/crafts/dust-drone-3/
 | Crew | None |
 | Launch site | Runway of the Kerbal Space Center |
 | Built in | Space Plane Hangar |
-| Launch history | 5 live flights (rolled out Y1 D274 03:48, Y1 D274 04:58, Y1 D385 04:22, Y1 D420 02:08 and Y1 D420 03:15), several tries in the simulator |
-| Outcome | Five parachute landings; the first contract completed after two flights, +K$58,264 net for the first two flights; the third flight was paid for two survey points, -K$1,720 net; the fourth was paid for one survey point, -K$7,220 net; the fifth was paid for three survey points, +K$4,880 net; none recovered |
-| Flown in | [Mission 30: Dust Drone 3, the first survey by aircraft](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/), [Mission 31: the second Dust Drone 3, the survey completed](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/), [Mission 45: Dust Drone 3 again, two more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/), [Mission 53: Dust Drone 3 again, one more survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fourth-flight/) and [Mission 54: Dust Drone 3 again, three more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fifth-flight/) |
+| Launch history | 7 live flights (rolled out Y1 D274 03:48, Y1 D274 04:58, Y1 D385 04:22, Y1 D420 02:08, Y1 D420 03:15, Y1 D475 05:22 and Y1 D476 00:30), several tries in the simulator |
+| Outcome | Six parachute landings on land and one in the sea; the first contract completed after two flights, +K$58,264 net for the first two flights; the third flight was paid for two survey points, -K$1,720 net; the fourth was paid for one survey point, -K$7,220 net; the fifth was paid for three survey points, +K$4,880 net; the sixth was paid for one survey point, -K$7,220 net; the seventh was paid for the last point of a survey and for the survey's completion, +K$12,726.98 net; none recovered |
+| Flown in | [Mission 30: Dust Drone 3, the first survey by aircraft](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/), [Mission 31: the second Dust Drone 3, the survey completed](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/), [Mission 45: Dust Drone 3 again, two more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/), [Mission 53: Dust Drone 3 again, one more survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fourth-flight/), [Mission 54: Dust Drone 3 again, three more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fifth-flight/), [Mission 58: Dust Drone 3 again, one more survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-sixth-flight/) and [Mission 59: Dust Drone 3 over the ocean, the last survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-30-dust-drone-3-hangar.png" alt="The white Dust Drone 3 in the Space Plane Hangar">
@@ -128,15 +128,36 @@ A fifth Dust Drone 3 of the same design, with no change, was rolled out on the r
 | Contract payment, third measuring point | +K$5,500 | Y1 D420 04:13 |
 | **Net of Mission 54** | **+K$4,880** | |
 
+### Live flight, Mission 58
+
+A sixth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y1 D475 05:22, with its engine thrust limited to 60 percent before the take-off. It cruised at 6,000 m and 250 m/s on heading 136, with five warps of 1,976.5 s in all under physics warp, and began its descent 68 km from the aim, a flat patch beside the survey point. The parachutes opened at about 80 m/s, and the drone came down upright at 6.9 m/s about 140 m from the point (by the server's positions), with all 20 parts intact and 108.5 units of fuel left. A surface reading was paid, and the survey named its last point.
+
+| What | Funds | When (Kerbin) |
+| --- | --- | --- |
+| Rolling the sixth craft out on the runway | -K$11,620 | Y1 D475 05:22 |
+| Contract payment, surface reading | +K$4,400 | Y1 D476 00:28 |
+| **Net of Mission 58** | **-K$7,220** | |
+
+### Live flight, Mission 59
+
+A seventh Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y1 D476 00:30, with its engine thrust limited to 60 percent before the take-off. It flew about 515 km out over the ocean to Zone W3-10, with three warps of 1,211.5 s in all, and took the last reading of a five-point temperature survey in flight, which was paid at Y1 D476 01:06; in the same second the whole survey completed. With no land in reach, the drone was set down in the sea on purpose: the parachutes opened at 87 m/s and it touched the water at 6.5 m/s with 172.8 units of fuel left. The server lists it as "splashed"; the Flight Director's file does not record whether it stayed whole.
+
+| What | Funds | When (Kerbin) |
+| --- | --- | --- |
+| Rolling the seventh craft out on the runway | -K$11,620 | Y1 D476 00:30 |
+| Contract payment, last measuring point | +K$5,500 | Y1 D476 01:06 |
+| Survey completion | +K$18,846.98 | Y1 D476 01:06 |
+| **Net of Mission 59, not counting the survey's earlier advance** | **+K$12,726.98** | |
+
 ## Fate
 
-No Dust Drone 3 was recovered. The first stands parked, whole, near Alpha Site at latitude -51.649 and longitude 0.875, the second near Gamma Site at latitude -51.784 and longitude 0.683, the third at a second area at latitude -51.66 and longitude 1.22, the fourth near its survey point at latitude -51.44 and longitude 1.62, and the fifth on grassland at latitude -41.98 and longitude -37.98, each with brakes on and the gear down.
+No Dust Drone 3 was recovered. The first stands parked, whole, near Alpha Site at latitude -51.649 and longitude 0.875, the second near Gamma Site at latitude -51.784 and longitude 0.683, the third at a second area at latitude -51.66 and longitude 1.22, the fourth near its survey point at latitude -51.44 and longitude 1.62, the fifth on grassland at latitude -41.98 and longitude -37.98, and the sixth at latitude -51.56 and longitude 2.03, each with brakes on and the gear down. The seventh came down in the sea at latitude -53.48 and longitude -83.77 and was not recovered.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y1 D274 | First version, 20 parts, three parachutes; flown unchanged in Mission 30 (Y1 D274 03:48), Mission 31 (Y1 D274 04:58), Mission 45 (Y1 D385 04:22), Mission 53 (Y1 D420 02:08) and Mission 54 (Y1 D420 03:15) | 5 live, several tries in the simulator |
+| v1 | Y1 D274 | First version, 20 parts, three parachutes; flown unchanged in Mission 30 (Y1 D274 03:48), Mission 31 (Y1 D274 04:58), Mission 45 (Y1 D385 04:22), Mission 53 (Y1 D420 02:08), Mission 54 (Y1 D420 03:15), Mission 58 (Y1 D475 05:22) and Mission 59 (Y1 D476 00:30) | 7 live, several tries in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 
@@ -147,6 +168,8 @@ Later versions will be listed here, each with its own craft file.
 - [Mission 45: Dust Drone 3 again, two more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/), the third flight
 - [Mission 53: Dust Drone 3 again, one more survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fourth-flight/), the fourth flight
 - [Mission 54: Dust Drone 3 again, three more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fifth-flight/), the fifth flight
+- [Mission 58: Dust Drone 3 again, one more survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-sixth-flight/), the sixth flight
+- [Mission 59: Dust Drone 3 over the ocean, the last survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/), the seventh flight, which came down in the sea
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Airplane](https://en.wikipedia.org/wiki/Airplane) and [Unmanned aerial vehicle](https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle) on Wikipedia, for the kind of craft
 
