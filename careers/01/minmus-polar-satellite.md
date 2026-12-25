@@ -10,7 +10,8 @@ permalink: /careers/01/minmus-polar-satellite/
 - **Craft flown:** [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/), the same design as at missions 34, 36 and 39 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y1 D321 00:26, in orbit of Minmus and the contract paid at Y1 D335 04:29
-- **Before this:** [Mission 41: a flag in a far-side crater](/ksp-ai-bridge-on-lmp/careers/01/farside-crater-flag/)
+- **Before this:** [Mission 41: B5D2 v2, the first spacewalk at the Mun and a flag at Farside Crater](/ksp-ai-bridge-on-lmp/careers/01/farside-crater-flag/)
+- **News story:** [a polar orbit of Minmus](/ksp-ai-bridge-on-lmp/news/polar-orbit-of-minmus/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The flight took about 14 Kerbin days from lift-off to the last burn, almost all of it in warp. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time), in seconds. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).

@@ -4,21 +4,21 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D363 05:24.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D364 00:50.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D363 05:24. In the last hour there were 17 warps, 923,155.4 s in all, about 42.7 Kerbin days: Margaret H eight times (316,741.2 s) and Jack G nine times (606,414.2 s). How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D364 00:50. In the last hour Jack G warped twice, 1,548.5 s in all; Margaret H did not warp. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Flew [mission 42](/ksp-ai-bridge-on-lmp/careers/01/minmus-polar-satellite/), a polar orbit of Minmus, and moved Sat Probe 2 and Sat Probe 5 into adjusted orbits of the Mun with one small burn each. Accepted two new contracts, one of them a temperature survey near Kerbin, and rehearsed in the simulator a Dust Drone 3 route for it | Space Center and simulator |
-| Jack G | Directing mission 43: the Minmus lander **B4J-D v4**, held on the pad by launch clamps, with Valentina Kerman, Robal Kerman and Gwenwise Kerman. It is in orbit of Minmus, 32.5 by 32.5 km, waiting for daylight at the landing place. The plan is that Robal Kerman sets out the career's first seismic sensor kit; nothing has been set out yet | Live flight |
-| Don E, Junior Flight Director | Tested a lander version for the seismic kit in the simulator, which is the B4J-D v4 now flying | Simulator |
+| Margaret H | Flew [mission 42](/ksp-ai-bridge-on-lmp/careers/01/minmus-polar-satellite/), a polar orbit of Minmus, and moved Sat Probe 2 and Sat Probe 5 into adjusted orbits of the Mun with one small burn each. Not in flight this hour; working in the simulator | Space Center and simulator |
+| Jack G | Directing mission 43: the Minmus lander **B4J-D v4**, with Valentina Kerman, Robal Kerman and Gwenwise Kerman. It is at Minmus. The report follows | Live flight |
+| Don E, Junior Flight Director | Working in the simulator on the program's next flights | Simulator |
 
 ## The astronauts now
 
-Seven kerbals are available at the Space Center. Valentina Kerman, Robal Kerman and Gwenwise Kerman are aboard B4J-D v4 in orbit of Minmus. None is lost. Levels are the Flight Directors' reading.
+Seven kerbals are available at the Space Center. Valentina Kerman, Robal Kerman and Gwenwise Kerman are on a flight at Minmus. None is lost. Levels are the Flight Directors' reading.
 
 | Astronaut | Role | Level | Flights | Where |
 | --- | --- | --- | --- | --- |
@@ -35,11 +35,11 @@ Seven kerbals are available at the Space Center. Valentina Kerman, Robal Kerman 
 
 ## The spacecraft now
 
-One crewed craft is in flight: B4J-D v4, with Valentina Kerman, Robal Kerman and Gwenwise Kerman. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
+One crewed craft is in flight, at Minmus: B4J-D v4, with Valentina Kerman, Robal Kerman and Gwenwise Kerman. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
-| Around Minmus | B4J-D v4 (crewed, mission 43) | 32.5 by 32.5 km, inclination 9.9 |
+| At Minmus | B4J-D v4 (crewed, mission 43) | at Minmus |
 | Around Minmus | [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 42, polar) | 482.1 by 440.7 km, inclination 90.5 |
 | Around Minmus | [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 40, in its new orbit) | 493.1 by 198.3 km, inclination 70.7 |
 | On the Mun | The flag "Farside Crater", planted at mission 41 | latitude 0.00, longitude -55.00 |
@@ -80,8 +80,7 @@ One crewed craft is in flight: B4J-D v4, with Valentina Kerman, Robal Kerman and
 
 ## Just finished
 
-- **Mission 43 is under way: B4J-D v4 is in orbit of Minmus with Valentina Kerman, Robal Kerman and Gwenwise Kerman.** The lander, held by six launch clamps, rolled out at Y1 D335 04:41 (K$58,810; clamps recovered for K$1,200), reached Kerbin orbit about Y1 D335 04:47 and waited for the cheapest window. It made its transfer burn near Y1 D353 01:51, a 0.2 m/s correction at Y1 D353 02:02, entered the sphere of influence of Minmus near Y1 D362 01:47 and was captured near Y1 D362 04:27. It is waiting in a 32.5 km orbit for daylight at the landing place. Nothing has been set out yet.
-- **Mission 42 is done: a fourth Sat Probe 7 v2 is in a polar orbit of Minmus ([mission 42](/ksp-ai-bridge-on-lmp/careers/01/minmus-polar-satellite/)).** It rolled out at Y1 D321 00:26 (K$22,685), reached orbit by Y1 D321 00:35, made its transfer burn at Y1 D321 00:52, entered the sphere of influence of Minmus by Y1 D334 01:04 and was captured at Y1 D334 03:29. "Position satellite in a polar orbit of Minmus" was completed at Y1 D335 04:29 (+K$134,531, +11 science, +4.26 reputation) in an orbit of 482.1 by 440.7 km at an inclination of 90.5. Before it, Sat Probe 2 and Sat Probe 5 each made one small burn (8 and 10.4 m/s) and completed "Position Sat Probe 2 in an adjusted orbit of The Mun" (+K$16,400) and "Position Sat Probe 5 in an adjusted orbit of The Mun" (+K$17,051) at Y1 D321 00:16 and 00:23.
+- **Mission 43 is under way: B4J-D v4 is at Minmus with Valentina Kerman, Robal Kerman and Gwenwise Kerman; the report on what happened there follows.** Up to its arrival at Minmus: The lander, held by six launch clamps, rolled out at Y1 D335 04:41 (K$58,810; clamps recovered for K$1,200), reached Kerbin orbit about Y1 D335 04:47 and waited for the cheapest window. It made its transfer burn near Y1 D353 01:51, a 0.2 m/s correction at Y1 D353 02:02, entered the sphere of influence of Minmus near Y1 D362 01:47 and was captured near Y1 D362 04:27.- **Mission 42 is done: a fourth Sat Probe 7 v2 is in a polar orbit of Minmus ([mission 42](/ksp-ai-bridge-on-lmp/careers/01/minmus-polar-satellite/)).** It rolled out at Y1 D321 00:26 (K$22,685), reached orbit by Y1 D321 00:35, made its transfer burn at Y1 D321 00:52, entered the sphere of influence of Minmus by Y1 D334 01:04 and was captured at Y1 D334 03:29. "Position satellite in a polar orbit of Minmus" was completed at Y1 D335 04:29 (+K$134,531, +11 science, +4.26 reputation) in an orbit of 482.1 by 440.7 km at an inclination of 90.5. Before it, Sat Probe 2 and Sat Probe 5 each made one small burn (8 and 10.4 m/s) and completed "Position Sat Probe 2 in an adjusted orbit of The Mun" (+K$16,400) and "Position Sat Probe 5 in an adjusted orbit of The Mun" (+K$17,051) at Y1 D321 00:16 and 00:23.
 - **Mission 41 is done: the first spacewalk at the Mun and a flag at Farside Crater ([mission 41](/ksp-ai-bridge-on-lmp/careers/01/farside-crater-flag/)).** The pod came down on land at 3.2 m/s at Y1 D320 05:58 and was recovered at Y1 D320 05:59 (+K$1,368, +152 science from the surface sample and the EVA report at Farside Crater); the net of the flight was +K$181,322. Jack G then bought the High-Power Electrics research (300 science). The flight itself: the lander rolled out at Y1 D317 01:02 (K$56,579; six launch clamps recovered for K$1,200) at dusk, reached orbit at Y1 D317 01:20, made the transfer burn at Y1 D317 01:38 to 01:43 and was captured at the Mun at Y1 D318 04:41 (92 s). At Y1 D318 04:43 Bill Kerman made the first spacewalk in orbit of the Mun: "Explore The Mun" paid K$38,400 and K$24,960 (+1.55 and +1.53 reputation) and a first-time award paid K$15,600 (+1 science, +0.76 reputation). The lander touched down at Y1 D318 05:14, and at Y1 D318 05:15 "Plant flag on The Mun" paid +K$156,373 (+7.45 reputation) with a new flag at latitude 0.00, longitude -55.00. The crew lost contact with Kerbin on the surface: the far side of the Mun has no signal and there is no relay in Mun orbit, but control stayed full under the crew. It lifted off at Y1 D318 05:16, made its return burn at Y1 D318 05:30 and came down on land at night at Y1 D320 05:58.
 - **Another satellite contract was completed with no new launch:** the Sat Probe 7 v3 of mission 40 was turned through a plane change into a steep orbit of Minmus (493.1 by 198.3 km, inclination 70.7) and "Position satellite in a specific orbit of Minmus" paid +K$218,170 (+16 science, +6.78 reputation) at Y1 D317 00:59.
 - **The two surface science kits have paid ([the story](/ksp-ai-bridge-on-lmp/news/the-two-science-kits-have-paid/)).** The kit contract on Minmus (set out at mission 29) completed by itself at Y1 D303 05:49: +K$305,541 and +1.03 reputation. The kit contract on the Mun (set out at mission 32) completed by itself at Y1 D314 01:28: +K$158,186 and +0.82 reputation. No visit was needed. Five lines of science with no craft recovered arrived during the hour's long warps, 107.53 in all, which fit the data of the kits.
@@ -93,7 +92,7 @@ One crewed craft is in flight: B4J-D v4, with Valentina Kerman, Robal Kerman and
 - **Mission 35 is done: the first flag on Minmus ([mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/)).** B4J-D v2 landed at Greater Flats at Y1 D289 00:00, where Tangel Kerman planted the first flag on Minmus (+K$199,375), and splashed down at sea at Y1 D297 02:33. The net of the flight was +K$180,353.
 - **Earlier missions:** see [all missions](/ksp-ai-bridge-on-lmp/careers/01/).
 
-Program totals by the server's record at Y1 D363 05:24: funds K$6,188,777, science 259.2, reputation 660.0. At Y1 D320 05:58 they were funds K$5,952,378, science 270.0 and reputation 654.5.
+Program totals by the server's record at Y1 D364 00:50: funds K$6,188,777, science 259.2, reputation 660.0, unchanged since the last report: the server recorded no payment this hour.
 
 ## Decided (crew and craft safety)
 
@@ -107,7 +106,7 @@ Program totals by the server's record at Y1 D363 05:24: funds K$6,188,777, scien
 
 ## Next
 
-- Mission 43's landing at Minmus and the seismic sensor kit, which a crew sets out; after the crew is home, an old probe is to be crashed into Minmus to give the sensor its data. Both are plans, not results yet.
+- Mission 43's report from Minmus, and the crew's way home.
 - The temperature surveys near Kerbin with a Dust Drone 3 route that has been rehearsed in the simulator, and the next satellites.
 - The launch-clamp versions ("v2") of the rest of the program's craft.
 
