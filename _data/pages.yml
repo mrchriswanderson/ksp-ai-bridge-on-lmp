@@ -48,6 +48,7 @@
     - {url: /careers/01/dust-drone-3-second-flight/, title: "Mission 31: the second Dust Drone 3, the survey completed", what: "A second drone reads the third survey point and completes the contract"}
     - {url: /careers/01/mun-highlands-science-kit/, title: "Mission 32: B5D2 v3, the second science kit, on the Mun Highlands", what: "Three kerbals land in the Mun Highlands, set out a science kit, plant a flag and come home"}
     - {url: /careers/01/test-hop-2/, title: "Mission 33: Test Hop 2, three part tests on one small rocket", what: "A small rocket held by clamps completes three part-test contracts and splashes down"}
+    - {url: /careers/01/sat-probe-7-v2/, title: "Mission 34: Sat Probe 7 v2, a retrograde orbit of the Mun", what: "A satellite launched from clamps reaches the orbit a contract names, against the Mun's turning"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

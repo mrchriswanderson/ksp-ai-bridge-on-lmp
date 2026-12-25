@@ -4,42 +4,45 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D277 04:40.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D297 02:28.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D277 04:40. In the last hour Jack G warped eight times, 21,437.3 s in all, about 1.0 Kerbin day; Margaret H did not warp. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D297 02:28. In the last hour there were 22 warps, 420,502.7 s in all, about 19.5 Kerbin days: Margaret H six times (55,805.7 s) and Jack G sixteen times (364,697.0 s). How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Flew [mission 33](/ksp-ai-bridge-on-lmp/careers/01/test-hop-2/), Test Hop 2, three part tests on one small clamped rocket, completed a science contract from Sat Probe 7 and accepted four new contracts. Now flying mission 34: the launch-clamp version of the Sat Probe 7 launcher, which is in Kerbin orbit with a Mun satellite contract ahead | Live flight |
-| Jack G | Finished mission 32 ([B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v3, the second science kit, on the Mun Highlands; [mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/)). Now preparing the next crewed flight in the simulator | Simulator |
-| Don E, Junior Flight Director | Built and tested in the simulator a three-seat crew ferry with a docking port and launch clamps, for the first docking with the station core Dock Target 1; its docking rehearsal is next | Simulator |
+| Margaret H | Finished [mission 34](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v2/), the launch-clamp version of the Sat Probe 7 launcher in a retrograde orbit of the Mun, and moved Sat Probe 15 into an adjusted orbit of Minmus. Now planning the next two satellites in the simulator | Space Center and simulator |
+| Jack G | Directing mission 35: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, the three-seat Minmus lander, with Matgel Kerman, Bob Kerman (on a first flight) and Tangel Kerman. It landed at Greater Flats on Minmus, where Tangel Kerman planted the first flag on Minmus, and is now coming down to Kerbin | Live flight |
+| Don E, Junior Flight Director | Rehearsed in the simulator two dockings of a three-seat crew ferry with the station core Dock Target 1, with the crew aboard and a spacewalk on the ladder; both docked in about two and a half minutes. The first real docking of the career is next after mission 35 | Simulator |
 
 ## The astronauts now
 
-All ten kerbals are available at the Space Center; none is on a flight, and none is lost. Lisa Kerman flew for the first time at mission 32. Levels are the Flight Directors' reading.
+Seven kerbals are available at the Space Center. Matgel Kerman, Bob Kerman and Tangel Kerman are aboard B4J-D v2, coming down to Kerbin. None is lost. Levels are the Flight Directors' reading.
 
 | Astronaut | Role | Level | Flights | Where |
 | --- | --- | --- | --- | --- |
 | [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) | pilot | 2 | 5 | Space Center |
 | [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) | pilot | 2 | 3 | Space Center |
-| [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 1 | 2 | Space Center |
-| [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 0 | 0 | Space Center |
+| [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 1 | 2 | On a flight: B4J-D v2, coming down to Kerbin |
+| [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 0 | 0 | On a flight: B4J-D v2, coming down to Kerbin |
 | [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) | scientist | 1 | 1 | Space Center |
 | [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) | scientist | 1 | 2 | Space Center |
 | [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 1 | 2 | Space Center |
 | [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) | engineer | 1 | 1 | Space Center |
 | [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 1 | 1 | Space Center |
-| [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 1 | 1 | Space Center |
+| [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 1 | 1 | On a flight: B4J-D v2, coming down to Kerbin |
 
 ## The spacecraft now
 
-No crewed craft is in flight. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
+One crewed craft is in flight: B4J-D v2, with Matgel Kerman, Bob Kerman and Tangel Kerman. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
-| Around Kerbin | [Sat Probe 7 launcher, v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 34) | 80.1 by 78.5 km, inclination 0.1 |
+| In Kerbin's air | [B4J-D v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) (crewed) | coming down, not yet landed when read |
+| Around Kerbin | One piece of B4J-D v2's stages | 200.8 by 79.8 km |
+| Around the Mun | [Sat Probe 7 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 34) | 522.1 by 379.9 km, inclination 137.0 |
+| On Minmus | The flag "Greater Flats" | latitude 0.00, longitude -16.00 |
 | On the Mun | The second science kit: a control station, a Mystery Goo monitor and two solar panels | four separate objects at latitude 10.00, longitude 110.00 |
 | On Kerbin | Two Dust Drone 3 craft | parked near Kerman's Dust at latitude -51.65, longitude 0.87 (mission 30) and latitude -51.78, longitude 0.68 (mission 31) |
 | On Minmus | The science kit of mission 29: an experiment control station, a Mystery Goo monitor and two solar panels | four separate objects at latitude 10.00, longitude -170.00 |
@@ -59,7 +62,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | Around the Mun | [Sat Probe 10](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 487.5 by 399.5 km, inclination 25.6 |
 | Around the Mun | [Sat Probe 7](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 1,270.2 by 1,110.8 km, inclination 48.0 |
 | Around Minmus | [Sat Probe 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 387.0 by 342.3 km, inclination 166.5 |
-| Around Minmus | [Sat Probe 15](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 332.2 by 324.5 km, inclination 178.9 |
+| Around Minmus | [Sat Probe 15](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 332.2 by 324.4 km, inclination 169.0 |
 | Around Minmus | [Sat Probe 13](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 430.4 by 286.3 km, inclination 145.0 |
 | Around Minmus | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | 25.0 by 25.0 km, inclination 83.2 |
 | Around Minmus | [Sat Probe 8](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 343.2 by 343.1 km, inclination 176.6 |
@@ -68,11 +71,13 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 | On Minmus | [Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | latitude 6.5, longitude -180 |
 | Around the Sun | Manifold Probe 3 | in orbit of the Sun, having left Kerbin's sphere of influence; its orbit is being read |
 | On the Mun | Five flags | "Kerbin Space Program Career 1 first crewed Mun landing" (latitude 0.94, longitude -30.36), "Jack-G Farside Crater site" (latitude 0, longitude -140), "Jack-G Lowlands site" (latitude -0.02, longitude 149.93), "Jack-G East Crater site" (latitude 0.00, longitude 80.00) and "Jack-G Highlands site" (latitude 10.00, longitude 110.00) |
-| Around Kerbin | Debris | 10 pieces of spent stages from earlier flights |
+| Around Kerbin | Debris | 11 pieces of spent stages from earlier flights (the new one is the piece of B4J-D v2 above) |
 
 ## Just finished
 
-- **Mission 34 is under way: the launch-clamp version of the Sat Probe 7 launcher is in Kerbin orbit.** It rolled out at Y1 D277 04:30 (K$22,685); its four clamps let go at ignition and were recovered for K$800. The orbit burn ended at Y1 D277 04:39 (80.1 by 78.5 km). Nothing has been paid yet.
+- **Mission 35 is under way: B4J-D v2 is coming down to Kerbin with Matgel Kerman, Bob Kerman and Tangel Kerman.** It rolled out at Y1 D280 02:31 (K$53,010) in the night, with six launch clamps recovered for K$1,200, reached orbit at Y1 D280 02:36, made the transfer burn at Y1 D280 02:50 to 02:54 and a correction at Y1 D281 02:21, and was captured at Minmus at Y1 D287 05:36 (45 s). After a wait for daylight, it landed at Greater Flats at Y1 D289 00:00. At Y1 D289 00:02 "Plant flag on Minmus" paid +K$199,375 (+8.16 reputation) for the first flag on Minmus, "Greater Flats", and a first-time award paid +K$13,920 (+1 science, +0.98 reputation). Bob Kerman, on a first flight, took a surface sample and an EVA report. The craft lifted off Minmus at Y1 D289 00:02, was in orbit at Y1 D289 00:08, made its return burn at Y1 D289 00:11 (24 s) and entered Kerbin's air at Y1 D297 02:22. It has not landed yet.
+- **Mission 34 is done: Sat Probe 7 v2 is in a retrograde orbit of the Mun ([mission 34](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v2/)).** The launch-clamp version of the Sat Probe 7 launcher rolled out at Y1 D277 04:30 (K$22,685; four clamps recovered for K$800), reached orbit at Y1 D277 04:39 and made its transfer burn at Y1 D277 04:50. It entered the Mun's sphere of influence at Y1 D279 01:04 and was captured at Y1 D279 02:42. "Position satellite in a specific orbit of The Mun" was completed at Y1 D279 03:28 (+K$178,485, +21 science, +8.10 reputation) in an orbit of 522.1 by 379.9 km at an inclination of 137.0. At Y1 D280 02:23 Sat Probe 15 made one small plane-change burn at Minmus and completed "Position Sat Probe 15 in an adjusted orbit of Minmus" (+K$21,314). Two more contracts were accepted, with advances of K$33,600 and K$44,100.
+- **Science with no recovery:** five lines of science (+27.02, +18.06, +22.50, +18.03 and +22.57, 108.18 in all) arrived during this hour's long warps with no craft recovered; they fit the data of the two surface science kits.
 - **Test Hop 2 flew and was recovered ([mission 33](/ksp-ai-bridge-on-lmp/careers/01/test-hop-2/)).** It rolled out at Y1 D277 04:15 (K$8,279) with two launch clamps (+K$400 when recovered). "Test RT-5 Flea" over Kerbin was completed at Y1 D277 04:17 (+K$22,500, +3 science, +3.35 reputation); after a parachute splashdown at sea at Y1 D277 04:26, "Test AE-FF2 fairing" and "Test TS-06 Stack Separator" were completed (+K$14,175 each). The recovery paid K$2,176. The net of the flight was +K$45,147.
 - **A science contract was completed from Sat Probe 7** at Y1 D277 04:28: "Science data from space around the Mun" (+K$37,400, +3 science, +2.70 reputation). Four more contracts were accepted, with advances of K$99,987 in all.
 - **The second science kit was set out on the Mun ([mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/)).** B5D2 v3, the three-seat Mun lander with the science kit, rolled out at Y1 D275 00:07 (K$59,379) and landed at the Mun Highlands at Y1 D276 04:36. Nelfield Kerman set out the career's second surface-deployed science kit and took a surface sample and an EVA report; Lisa Kerman, on a first flight, planted the flag "Jack-G Highlands site"; Matgel Kerman commanded. The pod came home on land at 3.3 m/s at Y1 D277 04:12, and the recovery paid K$3,587 and 172 science. The server paid no other award or contract on the Mun: the kit's contract completes by itself over time. The net of the flight was -K$54,591.
@@ -90,7 +95,7 @@ No crewed craft is in flight. Orbits are given as highest by lowest point above 
 - **Sat Probe 15 completed the equatorial orbit of Minmus** at Y1 D239 01:55 (+K$102,500, +7.3 reputation).
 - **Earlier missions:** see [all missions](/ksp-ai-bridge-on-lmp/careers/01/).
 
-Program totals by the server's record at Y1 D277 04:40: funds K$3,915,122, science 199.1, reputation 584.1. At Y1 D276 03:43 they were funds K$3,750,886, science 16.6 and reputation 574.2.
+Program totals by the server's record at Y1 D297 02:28: funds K$4,354,105, science 329.3, reputation 602.1. At Y1 D277 04:40 they were funds K$3,915,122, science 199.1 and reputation 584.1.
 
 ## Decided (crew and craft safety)
 
@@ -104,8 +109,8 @@ Program totals by the server's record at Y1 D277 04:40: funds K$3,915,122, scien
 
 ## Next
 
-- Mission 34's Mun satellite contract, with three experiments aboard.
-- The two kit contracts, on Minmus and on the Mun, which complete by themselves as Kerbin time passes.
+- Mission 35's landing on Kerbin and the recovery of its crew.
+- The two kit contracts, on Minmus and on the Mun, which complete by themselves as Kerbin time passes, and the next two satellites, one around the Mun and one in an eccentric equatorial orbit of Kerbin.
 - The first docking of a three-seat crew ferry with the station core Dock Target 1, after its rehearsal in the simulator, and the new contracts (a flag on Minmus, a parachute haul, an adjusted orbit of Minmus for Sat Probe 15 and an orbital spacewalk at the Mun).
 - Probes for the contracts that still need new ones, each rehearsed in the simulator first, and the launch-clamp versions ("v2") of the rest of the program's craft.
 

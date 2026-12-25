@@ -73,6 +73,7 @@ Orbits are the latest on record, given as highest by lowest point above the surf
 | Sat Probe 5 | Mun, 284.9 by 284.8 km, inclination 90.0 | Mun polar satellite; later an adjusted Mun orbit | 94,048 and 35,855 | Margaret H |
 | Sat Probe 6 | Kerbin, 20,500.1 by 18,776.6 km, inclination 0.1 | Circular orbit of Kerbin (rolled out Y1 D110 05:28); later an adjusted orbit (Y1 D201 00:06) | 124,307 and 15,944 | Margaret H |
 | Sat Probe 7 | Mun, 1,117.4 by 1,110.8 km, inclination 47.9 | Mun orbit at 1,115 km | 163,747 | Margaret H |
+| Sat Probe 7 v2 | Mun, 522.1 by 379.9 km, inclination 137.0 (retrograde) | Position satellite in a specific orbit of The Mun (rolled out Y1 D277 04:30 for K$22,685; orbit Y1 D277 04:39; transfer burn of 43 s at Y1 D277 04:50; mid-course burn Y1 D277 05:44; captured at the Mun Y1 D279 02:42; completed Y1 D279 03:28, +21 science, +8.10 reputation) | 178,485 | Margaret H |
 | Sat Probe 8 | Minmus, 343.2 by 343.1 km, inclination 176.6 | Minmus retrograde orbit, and a science contract at Minmus | 113,006 and 45,451 | Margaret H |
 | Sat Probe 9 | Kerbin, 3,371.7 by 2,345.9 km, inclination 19.8 | Keosynchronous orbit | 139,471 | Margaret H |
 | Sat Probe 10 | Mun, 487.5 by 399.5 km, inclination 25.6 | Mun satellite, inclined orbit | 142,305 | Margaret H |
@@ -80,7 +81,7 @@ Orbits are the latest on record, given as highest by lowest point above the surf
 | Sat Probe 12 | Mun, 194.6 by 188.9 km, inclination 180.0 | Mun retrograde orbit | 89,519 | Margaret H |
 | Sat Probe 13 | Minmus, 430.4 by 286.3 km, inclination 145.0 | Synchronous orbit of Minmus (rolled out Y1 D201 03:12 for K$21,885; orbit Y1 D201 03:19; transfer burn of 46 s at Y1 D201 03:52; captured at Minmus Y1 D212 02:03; last burn Y1 D212 05:44; completed Y1 D212 05:45, +15 science, +10.04 reputation), and a reading of science from space around Minmus (Y1 D214 00:54, +3 science, +3.33 reputation) | 181,314 and 50,570 | Margaret H |
 | Sat Probe 14 | Kerbin, 3,100.5 by 2,627.7 km, inclination 2.1 | Keosynchronous orbit (rolled out Y1 D213 04:51 for K$21,885; orbit Y1 D213 04:58; burns at Y1 D213 05:20 and Y1 D214 00:51; completed Y1 D214 00:52, +8 science, +11.79 reputation) | 139,471 | Margaret H |
-| Sat Probe 15 | Minmus, 332.2 by 324.5 km, inclination 178.9 | Position satellite in an equatorial orbit of Minmus (rolled out Y1 D229 01:15 for K$21,885; orbit Y1 D229 01:21; transfer burn of 46 s at Y1 D229 01:48; captured at Minmus Y1 D238 03:13; plane trim Y1 D239 01:55; completed Y1 D239 01:55, +7.3 reputation, no science) | 102,500 | Margaret H |
+| Sat Probe 15 | Minmus, 332.2 by 324.4 km, inclination 169.0 | Position satellite in an equatorial orbit of Minmus; later "Position Sat Probe 15 in an adjusted orbit of Minmus" (a 9 s plane-change burn at Y1 D280 02:23, paid +K$21,314 and +0.80 reputation, no science; the inclination was 178.9 before) (rolled out Y1 D229 01:15 for K$21,885; orbit Y1 D229 01:21; transfer burn of 46 s at Y1 D229 01:48; captured at Minmus Y1 D238 03:13; plane trim Y1 D239 01:55; completed Y1 D239 01:55, +7.3 reputation, no science) | 102,500 and 21,314 | Margaret H |
 | Sat Probe 16 | Minmus, 387.0 by 342.3 km, inclination 166.5 | Position satellite in synchronous orbit of Minmus (rolled out Y1 D239 02:53 for K$21,885; orbit Y1 D239 03:00; transfer burn Y1 D240 05:44, re-planned after the shared clock moved past the first plan; correction Y1 D242 02:44; captured at Minmus Y1 D248 01:04; last burn Y1 D248 05:06; completed Y1 D248 05:06, +7.43 reputation, no science) | 112,750 | Margaret H |
 
 The rewards of Sat Probes 1, 2, 4, 5, 6, 7, 8, 9, 10 and 12 are rounded from the logged amounts; the exact decimals are not recorded here. Orbit figures can lag a recent burn.
@@ -104,7 +105,7 @@ All sixteen probes stay in orbit and are parked: seven around Kerbin (Sat Probes
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
 | v1 | Y1 D105 onward | The standard satellite: 38 parts; variants with a thermometer in place of the goo | 16 live |
-| Sat Probe 7 v2 | Y1 D251 | The flown Sat Probe 7 with four launch clamps added and nothing else changed: 43 parts. Built and tested in the simulator by Junior Flight Director Don E: a climb to orbit | 0 live |
+| Sat Probe 7 v2 | Y1 D251 | The flown Sat Probe 7 with four launch clamps added and nothing else changed: 43 parts. Built and tested in the simulator by Junior Flight Director Don E: a climb to orbit. Flown live once, at [Mission 34](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v2/): 43 parts, four launch clamps, a retrograde orbit of the Mun of 522.1 by 379.9 km at inclination 137.0 | 1 live |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-sat-probe-7-v2-pad-simulator.png" alt="Sat Probe 7 v2 held on the launch pad by red-topped lattice clamp towers">
