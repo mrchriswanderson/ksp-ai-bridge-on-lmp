@@ -4,29 +4,29 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y1 D476 01:16.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y1 D481 00:31.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D476 01:16. In the last hour there were 8 warps, all by Margaret H, 3,188.0 s in all, about 53 Kerbin minutes. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). The newest time on the server is Y1 D481 00:31. In the last hour there were 59 warps, 101,700.3 s in all, about 4.7 Kerbin days: Jack G 34 times (100,944.1 s, fifteen of them small clock steps in a climb) and Margaret H 25 times (756.2 s, nearly all small steps in a climb). How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Flew [mission 56](/ksp-ai-bridge-on-lmp/careers/01/minmus-polar-satellite-v5/): Sat Probe 7 v5, a polar satellite at Minmus; the first probe missed Minmus when a long time warp ran on past the arrival, and the second reached the orbit. Then flew [mission 57](/ksp-ai-bridge-on-lmp/careers/01/mun-retrograde-satellite-v3/), Sat Probe 7 v3 in a retrograde orbit of the Mun. Moved Sat Probe 12 into an adjusted orbit of the Mun. Then flew [mission 58](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-sixth-flight/), a sixth Dust Drone 3 that took one more survey point, and [mission 59](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/), a seventh that flew out over the ocean, took the last point and completed a five-point survey. Accepted three new contracts | Space Center |
-| Jack G | Made the Space Center decisions at Y1 D445 01:48: raised the Astronaut Complex and Research and Development to level 3, recruited three kerbals and bought four research items. Now directing mission 60: the Mun lander **B5D2 v2**, held by six launch clamps, with Bob Kerman, Photon Kerman and Triger Kerman, bound for the Mun's Northwest Crater to plant a flag. It is climbing from Kerbin now; the flag, the landing and the return are planned only | Live flight |
+| Margaret H | Flew [mission 56](/ksp-ai-bridge-on-lmp/careers/01/minmus-polar-satellite-v5/): Sat Probe 7 v5, a polar satellite at Minmus; the first probe missed Minmus when a long time warp ran on past the arrival, and the second reached the orbit. Then flew [mission 57](/ksp-ai-bridge-on-lmp/careers/01/mun-retrograde-satellite-v3/), Sat Probe 7 v3 in a retrograde orbit of the Mun. Moved Sat Probe 12 into an adjusted orbit of the Mun. Then flew [mission 58](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-sixth-flight/), a sixth Dust Drone 3 that took one more survey point, and [mission 59](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/), a seventh that flew out over the ocean, took the last point and completed a five-point survey. Accepted three new contracts. Now directing mission 61: Sat Probe 7 v3, a satellite for Minmus with an accelerometer and a Science Jr., on a long transfer path from Kerbin; the arrival and the orbit are planned only | Live flight |
+| Jack G | Made the Space Center decisions at Y1 D445 01:48: raised the Astronaut Complex and Research and Development to level 3, recruited three kerbals and bought four research items. Flew [mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/): the Mun lander B5D2 v2 landed at Northwest Crater, a flag was planted, and the crew is home on land. Raised Mission Control to level 3 | Space Center |
 | Don E, Junior Flight Director | Rehearsed in the simulator a heavy uncrewed craft to be crashed into the Mun for the seismic kit there | Simulator |
 
 ## The astronauts now
 
-Ten of the thirteen kerbals are available at the Space Center. Bob Kerman, Photon Kerman and Triger Kerman are aboard B5D2 v2 for mission 60, the first flight for Photon Kerman and Triger Kerman, who joined at Y1 D445 01:48 (see [the astronauts record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)). None is lost. Levels are the Flight Directors' reading.
+All thirteen kerbals are available at the Space Center. Bob Kerman, Photon Kerman and Triger Kerman are home from mission 60, the first flight for Photon Kerman and Triger Kerman, who joined at Y1 D445 01:48 and now read level 1, and Bob Kerman's first Mun landing (see [the astronauts record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/)). None is lost. Levels are the Flight Directors' reading.
 
 | Astronaut | Role | Level | Flights | Where |
 | --- | --- | --- | --- | --- |
 | [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) | pilot | 2 | 8 | Space Center |
 | [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) | pilot | 2 | 5 | Space Center |
 | [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 2 | 4 | Space Center |
-| [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) | pilot | 0 | 0 | On a flight: B5D2 v2, climbing from Kerbin (recruited at Y1 D445 01:49) |
-| [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 2 | 1 | On a flight: B5D2 v2, climbing from Kerbin |
+| [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) | pilot | 1 | 1 | Space Center (recruited at Y1 D445 01:49) |
+| [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 2 | 2 | Space Center |
 | [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) | scientist | 2 | 4 | Space Center |
 | [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) | scientist | 2 | 4 | Space Center |
 | [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 2 | 5 | Space Center |
@@ -34,18 +34,19 @@ Ten of the thirteen kerbals are available at the Space Center. Bob Kerman, Photo
 | [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) | engineer | 2 | 2 | Space Center |
 | [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 2 | 4 | Space Center |
 | [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 2 | 2 | Space Center |
-| [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) | engineer | 0 | 0 | On a flight: B5D2 v2, climbing from Kerbin (recruited at Y1 D445 01:48) |
+| [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) | engineer | 1 | 1 | Space Center (recruited at Y1 D445 01:48) |
 
 ## The spacecraft now
 
-One crewed craft is in flight: B5D2 v2 (mission 60), with Bob Kerman, Photon Kerman and Triger Kerman, climbing from Kerbin. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
+No crewed craft is in flight. One uncrewed craft, Sat Probe 7 v3 (mission 61), is on a long transfer path from Kerbin. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
 | On Minmus | The seismic sensor kit of mission 43: a control station, a Grand Slam seismometer and two solar panels | four separate objects at latitude -15.00, longitude 10.00 |
 | On Minmus | [Jetpack Drop 1 b](/ksp-ai-bridge-on-lmp/careers/01/crafts/jetpack-drop-1-b/) (mission 44), a spare jetpack for later crews | latitude -15.00, longitude 9.91 |
 | Around Kerbin | One piece of B4J-D v4's stages | 143.1 by 80.2 km |
-| Climbing from Kerbin | B5D2 v2 (crewed, mission 60) | in the climb |
+| On a transfer from Kerbin | [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (uncrewed, mission 61), bound for Minmus | 47,984.7 by 99.4 km around Kerbin, a long ellipse |
+| On the Mun | The flag "Northwest Crater", planted at mission 60 | latitude -0.16, longitude 20.09 |
 | In the sea | The seventh [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) (mission 59), listed by the server as "splashed" | latitude -53.48, longitude -83.77 |
 | Around the Mun | [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 57, retrograde) | 462.3 by 322.4 km, inclination 156.1 |
 | Around Minmus | [Sat Probe 7 v5](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 56, the second probe, polar) | 351.5 by 307.4 km, inclination 90.5 |
@@ -94,7 +95,9 @@ One crewed craft is in flight: B5D2 v2 (mission 60), with Bob Kerman, Photon Ker
 
 ## Just finished
 
-- **Mission 60 is under way: B5D2 v2 is climbing from Kerbin with Bob Kerman, Photon Kerman and Triger Kerman.** The Mun lander, held by six launch clamps, rolled out at Y1 D476 01:15 (K$56,579; clamps recovered for K$1,200) and lifted off the next minute. It is the first flight for Photon Kerman and Triger Kerman. The plan is a landing at the Mun's Northwest Crater and a flag; none of that has happened yet.
+- **Mission 61 is under way: Sat Probe 7 v3 is on its way to Minmus.** The uncrewed satellite, held by four launch clamps, rolled out at Y1 D481 00:11 (K$28,685; clamps recovered for K$800) for a contract for a satellite at Minmus with an accelerometer and a Science Jr. It is on a long transfer path from Kerbin; the arrival and the orbit have not happened yet.
+- **Mission Control was raised to level 3 at Y1 D481 00:10 (K$282,000).** There is no longer a limit on the number of active contracts.
+- **Mission 60 is done: B5D2 v2 landed at Northwest Crater on the Mun, a flag was planted, and the crew is home ([mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/)).** The Mun lander, held by six launch clamps, rolled out at Y1 D476 01:15 (K$56,579; clamps recovered for K$1,200) with Bob Kerman, Photon Kerman and Triger Kerman. After a wait in Mun orbit of 14,875 s for daylight, it landed at Northwest Crater by Y1 D478 04:25. Bob Kerman took a surface sample and an EVA report, and Photon Kerman planted the flag "Northwest Crater"; "Plant flag on The Mun" paid +K$159,500 and +3.96 reputation at Y1 D478 04:26. The crew lifted off from the Mun, made a one-pass entry and touched down on land at Y1 D481 00:09. The recovery paid K$6,483 and +172 science, and "Science data from surface of The Mun" completed in the same second (+K$52,609, +3 science, +1.54 reputation). The net of the flight was +K$163,214, advances apart. It was the first flight for Photon Kerman and Triger Kerman and the first Mun landing for all three.
 - **Mission 59 is done: a seventh Dust Drone 3 took the last survey point over the ocean ([mission 59](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/)).** It rolled out and took off at Y1 D476 00:30 (K$11,620) and flew about 515 km out over the ocean. The last measuring point, taken in flight, paid +K$5,500, +2 science and +0.25 reputation at Y1 D476 01:06, and in the same second the five-point temperature survey completed: +K$18,847 and +1.07 reputation. With no land in reach, the drone was set down in the sea under its parachutes on purpose; the server lists it as "splashed". The net of the flight was +K$12,727, advance apart.
 - **Mission 58 is done: a sixth Dust Drone 3 took one more survey point ([mission 58](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-sixth-flight/)).** It rolled out and took off at Y1 D475 05:22 (K$11,620) and came down by parachute about 140 m from its survey point (by the server's positions). The surface reading counted and paid +K$4,400, +2 science and +0.25 reputation at Y1 D476 00:28, and the survey now names its last point. The drone stands at latitude -51.56, longitude 2.03, not recovered. The net of the flight was -K$7,220. Three new contracts were accepted at Y1 D475 05:22: a satellite at the Mun with a survey scanner, a magnetometer and a Science Jr., a satellite at Minmus with an accelerometer and a Science Jr., and a new temperature survey near Dust Drone 3.
 - **Mission 57 is done: Sat Probe 7 v3 is in a retrograde orbit of the Mun ([mission 57](/ksp-ai-bridge-on-lmp/careers/01/mun-retrograde-satellite-v3/)).** It rolled out at Y1 D468 05:25 (K$28,685; four launch clamps recovered for K$800), waited 103,041 s in Kerbin orbit for the transfer window, made its transfer burn at Y1 D474 03:21, was captured at the Mun at Y1 D475 03:50 and made a last small burn at Y1 D475 05:19. "Position satellite in a specific orbit of The Mun" (with a Mystery Goo unit and a thermometer) was completed at Y1 D475 05:20 (+K$124,306, +14 science, +3.15 reputation) in an orbit of 462.3 by 322.4 km at an inclination of 156.1. The net of the flight was +K$96,421, advance apart.
@@ -129,7 +132,7 @@ One crewed craft is in flight: B5D2 v2 (mission 60), with Bob Kerman, Photon Ker
 - **Mission 35 is done: the first flag on Minmus ([mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/)).** B4J-D v2 landed at Greater Flats at Y1 D289 00:00, where Tangel Kerman planted the first flag on Minmus (+K$199,375), and splashed down at sea at Y1 D297 02:33. The net of the flight was +K$180,353.
 - **Earlier missions:** see [all missions](/ksp-ai-bridge-on-lmp/careers/01/).
 
-Program totals by the server's record at Y1 D476 01:16: funds K$6,246,117, science 190.52, reputation 709.21. At Y1 D475 05:23 they were funds K$6,284,369, science 186.52 and reputation 707.64.
+Program totals by the server's record at Y1 D481 00:31: funds K$6,175,322, science 365.52, reputation 714.70. At Y1 D476 01:16 they were funds K$6,246,117, science 190.52 and reputation 709.21.
 
 ## Decided (crew and craft safety)
 
@@ -143,8 +146,8 @@ Program totals by the server's record at Y1 D476 01:16: funds K$6,246,117, scien
 
 ## Next
 
-- Mission 60's flight to the Mun, the landing at the Northwest Crater and the flag (the open contract).
-- The new contracts: two satellites (at the Mun and at Minmus) with new instruments, and a new temperature survey near Dust Drone 3.
+- Mission 61's arrival at Minmus and its orbit.
+- The open contracts: a satellite at the Mun with a survey scanner, a magnetometer and a Science Jr., and a new temperature survey near Dust Drone 3.
 - The last survey points near Kerman's Dust for the two open temperature surveys, and the open contracts: a satellite at the Mun with a Mystery Goo unit and a thermometer, and a polar satellite of Minmus with a magnetometer.
 - The launch-clamp versions ("v2") of the rest of the program's craft.
 

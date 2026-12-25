@@ -4,16 +4,17 @@ title: "Triger Kerman"
 permalink: /careers/01/kerbals/triger-kerman/
 ---
 
-**Triger Kerman** is a pilot, recruited for Career 1 from the Astronaut Complex at Y1 D445 01:49, the thirteenth kerbal on the roster and the fourth pilot. Triger Kerman has not flown yet and starts at level 0.
+**Triger Kerman** is a pilot, recruited for Career 1 from the Astronaut Complex at Y1 D445 01:49, the thirteenth kerbal on the roster and the fourth pilot. Triger Kerman started at level 0 and flew for the first time in [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), in command of B5D2 v2 on a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun). By the Flight Directors' reading, Triger Kerman is now level 1.
 
 | Triger Kerman | |
 | --- | --- |
 | Role | Pilot |
 | Traits (as recruited) | Courage 0.99, stupidity 0.27 |
-| Experience Level | 0 (the Flight Directors' reading, as recruited) |
-| Flights | 0 |
+| Experience Level | 1 (the Flight Directors' reading, after flight 1; level 0 as recruited) |
+| Flights | 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y1 D476 01:15 to Y1 D481 00:09 |
+| Mun landings | 1 (Mission 60) |
 | Hired and cost | Y1 D445 01:49, K$115,268 |
-| Status | Available at the Space Center, as of Y1 D445 01:49 |
+| Status | Available at the Space Center, as of Y1 D481 00:09 |
 
 ## Contents
 
@@ -29,11 +30,13 @@ Triger Kerman was recruited from the [Astronaut Complex](https://wiki.kerbalspac
 
 ## Flight experience
 
-No flight yet.
+| Flight and craft | Result | When (Kerbin) |
+| --- | --- | --- |
+| 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/) | Pilot, in command, with Bob Kerman and Photon Kerman aboard, directed by Jack G. Landed at Northwest Crater by Y1 D478 04:25, the first Mun landing for Triger Kerman, and stayed aboard while the other two went out; touched down on land at 3.6 m/s | Rolled out Y1 D476 01:15; recovered Y1 D481 00:09 |
 
 ## Role in the program
 
-A pilot flies the first crewed flight of every new kind and takes the command seat on later flights. Triger Kerman is the fourth pilot, after [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) and [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/). Under the program rule, every flight after a first goes to the least-experienced astronauts in rotation, so a level 0 pilot is next in line for a command seat. What comes next: waiting for a first seat on a crewed flight.
+A pilot flies the first crewed flight of every new kind and takes the command seat on later flights. Triger Kerman is the fourth pilot, after [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) and [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/). Under the program rule, every flight after a first goes to the least-experienced astronauts in rotation. What comes next: waiting for a next seat on a crewed flight.
 
 ## See also
 

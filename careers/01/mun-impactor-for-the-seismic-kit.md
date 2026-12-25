@@ -20,7 +20,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 Fly a heavy craft into the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) on purpose, so that the seismometer set out at Midland Craters at Mission 48, the Mun's first seismic kit, can record the shock and complete its contract, "Gather Surface Deployed Seismic Sensor science from the surface of The Mun". The advance of K$75,000 had been paid at Y1 D385. Like the kit at Minmus in [Mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/), this kit records only the shock of an impact, and nothing had hit the Mun near it.
 
-Two things were fixed in advance. The craft had to be heavy, because simulator tests with lighter and heavier craft had shown that mass and speed count and distance does not. And the impact had to be at least 20 km from every object the program has left on the Mun: the two kits, the flags, the B5D2 descent stages and the B5D2-U of Mission 26 at Northwest Crater.
+Two things were fixed in advance. The craft had to be heavy, because simulator tests with lighter and heavier craft had shown that mass and speed count and distance does not. And the impact had to be at least 20 km from every object the program has left on the Mun: the two kits, the flags and the earlier landing sites.
 
 ## The vehicle, and why it was chosen
 
@@ -117,7 +117,7 @@ Junior Flight Director Don E flew the same profile first in the simulator, from 
 | Transfer burn | node 857.6 m/s, flown 898.9 m/s | node 857.3 m/s, flown 897.8 m/s |
 | Correction | 2.19 m/s planned, 2.18 flown | 1.21 m/s planned, 1.2 flown |
 | Impact speed | 844 m/s with 19.76 t | 854 m/s with about 19.47 t |
-| Impact point | latitude -0.09, longitude 4.33, about 55 km from B5D2-U at Northwest Crater | latitude 0.01, longitude 48.24, about 45 km from the Midland Craters kit |
+| Impact point | latitude -0.09, longitude 4.33, about 55 km from the earlier landing site at Northwest Crater | latitude 0.01, longitude 48.24, about 45 km from the Midland Craters kit |
 
 - **The correction is not the impact point.** The correction tool aims at a point where a low orbit from the periapsis would pass. With a periapsis 100 km below the surface the craft hits the ground on the approach, long before that point, so the impact point is read from the warp's own ground check 30 s before the hit.
 - **Hibernation.** The craft has no solar panel. In the simulator the battery fell from 338 to 18 units during a node wait of 3,088 s and to 14 at the impact, so the probe core was set to hibernate during warps before any long warp or node wait, and the warp checks that stop at 5 % charge were turned off for the rest.
