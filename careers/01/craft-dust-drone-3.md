@@ -4,7 +4,7 @@ title: "Dust Drone 3"
 permalink: /careers/01/crafts/dust-drone-3/
 ---
 
-**Dust Drone 3** is a 20-part uncrewed jet airplane of 5.95 metric tons, built to fly a thermometer 843 km to the grasslands near Kerman's Dust, and the first aircraft of the career. Designed and directed by Flight Director Margaret H in a live flight on Y1 D274, it took off from the runway at night, cruised at 6,000 m and 250 m/s, landed under three parachutes beside the survey sites and was paid for two of the three survey points of the contract "Conduct temperature surveys of Kerbin near Kerman's Dust". A second drone of the same design flew in Mission 31 on Y1 D274 and Y1 D275, landed beside the third survey point and completed the contract. A third drone of the same design flew in Mission 45 on Y1 D385, took a temperature reading in flight and one on the ground for two further survey contracts, and landed at a second area. A fourth drone of the same design flew in Mission 53 on Y1 D420, took off at night, flew about 850 km, landed by parachute 0.40 km from a survey point and took a surface reading for one more point. A fifth drone of the same design flew in Mission 54 on Y1 D420, took off at night, flew over three survey zones, took a temperature reading at each for three measuring points in one flight and landed by parachute on grassland. A sixth drone of the same design flew in Mission 58 on Y1 D475, took off from the runway, landed by parachute about 140 m from a survey point and took a surface reading for one more point. A seventh drone of the same design flew in Mission 59 on Y1 D476, flew about 515 km out over the ocean, took the last reading of a survey, completing it, and was set down in the sea under its parachutes. An eighth drone of the same design flew in Mission 62 on Y1 D488, took off from the runway for the survey's one open point, came down by parachute about 1.1 km from it (by the server's positions) and missed; it was paid nothing. A ninth drone of the same design flew in Mission 65 on Y1 D508, took off from the runway at night and, with the descent and the parachute release run in one prepared sequence, came down by parachute about 295 m from the survey's last open point (by the server's positions); the reading counted and the survey was completed. A tenth drone of the same design flew in Mission 68 on Y1 D511, took off from the runway in daylight and came down by parachute about 217 m from Area CCH2 Alpha (by the server's positions), the first point of a new temperature survey near the area of the earlier drones, and took a surface reading for it. An eleventh drone of the same design flew in Mission 69 on Y1 D511, took off in daylight and came down by parachute about 156 m from Area CCH2 Beta, the survey's second point, and took a surface reading for it. The design has flown eleven times. None of the drones was recovered: ten stand landed on Kerbin, one of them on its back, and one came down in the sea.
+**Dust Drone 3** is a 20-part uncrewed jet airplane of 5.95 metric tons, built to fly a thermometer 843 km to the grasslands near Kerman's Dust, and the first aircraft of the career. Designed and directed by Flight Director Margaret H in a live flight on Y1 D274, it took off from the runway at night, cruised at 6,000 m and 250 m/s, landed under three parachutes beside the survey sites and was paid for two of the three survey points of the contract "Conduct temperature surveys of Kerbin near Kerman's Dust". A second drone of the same design flew in Mission 31 on Y1 D274 and Y1 D275, landed beside the third survey point and completed the contract. A third drone of the same design flew in Mission 45 on Y1 D385, took a temperature reading in flight and one on the ground for two further survey contracts, and landed at a second area. A fourth drone of the same design flew in Mission 53 on Y1 D420, took off at night, flew about 850 km, landed by parachute 0.40 km from a survey point and took a surface reading for one more point. A fifth drone of the same design flew in Mission 54 on Y1 D420, took off at night, flew over three survey zones, took a temperature reading at each for three measuring points in one flight and landed by parachute on grassland. A sixth drone of the same design flew in Mission 58 on Y2 D49, took off from the runway, landed by parachute about 140 m from a survey point and took a surface reading for one more point. A seventh drone of the same design flew in Mission 59 on Y2 D50, flew about 515 km out over the ocean, took the last reading of a survey, completing it, and was set down in the sea under its parachutes. An eighth drone of the same design flew in Mission 62 on Y2 D62, took off from the runway for the survey's one open point, came down by parachute about 1.1 km from it (by the server's positions) and missed; it was paid nothing. A ninth drone of the same design flew in Mission 65 on Y2 D82, took off from the runway at night and, with the descent and the parachute release run in one prepared sequence, came down by parachute about 295 m from the survey's last open point (by the server's positions); the reading counted and the survey was completed. A tenth drone of the same design flew in Mission 68 on Y2 D85, took off from the runway in daylight and came down by parachute about 217 m from Area CCH2 Alpha (by the server's positions), the first point of a new temperature survey near the area of the earlier drones, and took a surface reading for it. An eleventh drone of the same design flew in Mission 69 on Y2 D85, took off in daylight and came down by parachute about 156 m from Area CCH2 Beta, the survey's second point, and took a surface reading for it. The design has flown eleven times. None of the drones was recovered: ten stand landed on Kerbin, one of them on its back, and one came down in the sea.
 
 | Dust Drone 3 | |
 | --- | --- |
@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/dust-drone-3/
 | Crew | None |
 | Launch site | Runway of the Kerbal Space Center |
 | Built in | Space Plane Hangar |
-| Launch history | 11 live flights (rolled out Y1 D274 03:48, Y1 D274 04:58, Y1 D385 04:22, Y1 D420 02:08, Y1 D420 03:15, Y1 D475 05:22, Y1 D476 00:30, Y1 D488 05:57, Y1 D508 03:21, Y1 D511 05:01 and Y1 D511 05:51), several tries in the simulator |
+| Launch history | 11 live flights (rolled out Y1 D274 03:48, Y1 D274 04:58, Y1 D385 04:22, Y1 D420 02:08, Y1 D420 03:15, Y2 D49 05:22, Y2 D50 00:30, Y2 D62 05:57, Y2 D82 03:21, Y2 D85 05:01 and Y2 D85 05:51), several tries in the simulator |
 | Outcome | Ten parachute landings on land and one in the sea; the first contract completed after two flights, +K$58,264 net for the first two flights; the third flight was paid for two survey points, -K$1,720 net; the fourth was paid for one survey point, -K$7,220 net; the fifth was paid for three survey points, +K$4,880 net; the sixth was paid for one survey point, -K$7,220 net; the seventh was paid for the last point of a survey and for the survey's completion, +K$12,726.98 net; the eighth missed its point and was paid nothing, -K$11,620 net; the ninth was paid for the survey's last point and for the survey's completion, +K$4,021.30 net not counting the survey's advance; the tenth was paid for one point of a new survey, -K$7,220 net; the eleventh was paid for a second point of it, -K$7,220 net; none recovered |
 | Flown in | [Mission 30: Dust Drone 3, the first survey by aircraft](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3/), [Mission 31: the second Dust Drone 3, the survey completed](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/), [Mission 45: Dust Drone 3 again, two more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-third-flight/), [Mission 53: Dust Drone 3 again, one more survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fourth-flight/), [Mission 54: Dust Drone 3 again, three more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fifth-flight/), [Mission 58: Dust Drone 3 again, one more survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-sixth-flight/), [Mission 59: Dust Drone 3 over the ocean, the last survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/), [Mission 62: Dust Drone 3 misses the last survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-eighth-flight/), [Mission 65: Dust Drone 3 reaches the last survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-ninth-flight/), [Mission 68: Dust Drone 3 takes a point of a new survey](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-tenth-flight/) and [Mission 69: Dust Drone 3 takes a second point of the new survey](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-eleventh-flight/) |
 
@@ -130,63 +130,63 @@ A fifth Dust Drone 3 of the same design, with no change, was rolled out on the r
 
 ### Live flight, Mission 58
 
-A sixth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y1 D475 05:22, with its engine thrust limited to 60 percent before the take-off. It cruised at 6,000 m and 250 m/s on heading 136, with five warps of 1,976.5 s in all under physics warp, and began its descent 68 km from the aim, a flat patch beside the survey point. The parachutes opened at about 80 m/s, and the drone came down upright at 6.9 m/s about 140 m from the point (by the server's positions), with all 20 parts intact and 108.5 units of fuel left. A surface reading was paid, and the survey named its last point.
+A sixth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y2 D49 05:22, with its engine thrust limited to 60 percent before the take-off. It cruised at 6,000 m and 250 m/s on heading 136, with five warps of 1,976.5 s in all under physics warp, and began its descent 68 km from the aim, a flat patch beside the survey point. The parachutes opened at about 80 m/s, and the drone came down upright at 6.9 m/s about 140 m from the point (by the server's positions), with all 20 parts intact and 108.5 units of fuel left. A surface reading was paid, and the survey named its last point.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the sixth craft out on the runway | -K$11,620 | Y1 D475 05:22 |
-| Contract payment, surface reading | +K$4,400 | Y1 D476 00:28 |
+| Rolling the sixth craft out on the runway | -K$11,620 | Y2 D49 05:22 |
+| Contract payment, surface reading | +K$4,400 | Y2 D50 00:28 |
 | **Net of Mission 58** | **-K$7,220** | |
 
 ### Live flight, Mission 59
 
-A seventh Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y1 D476 00:30, with its engine thrust limited to 60 percent before the take-off. It flew about 515 km out over the ocean to Zone W3-10, with three warps of 1,211.5 s in all, and took the last reading of a five-point temperature survey in flight, which was paid at Y1 D476 01:06; in the same second the whole survey completed. With no land in reach, the drone was set down in the sea on purpose: the parachutes opened at 87 m/s and it touched the water at 6.5 m/s with 172.8 units of fuel left. The server lists it as "splashed"; the Flight Director's file does not record whether it stayed whole.
+A seventh Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y2 D50 00:30, with its engine thrust limited to 60 percent before the take-off. It flew about 515 km out over the ocean to Zone W3-10, with three warps of 1,211.5 s in all, and took the last reading of a five-point temperature survey in flight, which was paid at Y2 D50 01:06; in the same second the whole survey completed. With no land in reach, the drone was set down in the sea on purpose: the parachutes opened at 87 m/s and it touched the water at 6.5 m/s with 172.8 units of fuel left. The server lists it as "splashed"; the Flight Director's file does not record whether it stayed whole.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the seventh craft out on the runway | -K$11,620 | Y1 D476 00:30 |
-| Contract payment, last measuring point | +K$5,500 | Y1 D476 01:06 |
-| Survey completion | +K$18,846.98 | Y1 D476 01:06 |
+| Rolling the seventh craft out on the runway | -K$11,620 | Y2 D50 00:30 |
+| Contract payment, last measuring point | +K$5,500 | Y2 D50 01:06 |
+| Survey completion | +K$18,846.98 | Y2 D50 01:06 |
 | **Net of Mission 59, not counting the survey's earlier advance** | **+K$12,726.98** | |
 
 ### Live flight, Mission 62
 
-An eighth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y1 D488 05:57, with its engine thrust limited to 60 percent before the take-off, for the survey's one open point, Area FJ-T Delta. It cruised at 6,000 m and 250 m/s with four warps of 1,846.8 s in all under physics warp, then came down to 1,100 m at 80 m/s with the gear down and the thrust limit at 28 percent. The Flight Director's file says the parachutes were released too late, so the drone came down 977 m from the point at the first touchdown, too far for the reading to count; it landed upright at 6.9 m/s with 106.7 units of fuel left. A try to move it toward the point on its wheels failed: on a 13 degree slope it rolled over, and the Flight Director reports it lies upside down, whole. The server lists it as "landed", with all 20 parts, about 1.1 km from the point (by the server's positions). Nothing was paid, and the point is still open.
+An eighth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y2 D62 05:57, with its engine thrust limited to 60 percent before the take-off, for the survey's one open point, Area FJ-T Delta. It cruised at 6,000 m and 250 m/s with four warps of 1,846.8 s in all under physics warp, then came down to 1,100 m at 80 m/s with the gear down and the thrust limit at 28 percent. The Flight Director's file says the parachutes were released too late, so the drone came down 977 m from the point at the first touchdown, too far for the reading to count; it landed upright at 6.9 m/s with 106.7 units of fuel left. A try to move it toward the point on its wheels failed: on a 13 degree slope it rolled over, and the Flight Director reports it lies upside down, whole. The server lists it as "landed", with all 20 parts, about 1.1 km from the point (by the server's positions). Nothing was paid, and the point is still open.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the eighth craft out on the runway | -K$11,620 | Y1 D488 05:57 |
+| Rolling the eighth craft out on the runway | -K$11,620 | Y2 D62 05:57 |
 | **Net of Mission 62, no payment** | **-K$11,620** | |
 
 ### Live flight, Mission 65
 
-A ninth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y1 D508 03:21 at night, with its engine thrust limited to 60 percent before the take-off, for the survey's last open point, Area FJ-T Delta, after the miss of Mission 62. It cruised at 6,000 m and 250 m/s on heading 143 with four warps of 1,832.3 s in all under physics warp. This time the descent to 1,100 m at 80 m/s and the parachute release ran in one prepared sequence. The drone came down upright, with all 20 parts, at latitude -51.90383 and longitude 2.32564, about 295 m from the point by the server's positions. The Flight Director's file gives a touchdown of about 4.2 m/s with 106.8 units of fuel left. The reading counted, and in the same second the whole four-point temperature survey completed.
+A ninth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y2 D82 03:21 at night, with its engine thrust limited to 60 percent before the take-off, for the survey's last open point, Area FJ-T Delta, after the miss of Mission 62. It cruised at 6,000 m and 250 m/s on heading 143 with four warps of 1,832.3 s in all under physics warp. This time the descent to 1,100 m at 80 m/s and the parachute release ran in one prepared sequence. The drone came down upright, with all 20 parts, at latitude -51.90383 and longitude 2.32564, about 295 m from the point by the server's positions. The Flight Director's file gives a touchdown of about 4.2 m/s with 106.8 units of fuel left. The reading counted, and in the same second the whole four-point temperature survey completed.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the ninth craft out on the runway | -K$11,620 | Y1 D508 03:21 |
-| Contract payment, surface reading | +K$4,400 | Y1 D508 04:29 |
-| Survey completion | +K$11,241.30 | Y1 D508 04:29 |
+| Rolling the ninth craft out on the runway | -K$11,620 | Y2 D82 03:21 |
+| Contract payment, surface reading | +K$4,400 | Y2 D82 04:29 |
+| Survey completion | +K$11,241.30 | Y2 D82 04:29 |
 | **Net of Mission 65, not counting the survey's earlier advance** | **+K$4,021.30** | |
 
 ### Live flight, Mission 68
 
-A tenth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y1 D511 05:01 in daylight, with its engine thrust limited to 60 percent before the take-off, for a point of a new temperature survey near the area of the earlier drones, Area CCH2 Alpha. It cruised at 6,000 m and 250 m/s with three warps of 1,111.7 s in all under physics warp, and the descent and the parachute release ran in one prepared sequence. The drone came down upright, with all 20 parts, about 217 m from the point by the server's positions. The Flight Director's file gives a touchdown of 4.3 m/s. The reading was paid, and the survey kept two more points open.
+A tenth Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y2 D85 05:01 in daylight, with its engine thrust limited to 60 percent before the take-off, for a point of a new temperature survey near the area of the earlier drones, Area CCH2 Alpha. It cruised at 6,000 m and 250 m/s with three warps of 1,111.7 s in all under physics warp, and the descent and the parachute release ran in one prepared sequence. The drone came down upright, with all 20 parts, about 217 m from the point by the server's positions. The Flight Director's file gives a touchdown of 4.3 m/s. The reading was paid, and the survey kept two more points open.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the tenth craft out on the runway | -K$11,620 | Y1 D511 05:01 |
-| Contract payment, surface reading | +K$4,400 | Y1 D511 05:48 |
+| Rolling the tenth craft out on the runway | -K$11,620 | Y2 D85 05:01 |
+| Contract payment, surface reading | +K$4,400 | Y2 D85 05:48 |
 | **Net of Mission 68** | **-K$7,220** | |
 
 ### Live flight, Mission 69
 
-An eleventh Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y1 D511 05:51 in daylight, with its engine thrust limited to 60 percent before the take-off, for the survey's second point, Area CCH2 Beta. It cruised with three warps of 1,111.5 s in all under physics warp, with the descent and the release run in one prepared sequence as before. The drone came down upright, with all 20 parts, about 156 m from the point by the server's positions. The Flight Director's file gives a touchdown of about 3.2 m/s. The reading was paid at Y1 D512 00:37, and one point, Area CCH2 Gamma, is left.
+An eleventh Dust Drone 3 of the same design, with no change, was rolled out on the runway at Y2 D85 05:51 in daylight, with its engine thrust limited to 60 percent before the take-off, for the survey's second point, Area CCH2 Beta. It cruised with three warps of 1,111.5 s in all under physics warp, with the descent and the release run in one prepared sequence as before. The drone came down upright, with all 20 parts, about 156 m from the point by the server's positions. The Flight Director's file gives a touchdown of about 3.2 m/s. The reading was paid at Y2 D86 00:37, and one point, Area CCH2 Gamma, is left.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the eleventh craft out on the runway | -K$11,620 | Y1 D511 05:51 |
-| Contract payment, surface reading | +K$4,400 | Y1 D512 00:37 |
+| Rolling the eleventh craft out on the runway | -K$11,620 | Y2 D85 05:51 |
+| Contract payment, surface reading | +K$4,400 | Y2 D86 00:37 |
 | **Net of Mission 69** | **-K$7,220** | |
 
 ## Fate
@@ -197,7 +197,7 @@ No Dust Drone 3 was recovered. The first stands parked, whole, near Alpha Site a
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y1 D274 | First version, 20 parts, three parachutes; flown unchanged in Mission 30 (Y1 D274 03:48), Mission 31 (Y1 D274 04:58), Mission 45 (Y1 D385 04:22), Mission 53 (Y1 D420 02:08), Mission 54 (Y1 D420 03:15), Mission 58 (Y1 D475 05:22), Mission 59 (Y1 D476 00:30), Mission 62 (Y1 D488 05:57), Mission 65 (Y1 D508 03:21), Mission 68 (Y1 D511 05:01) and Mission 69 (Y1 D511 05:51) | 11 live, several tries in the simulator |
+| v1 | Y1 D274 | First version, 20 parts, three parachutes; flown unchanged in Mission 30 (Y1 D274 03:48), Mission 31 (Y1 D274 04:58), Mission 45 (Y1 D385 04:22), Mission 53 (Y1 D420 02:08), Mission 54 (Y1 D420 03:15), Mission 58 (Y2 D49 05:22), Mission 59 (Y2 D50 00:30), Mission 62 (Y2 D62 05:57), Mission 65 (Y2 D82 03:21), Mission 68 (Y2 D85 05:01) and Mission 69 (Y2 D85 05:51) | 11 live, several tries in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 

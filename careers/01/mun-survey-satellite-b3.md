@@ -9,7 +9,7 @@ permalink: /careers/01/mun-survey-satellite-b3/
 - **Flown:** yes, success: a 50-part uncrewed satellite of a new design stood on the pad between four launch clamps, which let go at ignition, reached a 100 km orbit of Kerbin, waited there for the transfer window, flew to the Mun, was captured and settled into an orbit of 442.6 by 39.3 km at an inclination of 140.9 degrees that met every limit of the contract; the satellite was not recovered and stays in orbit
 - **Craft flown:** [Sat Probe 8 B3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-8-b3/), version v1, a new design, flown here for the first time. It is not a version of Sat Probe 7, and it is not the Sat Probe 8 that already orbits Minmus (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; the craft was designed by Junior Flight Director Don E. Rolled out and lifted off at Y1 D504 03:56, the contract paid at Y1 D508 03:20
+- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; the craft was designed by Junior Flight Director Don E. Rolled out and lifted off at Y2 D78 03:56, the contract paid at Y2 D82 03:20
 - **Before this:** [Mission 63: B4J-D v2 lands at the Minmus Highlands](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/)
 - **News story:** [A new probe for the Mun survey](/ksp-ai-bridge-on-lmp/news/a-new-probe-for-the-mun-survey/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -18,7 +18,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Place a satellite in the orbit named by the contract "Position satellite in a specific orbit of The Mun". The satellite must carry a survey scanner, a magnetometer and a Science Jr. The contract fixes the two heights of the orbit (about 442.4 by 39.3 km), its tilt (141.04 degrees), where the orbit crosses the equator (322.86 degrees) and where its lowest point lies (159.13 degrees), with a tolerance on each: 3 percent on the heights, 2.7 degrees on the tilt and 10.8 degrees on the two angles. The advance of K$62,683.74 was paid when the contract was accepted, at Y1 D475 05:22, before the roll-out.
+Place a satellite in the orbit named by the contract "Position satellite in a specific orbit of The Mun". The satellite must carry a survey scanner, a magnetometer and a Science Jr. The contract fixes the two heights of the orbit (about 442.4 by 39.3 km), its tilt (141.04 degrees), where the orbit crosses the equator (322.86 degrees) and where its lowest point lies (159.13 degrees), with a tolerance on each: 3 percent on the heights, 2.7 degrees on the tilt and 10.8 degrees on the two angles. The advance of K$62,683.74 was paid when the contract was accepted, at Y2 D49 05:22, before the roll-out.
 
 ## The vehicle, and why it was chosen
 
@@ -47,13 +47,13 @@ Margaret H directed alone, one live flight.
 | Phase | What happened |
 | --- | --- |
 | Pad | 50 of 50 parts and four clamps, at night |
-| Ascent | One press of the stage key: the four clamps let go and the craft lifted off at Y1 D504 03:56, by the ascent program to a 100 km orbit of Kerbin. 1,470 m/s were left after the climb |
-| Wait | In orbit of Kerbin, a warp of 53,289.7 s for the transfer window, to Y1 D507 00:56 |
+| Ascent | One press of the stage key: the four clamps let go and the craft lifted off at Y2 D78 03:56, by the ascent program to a 100 km orbit of Kerbin. 1,470 m/s were left after the climb |
+| Wait | In orbit of Kerbin, a warp of 53,289.7 s for the transfer window, to Y2 D81 00:56 |
 | Transfer | The transfer burn of 848.9 m/s (846.2 planned) at the window |
-| Correction | A burn of 24 m/s near Y1 D507 01:12 turned the arrival toward the contract's plane |
-| Capture | The sphere of influence of the Mun was entered at Y1 D508 00:17; the capture burn, 266.1 m/s at the lowest point, made the orbit circular at Y1 D508 01:53 |
-| Raise | A burn of 109.5 m/s at Y1 D508 02:19, timed to the angle the contract names, raised the high point |
-| Last burn | A trim of 0.46 m/s (the Flight Director's figure) at Y1 D508 03:19 lifted the low point. The contract was complete at Y1 D508 03:20 |
+| Correction | A burn of 24 m/s near Y2 D81 01:12 turned the arrival toward the contract's plane |
+| Capture | The sphere of influence of the Mun was entered at Y2 D82 00:17; the capture burn, 266.1 m/s at the lowest point, made the orbit circular at Y2 D82 01:53 |
+| Raise | A burn of 109.5 m/s at Y2 D82 02:19, timed to the angle the contract names, raised the high point |
+| Last burn | A trim of 0.46 m/s (the Flight Director's figure) at Y2 D82 03:19 lifted the low point. The contract was complete at Y2 D82 03:20 |
 
 **The window.** The arrival plane at the Mun repeats with the Mun's period, 138,984 s, and turns over every half period. In the simulator one date gave a plane that could not be corrected to the contract's, so the date was moved. Live, the craft waited in orbit of Kerbin until the plain arrival read near the contract's plane (node 321.5), which left the correction at 23.8 m/s.
 
@@ -61,20 +61,20 @@ Margaret H directed alone, one live flight.
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch` | Sat Probe 8 B3 rolled out (-K$30,250). Roll-out check: 50 of 50 parts, four clamps | Y1 D504 03:56 |
-| `ksp_ascent` | Four clamps let go at ignition (+K$800), lift-off; climb to 100 km | Y1 D504 03:56 |
-| `ksp_warp` | A warp of 53,289.7 s in Kerbin orbit to the transfer window | to Y1 D507 00:56 |
-| `ksp_plan` transfer | Transfer burn toward the Mun, 848.9 m/s | after Y1 D507 00:56 |
-| `ksp_plan` correct | Correction of 23.8 m/s toward the contract's tilt and plane | near Y1 D507 01:12 |
-| `ksp_warp` | Eight warps in all, 82,983.8 s | Y1 D504 to Y1 D508 |
-| `ksp_plan` circularize | Capture burn at the lowest point, 266.1 m/s | Y1 D508 01:53 |
-| `ksp_node` | Raise burn, 109.5 m/s, timed by the angle along the orbit | Y1 D508 02:19 |
-| `ksp_plan` | Trim of 0.46 m/s at the high point, which brought the low point to 39.3 km | Y1 D508 03:19 |
-| `ksp_part_action` | The magnetometer boom extended: "extending; ready" | by Y1 D508 03:20 |
+| `ksp_launch` | Sat Probe 8 B3 rolled out (-K$30,250). Roll-out check: 50 of 50 parts, four clamps | Y2 D78 03:56 |
+| `ksp_ascent` | Four clamps let go at ignition (+K$800), lift-off; climb to 100 km | Y2 D78 03:56 |
+| `ksp_warp` | A warp of 53,289.7 s in Kerbin orbit to the transfer window | to Y2 D81 00:56 |
+| `ksp_plan` transfer | Transfer burn toward the Mun, 848.9 m/s | after Y2 D81 00:56 |
+| `ksp_plan` correct | Correction of 23.8 m/s toward the contract's tilt and plane | near Y2 D81 01:12 |
+| `ksp_warp` | Eight warps in all, 82,983.8 s | Y2 D78 to Y2 D82 |
+| `ksp_plan` circularize | Capture burn at the lowest point, 266.1 m/s | Y2 D82 01:53 |
+| `ksp_node` | Raise burn, 109.5 m/s, timed by the angle along the orbit | Y2 D82 02:19 |
+| `ksp_plan` | Trim of 0.46 m/s at the high point, which brought the low point to 39.3 km | Y2 D82 03:19 |
+| `ksp_part_action` | The magnetometer boom extended: "extending; ready" | by Y2 D82 03:20 |
 
 ## Mission results
 
-- **The contract:** "Position satellite in a specific orbit of The Mun" completed at Y1 D508 03:20 and paid +K$184,721.58, +16 science and +2.94 reputation.
+- **The contract:** "Position satellite in a specific orbit of The Mun" completed at Y2 D82 03:20 and paid +K$184,721.58, +16 science and +2.94 reputation.
 - **The orbit:** 442.6 by 39.3 km at an inclination of 140.9 degrees. Against the contract's 442.4 by 39.3 km and 141.04 degrees, the heights are 0.03 and 0.09 percent off and the tilt is 0.13 degrees off; the two angles read 321.2 degrees (1.66 off) and 159.09 degrees (0.04 off), inside their limits (the Flight Director's reading of the final orbit).
 - **Fuel:** 222 m/s were left after the last burn, against a bar of 150 m/s. The burns after the climb were 848.9, 23.8, 266.1, 109.5 and 0.46 m/s, 1,248.8 in all (the Flight Director's figures).
 - **The parts:** 28 parts stood in the orbit, the scanner and the magnetometer boom both among them, and no part was lost.
@@ -87,10 +87,10 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Advance for the contract, paid at acceptance | +K$62,683.74 | Y1 D475 05:22 |
-| Rolling Sat Probe 8 B3 out to the pad | -K$30,250 | Y1 D504 03:56 |
-| Four launch clamps recovered, K$200 each | +K$800 | Y1 D504 03:56 |
-| Contract reward | +K$184,721.58 | Y1 D508 03:20 |
+| Advance for the contract, paid at acceptance | +K$62,683.74 | Y2 D49 05:22 |
+| Rolling Sat Probe 8 B3 out to the pad | -K$30,250 | Y2 D78 03:56 |
+| Four launch clamps recovered, K$200 each | +K$800 | Y2 D78 03:56 |
+| Contract reward | +K$184,721.58 | Y2 D82 03:20 |
 | **Net without the advance** | **+K$155,271.58** | |
 | **Net with the advance** | **+K$217,955.32** | |
 
@@ -115,7 +115,7 @@ The orbit was flown twice in the simulator before the live flight, once by the d
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-64-sat-probe-8-b3-pad-clamps-night.png" alt="Sat Probe 8 B3 on the pad at night, held by four launch clamps">
-  <figcaption>Sat Probe 8 B3 on the pad at night, held by four launch clamps, Y1 D504 03:56.</figcaption>
+  <figcaption>Sat Probe 8 B3 on the pad at night, held by four launch clamps, Y2 D78 03:56.</figcaption>
 </figure>
 
 There is no picture of the lift-off and no picture of the satellite at the Mun.

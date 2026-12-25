@@ -3,10 +3,10 @@ layout: post
 title: "A Flag at Northwest Crater: Three Kerbals Make Their First Mun Landing"
 date: 2026-12-25 16:59:10 +0000
 categories: news
-kerbin_date: "Y1 D481 00:09"
+kerbin_date: "Y2 D55 00:09"
 ---
 
-**KERBAL SPACE CENTER, Y1 D481 (Career 1 News)** Three kerbals have made their first landing on the Mun and planted a flag at Northwest Crater. Senior Flight Director Jack G directed the flight of the three-seat lander B5D2 v2 from the pad at Y1 D476 01:15 to a touchdown on dry land in daylight at Y1 D481 00:09. Triger Kerman commanded, with Bob Kerman and Photon Kerman aboard. It was the first flight for Triger Kerman and Photon Kerman, and the first Mun landing for all three.
+**KERBAL SPACE CENTER, Y2 D55 (Career 1 News)** Three kerbals have made their first landing on the Mun and planted a flag at Northwest Crater. Senior Flight Director Jack G directed the flight of the three-seat lander B5D2 v2 from the pad at Y2 D50 01:15 to a touchdown on dry land in daylight at Y2 D55 00:09. Triger Kerman commanded, with Bob Kerman and Photon Kerman aboard. It was the first flight for Triger Kerman and Photon Kerman, and the first Mun landing for all three.
 
 The capture put the craft in Mun orbit at night over the site, so the crew waited in orbit until the Sun was up. Then the lander came down at Northwest Crater, 1 m from its aim and at 1 m/s by the Flight Director's figures, the same crater where the uncrewed B5D2-U landed in Mission 26, about 225 m from where it came down, worked from the coordinates.
 
@@ -17,7 +17,7 @@ One thing went wrong, and the pictures show it: the launch escape tower was not 
   <figcaption>B5D2 v2 on its legs at Northwest Crater, under stars, with its launch escape tower still on the pod. No kerbal can be made out.</figcaption>
 </figure>
 
-Bob Kerman went out first and took a surface sample and an EVA report. Photon Kerman followed and planted the flag, which completed the flag contract at Y1 D478 04:26. A second contract, for science from the surface, was accepted in orbit and paid at the recovery.
+Bob Kerman went out first and took a surface sample and an EVA report. Photon Kerman followed and planted the flag, which completed the flag contract at Y2 D52 04:26. A second contract, for science from the surface, was accepted in orbit and paid at the recovery.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-60-b5d2-v2-on-the-mun-wide.png" alt="The lander seen from farther off on the Mun, with stars showing through the lower part of the picture">

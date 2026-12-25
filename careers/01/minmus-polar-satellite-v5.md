@@ -9,7 +9,7 @@ permalink: /careers/01/minmus-polar-satellite-v5/
 - **Flown:** yes, success on the second probe: two 45-part uncrewed satellites stood in turn on the pad between four launch clamps, which let go at ignition. The first probe flew to Minmus as planned but did not stop there and now sits in a high orbit of Kerbin. The second probe flew the mission again, was captured at Minmus, turned its orbital plane and settled into a polar orbit of 351.5 by 307.4 km that met every limit of the contract; it was not recovered and stays in orbit
 - **Craft flown:** [Sat Probe 7 v5](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/), flown here twice, with no change to the craft (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, in two live flights with no one aboard; the first probe rolled out at Y1 D445 01:49, the second at Y1 D460 04:11, and the contract paid at Y1 D468 05:24
+- **Directed by:** Flight Director Margaret H, in two live flights with no one aboard; the first probe rolled out at Y2 D19 01:49, the second at Y2 D34 04:11, and the contract paid at Y2 D42 05:24
 - **Before this:** [Mission 55: B4J-D v2 lands at the Lowlands of Minmus and plants a flag](/ksp-ai-bridge-on-lmp/careers/01/minmus-lowlands-flag/)
 - **News story:** [a probe that missed Minmus](/ksp-ai-bridge-on-lmp/news/a-probe-that-missed-minmus/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -46,15 +46,15 @@ Margaret H directed alone, two live flights.
 
 | Phase | First probe | Second probe |
 | --- | --- | --- |
-| Roll-out | Y1 D445 01:49, at night | Y1 D460 04:11 |
-| Ascent | One press of the stage key: the four clamps let go at Y1 D445 01:50 and the craft lifted off | One press of the stage key: the four clamps let go at Y1 D460 04:11 |
-| Orbit | Orbit of Kerbin by about Y1 D445 02:00 | Orbit of Kerbin, time not recorded here |
-| Transfer | A burn near Y1 D445 02:15 | A burn near Y1 D460 04:28 |
-| Correction | 21 m/s near Y1 D445 02:57 | 59 m/s near Y1 D460 05:11 |
-| Coast | Two warps: 311,259.4 s to Y1 D459 05:27 and 16,960.6 s to Y1 D460 04:10 | Warps to the sphere of influence of Minmus, entered at Y1 D467 03:32 |
-| Capture | Never made: see "What went wrong" | Y1 D468 00:04 |
-| Plane change | None | Y1 D468 04:30 |
-| Last burn | None | A small burn at Y1 D468 05:22; the contract was complete at Y1 D468 05:24 |
+| Roll-out | Y2 D19 01:49, at night | Y2 D34 04:11 |
+| Ascent | One press of the stage key: the four clamps let go at Y2 D19 01:50 and the craft lifted off | One press of the stage key: the four clamps let go at Y2 D34 04:11 |
+| Orbit | Orbit of Kerbin by about Y2 D19 02:00 | Orbit of Kerbin, time not recorded here |
+| Transfer | A burn near Y2 D19 02:15 | A burn near Y2 D34 04:28 |
+| Correction | 21 m/s near Y2 D19 02:57 | 59 m/s near Y2 D34 05:11 |
+| Coast | Two warps: 311,259.4 s to Y2 D33 05:27 and 16,960.6 s to Y2 D34 04:10 | Warps to the sphere of influence of Minmus, entered at Y2 D41 03:32 |
+| Capture | Never made: see "What went wrong" | Y2 D42 00:04 |
+| Plane change | None | Y2 D42 04:30 |
+| Last burn | None | A small burn at Y2 D42 05:22; the contract was complete at Y2 D42 05:24 |
 
 The first probe made five warps in all, 331,657.4 s. The second probe made seven, 175,954.6 s.
 
@@ -62,24 +62,24 @@ The first probe made five warps in all, 331,657.4 s. The second probe made seven
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch` | First Sat Probe 7 v5 rolled out (-K$30,885) | Y1 D445 01:49 |
-| `ksp_control` stage, one press | Four clamps let go (+K$800), lift-off. In the climb a part-test contract completed (see below) | Y1 D445 01:50 |
-| `ksp_ascent` | Climb to orbit of Kerbin | about Y1 D445 02:00 |
-| `ksp_plan` transfer | Transfer burn toward Minmus | near Y1 D445 02:15 |
-| `ksp_plan` correct | Correction of 21 m/s | near Y1 D445 02:57 |
-| `ksp_warp` | Warp of 311,259.4 s, then a second of 16,960.6 s; the probe passed Minmus without stopping | Y1 D459 05:27 and Y1 D460 04:10 |
-| `ksp_launch` | Second Sat Probe 7 v5 rolled out (-K$30,885) | Y1 D460 04:11 |
-| `ksp_control` stage, one press | Four clamps let go (+K$800), lift-off | Y1 D460 04:11 |
-| `ksp_plan` transfer | Transfer burn toward Minmus | near Y1 D460 04:28 |
-| `ksp_plan` correct | Correction of 59 m/s | near Y1 D460 05:11 |
-| `ksp_warp` | Seven warps in all, 175,954.6 s, to the sphere of influence of Minmus | Y1 D467 03:32 |
-| `ksp_plan` circularize | Capture burn at the lowest point | Y1 D468 00:04 |
-| `ksp_node` | Plane-change burn | Y1 D468 04:30 |
-| `ksp_node` | Last small burn, which finished the orbit | Y1 D468 05:22 |
+| `ksp_launch` | First Sat Probe 7 v5 rolled out (-K$30,885) | Y2 D19 01:49 |
+| `ksp_control` stage, one press | Four clamps let go (+K$800), lift-off. In the climb a part-test contract completed (see below) | Y2 D19 01:50 |
+| `ksp_ascent` | Climb to orbit of Kerbin | about Y2 D19 02:00 |
+| `ksp_plan` transfer | Transfer burn toward Minmus | near Y2 D19 02:15 |
+| `ksp_plan` correct | Correction of 21 m/s | near Y2 D19 02:57 |
+| `ksp_warp` | Warp of 311,259.4 s, then a second of 16,960.6 s; the probe passed Minmus without stopping | Y2 D33 05:27 and Y2 D34 04:10 |
+| `ksp_launch` | Second Sat Probe 7 v5 rolled out (-K$30,885) | Y2 D34 04:11 |
+| `ksp_control` stage, one press | Four clamps let go (+K$800), lift-off | Y2 D34 04:11 |
+| `ksp_plan` transfer | Transfer burn toward Minmus | near Y2 D34 04:28 |
+| `ksp_plan` correct | Correction of 59 m/s | near Y2 D34 05:11 |
+| `ksp_warp` | Seven warps in all, 175,954.6 s, to the sphere of influence of Minmus | Y2 D41 03:32 |
+| `ksp_plan` circularize | Capture burn at the lowest point | Y2 D42 00:04 |
+| `ksp_node` | Plane-change burn | Y2 D42 04:30 |
+| `ksp_node` | Last small burn, which finished the orbit | Y2 D42 05:22 |
 
 ## Mission results
 
-- **The contract:** "Position satellite in a polar orbit of Minmus" completed at Y1 D468 05:24 and paid +K$107,625, +9 science and +2.59 reputation.
+- **The contract:** "Position satellite in a polar orbit of Minmus" completed at Y2 D42 05:24 and paid +K$107,625, +9 science and +2.59 reputation.
 - **The orbit of the second probe:** 351.5 by 307.4 km at an inclination of 90.5 degrees. Against the contract's 352.6 by 306.9 km and 90 degrees, the heights are 0.3 and 0.2 percent off and the inclination 0.5 degrees off, all inside their tolerances; the contract paid, so the other two limits were met as well.
 - **The orbit of the first probe:** 51,767.2 by 684.1 km around Kerbin at an inclination of 33.9 degrees. It stays in the vessel list for later use.
 - **The clamps:** all eight let go at lift-off.
@@ -92,12 +92,12 @@ Every change of funds the server recorded for the two probes, in order. A minus 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Advance for the contract, paid at acceptance | +K$42,000 | Y1 D419 02:17 |
-| Rolling the first Sat Probe 7 v5 out to the pad | -K$30,885 | Y1 D445 01:49 |
-| Four launch clamps recovered, K$200 each | +K$800 | Y1 D445 01:50 |
+| Rolling the first Sat Probe 7 v5 out to the pad | -K$30,885 | Y2 D19 01:49 |
+| Four launch clamps recovered, K$200 each | +K$800 | Y2 D19 01:50 |
 | **Net of the first probe** | **-K$30,085** | |
-| Rolling the second Sat Probe 7 v5 out to the pad | -K$30,885 | Y1 D460 04:11 |
-| Four launch clamps recovered, K$200 each | +K$800 | Y1 D460 04:11 |
-| Contract reward | +K$107,625 | Y1 D468 05:24 |
+| Rolling the second Sat Probe 7 v5 out to the pad | -K$30,885 | Y2 D34 04:11 |
+| Four launch clamps recovered, K$200 each | +K$800 | Y2 D34 04:11 |
+| Contract reward | +K$107,625 | Y2 D42 05:24 |
 | **Net of the second probe** | **+K$77,540** | |
 | **Net of the whole mission without the advance** | **+K$47,455** | |
 | **Net of the whole mission with the advance** | **+K$89,455** | |
@@ -106,11 +106,11 @@ The first probe cost K$30,085 net and earned nothing from the contract. The miss
 
 ### A part test paid in the climb
 
-In the climb of the first probe, at Y1 D445 01:50, a part-test contract completed: a radial parachute was tested in flight over Kerbin. The contract was accepted by Jack G at Y1 D436 00:35 with an advance of K$6,750. It paid +K$16,875, +2 science and +1.05 reputation. It is separate from this mission and is left out of the funds table above.
+In the climb of the first probe, at Y2 D19 01:50, a part-test contract completed: a radial parachute was tested in flight over Kerbin. The contract was accepted by Jack G at Y2 D10 00:35 with an advance of K$6,750. It paid +K$16,875, +2 science and +1.05 reputation. It is separate from this mission and is left out of the funds table above.
 
 ### Contracts paid with no launch
 
-Just before the first probe rolled out, a contract was paid without a flight. "Position Sat Probe 12 in an adjusted orbit of The Mun" asked for a new orbit of Sat Probe 12, the retrograde satellite already at the Mun. Two burns of 85 m/s in all and two warps of 3,133.2 s in all moved the orbit from 194.6 by 188.9 km at an inclination of 180.0 degrees to 191.8 by 143.7 km at 169.8 degrees. The contract was completed at Y1 D445 01:48. The advance of K$19,200 had been paid when it was accepted, earlier. It paid +K$56,580 and +1.36 reputation, with no science. No funds were spent, and it is left out of the funds table above.
+Just before the first probe rolled out, a contract was paid without a flight. "Position Sat Probe 12 in an adjusted orbit of The Mun" asked for a new orbit of Sat Probe 12, the retrograde satellite already at the Mun. Two burns of 85 m/s in all and two warps of 3,133.2 s in all moved the orbit from 194.6 by 188.9 km at an inclination of 180.0 degrees to 191.8 by 143.7 km at 169.8 degrees. The contract was completed at Y2 D19 01:48. The advance of K$19,200 had been paid when it was accepted, earlier. It paid +K$56,580 and +1.36 reputation, with no science. No funds were spent, and it is left out of the funds table above.
 
 ## What we learned in the simulator
 
@@ -137,7 +137,7 @@ The first probe's net cost was K$30,085, and the mission was flown again with a 
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-56-sat-probe-7-v5-lift-off-night.png" alt="The first Sat Probe 7 v5 just off the pad at night with its engine flame">
-  <figcaption>The first Sat Probe 7 v5 just off the pad at night at Y1 D445 01:50. The picture is dark but readable.</figcaption>
+  <figcaption>The first Sat Probe 7 v5 just off the pad at night at Y2 D19 01:50. The picture is dark but readable.</figcaption>
 </figure>
 
 There is no picture of the second probe and none of either probe at Minmus.
@@ -145,5 +145,5 @@ There is no picture of the second probe and none of either probe at Minmus.
 ## What comes next
 
 - The second probe stays in orbit of Minmus. The first probe stays in its high orbit of Kerbin, available for a later contract.
-- A new contract was accepted and is open: plant a flag on the Mun (accepted at Y1 D445 00:52, advance K$57,500).
+- A new contract was accepted and is open: plant a flag on the Mun (accepted at Y2 D19 00:52, advance K$57,500).
 - [Mission 57](/ksp-ai-bridge-on-lmp/careers/01/mun-retrograde-satellite-v3/), directed by Margaret H with a Sat Probe 7 v3 for a retrograde orbit of the Mun, followed at once.

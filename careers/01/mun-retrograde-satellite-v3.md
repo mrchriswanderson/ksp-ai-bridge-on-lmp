@@ -9,7 +9,7 @@ permalink: /careers/01/mun-retrograde-satellite-v3/
 - **Flown:** yes, success: a 44-part uncrewed satellite stood on the pad between four launch clamps, which let go at ignition, reached Kerbin orbit, waited there for the right transfer window, flew to the Mun, was captured, and settled into a retrograde orbit of 462.3 by 322.4 km that met every limit of the contract; the satellite was not recovered and stays in orbit
 - **Craft flown:** [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/), flown here for the fifth time, after Missions 37, 40, 47 and 52, with no change to the craft (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out at Y1 D468 05:25, in orbit of Kerbin by about Y1 D468 05:36, the contract paid at Y1 D475 05:20
+- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out at Y2 D42 05:25, in orbit of Kerbin by about Y2 D42 05:36, the contract paid at Y2 D49 05:20
 - **Before this:** [Mission 56: Sat Probe 7 v5, a polar satellite at Minmus, on the second try](/ksp-ai-bridge-on-lmp/careers/01/minmus-polar-satellite-v5/)
 - **News story:** [a backward orbit of the Mun](/ksp-ai-bridge-on-lmp/news/a-backward-orbit-of-the-mun/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -46,13 +46,13 @@ Margaret H directed alone, one live flight.
 | Phase | What happened |
 | --- | --- |
 | Pad | 44 of 44 parts and four clamps, in daylight |
-| Ascent | One press of the stage key: the four clamps let go and the craft lifted off at Y1 D468 05:25 |
-| Orbit | Orbit of Kerbin by about Y1 D468 05:36 |
-| Wait | A warp of 103,041.0 s in orbit of Kerbin, to Y1 D473 04:15, for the right transfer window |
-| Transfer | A burn at Y1 D474 03:21 |
-| Correction | A small burn at Y1 D474 04:04 |
-| Capture | The sphere of influence of the Mun was entered at Y1 D475 02:13; the capture burn was made at Y1 D475 03:50 |
-| Last burn | A small burn at Y1 D475 05:19 finished the orbit. The contract was complete at Y1 D475 05:20 |
+| Ascent | One press of the stage key: the four clamps let go and the craft lifted off at Y2 D42 05:25 |
+| Orbit | Orbit of Kerbin by about Y2 D42 05:36 |
+| Wait | A warp of 103,041.0 s in orbit of Kerbin, to Y2 D47 04:15, for the right transfer window |
+| Transfer | A burn at Y2 D48 03:21 |
+| Correction | A small burn at Y2 D48 04:04 |
+| Capture | The sphere of influence of the Mun was entered at Y2 D49 02:13; the capture burn was made at Y2 D49 03:50 |
+| Last burn | A small burn at Y2 D49 05:19 finished the orbit. The contract was complete at Y2 D49 05:20 |
 
 **Why the flight waited.** The flight waited in orbit of Kerbin for the departure that arrives at the right plane. Waiting for that departure saved most of a costly plane change at the Mun. The first plan made in the simulator, which took the first window, needed a plane change of 148 m/s at the Mun.
 
@@ -60,19 +60,19 @@ Margaret H directed alone, one live flight.
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch` | Sat Probe 7 v3 rolled out (-K$28,685). Roll-out check: 44 of 44 parts, four clamps | Y1 D468 05:25 |
-| `ksp_control` stage, one press | Four clamps let go (+K$800), lift-off | Y1 D468 05:25 |
-| `ksp_ascent` | Climb to orbit of Kerbin | about Y1 D468 05:36 |
-| `ksp_warp` | Warp of 103,041.0 s to the transfer window | Y1 D473 04:15 |
-| `ksp_plan` transfer | Transfer burn toward the Mun | Y1 D474 03:21 |
-| `ksp_plan` correct | Small correction, with the retrograde tilt asked for | Y1 D474 04:04 |
-| `ksp_warp` | Thirty warps in all, 149,928.3 s, 24 of them small steps in the climb | Y1 D468 to Y1 D475 |
-| `ksp_plan` circularize | Capture burn at the lowest point | Y1 D475 03:50 |
-| `ksp_node` | Last small burn, which finished the orbit | Y1 D475 05:19 |
+| `ksp_launch` | Sat Probe 7 v3 rolled out (-K$28,685). Roll-out check: 44 of 44 parts, four clamps | Y2 D42 05:25 |
+| `ksp_control` stage, one press | Four clamps let go (+K$800), lift-off | Y2 D42 05:25 |
+| `ksp_ascent` | Climb to orbit of Kerbin | about Y2 D42 05:36 |
+| `ksp_warp` | Warp of 103,041.0 s to the transfer window | Y2 D47 04:15 |
+| `ksp_plan` transfer | Transfer burn toward the Mun | Y2 D48 03:21 |
+| `ksp_plan` correct | Small correction, with the retrograde tilt asked for | Y2 D48 04:04 |
+| `ksp_warp` | Thirty warps in all, 149,928.3 s, 24 of them small steps in the climb | Y2 D42 to Y2 D49 |
+| `ksp_plan` circularize | Capture burn at the lowest point | Y2 D49 03:50 |
+| `ksp_node` | Last small burn, which finished the orbit | Y2 D49 05:19 |
 
 ## Mission results
 
-- **The contract:** "Position satellite in a specific orbit of The Mun" completed at Y1 D475 05:20 and paid +K$124,305.50, +14 science and +3.15 reputation.
+- **The contract:** "Position satellite in a specific orbit of The Mun" completed at Y2 D49 05:20 and paid +K$124,305.50, +14 science and +3.15 reputation.
 - **The orbit:** 462.3 by 322.4 km at an inclination of 156.1 degrees, a backward-running orbit. Against the contract's 462.1 by 321.8 km and 156.1 degrees, the heights are 0.04 and 0.2 percent off and the tilt matches; the contract paid, so the two angles were inside their limits as well.
 - **The clamps:** all four let go at lift-off.
 - **Not recovered:** the satellite stays in orbit of the Mun.
@@ -84,9 +84,9 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Advance for the contract, paid at acceptance | +K$44,100 | Y1 D411 05:32 |
-| Rolling Sat Probe 7 v3 out to the pad | -K$28,685 | Y1 D468 05:25 |
-| Four launch clamps recovered, K$200 each | +K$800 | Y1 D468 05:25 |
-| Contract reward | +K$124,305.50 | Y1 D475 05:20 |
+| Rolling Sat Probe 7 v3 out to the pad | -K$28,685 | Y2 D42 05:25 |
+| Four launch clamps recovered, K$200 each | +K$800 | Y2 D42 05:25 |
+| Contract reward | +K$124,305.50 | Y2 D49 05:20 |
 | **Net without the advance** | **+K$96,420.50** | |
 | **Net with the advance** | **+K$140,520.50** | |
 
@@ -116,5 +116,5 @@ There is no picture of the lift-off and none of the satellite at the Mun.
 ## What comes next
 
 - The satellite stays in orbit of the Mun.
-- Three new contracts were accepted at Y1 D475 05:22 and are open: a satellite at the Mun with a survey scanner, a magnetometer and a Science Jr. (advance K$62,683.74); a satellite at Minmus with an accelerometer and a Science Jr. (advance K$48,783.19); and a temperature survey of Kerbin near Dust Drone 3 (advance K$6,181.20). A flag on the Mun (advance K$57,500) was accepted earlier, at Y1 D445 00:52.
-- A sixth Dust Drone 3, rolled out at Y1 D475 05:22, is under way; not finished.
+- Three new contracts were accepted at Y2 D49 05:22 and are open: a satellite at the Mun with a survey scanner, a magnetometer and a Science Jr. (advance K$62,683.74); a satellite at Minmus with an accelerometer and a Science Jr. (advance K$48,783.19); and a temperature survey of Kerbin near Dust Drone 3 (advance K$6,181.20). A flag on the Mun (advance K$57,500) was accepted earlier, at Y2 D19 00:52.
+- A sixth Dust Drone 3, rolled out at Y2 D49 05:22, is under way; not finished.

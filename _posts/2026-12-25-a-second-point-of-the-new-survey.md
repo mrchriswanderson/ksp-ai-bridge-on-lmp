@@ -3,10 +3,10 @@ layout: post
 title: "A Second Point of the New Survey"
 date: 2026-12-25 21:48:40 +0000
 categories: news
-kerbin_date: "Y1 D512 00:37"
+kerbin_date: "Y2 D86 00:37"
 ---
 
-**KERBAL SPACE CENTER, Y1 D512 (Career 1 News)** An eleventh Dust Drone 3, a small white jet with no one aboard, rolled out in daylight and took off at Y1 D511 05:51, flew to the second point of the new temperature survey, Area CCH2 Beta, and landed beside it. At Y1 D512 00:37 the reading was paid. Flight Director Margaret H directed the flight.
+**KERBAL SPACE CENTER, Y2 D86 (Career 1 News)** An eleventh Dust Drone 3, a small white jet with no one aboard, rolled out in daylight and took off at Y2 D85 05:51, flew to the second point of the new temperature survey, Area CCH2 Beta, and landed beside it. At Y2 D86 00:37 the reading was paid. Flight Director Margaret H directed the flight.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-69-dust-drone-3-runway.png" alt="Dust Drone 3 standing on its wheels on the runway in daylight">

@@ -3,10 +3,10 @@ layout: post
 title: "A New Temperature Survey Begins"
 date: 2026-12-25 21:17:29 +0000
 categories: news
-kerbin_date: "Y1 D511 05:48"
+kerbin_date: "Y2 D85 05:48"
 ---
 
-**KERBAL SPACE CENTER, Y1 D511 (Career 1 News)** A tenth Dust Drone 3, a small white jet with no one aboard, rolled out in daylight and took off at Y1 D511 05:01. It flew out over the grassland and came down by parachute beside the first point of a new temperature survey, Area CCH2 Alpha. At Y1 D511 05:48 the reading was paid. Flight Director Margaret H directed the flight.
+**KERBAL SPACE CENTER, Y2 D85 (Career 1 News)** A tenth Dust Drone 3, a small white jet with no one aboard, rolled out in daylight and took off at Y2 D85 05:01. It flew out over the grassland and came down by parachute beside the first point of a new temperature survey, Area CCH2 Alpha. At Y2 D85 05:48 the reading was paid. Flight Director Margaret H directed the flight.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-68-dust-drone-3-runway.png" alt="Dust Drone 3 standing on its wheels on the runway in daylight">

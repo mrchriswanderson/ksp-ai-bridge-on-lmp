@@ -9,7 +9,7 @@ permalink: /careers/01/northwest-crater-flag/
 - **Flown:** yes, in a live flight: the whole profile flew (orbit, transfer, capture at the Mun, a wait in orbit for daylight, a landing at Northwest Crater 1 m from the aim at 1 m/s, a surface sample, an EVA report and a flag, lift-off, return and a one-pass entry) and the crew of three and the craft were recovered. The pod touched down on land, in daylight. The launch escape tower was not dropped during the climb, as it was on the earlier flights of this lander: it stayed on the pod for the whole flight, which left the pod stage about 170 m/s short of its usual figure (1,069 m/s in orbit, not the 1,257 m/s of earlier flights)
 - **Craft flown:** [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/), version v2, held on the pad by six launch clamps, flown for the fourth time (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) in command, [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) and [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) aboard; rolled out at Y1 D476 01:15, lifted off at Y1 D476 01:16, landed on the Mun by Y1 D478 04:25, touched down on land and was recovered at Y1 D481 00:09
+- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) in command, [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) and [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) aboard; rolled out at Y2 D50 01:15, lifted off at Y2 D50 01:16, landed on the Mun by Y2 D52 04:25, touched down on land and was recovered at Y2 D55 00:09
 - **Before this:** [Mission 59: Dust Drone 3 over the ocean, the last survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/)
 - **News story:** [A flag at Northwest Crater: three kerbals make their first Mun landing](/ksp-ai-bridge-on-lmp/news/a-flag-at-northwest-crater/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -52,9 +52,9 @@ Jack G alone, one live flight. The bridge's programs flew the ascent, the burns 
 | Pad | 74 of 74 parts present, structure "sound" (worst 4.6 percent, a launch clamp at rest), six clamps. Descent stage 2,629 m/s and pod stage 1,069 m/s from the stage table |
 | Launch | The ascent program to orbit. The six clamps let go at ignition: 74 parts to 68 at MET 23 s. The launch escape tower was not dropped during the climb and stayed on the pod through the landing on the Mun, the return and the touchdown (the pictures show it) |
 | Orbit | 79.6 by 78.5 km, inclination 0.09 degrees. Descent stage 2,279 m/s (bar 2,200), pod stage 1,069 m/s (bar 1,050) |
-| Transfer | Node 857.4 m/s, 902.1 flown (bar 880 to 915); a correction of 1.87 m/s near Y1 D476 03:38 that brought the Mun orbit to an inclination of 6.0 degrees. The Mun's sphere of influence at Y1 D477 03:33 |
+| Transfer | Node 857.4 m/s, 902.1 flown (bar 880 to 915); a correction of 1.87 m/s near Y2 D50 03:38 that brought the Mun orbit to an inclination of 6.0 degrees. The Mun's sphere of influence at Y2 D51 03:33 |
 | Capture | 275.4 m/s into a Mun orbit of 30.9 by 28.8 km, inclination 5.99 degrees, with 2,169 m/s left: 1,100 in the descent stage and 1,069 in the pod stage. The gate: a predicted landing of 840 m/s, 966 with a margin of 15 %, against 1,100 m/s in the descent stage |
-| The Sun | The Sun stood 17.6 degrees below the horizon at the arrival (night). One warp in orbit, to Y1 D478 03:16, 14,874.8 s; the Sun then stood 24.7 degrees up |
+| The Sun | The Sun stood 17.6 degrees below the horizon at the arrival (night). One warp in orbit, to Y2 D52 03:16, 14,874.8 s; the Sun then stood 24.7 degrees up |
 | Landing | Gear down, the landing program at latitude -0.1568, longitude 20.0927 with a flatness limit of 300 m, at most 5 degrees and 1 m/s: landed 1 m from the aim at 1 m/s (Jack G's records; the server has no landing line), ground slope 4.4 degrees, tilt 6.6 degrees. The descent used 831 m/s; 1,222 m/s left. The link home read connected |
 | The walks | Bob Kerman out: a surface sample and an EVA report from Northwest Crater, jetpack on, aboard again by the craft's identifier. Photon Kerman out: the flag "Northwest Crater" planted. Triger Kerman's crew report waited in the pod. All three aboard before lift-off |
 | Lift-off | Descent stage released, then the ascent program to 20 km: 20.3 by 19.3 km, inclination 0.17 degrees. The pod stage read 1,057 m/s right after the stage and 431 m/s left |
@@ -67,28 +67,28 @@ Jack G's warps in this flight (34 on the server's record, fifteen of them small 
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch`, roll-out | B5D2 v2 rolled out (-K$56,578.72). Roll-out check: structure "sound", 74 of 74 parts, six clamps | Y1 D476 01:15 |
-| Program: `ksp_ascent` | Lift-off; the six clamps let go at ignition (74 to 68 parts, +K$1,200 when recovered) | Y1 D476 01:16 |
-| Program ended | Orbit 79.6 by 78.5 km; descent stage 2,279 m/s, pod stage 1,069 m/s | by Y1 D476 01:34 |
-| Program: execute maneuver node | Transfer burn, node 857.4 m/s, flown 902.1 m/s | near Y1 D476 01:59 |
-| `ksp_warp`, trim | A warp, then a correction of 1.87 m/s to an inclination of 6.0 degrees | near Y1 D476 03:38 |
-| Warp | To the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) | Y1 D477 03:33 |
-| Program: execute maneuver node | Capture burn, 275.4 m/s, into 30.9 by 28.8 km, after a warp ending Y1 D477 05:06 | Y1 D477 05:06 |
-| `ksp_warp`, `ksp_warp check` | One warp of 14,874.8 s in orbit, to wait for the Sun at the site | to Y1 D478 03:16 |
-| Contract accepted | Science from the surface of the Mun; advance +K$20,497.06 | Y1 D478 03:16 |
-| `ksp_land` | Landing at latitude -0.1568, longitude 20.0927: de-orbit, braking, descent; landed 1 m from the aim at 1 m/s | by Y1 D478 04:25 |
-| `ksp_eva`, `ksp_science` | Bob Kerman out; stand up; a surface sample and an EVA report taken; jetpack on; boarded | Y1 D478 04:25 |
-| `ksp_eva flag` | Photon Kerman out, floated off the ladder base for about 12 s, then walked 6 m and planted the flag "Northwest Crater" at latitude -0.1553, longitude 20.0918 | Y1 D478 04:26 |
-| Contract completed | Plant flag on The Mun: +K$159,500, +3.96 reputation, no science (advance K$57,500 paid at Y1 D445 00:52) | Y1 D478 04:26 |
-| `ksp_control stage` | Descent stage released | about Y1 D478 04:27 |
-| Program: `ksp_ascent` to 20 km | Lift-off from the Mun about Y1 D478 04:28; 20.3 by 19.3 km reached | by Y1 D478 04:30 |
-| Program: execute maneuver node | Return burn, 322.8 m/s | about Y1 D478 05:13 |
-| Warp | Into Kerbin's sphere of influence and on toward the air | Y1 D479 00:33 |
-| Entry | In Kerbin's air at 2,981 m/s, one pass, 75.5 % of the heat limit | Y1 D480 05:58 to Y1 D481 00:01 |
-| Parachutes | Out at 15,336 m and 466 m/s; open at 3.8 m/s | Y1 D481 00:01 |
-| Program ended | Touched down on land in daylight, 3.6 m/s | by Y1 D481 00:09 |
-| Recovery | B5D2 v2 and the crew of three recovered: +K$6,483.17; science +20 (crew report), +32 (EVA report) and +120 (surface sample), all landed at the Mun's Northwest Crater, and +0 for the recovery itself: 172 in all | Y1 D481 00:09 |
-| Contract completed | Science data from surface of The Mun: +K$52,609.11, +3 science, +1.54 reputation (advance K$20,497.06 paid at Y1 D478 03:16) | Y1 D481 00:09 |
+| `ksp_launch`, roll-out | B5D2 v2 rolled out (-K$56,578.72). Roll-out check: structure "sound", 74 of 74 parts, six clamps | Y2 D50 01:15 |
+| Program: `ksp_ascent` | Lift-off; the six clamps let go at ignition (74 to 68 parts, +K$1,200 when recovered) | Y2 D50 01:16 |
+| Program ended | Orbit 79.6 by 78.5 km; descent stage 2,279 m/s, pod stage 1,069 m/s | by Y2 D50 01:34 |
+| Program: execute maneuver node | Transfer burn, node 857.4 m/s, flown 902.1 m/s | near Y2 D50 01:59 |
+| `ksp_warp`, trim | A warp, then a correction of 1.87 m/s to an inclination of 6.0 degrees | near Y2 D50 03:38 |
+| Warp | To the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) | Y2 D51 03:33 |
+| Program: execute maneuver node | Capture burn, 275.4 m/s, into 30.9 by 28.8 km, after a warp ending Y2 D51 05:06 | Y2 D51 05:06 |
+| `ksp_warp`, `ksp_warp check` | One warp of 14,874.8 s in orbit, to wait for the Sun at the site | to Y2 D52 03:16 |
+| Contract accepted | Science from the surface of the Mun; advance +K$20,497.06 | Y2 D52 03:16 |
+| `ksp_land` | Landing at latitude -0.1568, longitude 20.0927: de-orbit, braking, descent; landed 1 m from the aim at 1 m/s | by Y2 D52 04:25 |
+| `ksp_eva`, `ksp_science` | Bob Kerman out; stand up; a surface sample and an EVA report taken; jetpack on; boarded | Y2 D52 04:25 |
+| `ksp_eva flag` | Photon Kerman out, floated off the ladder base for about 12 s, then walked 6 m and planted the flag "Northwest Crater" at latitude -0.1553, longitude 20.0918 | Y2 D52 04:26 |
+| Contract completed | Plant flag on The Mun: +K$159,500, +3.96 reputation, no science (advance K$57,500 paid at Y2 D19 00:52) | Y2 D52 04:26 |
+| `ksp_control stage` | Descent stage released | about Y2 D52 04:27 |
+| Program: `ksp_ascent` to 20 km | Lift-off from the Mun about Y2 D52 04:28; 20.3 by 19.3 km reached | by Y2 D52 04:30 |
+| Program: execute maneuver node | Return burn, 322.8 m/s | about Y2 D52 05:13 |
+| Warp | Into Kerbin's sphere of influence and on toward the air | Y2 D53 00:33 |
+| Entry | In Kerbin's air at 2,981 m/s, one pass, 75.5 % of the heat limit | Y2 D54 05:58 to Y2 D55 00:01 |
+| Parachutes | Out at 15,336 m and 466 m/s; open at 3.8 m/s | Y2 D55 00:01 |
+| Program ended | Touched down on land in daylight, 3.6 m/s | by Y2 D55 00:09 |
+| Recovery | B5D2 v2 and the crew of three recovered: +K$6,483.17; science +20 (crew report), +32 (EVA report) and +120 (surface sample), all landed at the Mun's Northwest Crater, and +0 for the recovery itself: 172 in all | Y2 D55 00:09 |
+| Contract completed | Science data from surface of The Mun: +K$52,609.11, +3 science, +1.54 reputation (advance K$20,497.06 paid at Y2 D52 03:16) | Y2 D55 00:09 |
 
 ## Mission results
 
@@ -101,19 +101,19 @@ Jack G's warps in this flight (34 on the server's record, fifteen of them small 
 - **Delta-v left:** 1,222 m/s after the landing; 431 m/s in the pod stage in the 20 km orbit.
 - **Crew G budget:** 5,119 for each of the three on the entry (bar 51,000), 10.0 % of the bar, peak 9.79 g per frame.
 - **Heat at entry:** 75.5 % of the limit of the hottest part, in one pass.
-- **Mission Control:** after the flight, at Y1 D481 00:10, Jack G raised Mission Control to level 3 for K$282,000, which removes the limit on the number of active contracts. It was not part of the flight; see [the buildings record](/ksp-ai-bridge-on-lmp/careers/01/buildings/).
+- **Mission Control:** after the flight, at Y2 D55 00:10, Jack G raised Mission Control to level 3 for K$282,000, which removes the limit on the number of active contracts. It was not part of the flight; see [the buildings record](/ksp-ai-bridge-on-lmp/careers/01/buildings/).
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The two advances (K$57,500 at Y1 D445 00:52 and K$20,497.06 at Y1 D478 03:16) were paid before the contracts completed and are not counted again in the net.
+Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The two advances (K$57,500 at Y2 D19 00:52 and K$20,497.06 at Y2 D52 03:16) were paid before the contracts completed and are not counted again in the net.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling B5D2 v2 out to the pad | -K$56,578.72 | Y1 D476 01:15 |
-| Recovery of the six launch clamps | +K$1,200 | Y1 D476 01:16 |
-| Contract "Plant flag on The Mun" completed | +K$159,500 | Y1 D478 04:26 |
-| Recovery of B5D2 v2 | +K$6,483.17 | Y1 D481 00:09 |
-| Contract "Science data from surface of The Mun" completed | +K$52,609.11 | Y1 D481 00:09 |
+| Rolling B5D2 v2 out to the pad | -K$56,578.72 | Y2 D50 01:15 |
+| Recovery of the six launch clamps | +K$1,200 | Y2 D50 01:16 |
+| Contract "Plant flag on The Mun" completed | +K$159,500 | Y2 D52 04:26 |
+| Recovery of B5D2 v2 | +K$6,483.17 | Y2 D55 00:09 |
+| Contract "Science data from surface of The Mun" completed | +K$52,609.11 | Y2 D55 00:09 |
 | **Net for the flight, advances apart** | **+K$163,213.56** | |
 
 The warps, the capture and the landing changed nothing by themselves.
@@ -162,7 +162,7 @@ No picture of the pad or of the lift-off exists for this mission.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-60-b5d2-v2-flag-planted.png" alt="The lander on its legs on a dark grey slope under stars, almost the same view as before">
-  <figcaption>Almost the same view after the flag was planted at Y1 D478 04:26, with the launch escape tower still on the pod. The flag cannot be made out at this size.</figcaption>
+  <figcaption>Almost the same view after the flag was planted at Y2 D52 04:26, with the launch escape tower still on the pod. The flag cannot be made out at this size.</figcaption>
 </figure>
 
 <figure>
@@ -172,7 +172,7 @@ No picture of the pad or of the lift-off exists for this mission.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-60-b5d2-v2-touchdown-desert.png" alt="The pod on sandy desert ground in daylight after touchdown">
-  <figcaption>The pod on sandy desert ground in daylight after the touchdown, Y1 D481 00:09, with its launch escape tower still on the pod.</figcaption>
+  <figcaption>The pod on sandy desert ground in daylight after the touchdown, Y2 D55 00:09, with its launch escape tower still on the pod.</figcaption>
 </figure>
 
 **What comes next:** B5D2 v2 is recovered and can fly again. Mission 61 is under way; it is not finished.

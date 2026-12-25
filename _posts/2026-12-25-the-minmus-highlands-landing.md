@@ -3,17 +3,17 @@ layout: post
 title: "The Minmus Highlands, Where No Crew Had Been, and a First Flight for a Scientist"
 date: 2026-12-25 18:38:07 +0000
 categories: news
-kerbin_date: "Y1 D504 03:53"
+kerbin_date: "Y2 D78 03:53"
 ---
 
-**KERBAL SPACE CENTER, Y1 D504 (Career 1 News)** The three-seat lander B4J-D v2 has come home from the Highlands of Minmus, a region no crew had visited. Senior Flight Director Jack G directed the flight from the pad at Y1 D489 01:11 to a splashdown at sea at dusk at Y1 D504 03:53, with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) in command and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) and [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) aboard.
+**KERBAL SPACE CENTER, Y2 D78 (Career 1 News)** The three-seat lander B4J-D v2 has come home from the Highlands of Minmus, a region no crew had visited. Senior Flight Director Jack G directed the flight from the pad at Y2 D63 01:11 to a splashdown at sea at dusk at Y2 D78 03:53, with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) in command and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) and [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) aboard.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-63-b4j-d-v2-pad-clamps.png" alt="B4J-D v2 on the launch pad at dusk, held in its six clamps">
   <figcaption>B4J-D v2 on the pad at dusk in its six clamps.</figcaption>
 </figure>
 
-It was the first flight for Thompdous Kerman, a scientist, and the first Minmus landing for all three. The crew had no long wait for daylight: the Sun was already high over the site, and the landing program set the lander down by Y1 D497 00:26, right on its aim.
+It was the first flight for Thompdous Kerman, a scientist, and the first Minmus landing for all three. The crew had no long wait for daylight: the Sun was already high over the site, and the landing program set the lander down by Y2 D71 00:26, right on its aim.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-63-b4j-d-v2-landed-at-minmus-highlands.png" alt="The lander on its legs on pale green ground under stars">

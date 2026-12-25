@@ -3,10 +3,10 @@ layout: post
 title: "The Corps Grows to Thirteen"
 date: 2026-12-25 14:13:28 +0000
 categories: news
-kerbin_date: "Y1 D445 01:49"
+kerbin_date: "Y2 D19 01:49"
 ---
 
-**KERBAL SPACE CENTER, Y1 D445 (Career 1 News)** The program's corps of kerbals now stands at thirteen. Senior Flight Director Jack G spent K$2,302,446 at the Space Center between Y1 D445 01:48 and Y1 D445 01:49: two buildings raised to level 3, three kerbals recruited and four research nodes bought. No craft flew.
+**KERBAL SPACE CENTER, Y2 D19 (Career 1 News)** The program's corps of kerbals now stands at thirteen. Senior Flight Director Jack G spent K$2,302,446 at the Space Center between Y2 D19 01:48 and Y2 D19 01:49: two buildings raised to level 3, three kerbals recruited and four research nodes bought. No craft flew.
 
 The corps stood at ten kerbals, with room for twelve at the old level of the Astronaut Complex, and the program trains new kerbals on every flight. Two recruits, Thompdous Kerman (scientist, K$104,918) and Photon Kerman (engineer, K$110,260), filled the last two places at the old level. Then the Astronaut Complex went to level 3 for K$282,000, and Triger Kerman (pilot, K$115,268) joined as the fourth pilot, with courage 0.99 and stupidity 0.27. All three start at level 0. Together they cost K$330,446.
 

@@ -3,10 +3,10 @@ layout: post
 title: "Press release: The Five-Point Temperature Survey Is Complete"
 date: 2026-12-25 15:58:33 +0000
 categories: press
-kerbin_date: "Y1 D476 01:06"
+kerbin_date: "Y2 D50 01:06"
 ---
 
-**KERBAL SPACE CENTER, Y1 D476 (Career 1 Press Release)** The jet drone Dust Drone 3 took its temperature reading near Zone W3-10 at Y1 D476 01:06, over the ocean. The reading was the last measuring point of a five-point temperature survey, and the whole survey completed in the same second. Flight Director Margaret H directed the flight.
+**KERBAL SPACE CENTER, Y2 D50 (Career 1 Press Release)** The jet drone Dust Drone 3 took its temperature reading near Zone W3-10 at Y2 D50 01:06, over the ocean. The reading was the last measuring point of a five-point temperature survey, and the whole survey completed in the same second. Flight Director Margaret H directed the flight.
 
 The measuring point paid +K$5,500, +2 science and +0.25 reputation. The survey paid +K$18,846.98 and +1.07 reputation, with no science of its own; its advance, K$9,698.28, was paid earlier, at Y1 D321 00:01. With the roll-out at -K$11,620, the net of the flight is +K$12,726.98, not counting the advance.
 

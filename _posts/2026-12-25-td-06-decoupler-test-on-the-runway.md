@@ -3,10 +3,10 @@ layout: post
 title: "A Second Decoupler Test, Again on the Runway"
 date: 2026-12-25 19:46:00 +0000
 categories: news
-kerbin_date: "Y1 D508 04:35"
+kerbin_date: "Y2 D82 04:35"
 ---
 
-**KERBAL SPACE CENTER, Y1 D508 (Career 1 News)** A tiny four-part craft stood on the Space Center runway at dusk, fired its TD-06 decoupler there, and completed the contract "Test TD-06 Decoupler landed at Kerbin" at Y1 D508 04:34. Flight Director Margaret H directed the test.
+**KERBAL SPACE CENTER, Y2 D82 (Career 1 News)** A tiny four-part craft stood on the Space Center runway at dusk, fired its TD-06 decoupler there, and completed the contract "Test TD-06 Decoupler landed at Kerbin" at Y2 D82 04:34. Flight Director Margaret H directed the test.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-66-td06-runway-test.png" alt="A very small test craft on the bare runway strip at dusk">

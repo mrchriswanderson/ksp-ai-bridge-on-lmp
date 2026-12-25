@@ -3,10 +3,10 @@ layout: post
 title: "Press release: Dust Drone 3 Takes Off a Seventh Time"
 date: 2026-12-25 15:42:15 +0000
 categories: press
-kerbin_date: "Y1 D476 00:30"
+kerbin_date: "Y2 D50 00:30"
 ---
 
-**KERBAL SPACE CENTER, Y1 D476 (Career 1 Press Release)** The uncrewed jet drone Dust Drone 3 rolled out on the runway and was in the air at Y1 D476 00:30. Flight Director Margaret H is directing the flight. It is the seventh drone of this design and flies about 515 km out over the ocean for the last measuring point of a temperature survey, Zone W3-10.
+**KERBAL SPACE CENTER, Y2 D50 (Career 1 Press Release)** The uncrewed jet drone Dust Drone 3 rolled out on the runway and was in the air at Y2 D50 00:30. Flight Director Margaret H is directing the flight. It is the seventh drone of this design and flies about 515 km out over the ocean for the last measuring point of a temperature survey, Zone W3-10.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-59-dust-drone-3-runway.png" alt="Dust Drone 3 standing on its wheels on the runway in daylight">

@@ -9,7 +9,7 @@ permalink: /careers/01/td-06-runway-test/
 - **Flown:** no flight: a four-part test craft stood on the Space Center runway, its TD-06 decoupler was fired there, one contract was completed and the craft was recovered at once
 - **Craft flown:** a four-part test craft (no craft article; all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, with no one aboard; rolled out at Y1 D508 04:34, contract completed at Y1 D508 04:34, recovered at Y1 D508 04:35
+- **Directed by:** Flight Director Margaret H, with no one aboard; rolled out at Y2 D82 04:34, contract completed at Y2 D82 04:34, recovered at Y2 D82 04:35
 - **Before this:** [Mission 65: Dust Drone 3 reaches the last survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-ninth-flight/)
 - **News story:** [The TD-06 decoupler test on the runway](/ksp-ai-bridge-on-lmp/news/td-06-decoupler-test-on-the-runway/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -18,7 +18,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Complete the contract "Test TD-06 Decoupler landed at Kerbin". It asks for a TD-06 decoupler to be fired while the craft stands landed on Kerbin. A craft standing on the runway counts as landed, so no flight is needed, as in [Mission 46](/ksp-ai-bridge-on-lmp/careers/01/td-18-runway-test/) with the TD-18. The contract was accepted at Y1 D508 04:30 and its advance of K$1,800 was paid then, before the roll-out.
+Complete the contract "Test TD-06 Decoupler landed at Kerbin". It asks for a TD-06 decoupler to be fired while the craft stands landed on Kerbin. A craft standing on the runway counts as landed, so no flight is needed, as in [Mission 46](/ksp-ai-bridge-on-lmp/careers/01/td-18-runway-test/) with the TD-18. The contract was accepted at Y2 D82 04:30 and its advance of K$1,800 was paid then, before the roll-out.
 
 ## The vehicle, and why it was chosen
 
@@ -39,25 +39,25 @@ There was no flight and no warp.
 
 | Phase | What happened |
 | --- | --- |
-| Roll-out | The craft rolled out onto the runway at Y1 D508 04:34 for -K$784.10 |
-| Stage | The decoupler was fired while the craft stood landed. "Test TD-06 Decoupler landed at Kerbin" was completed at Y1 D508 04:34 |
-| Recovery | The craft was recovered at Y1 D508 04:35 |
+| Roll-out | The craft rolled out onto the runway at Y2 D82 04:34 for -K$784.10 |
+| Stage | The decoupler was fired while the craft stood landed. "Test TD-06 Decoupler landed at Kerbin" was completed at Y2 D82 04:34 |
+| Recovery | The craft was recovered at Y2 D82 04:35 |
 
 ## Mission results
 
-- **The contract:** "Test TD-06 Decoupler landed at Kerbin" completed at Y1 D508 04:34 and paid +K$4,725, +1 science and +0.11 reputation.
+- **The contract:** "Test TD-06 Decoupler landed at Kerbin" completed at Y2 D82 04:34 and paid +K$4,725, +1 science and +0.11 reputation.
 - **Recovery:** the server shows one recovery line, for the craft, +K$530.00. It shows no recovery line for the piece the decoupler dropped, and that piece is not in the vessel list.
 - **No warp** was used.
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this mission, in order. A minus is funds spent and a plus is funds earned. The advance of K$1,800 was paid when the contract was accepted, at Y1 D508 04:30, before the roll-out, and is not counted in the net.
+Every change of funds the server recorded for this mission, in order. A minus is funds spent and a plus is funds earned. The advance of K$1,800 was paid when the contract was accepted, at Y2 D82 04:30, before the roll-out, and is not counted in the net.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the test craft out | -K$784.10 | Y1 D508 04:34 |
-| Contract reward | +K$4,725 | Y1 D508 04:34 |
-| Recovery of the craft | +K$530.00 | Y1 D508 04:35 |
+| Rolling the test craft out | -K$784.10 | Y2 D82 04:34 |
+| Contract reward | +K$4,725 | Y2 D82 04:34 |
+| Recovery of the craft | +K$530.00 | Y2 D82 04:35 |
 | **Net for the mission, not counting the advance** | **+K$4,470.90** | |
 
 ## What we learned in the simulator
@@ -79,5 +79,5 @@ The craft was first tried in the simulator on the runway. One press of the stage
 
 ## What comes next
 
-- A contract for science from the surface of the Mun was accepted at Y1 D508 04:30, with an advance of K$20,700.
+- A contract for science from the surface of the Mun was accepted at Y2 D82 04:30, with an advance of K$20,700.
 - Mission 67, a crewed flight of B5D2 v2 to the Mun's Northeast Basin for a flag, directed by Senior Flight Director Jack G, is under way; not finished.

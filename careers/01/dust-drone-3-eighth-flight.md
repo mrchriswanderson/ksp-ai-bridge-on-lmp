@@ -9,7 +9,7 @@ permalink: /careers/01/dust-drone-3-eighth-flight/
 - **Flown:** no, a miss: an eighth 20-part uncrewed jet drone of the same design took off from the runway, flew to the survey's one open point, came down by parachute upright and whole, but too far from the point for the reading to count; nothing was paid
 - **Craft flown:** [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/), version v1, the eighth aircraft built to this design, with no launch clamps (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y1 D488 05:57
+- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y2 D62 05:57
 - **Before this:** [Mission 61: Sat Probe 7 v3 in a specific orbit of Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-specific-orbit-satellite-v3/)
 - **News story:** [A drone that missed its point](/ksp-ai-bridge-on-lmp/news/a-drone-that-missed-its-point/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -43,7 +43,7 @@ Margaret H directed alone, one live flight.
 
 | Phase | What happened |
 | --- | --- |
-| Runway | Rolled out and engine lit at Y1 D488 05:57; in the air at once, 20 of 20 parts, with the thrust limit at 60 percent |
+| Runway | Rolled out and engine lit at Y2 D62 05:57; in the air at once, 20 of 20 parts, with the thrust limit at 60 percent |
 | Cruise | 6,000 m and 250 m/s under physics warp, in four warps of 1,846.8 s in all |
 | Descent | A descent to 1,100 m at 80 m/s, the gear down and the thrust limit lowered to 28 percent |
 | Parachutes | The autopilot was switched off, the throttle cut and the brakes set, and the parachutes fired, later than planned |
@@ -56,10 +56,10 @@ The drone was not recovered. The server lists it as "landed", with all 20 parts,
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch` | Dust Drone 3 rolled out on the runway (-K$11,620) | Y1 D488 05:57 |
-| `ksp_part_action` set | Engine thrust limit set to 60 percent, before the take-off | Y1 D488 05:57 |
-| `ksp_fly` take-off | Take-off to 6,000 m at 250 m/s, heading 143 | Y1 D488 05:57 |
-| `ksp_fly` goto, `ksp_warp` | Route toward the aim at 6,000 m and 250 m/s, under physics warp | Y1 D488 05:57 onward |
+| `ksp_launch` | Dust Drone 3 rolled out on the runway (-K$11,620) | Y2 D62 05:57 |
+| `ksp_part_action` set | Engine thrust limit set to 60 percent, before the take-off | Y2 D62 05:57 |
+| `ksp_fly` take-off | Take-off to 6,000 m at 250 m/s, heading 143 | Y2 D62 05:57 |
+| `ksp_fly` goto, `ksp_warp` | Route toward the aim at 6,000 m and 250 m/s, under physics warp | Y2 D62 05:57 onward |
 | `ksp_fly` goto, descent | Descent to 1,100 m at 80 m/s; gear down and thrust limit 28 percent | before the landing |
 | `ksp_control` stage | Autopilot off, throttle cut, brakes set, parachutes fired | before the landing |
 | `ksp_science` run | Surface reading near Area FJ-T Delta; the objective stayed incomplete | after the landing |
@@ -77,7 +77,7 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the eighth Dust Drone 3 out on the runway | -K$11,620 | Y1 D488 05:57 |
+| Rolling the eighth Dust Drone 3 out on the runway | -K$11,620 | Y2 D62 05:57 |
 | **Net of Mission 62** | **-K$11,620** | |
 
 Science from the flight: none. Reputation: no change.
@@ -105,7 +105,7 @@ From the Flight Director's file; the server records only where the drone ended.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-62-dust-drone-3-runway.png" alt="Dust Drone 3 standing on its wheels on the runway in daylight">
-  <figcaption>The eighth Dust Drone 3 on the runway in daylight, Y1 D488 05:57.</figcaption>
+  <figcaption>The eighth Dust Drone 3 on the runway in daylight, Y2 D62 05:57.</figcaption>
 </figure>
 
 No picture of the drone after its landing exists.

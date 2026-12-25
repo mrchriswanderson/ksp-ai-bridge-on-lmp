@@ -9,7 +9,7 @@ permalink: /careers/01/minmus-highlands-landing/
 - **Flown:** yes, in a live flight: the whole profile flew (orbit, transfer, a correction, capture at Minmus, two short warps in orbit, a landing at the Highlands 0 m from the aim, a surface sample and an EVA report, lift-off, return and a one-pass entry) with every bar met, and the crew of three and the craft were recovered. The pod splashed down at sea, at dusk
 - **Craft flown:** [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), version v2, the three-seat Minmus lander held on the pad by six launch clamps, flown for the third time, with no change to the craft (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) in command, [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) and [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) aboard; rolled out and lifted off at Y1 D489 01:11, landed on Minmus by Y1 D497 00:26, splashed down at sea and was recovered at Y1 D504 03:53
+- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) in command, [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) and [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) aboard; rolled out and lifted off at Y2 D63 01:11, landed on Minmus by Y2 D71 00:26, splashed down at sea and was recovered at Y2 D78 03:53
 - **Before this:** [Mission 62: Dust Drone 3 misses the last survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-eighth-flight/)
 - **News story:** [The Minmus Highlands, where no crew had been](/ksp-ai-bridge-on-lmp/news/the-minmus-highlands-landing/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -18,7 +18,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Land the three-seat Minmus lander at the Highlands of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), a region no crew had visited, take a surface sample and an EVA report, and bring all three kerbals home. Two science contracts were open for it, "Science data from space around Minmus" and "Science data from surface of Minmus", with advances of K$20,486.70 and K$25,875 paid at Y1 D489 01:10, a minute before the roll-out. No flag was part of this flight.
+Land the three-seat Minmus lander at the Highlands of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), a region no crew had visited, take a surface sample and an EVA report, and bring all three kerbals home. Two science contracts were open for it, "Science data from space around Minmus" and "Science data from surface of Minmus", with advances of K$20,486.70 and K$25,875 paid at Y2 D63 01:10, a minute before the roll-out. No flag was part of this flight.
 
 The seats followed the program rules. The kerbals with the least experience in each role went: [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/), a level 1 pilot, took command; [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/), a level 1 engineer, flew as the second seat; and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/), a level 0 scientist, flew for the first time and did the surface work. Triger Kerman and Photon Kerman had each flown once, in [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), a landing on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun).
 
@@ -47,15 +47,15 @@ Jack G alone, one live flight. The bridge's programs flew the ascent, the burns 
 | --- | --- |
 | Pad | 74 of 74 parts present, six clamps. Structure "strained, with room to spare": worst joint 8.1 percent at the clamps, against a bar of 10. Escape system at 65 % thrust, the tower on the pod as it should be on the pad. Dusk at the Space Center |
 | Launch | The ascent program to orbit. The six clamps let go at ignition: 74 parts to 68 at MET 2 s. The launch escape tower was dropped on the climb at 31 km, as the check set after Mission 60 asks, and checked: the server's list of parts in orbit holds 41 parts and no launch escape system, and the return stage read 726 m/s against 610 with the tower on (the Flight Director's figures) |
-| Orbit | 81.3 by 78.3 km at inclination 0.1 by about Y1 D489 01:15. Descent side 1,978 m/s, return stage 726 m/s, against bars of 1,800 and 600 |
-| Transfer | The first window was taken: node 921.3 m/s, 947.2 flown by Y1 D489 01:26, then a correction of 44.0 m/s near Y1 D490 05:39 to an arrival inclination of 10 degrees: 991 m/s in all, against a bar of 1,050. Minmus's sphere of influence at Y1 D496 02:38 |
-| Capture | 164 m/s at Y1 D496 05:16 into a Minmus orbit of 31.1 by 26.4 km, inclination 10.85 degrees; 1,549 m/s left, 823 in the descent stage and 726 in the return stage. The gate: the landing predicted 272 m/s (313 with a margin of 15 %) against 823 |
-| The Sun | The Sun stood 61.2 degrees up at the arrival, so there was no long wait for daylight. Two short warps in orbit, 2,372.8 s and 1,169.6 s, brought the craft to Y1 D497 00:17 |
-| Landing | Gear down, the landing program at latitude 0, longitude 80 with a flatness limit of 1,500 m, at most 5 degrees and 1 m/s. De-orbit burn 27.9 m/s. Landed by Y1 D497 00:26, 0 m from the aim at 1 m/s with no sideways speed, ground slope 4.6 degrees, tilt 4.2 degrees (the Flight Director's figures; the server has no landing line). The descent used 233 m/s; 1,288 m/s left |
+| Orbit | 81.3 by 78.3 km at inclination 0.1 by about Y2 D63 01:15. Descent side 1,978 m/s, return stage 726 m/s, against bars of 1,800 and 600 |
+| Transfer | The first window was taken: node 921.3 m/s, 947.2 flown by Y2 D63 01:26, then a correction of 44.0 m/s near Y2 D64 05:39 to an arrival inclination of 10 degrees: 991 m/s in all, against a bar of 1,050. Minmus's sphere of influence at Y2 D70 02:38 |
+| Capture | 164 m/s at Y2 D70 05:16 into a Minmus orbit of 31.1 by 26.4 km, inclination 10.85 degrees; 1,549 m/s left, 823 in the descent stage and 726 in the return stage. The gate: the landing predicted 272 m/s (313 with a margin of 15 %) against 823 |
+| The Sun | The Sun stood 61.2 degrees up at the arrival, so there was no long wait for daylight. Two short warps in orbit, 2,372.8 s and 1,169.6 s, brought the craft to Y2 D71 00:17 |
+| Landing | Gear down, the landing program at latitude 0, longitude 80 with a flatness limit of 1,500 m, at most 5 degrees and 1 m/s. De-orbit burn 27.9 m/s. Landed by Y2 D71 00:26, 0 m from the aim at 1 m/s with no sideways speed, ground slope 4.6 degrees, tilt 4.2 degrees (the Flight Director's figures; the server has no landing line). The descent used 233 m/s; 1,288 m/s left |
 | The walk | Thompdous Kerman out, let go, jetpack on. The kerbal came to rest on the ladder base and bounced twice after it, and the program waited for the landed state both times before a short walk away from the craft. Stand up, a surface sample and an EVA report from the Highlands, then aboard by the craft's own identifier, with no dialog. Photon Kerman and Triger Kerman stayed aboard. No flag was planted, because no Minmus flag contract was open. Everyone aboard before lift-off |
 | Lift-off | Descent stage released, then the ascent program to 20 km: 20.1 by 19.3 km, inclination 0.2 degrees. The return stage read 706 m/s right after the stage and 517 m/s left |
-| Return | Return node 167.4 m/s planned and flown near Y1 D497 01:10; Kerbin periapsis 32.5 km. Kerbin's sphere of influence at Y1 D497 03:44, then a long warp |
-| Entry and splashdown | The landing program with no spot: entry at 3,049 m/s in one pass, from Y1 D504 03:42 to 03:46, hottest part 74.5 % of its limit, peak 8.64 g per frame. Parachutes out at 16,953 m and 493 m/s, open at 3.8 m/s. The pod splashed down at sea at dusk by Y1 D504 03:53, at about 3.6 m/s (the Flight Director's figure) |
+| Return | Return node 167.4 m/s planned and flown near Y2 D71 01:10; Kerbin periapsis 32.5 km. Kerbin's sphere of influence at Y2 D71 03:44, then a long warp |
+| Entry and splashdown | The landing program with no spot: entry at 3,049 m/s in one pass, from Y2 D78 03:42 to 03:46, hottest part 74.5 % of its limit, peak 8.64 g per frame. Parachutes out at 16,953 m and 493 m/s, open at 3.8 m/s. The pod splashed down at sea at dusk by Y2 D78 03:53, at about 3.6 m/s (the Flight Director's figure) |
 
 ## Flight log, command by command
 
@@ -63,25 +63,25 @@ Jack G's warps in this flight (15 on the server's record) moved the shared clock
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch`, roll-out | B4J-D v2 rolled out (-K$53,010.18). Roll-out check: structure "strained, with room to spare", 74 of 74 parts, six clamps. Escape system at 65 % | Y1 D489 01:11 |
-| Program: `ksp_ascent` | Lift-off; the six clamps let go at ignition (74 to 68 parts, +K$1,200) | Y1 D489 01:11 |
+| `ksp_launch`, roll-out | B4J-D v2 rolled out (-K$53,010.18). Roll-out check: structure "strained, with room to spare", 74 of 74 parts, six clamps. Escape system at 65 % | Y2 D63 01:11 |
+| Program: `ksp_ascent` | Lift-off; the six clamps let go at ignition (74 to 68 parts, +K$1,200) | Y2 D63 01:11 |
 | `ksp_control` action group | The launch escape tower dropped at 31 km; the return stage read 726 m/s | on the climb |
-| Program ended | Orbit 81.3 by 78.3 km; descent side 1,978 m/s, return stage 726 m/s | by Y1 D489 01:15 |
-| `ksp_plan` transfer, execute maneuver node | First window taken; 947.2 m/s flown (921.3 planned) | by Y1 D489 01:26 |
-| `ksp_plan` correct | A correction of 44.0 m/s to an inclination of 10 degrees | near Y1 D490 05:39 |
-| `ksp_warp` | A long warp to Minmus's sphere of influence | Y1 D496 02:38 |
-| `ksp_node`, execute maneuver node | Capture burn, 164 m/s, into 31.1 by 26.4 km | Y1 D496 05:16 |
+| Program ended | Orbit 81.3 by 78.3 km; descent side 1,978 m/s, return stage 726 m/s | by Y2 D63 01:15 |
+| `ksp_plan` transfer, execute maneuver node | First window taken; 947.2 m/s flown (921.3 planned) | by Y2 D63 01:26 |
+| `ksp_plan` correct | A correction of 44.0 m/s to an inclination of 10 degrees | near Y2 D64 05:39 |
+| `ksp_warp` | A long warp to Minmus's sphere of influence | Y2 D70 02:38 |
+| `ksp_node`, execute maneuver node | Capture burn, 164 m/s, into 31.1 by 26.4 km | Y2 D70 05:16 |
 | `ksp_science` | A crew report from high space over Minmus | in orbit |
-| `ksp_warp` | Two short warps in orbit, 2,372.8 s and 1,169.6 s | to Y1 D497 00:17 |
-| `ksp_land` | Landing at latitude 0, longitude 80: de-orbit 27.9 m/s, braking, descent; landed 0 m from the aim at 1 m/s | by Y1 D497 00:26 |
-| `ksp_eva`, `ksp_science` | Thompdous Kerman out, let go, a short walk after two bounces; a surface sample and an EVA report taken at the Highlands; jetpack on, boarded | after Y1 D497 00:26 |
-| `ksp_control stage`, program: `ksp_ascent` to 20 km | Descent stage released; lift-off from Minmus; 20.1 by 19.3 km reached | before Y1 D497 00:34 |
-| `ksp_plan` return, execute maneuver node | Return node 167.4 m/s, Kerbin periapsis 32.5 km; burn flown | near Y1 D497 01:10 |
-| Warp | Into Kerbin's sphere of influence; a long warp toward the air | Y1 D497 03:44 |
-| Entry | In Kerbin's air at 3,049 m/s, one pass, 74.5 % of the heat limit | Y1 D504 03:42 to 03:46 |
-| Parachutes | Out at 16,953 m and 493 m/s; open at 3.8 m/s | Y1 D504 03:42 to 03:46 |
-| Program ended | Splashed down at sea at dusk, about 3.6 m/s | by Y1 D504 03:53 |
-| `ksp_flight_save` recover | B4J-D v2 and the crew of three recovered: +K$5,905.76; science +12.5 (crew report from high space over Minmus), +40 (EVA report, landed at Minmus's Highlands) and +150 (surface sample, same place), and +0 for the recovery itself: 202.5 in all | Y1 D504 03:53 |
+| `ksp_warp` | Two short warps in orbit, 2,372.8 s and 1,169.6 s | to Y2 D71 00:17 |
+| `ksp_land` | Landing at latitude 0, longitude 80: de-orbit 27.9 m/s, braking, descent; landed 0 m from the aim at 1 m/s | by Y2 D71 00:26 |
+| `ksp_eva`, `ksp_science` | Thompdous Kerman out, let go, a short walk after two bounces; a surface sample and an EVA report taken at the Highlands; jetpack on, boarded | after Y2 D71 00:26 |
+| `ksp_control stage`, program: `ksp_ascent` to 20 km | Descent stage released; lift-off from Minmus; 20.1 by 19.3 km reached | before Y2 D71 00:34 |
+| `ksp_plan` return, execute maneuver node | Return node 167.4 m/s, Kerbin periapsis 32.5 km; burn flown | near Y2 D71 01:10 |
+| Warp | Into Kerbin's sphere of influence; a long warp toward the air | Y2 D71 03:44 |
+| Entry | In Kerbin's air at 3,049 m/s, one pass, 74.5 % of the heat limit | Y2 D78 03:42 to 03:46 |
+| Parachutes | Out at 16,953 m and 493 m/s; open at 3.8 m/s | Y2 D78 03:42 to 03:46 |
+| Program ended | Splashed down at sea at dusk, about 3.6 m/s | by Y2 D78 03:53 |
+| `ksp_flight_save` recover | B4J-D v2 and the crew of three recovered: +K$5,905.76; science +12.5 (crew report from high space over Minmus), +40 (EVA report, landed at Minmus's Highlands) and +150 (surface sample, same place), and +0 for the recovery itself: 202.5 in all | Y2 D78 03:53 |
 
 ## Mission results
 
@@ -103,13 +103,13 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Advance for "Science data from space around Minmus", paid at acceptance | +K$20,486.70 | Y1 D489 01:10 |
-| Advance for "Science data from surface of Minmus", paid at acceptance | +K$25,875 | Y1 D489 01:10 |
-| Rolling B4J-D v2 out to the pad | -K$53,010.18 | Y1 D489 01:11 |
-| Recovery of the six launch clamps | +K$1,200 | Y1 D489 01:11 |
-| Recovery of B4J-D v2 | +K$5,905.76 | Y1 D504 03:53 |
-| Contract "Science data from space around Minmus" | +K$52,582.52 | Y1 D504 03:53 |
-| Contract "Science data from surface of Minmus" | +K$63,250 | Y1 D504 03:53 |
+| Advance for "Science data from space around Minmus", paid at acceptance | +K$20,486.70 | Y2 D63 01:10 |
+| Advance for "Science data from surface of Minmus", paid at acceptance | +K$25,875 | Y2 D63 01:10 |
+| Rolling B4J-D v2 out to the pad | -K$53,010.18 | Y2 D63 01:11 |
+| Recovery of the six launch clamps | +K$1,200 | Y2 D63 01:11 |
+| Recovery of B4J-D v2 | +K$5,905.76 | Y2 D78 03:53 |
+| Contract "Science data from space around Minmus" | +K$52,582.52 | Y2 D78 03:53 |
+| Contract "Science data from surface of Minmus" | +K$63,250 | Y2 D78 03:53 |
 | **Net for the flight, without the advances** | **+K$69,928.10** | |
 | **Net for the flight, with the advances** | **+K$116,289.80** | |
 
@@ -156,12 +156,12 @@ The same profile was flown first in the simulator, with stand-in kerbals of the 
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-63-b4j-d-v2-pad-clamps.png" alt="B4J-D v2 on the launch pad at dusk, held in its six clamp towers, with the escape tower on the pod">
-  <figcaption>B4J-D v2 on the pad at dusk, held in its six clamp towers, with the launch escape tower on the pod, as it should be on the pad, at roll-out, Y1 D489 01:11.</figcaption>
+  <figcaption>B4J-D v2 on the pad at dusk, held in its six clamp towers, with the launch escape tower on the pod, as it should be on the pad, at roll-out, Y2 D63 01:11.</figcaption>
 </figure>
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-63-b4j-d-v2-landed-at-minmus-highlands.png" alt="The lander on its legs on pale green ground under stars, with no tower on the pod">
-  <figcaption>B4J-D v2 on its legs at the Highlands of Minmus, on pale green ground under stars, with no tower on the pod, by Y1 D497 00:26.</figcaption>
+  <figcaption>B4J-D v2 on its legs at the Highlands of Minmus, on pale green ground under stars, with no tower on the pod, by Y2 D71 00:26.</figcaption>
 </figure>
 
 <figure>
@@ -171,7 +171,7 @@ The same profile was flown first in the simulator, with stand-in kerbals of the 
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-63-b4j-d-v2-splashdown-dusk.png" alt="The pod on the sea at dusk after splashdown">
-  <figcaption>The pod on the sea at dusk after splashdown, Y1 D504 03:53.</figcaption>
+  <figcaption>The pod on the sea at dusk after splashdown, Y2 D78 03:53.</figcaption>
 </figure>
 
 There is no picture of the lift-off.

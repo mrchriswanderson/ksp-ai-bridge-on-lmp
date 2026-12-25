@@ -3,17 +3,17 @@ layout: post
 title: "A Flag at the Lowlands of Minmus, on the First Minmus Landing for Two Scientists"
 date: 2026-12-25 14:05:22 +0000
 categories: news
-kerbin_date: "Y1 D445 00:48"
+kerbin_date: "Y2 D19 00:48"
 ---
 
-**KERBAL SPACE CENTER, Y1 D445 (Career 1 News)** The three-seat lander B4J-D v2 has come home from the Lowlands of Minmus, a region the program had never visited. Senior Flight Director Jack G directed the flight from the pad at Y1 D420 04:33 to a touchdown on land at night at Y1 D445 00:48, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in command and [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) aboard.
+**KERBAL SPACE CENTER, Y2 D19 (Career 1 News)** The three-seat lander B4J-D v2 has come home from the Lowlands of Minmus, a region the program had never visited. Senior Flight Director Jack G directed the flight from the pad at Y1 D420 04:33 to a touchdown on land at night at Y2 D19 00:48, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in command and [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) aboard.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-55-b4j-d-v2-lift-off.png" alt="B4J-D v2 just off the pad with its engine flame">
   <figcaption>B4J-D v2 leaves the pad at dusk.</figcaption>
 </figure>
 
-It was the first Minmus landing for both scientists. It was night at the Lowlands when the craft arrived, so the crew waited in orbit for sunrise, then the landing program set the lander down at Y1 D435 03:18, 1 m from its aim and at 1 m/s.
+It was the first Minmus landing for both scientists. It was night at the Lowlands when the craft arrived, so the crew waited in orbit for sunrise, then the landing program set the lander down at Y2 D09 03:18, 1 m from its aim and at 1 m/s.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-55-b4j-d-v2-landed-at-minmus-lowlands.png" alt="The lander on its legs on pale green ground under stars">

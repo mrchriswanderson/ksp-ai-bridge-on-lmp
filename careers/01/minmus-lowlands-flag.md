@@ -9,7 +9,7 @@ permalink: /careers/01/minmus-lowlands-flag/
 - **Flown:** yes, in a live flight: the whole profile flew (orbit, transfer, a correction, capture at Minmus, a wait in orbit for sunrise, a landing at the Lowlands 1 m from the aim, a surface sample and an EVA report, a flag, lift-off, return and a one-pass entry) with every bar met, and the crew of three and the craft were recovered. The pod touched down on land, at night
 - **Craft flown:** [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), version v2, the three-seat Minmus lander held on the pad by six launch clamps, flown for the second time (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in command, [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) aboard; rolled out and lifted off at Y1 D420 04:33, landed on Minmus by Y1 D435 03:18, touched down on land and was recovered at Y1 D445 00:48
+- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in command, [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) aboard; rolled out and lifted off at Y1 D420 04:33, landed on Minmus by Y2 D09 03:18, touched down on land and was recovered at Y2 D19 00:48
 - **Before this:** [Mission 54: Dust Drone 3 again, three more survey points](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-fifth-flight/)
 - **News story:** [A flag at the Lowlands of Minmus](/ksp-ai-bridge-on-lmp/news/a-flag-at-the-lowlands-of-minmus/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -48,13 +48,13 @@ Jack G alone, one live flight. The bridge's programs flew the ascent, the burns 
 | Pad | 74 of 74 parts present, six clamps. Structure "strained, with room to spare": worst joint 5.7 percent at the first read and 7.9 percent at MET 0, against a bar of 10. Escape system at 65 % thrust. Dusk at the Space Center |
 | Launch | The ascent program to orbit. The six clamps let go at ignition: 74 parts to 68 at MET 3.6 s |
 | Orbit | 82.0 by 79.0 km by Y1 D420 04:37. Descent stage 2,044 m/s, return stage 726 m/s |
-| Transfer | The first window was taken, 1,406 s ahead: node 921 m/s, 946.3 flown at Y1 D420 05:02, then a correction of 10.2 m/s near Y1 D422 04:40 to an arrival inclination of 10 degrees and a Minmus periapsis of 30.0 km: 956.5 m/s in all. Minmus's sphere of influence at Y1 D434 02:10 |
-| Capture | 179.2 m/s near Y1 D434 04:33 into a Minmus orbit of 30.5 by 30.4 km, inclination 11.2 degrees; 1,634 m/s left. The gate: the landing predicted 294 m/s (338 with a margin of 15 %) against 908 m/s in the descent stage, and the return stage had 726 |
-| The Sun | The Sun stood 81.4 degrees below the horizon at the arrival (night, sunrise in 14,340 s): not met. One warp of 14,485.4 s in orbit, to Y1 D435 02:37; the landing then predicted 282 m/s (325 with the margin) and the Sun stood 21.3 degrees up and rising |
-| Landing | Gear down, the landing program at latitude 0, longitude -50 with a flatness limit of 1,500 m, at most 5 degrees and 1 m/s. De-orbit burn 35.1 m/s. Landed by Y1 D435 03:18, 1 m from the aim at 1 m/s (the Flight Director's figures; the server has no landing line), ground slope 2.3 degrees, tilt 2.5 degrees. The descent used 247 m/s; 1,352 m/s left |
+| Transfer | The first window was taken, 1,406 s ahead: node 921 m/s, 946.3 flown at Y1 D420 05:02, then a correction of 10.2 m/s near Y1 D422 04:40 to an arrival inclination of 10 degrees and a Minmus periapsis of 30.0 km: 956.5 m/s in all. Minmus's sphere of influence at Y2 D08 02:10 |
+| Capture | 179.2 m/s near Y2 D08 04:33 into a Minmus orbit of 30.5 by 30.4 km, inclination 11.2 degrees; 1,634 m/s left. The gate: the landing predicted 294 m/s (338 with a margin of 15 %) against 908 m/s in the descent stage, and the return stage had 726 |
+| The Sun | The Sun stood 81.4 degrees below the horizon at the arrival (night, sunrise in 14,340 s): not met. One warp of 14,485.4 s in orbit, to Y2 D09 02:37; the landing then predicted 282 m/s (325 with the margin) and the Sun stood 21.3 degrees up and rising |
+| Landing | Gear down, the landing program at latitude 0, longitude -50 with a flatness limit of 1,500 m, at most 5 degrees and 1 m/s. De-orbit burn 35.1 m/s. Landed by Y2 D09 03:18, 1 m from the aim at 1 m/s (the Flight Director's figures; the server has no landing line), ground slope 2.3 degrees, tilt 2.5 degrees. The descent used 247 m/s; 1,352 m/s left |
 | The walk | Nelfield Kerman out, let go, jetpack on. Nelfield Kerman came to rest on the ladder base 7.3 m up, and the jetpack alone did not bring the kerbal down; a walk of 6 m away from the craft on heading 300 did. Stand up, a surface sample and an EVA report from the Lowlands, then aboard by the craft's own identifier, with no dialog. Lisa Kerman took the same walk off the ladder base and planted the flag "Lowlands", then boarded with no dialog. Nobody was outside at lift-off |
 | Lift-off | Descent stage released, then the ascent program to 15 km: 15.1 by 14.4 km, inclination 0.73 degrees. The return stage read 712 m/s right after the stage and 538 m/s left |
-| Return | Return node 167.2 m/s planned and flown at about Y1 D435 04:02; Kerbin periapsis 32.6 km at the sphere of influence, 371 m/s left. A warp of 194,500 s followed |
+| Return | Return node 167.2 m/s planned and flown at about Y2 D09 04:02; Kerbin periapsis 32.6 km at the sphere of influence, 371 m/s left. A warp of 194,500 s followed |
 | Entry and touchdown | The landing program with no spot: entry at 3,086 m/s in one pass, hottest part 75.8 % of its limit, peak 9.55 g per frame. Parachutes out at 16,880 m and 491 m/s, open at 4.1 m/s. The pod touched down on land in the Kerbin highlands, at night, at about 4.1 m/s (the Flight Director's figure) |
 
 ## Flight log, command by command
@@ -69,25 +69,25 @@ Jack G's warps in this flight (16 on the server's record) moved the shared clock
 | `ksp_plan` transfer | First window taken; periapsis 30 km | after Y1 D420 04:37 |
 | Program: execute maneuver node | Transfer burn, 946.3 m/s flown (921 planned) | Y1 D420 05:02 |
 | `ksp_warp`, `ksp_plan` correct | A warp of 41,800 s, then a correction of 10.2 m/s to an inclination of 10 degrees | near Y1 D422 04:40 |
-| `ksp_warp` | A warp of 250,000 s to Minmus's sphere of influence | Y1 D434 02:10 |
-| Program: execute maneuver node | Capture burn, 179.2 m/s, into 30.5 by 30.4 km | near Y1 D434 04:33 |
-| `ksp_land` predict, `ksp_warp`, `ksp_warp check` | The Sun read 81.4 degrees below the horizon; one warp of 14,485.4 s in orbit gave 21.3 degrees up | to Y1 D435 02:37 |
-| `ksp_land` | Landing at latitude 0, longitude -50: de-orbit 35.1 m/s, braking, descent; landed 1 m from the aim at 1 m/s | by Y1 D435 03:18 |
-| `ksp_eva`, `ksp_science` | Nelfield Kerman out, walked 6 m, stood up; a surface sample and an EVA report taken at the Lowlands; boarded with no dialog | Y1 D435 03:18 to 03:20 |
-| `ksp_eva` flag | Lisa Kerman out, same walk; flag "Lowlands" planted at latitude 0.00, longitude -50.01; the contract "Plant flag on Minmus" completed; boarded with no dialog | Y1 D435 03:20 |
-| `ksp_control stage`, program: `ksp_ascent` to 15 km | Descent stage released; lift-off from Minmus; 15.1 by 14.4 km reached | about Y1 D435 03:21 |
-| `ksp_plan` return, execute maneuver node | Return node 167.2 m/s, Kerbin periapsis 32 km planned; burn flown | about Y1 D435 04:02 |
-| Warp | Into Kerbin's sphere of influence; a warp of 194,500 s toward the air | Y1 D436 00:35 |
-| Entry | In Kerbin's air at 3,086 m/s, one pass, 75.8 % of the heat limit | Y1 D445 00:37 to 00:41 |
-| Parachutes | Out at 16,880 m and 491 m/s; open at 4.1 m/s | Y1 D445 00:37 to 00:41 |
-| Program ended | Touched down on land at night, about 4.1 m/s | by Y1 D445 00:48 |
-| Recovery | B4J-D v2 and the crew of three recovered: +K$858.00; science +25 (crew report), +40 (EVA report) and +150 (surface sample), all landed at Minmus's Lowlands, and +0 for the recovery itself: 215 in all | Y1 D445 00:48 |
+| `ksp_warp` | A warp of 250,000 s to Minmus's sphere of influence | Y2 D08 02:10 |
+| Program: execute maneuver node | Capture burn, 179.2 m/s, into 30.5 by 30.4 km | near Y2 D08 04:33 |
+| `ksp_land` predict, `ksp_warp`, `ksp_warp check` | The Sun read 81.4 degrees below the horizon; one warp of 14,485.4 s in orbit gave 21.3 degrees up | to Y2 D09 02:37 |
+| `ksp_land` | Landing at latitude 0, longitude -50: de-orbit 35.1 m/s, braking, descent; landed 1 m from the aim at 1 m/s | by Y2 D09 03:18 |
+| `ksp_eva`, `ksp_science` | Nelfield Kerman out, walked 6 m, stood up; a surface sample and an EVA report taken at the Lowlands; boarded with no dialog | Y2 D09 03:18 to 03:20 |
+| `ksp_eva` flag | Lisa Kerman out, same walk; flag "Lowlands" planted at latitude 0.00, longitude -50.01; the contract "Plant flag on Minmus" completed; boarded with no dialog | Y2 D09 03:20 |
+| `ksp_control stage`, program: `ksp_ascent` to 15 km | Descent stage released; lift-off from Minmus; 15.1 by 14.4 km reached | about Y2 D09 03:21 |
+| `ksp_plan` return, execute maneuver node | Return node 167.2 m/s, Kerbin periapsis 32 km planned; burn flown | about Y2 D09 04:02 |
+| Warp | Into Kerbin's sphere of influence; a warp of 194,500 s toward the air | Y2 D10 00:35 |
+| Entry | In Kerbin's air at 3,086 m/s, one pass, 75.8 % of the heat limit | Y2 D19 00:37 to 00:41 |
+| Parachutes | Out at 16,880 m and 491 m/s; open at 4.1 m/s | Y2 D19 00:37 to 00:41 |
+| Program ended | Touched down on land at night, about 4.1 m/s | by Y2 D19 00:48 |
+| Recovery | B4J-D v2 and the crew of three recovered: +K$858.00; science +25 (crew report), +40 (EVA report) and +150 (surface sample), all landed at Minmus's Lowlands, and +0 for the recovery itself: 215 in all | Y2 D19 00:48 |
 
 ## Mission results
 
 - **The profile:** every phase flew with the crew aboard: orbit, transfer, a correction, capture, a wait for sunrise, a landing 1 m from the aim at 1 m/s on a ground slope of 2.3 degrees, a sample and an EVA report, a flag, lift-off, return, a one-pass entry and a touchdown on land at about 4.1 m/s. All bars were met.
 - **A new region:** the Lowlands are a region of Minmus the program had never visited. Earlier crewed landings on Minmus were at the Great Flats ([Mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/)), Lesser Flats ([Mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/)), Greater Flats ([Mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/) and [Mission 43](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-kit/)).
-- **The flag:** planted by Lisa Kerman, named "Lowlands", at latitude 0.00, longitude -50.01. The contract "Plant flag on Minmus" completed at Y1 D435 03:20 and paid +K$211,496.99 and +4.13 reputation, with no science. The advance of K$76,245 had been paid earlier, at Y1 D406 01:37, and is not in this flight's funds.
+- **The flag:** planted by Lisa Kerman, named "Lowlands", at latitude 0.00, longitude -50.01. The contract "Plant flag on Minmus" completed at Y2 D09 03:20 and paid +K$211,496.99 and +4.13 reputation, with no science. The advance of K$76,245 had been paid earlier, at Y1 D406 01:37, and is not in this flight's funds.
 - **The first Minmus landing for Nelfield Kerman and Lisa Kerman,** and the second for Jebediah Kerman, who landed on the Great Flats in Mission 19. Flights now: Jebediah Kerman 8, Nelfield Kerman 5, Lisa Kerman 4.
 - **The crew afterward:** all three are available. By the Flight Directors' reading, Nelfield Kerman and Lisa Kerman reached level 2 with this flight (the server keeps no level); Jebediah Kerman stays level 2. See [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/).
 - **Science:** +215 at the recovery, all landed at the Lowlands: the crew report +25, the EVA report +40 and the surface sample +150.
@@ -104,8 +104,8 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 | --- | --- | --- |
 | Rolling B4J-D v2 out to the pad | -K$53,010.18 | Y1 D420 04:33 |
 | Recovery of the six launch clamps | +K$1,200 | Y1 D420 04:33 |
-| Contract "Plant flag on Minmus" | +K$211,496.99 | Y1 D435 03:20 |
-| Recovery of B4J-D v2 | +K$858.00 | Y1 D445 00:48 |
+| Contract "Plant flag on Minmus" | +K$211,496.99 | Y2 D09 03:20 |
+| Recovery of B4J-D v2 | +K$858.00 | Y2 D19 00:48 |
 | **Net for the flight, without the advance** | **+K$160,544.81** | |
 
 The advance of K$76,245 for the flag contract was paid at Y1 D406 01:37 and is left out. The warps, the capture and the landing changed nothing by themselves.
@@ -145,7 +145,7 @@ The same profile was flown first in the simulator, with stand-in kerbals of the 
 - **The structure read "strained".** The roll-out check read "strained, with room to spare": a clamp joint at 5.7 percent at the first read and 7.9 percent at MET 0, against a bar of 10.
 - **Night at the capture.** The Lowlands were dark; one long warp in orbit, announced first, brought the Sun to 21.3 degrees at the arrival, just above the bar of 20.
 - **Resting on the ladder base.** After the let-go both scientists came to rest 7.3 m up on the ladder base. The jetpack alone did not bring them down; a walk of 6 m away from the craft did. Lesson: walk away from the ladder base before any work.
-- **The part test did not complete on the way down.** A part test accepted at Y1 D436 00:35 asked for a radial parachute to be flown above Kerbin. Its height band (2,000 to 10,000 m) and speed band (80 to 200 m/s) were each met at moments of the descent under the open parachutes, but the contract did not complete during the descent.
+- **The part test did not complete on the way down.** A part test accepted at Y2 D10 00:35 asked for a radial parachute to be flown above Kerbin. Its height band (2,000 to 10,000 m) and speed band (80 to 200 m/s) were each met at moments of the descent under the open parachutes, but the contract did not complete during the descent.
 - **Touchdown at night.** The pod touched down on land in the Kerbin highlands at about 4.1 m/s, inside the bar of 7.
 - No new numbered issue was filed for this mission in the records read.
 
@@ -163,7 +163,7 @@ The same profile was flown first in the simulator, with stand-in kerbals of the 
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-55-b4j-d-v2-landed-at-minmus-lowlands.png" alt="The lander on its legs on pale green ground under stars">
-  <figcaption>B4J-D v2 on its legs at the Lowlands of Minmus, on pale green ground under stars, by Y1 D435 03:18.</figcaption>
+  <figcaption>B4J-D v2 on its legs at the Lowlands of Minmus, on pale green ground under stars, by Y2 D09 03:18.</figcaption>
 </figure>
 
 <figure>
@@ -173,16 +173,16 @@ The same profile was flown first in the simulator, with stand-in kerbals of the 
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-55-b4j-d-v2-flag-planted.png" alt="Almost the same view of the lander, with the flag too small to make out">
-  <figcaption>Almost the same view after the flag was planted, Y1 D435 03:20. The flag cannot be made out at this size.</figcaption>
+  <figcaption>Almost the same view after the flag was planted, Y2 D09 03:20. The flag cannot be made out at this size.</figcaption>
 </figure>
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-55-b4j-d-v2-touchdown-night.png" alt="The pod on dark ground at night after touchdown, very dark">
-  <figcaption>The touchdown on land at night, Y1 D445 00:48. The picture is very dark: the pod is on dark ground.</figcaption>
+  <figcaption>The touchdown on land at night, Y2 D19 00:48. The picture is very dark: the pod is on dark ground.</figcaption>
 </figure>
 
 ## What comes next
 
 - B4J-D v2 is recovered and can fly again. The flag stays on Minmus at the Lowlands.
 - A contract for an adjusted orbit of the Mun for Sat Probe 12 is open (advance K$19,200, accepted at Y1 D420 04:31).
-- A part test, a radial parachute to be tested in flight over Kerbin, is open (advance K$6,750, accepted at Y1 D436 00:35).
+- A part test, a radial parachute to be tested in flight over Kerbin, is open (advance K$6,750, accepted at Y2 D10 00:35).

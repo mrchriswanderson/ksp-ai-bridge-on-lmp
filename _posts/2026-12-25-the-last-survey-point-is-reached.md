@@ -3,10 +3,10 @@ layout: post
 title: "The Last Survey Point Is Reached"
 date: 2026-12-25 19:39:48 +0000
 categories: news
-kerbin_date: "Y1 D508 04:29"
+kerbin_date: "Y2 D82 04:29"
 ---
 
-**KERBAL SPACE CENTER, Y1 D508 (Career 1 News)** A ninth Dust Drone 3, a small white jet with no one aboard, left the runway at night at Y1 D508 03:21, flew to the one survey point that had beaten the program once already, Area FJ-T Delta, and landed close enough for the reading to count. At Y1 D508 04:29 the survey was complete. Flight Director Margaret H directed the flight.
+**KERBAL SPACE CENTER, Y2 D82 (Career 1 News)** A ninth Dust Drone 3, a small white jet with no one aboard, left the runway at night at Y2 D82 03:21, flew to the one survey point that had beaten the program once already, Area FJ-T Delta, and landed close enough for the reading to count. At Y2 D82 04:29 the survey was complete. Flight Director Margaret H directed the flight.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-65-dust-drone-3-runway-night.png" alt="Dust Drone 3 on the runway at night, dark but readable">

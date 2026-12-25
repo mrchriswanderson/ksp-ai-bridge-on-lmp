@@ -3,10 +3,10 @@ layout: post
 title: "A New Probe Takes Up a Survey Orbit of the Mun"
 date: 2026-12-25 19:01:48 +0000
 categories: news
-kerbin_date: "Y1 D508 03:20"
+kerbin_date: "Y2 D82 03:20"
 ---
 
-**KERBAL SPACE CENTER, Y1 D508 (Career 1 News)** Sat Probe 8 B3 now circles the Mun in the orbit a contract asked for, and the contract has paid. Flight Director Margaret H directed the flight from the pad at Y1 D504 03:56 to a finished contract at Y1 D508 03:20, about four Kerbin days later. The craft is new: Junior Flight Director Don E designed it for this one job.
+**KERBAL SPACE CENTER, Y2 D82 (Career 1 News)** Sat Probe 8 B3 now circles the Mun in the orbit a contract asked for, and the contract has paid. Flight Director Margaret H directed the flight from the pad at Y2 D78 03:56 to a finished contract at Y2 D82 03:20, about four Kerbin days later. The craft is new: Junior Flight Director Don E designed it for this one job.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-64-sat-probe-8-b3-pad-clamps-night.png" alt="Sat Probe 8 B3 on the pad at night, held by four launch clamps">

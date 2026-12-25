@@ -9,7 +9,7 @@ permalink: /careers/01/mun-northern-basin-flag/
 - **Flown:** yes, in a live flight: the whole profile flew (orbit, transfer, a correction that aimed the Mun orbit over the site, capture at the Mun, a wait in orbit for the Sun, a landing 1 m from the aim at 1 m/s, a surface sample, an EVA report and a flag, lift-off, return and a one-pass entry) and the crew of three and the craft were recovered. The pod touched down on land, in daylight, on grassland. The launch escape tower was dropped on the climb, and the pod stage read 1,257 m/s in orbit, the figure of the flights before Mission 60
 - **Craft flown:** [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/), version v2, held on the pad by six launch clamps, flown for the fifth time (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) in command, [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) and [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) aboard; rolled out at Y1 D508 04:45, lifted off at Y1 D508 04:46, landed on the Mun by Y1 D510 04:40, touched down on land at Y1 D511 04:57 and was recovered at Y1 D511 04:58
+- **Directed by:** Senior Flight Director Jack G, in a live flight, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) in command, [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) and [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) aboard; rolled out at Y2 D82 04:45, lifted off at Y2 D82 04:46, landed on the Mun by Y2 D84 04:40, touched down on land at Y2 D85 04:57 and was recovered at Y2 D85 04:58
 - **Before this:** [Mission 66: TD-06 decoupler test on the runway](/ksp-ai-bridge-on-lmp/careers/01/td-06-runway-test/)
 - **News story:** [A flag in the Northern Basin: a scientist's first Mun landing](/ksp-ai-bridge-on-lmp/news/a-flag-in-the-northern-basin/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -52,9 +52,9 @@ Jack G alone, one live flight. The bridge's programs flew the ascent, the burns 
 | Pad | 74 of 74 parts present, structure "sound" (worst 5.6 percent, a launch clamp at rest), six clamps |
 | Launch | The ascent program to orbit. The six clamps let go at ignition. The launch escape tower was dropped on the climb at 31.0 km, and the part list in orbit shows no escape system |
 | Orbit | 80.1 by 78.5 km, inclination 0.09 degrees, 41 parts. Descent stage 2,389 m/s (bar 2,250), pod stage 1,257 m/s (bar 1,100) |
-| Transfer | Node 856.9 m/s, 897.1 flown (bar 880 to 915), by Y1 D508 05:11. A correction of 14.6 m/s near Y1 D509 00:50 aimed the Mun orbit straight over the site to save fuel in the descent (the program's note); 911.7 m/s in all. The Mun's sphere of influence at Y1 D510 00:49 |
-| Capture | 275.4 m/s at Y1 D510 02:22 into a Mun orbit of 30.4 by 29.9 km, inclination 36.4 degrees, with 2,459 m/s left: 1,202 in the descent stage and 1,257 in the pod stage |
-| The Sun | The first pass over the site read the Sun 14 degrees up at the arrival, under the 20-degree bar. Two warps in orbit, 5,279.6 s and 1,481.4 s, to Y1 D510 04:17; the Sun then stood 26 degrees up. The landing predicted 839 m/s, 964 with a margin of 15 %, against 1,202 m/s in the descent stage |
+| Transfer | Node 856.9 m/s, 897.1 flown (bar 880 to 915), by Y2 D82 05:11. A correction of 14.6 m/s near Y2 D83 00:50 aimed the Mun orbit straight over the site to save fuel in the descent (the program's note); 911.7 m/s in all. The Mun's sphere of influence at Y2 D84 00:49 |
+| Capture | 275.4 m/s at Y2 D84 02:22 into a Mun orbit of 30.4 by 29.9 km, inclination 36.4 degrees, with 2,459 m/s left: 1,202 in the descent stage and 1,257 in the pod stage |
+| The Sun | The first pass over the site read the Sun 14 degrees up at the arrival, under the 20-degree bar. Two warps in orbit, 5,279.6 s and 1,481.4 s, to Y2 D84 04:17; the Sun then stood 26 degrees up. The landing predicted 839 m/s, 964 with a margin of 15 %, against 1,202 m/s in the descent stage |
 | Landing | Gear down, the landing program at latitude 30, longitude 60 with a flatness limit of 1,500 m, at most 5 degrees and 1 m/s: landed 1 m from the aim at 1 m/s (Jack G's records; the server has no landing line), ground slope 4.7 degrees, tilt 5 degrees. The descent used 815 m/s; 1,534 m/s left |
 | The walks | Thompdous Kerman out: a crew report, then a surface sample and an EVA report, jetpack on, aboard again by the craft's identifier. Tangel Kerman out: the flag "Northeast Basin" planted at latitude 30.00, longitude 60.00. Matgel Kerman stayed in the pod. All three aboard before lift-off |
 | Lift-off | Descent stage released, then the ascent program to 20 km: 20.4 by 19.2 km, inclination 29.99 degrees. The pod stage read 1,231 m/s right after the stage and 625 m/s left |
@@ -67,27 +67,27 @@ Jack G's warps in this flight (34 on the server's record, seventeen of them smal
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch`, roll-out | B5D2 v2 rolled out (-K$56,578.72). Roll-out check: structure "sound", 74 of 74 parts, six clamps | Y1 D508 04:45 |
-| Program: `ksp_ascent` | Lift-off; the six clamps let go at ignition (+K$1,200 when recovered). The launch escape tower dropped at 31.0 km | Y1 D508 04:46 |
-| Program ended | Orbit 80.1 by 78.5 km; descent stage 2,389 m/s, pod stage 1,257 m/s | by Y1 D508 04:58 |
-| Program: execute maneuver node | Transfer burn, node 856.9 m/s, flown 897.1 m/s | by Y1 D508 05:11 |
-| `ksp_plan correct`, execute | A correction of 14.6 m/s aimed at latitude 30, longitude 60, after a warp | near Y1 D509 00:50 |
-| Warp | To the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) | Y1 D510 00:49 |
-| Program: execute maneuver node | Capture burn, 275.4 m/s, into 30.4 by 29.9 km | Y1 D510 02:22 |
-| `ksp_warp`, `ksp_warp check` | Two warps in orbit, 5,279.6 s and 1,481.4 s, to wait for the Sun at the site | to Y1 D510 04:17 |
-| `ksp_land` | Landing at latitude 30, longitude 60: de-orbit, braking, descent; landed 1 m from the aim at 1 m/s | by Y1 D510 04:40 |
-| `ksp_eva`, `ksp_science` | Thompdous Kerman out; a crew report, a surface sample and an EVA report taken (filed as landed at the Mun's Northern Basin); jetpack on; boarded | Y1 D510 04:40 |
-| `ksp_eva flag` | Tangel Kerman out and the flag "Northeast Basin" planted at latitude 30.00, longitude 60.00; boarded by the craft's identifier | Y1 D510 04:42 |
-| Contract completed | Plant flag on The Mun: +K$145,000, +4.43 reputation, no science (advance K$57,500 paid at Y1 D489 01:12) | Y1 D510 04:42 |
-| `ksp_control stage` | Descent stage released | about Y1 D510 04:43 |
-| Program: `ksp_ascent` to 20 km | Lift-off from the Mun about Y1 D510 04:44; 20.4 by 19.2 km reached | after Y1 D510 04:44 |
-| `ksp_plan return`, execute | Return burn, 333.9 m/s | near Y1 D510 05:16 |
-| Warp | Into Kerbin's sphere of influence and on toward the air | Y1 D511 00:33 |
-| Entry | In Kerbin's air at 3,051 m/s, one pass, 74.8 % of the heat limit | Y1 D511 04:45 to Y1 D511 04:49 |
-| Parachutes | Out at 16,742 m and 489 m/s; open at 3.3 m/s | Y1 D511 04:49 |
-| Program ended | Touched down on land in daylight, about 3.2 m/s | by Y1 D511 04:57 |
-| Recovery | B5D2 v2 and the crew of three recovered: +K$6,366.29; science +20 (crew report), +32 (EVA report) and +120 (surface sample), all landed at the Mun's Northern Basin, and +0 for the recovery itself: 172 in all | Y1 D511 04:58 |
-| Contract completed | Science data from surface of The Mun: +K$50,600, +3 science, +1.48 reputation (advance K$20,700 paid at Y1 D508 04:30) | Y1 D511 04:58 |
+| `ksp_launch`, roll-out | B5D2 v2 rolled out (-K$56,578.72). Roll-out check: structure "sound", 74 of 74 parts, six clamps | Y2 D82 04:45 |
+| Program: `ksp_ascent` | Lift-off; the six clamps let go at ignition (+K$1,200 when recovered). The launch escape tower dropped at 31.0 km | Y2 D82 04:46 |
+| Program ended | Orbit 80.1 by 78.5 km; descent stage 2,389 m/s, pod stage 1,257 m/s | by Y2 D82 04:58 |
+| Program: execute maneuver node | Transfer burn, node 856.9 m/s, flown 897.1 m/s | by Y2 D82 05:11 |
+| `ksp_plan correct`, execute | A correction of 14.6 m/s aimed at latitude 30, longitude 60, after a warp | near Y2 D83 00:50 |
+| Warp | To the Mun's [sphere of influence](https://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence) | Y2 D84 00:49 |
+| Program: execute maneuver node | Capture burn, 275.4 m/s, into 30.4 by 29.9 km | Y2 D84 02:22 |
+| `ksp_warp`, `ksp_warp check` | Two warps in orbit, 5,279.6 s and 1,481.4 s, to wait for the Sun at the site | to Y2 D84 04:17 |
+| `ksp_land` | Landing at latitude 30, longitude 60: de-orbit, braking, descent; landed 1 m from the aim at 1 m/s | by Y2 D84 04:40 |
+| `ksp_eva`, `ksp_science` | Thompdous Kerman out; a crew report, a surface sample and an EVA report taken (filed as landed at the Mun's Northern Basin); jetpack on; boarded | Y2 D84 04:40 |
+| `ksp_eva flag` | Tangel Kerman out and the flag "Northeast Basin" planted at latitude 30.00, longitude 60.00; boarded by the craft's identifier | Y2 D84 04:42 |
+| Contract completed | Plant flag on The Mun: +K$145,000, +4.43 reputation, no science (advance K$57,500 paid at Y2 D63 01:12) | Y2 D84 04:42 |
+| `ksp_control stage` | Descent stage released | about Y2 D84 04:43 |
+| Program: `ksp_ascent` to 20 km | Lift-off from the Mun about Y2 D84 04:44; 20.4 by 19.2 km reached | after Y2 D84 04:44 |
+| `ksp_plan return`, execute | Return burn, 333.9 m/s | near Y2 D84 05:16 |
+| Warp | Into Kerbin's sphere of influence and on toward the air | Y2 D85 00:33 |
+| Entry | In Kerbin's air at 3,051 m/s, one pass, 74.8 % of the heat limit | Y2 D85 04:45 to Y2 D85 04:49 |
+| Parachutes | Out at 16,742 m and 489 m/s; open at 3.3 m/s | Y2 D85 04:49 |
+| Program ended | Touched down on land in daylight, about 3.2 m/s | by Y2 D85 04:57 |
+| Recovery | B5D2 v2 and the crew of three recovered: +K$6,366.29; science +20 (crew report), +32 (EVA report) and +120 (surface sample), all landed at the Mun's Northern Basin, and +0 for the recovery itself: 172 in all | Y2 D85 04:58 |
+| Contract completed | Science data from surface of The Mun: +K$50,600, +3 science, +1.48 reputation (advance K$20,700 paid at Y2 D82 04:30) | Y2 D85 04:58 |
 
 ## Mission results
 
@@ -101,19 +101,19 @@ Jack G's warps in this flight (34 on the server's record, seventeen of them smal
 - **Delta-v left:** 1,534 m/s after the landing; 625 m/s in the pod stage in the 20 km orbit.
 - **Crew G budget:** 2,221 for each of the three on the entry (bar 51,000), 4.4 % of the bar, peak 8.27 g per frame.
 - **Heat at entry:** 74.8 % of the limit of the hottest part, in one pass.
-- **The Space Center, after the flight:** at Y1 D511 04:59, a minute after the recovery, Jack G raised the Tracking Station to level 3 for K$563,000 and bought the research node Very Heavy Rocketry for 550 science. Neither was part of the flight; see [the buildings record](/ksp-ai-bridge-on-lmp/careers/01/buildings/).
+- **The Space Center, after the flight:** at Y2 D85 04:59, a minute after the recovery, Jack G raised the Tracking Station to level 3 for K$563,000 and bought the research node Very Heavy Rocketry for 550 science. Neither was part of the flight; see [the buildings record](/ksp-ai-bridge-on-lmp/careers/01/buildings/).
 
 ### Program funds, from the server's record
 
-Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The two advances (K$57,500 at Y1 D489 01:12 and K$20,700 at Y1 D508 04:30) were paid before the contracts completed and are not counted again in the net.
+Every change of funds the server recorded for this flight, in order. A minus is funds spent and a plus is funds earned. A craft's price is paid when it rolls out to the pad, and part of it comes back when the craft is recovered. The two advances (K$57,500 at Y2 D63 01:12 and K$20,700 at Y2 D82 04:30) were paid before the contracts completed and are not counted again in the net.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling B5D2 v2 out to the pad | -K$56,578.72 | Y1 D508 04:45 |
-| Recovery of the six launch clamps | +K$1,200 | Y1 D508 04:46 |
-| Contract "Plant flag on The Mun" completed | +K$145,000 | Y1 D510 04:42 |
-| Recovery of B5D2 v2 | +K$6,366.29 | Y1 D511 04:58 |
-| Contract "Science data from surface of The Mun" completed | +K$50,600 | Y1 D511 04:58 |
+| Rolling B5D2 v2 out to the pad | -K$56,578.72 | Y2 D82 04:45 |
+| Recovery of the six launch clamps | +K$1,200 | Y2 D82 04:46 |
+| Contract "Plant flag on The Mun" completed | +K$145,000 | Y2 D84 04:42 |
+| Recovery of B5D2 v2 | +K$6,366.29 | Y2 D85 04:58 |
+| Contract "Science data from surface of The Mun" completed | +K$50,600 | Y2 D85 04:58 |
 | **Net for the flight, advances apart** | **+K$146,587.57** | |
 
 The warps, the capture and the landing changed nothing by themselves.
@@ -165,12 +165,12 @@ No picture of the lift-off exists for this mission.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-67-b5d2-v2-flag-planted.png" alt="Almost the same view of the lander on its legs after the flag was planted, with the same missing ground in the lower half">
-  <figcaption>Almost the same view after the flag was planted at Y1 D510 04:42, with the same drawing fault of the camera. The flag cannot be made out at this size.</figcaption>
+  <figcaption>Almost the same view after the flag was planted at Y2 D84 04:42, with the same drawing fault of the camera. The flag cannot be made out at this size.</figcaption>
 </figure>
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-67-b5d2-v2-touchdown.png" alt="The pod on grassland in daylight after touchdown">
-  <figcaption>The pod on grassland in daylight after the touchdown, Y1 D511 04:57.</figcaption>
+  <figcaption>The pod on grassland in daylight after the touchdown, Y2 D85 04:57.</figcaption>
 </figure>
 
 **What comes next:** B5D2 v2 is recovered and can fly again. Mission 68 is under way; it is not finished. The Flight Directors' plan, not a flight: a probe for Eve was designed in the simulator, its window about 35 Kerbin days away, and a heavy launcher is being designed; nothing has launched.

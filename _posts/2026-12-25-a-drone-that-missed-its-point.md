@@ -3,10 +3,10 @@ layout: post
 title: "An Eighth Drone Misses the Last Survey Point"
 date: 2026-12-25 17:57:38 +0000
 categories: news
-kerbin_date: "Y1 D489 01:09"
+kerbin_date: "Y2 D63 01:09"
 ---
 
-**KERBAL SPACE CENTER, Y1 D488 (Career 1 News)** An eighth Dust Drone 3, a small white jet with no one aboard, left the runway at Y1 D488 05:57 for the one point still open in a survey, Area FJ-T Delta, and missed it. Flight Director Margaret H directed the flight. Nothing was paid.
+**KERBAL SPACE CENTER, Y2 D62 (Career 1 News)** An eighth Dust Drone 3, a small white jet with no one aboard, left the runway at Y2 D62 05:57 for the one point still open in a survey, Area FJ-T Delta, and missed it. Flight Director Margaret H directed the flight. Nothing was paid.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-62-dust-drone-3-runway.png" alt="Dust Drone 3 standing on its wheels on the runway in daylight">

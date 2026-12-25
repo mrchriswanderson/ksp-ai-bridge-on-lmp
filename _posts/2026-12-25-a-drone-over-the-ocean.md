@@ -3,17 +3,17 @@ layout: post
 title: "A Drone Over the Ocean Finishes a Five-Point Survey"
 date: 2026-12-25 15:58:33 +0000
 categories: news
-kerbin_date: "Y1 D476 01:06"
+kerbin_date: "Y2 D50 01:06"
 ---
 
-**KERBAL SPACE CENTER, Y1 D476 (Career 1 News)** A seventh Dust Drone 3, a small white jet with no one aboard, flew about 515 km out over the ocean on Y1 D476, took the last reading of a temperature survey and completed it. Flight Director Margaret H directed the flight.
+**KERBAL SPACE CENTER, Y2 D50 (Career 1 News)** A seventh Dust Drone 3, a small white jet with no one aboard, flew about 515 km out over the ocean on Y2 D50, took the last reading of a temperature survey and completed it. Flight Director Margaret H directed the flight.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-59-dust-drone-3-runway.png" alt="Dust Drone 3 standing on its wheels on the runway in daylight">
   <figcaption>On its wheels on the runway in daylight.</figcaption>
 </figure>
 
-The survey had waited since Mission 54 for its fifth point, Zone W3-10. It lies far from any land, so no craft could land beside it. The drone rolled out at Y1 D476 00:30, cruised at 6,000 m and took its reading at Y1 D476 01:06. The point paid K$5,500, 2 science and 0.25 reputation. In the same second the whole survey completed and paid K$18,846.98 and 1.07 reputation.
+The survey had waited since Mission 54 for its fifth point, Zone W3-10. It lies far from any land, so no craft could land beside it. The drone rolled out at Y2 D50 00:30, cruised at 6,000 m and took its reading at Y2 D50 01:06. The point paid K$5,500, 2 science and 0.25 reputation. In the same second the whole survey completed and paid K$18,846.98 and 1.07 reputation.
 
 With no land in reach, the drone was set down in the sea under its parachutes on purpose. It opened them at 87 m/s and touched the water at 6.5 m/s. The server lists it as "splashed". It was not recovered, and the record does not say whether it stayed whole.
 

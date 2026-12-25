@@ -4,7 +4,7 @@ title: "Sat Probe 8 B3"
 permalink: /careers/01/crafts/sat-probe-8-b3/
 ---
 
-**Sat Probe 8 B3** is a 50-part uncrewed survey satellite of 21.1 metric tons at lift-off, built to reach a specific orbit of the Mun with a survey scanner, a magnetometer and a Science Jr. aboard. Designed and rehearsed in the simulator by Junior Flight Director Don E and directed in a live flight by Flight Director Margaret H, it was held by four launch clamps, lifted off at Y1 D504 03:56, waited in orbit of Kerbin for the transfer window and settled into an orbit of the Mun of 442.6 by 39.3 km at an inclination of 140.9 degrees at Y1 D508 03:20, which completed its contract.
+**Sat Probe 8 B3** is a 50-part uncrewed survey satellite of 21.1 metric tons at lift-off, built to reach a specific orbit of the Mun with a survey scanner, a magnetometer and a Science Jr. aboard. Designed and rehearsed in the simulator by Junior Flight Director Don E and directed in a live flight by Flight Director Margaret H, it was held by four launch clamps, lifted off at Y2 D78 03:56, waited in orbit of Kerbin for the transfer window and settled into an orbit of the Mun of 442.6 by 39.3 km at an inclination of 140.9 degrees at Y2 D82 03:20, which completed its contract.
 
 **It is a new design.** It is not a version of Sat Probe 7, and it is not the Sat Probe 8 that already orbits Minmus: that older satellite is one of [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/), flown for a retrograde orbit of Minmus.
 
@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/sat-probe-8-b3/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level not recorded |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level not recorded |
-| Launch history | 1 live flight (rolled out Y1 D504 03:56), 2 rehearsals in the simulator |
+| Launch history | 1 live flight (rolled out Y2 D78 03:56), 2 rehearsals in the simulator |
 | Outcome | In orbit of the Mun at 442.6 by 39.3 km, inclination 140.9, with 222 m/s left; not recovered; net +K$155,271.58 without the advance |
 | Flown in | [Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/) |
 
@@ -107,16 +107,16 @@ The whole contract orbit was then flown with the real fuel and no refill: a tran
 
 ### Live flight
 
-Margaret H rolled the craft out at Y1 D504 03:56. The four clamps let go at ignition and the craft climbed to a 100 km orbit of Kerbin with 1,470 m/s left. A warp of 53,289.7 s waited for the transfer window, to Y1 D507 00:56. The transfer burn was 848.9 m/s, a correction of 23.8 m/s was made near Y1 D507 01:12, the craft entered the Mun's sphere of influence at Y1 D508 00:17 and was captured into a circle at Y1 D508 01:53 with 266.1 m/s. A raise of 109.5 m/s at Y1 D508 02:19 and a trim of 0.46 m/s at Y1 D508 03:19 set the orbit, and the contract completed at Y1 D508 03:20 with 222 m/s left. The magnetometer boom was extended and read "extending; ready", with 28 parts in orbit and no part lost.
+Margaret H rolled the craft out at Y2 D78 03:56. The four clamps let go at ignition and the craft climbed to a 100 km orbit of Kerbin with 1,470 m/s left. A warp of 53,289.7 s waited for the transfer window, to Y2 D81 00:56. The transfer burn was 848.9 m/s, a correction of 23.8 m/s was made near Y2 D81 01:12, the craft entered the Mun's sphere of influence at Y2 D82 00:17 and was captured into a circle at Y2 D82 01:53 with 266.1 m/s. A raise of 109.5 m/s at Y2 D82 02:19 and a trim of 0.46 m/s at Y2 D82 03:19 set the orbit, and the contract completed at Y2 D82 03:20 with 222 m/s left. The magnetometer boom was extended and read "extending; ready", with 28 parts in orbit and no part lost.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the craft out to the pad | -K$30,250 | Y1 D504 03:56 |
-| Four launch clamps recovered | +K$800 | Y1 D504 03:56 |
-| Contract "Position satellite in a specific orbit of The Mun" | +K$184,721.58 | Y1 D508 03:20 |
+| Rolling the craft out to the pad | -K$30,250 | Y2 D78 03:56 |
+| Four launch clamps recovered | +K$800 | Y2 D78 03:56 |
+| Contract "Position satellite in a specific orbit of The Mun" | +K$184,721.58 | Y2 D82 03:20 |
 | **Net for the mission, without the advance** | **+K$155,271.58** | |
 
-The advance of K$62,683.74 was paid at Y1 D475 05:22 and is left out. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 64](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/).
+The advance of K$62,683.74 was paid at Y2 D49 05:22 and is left out. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 64](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/).
 
 ## Fate
 
@@ -126,7 +126,7 @@ Sat Probe 8 B3 was not recovered. It circles the Mun at 442.6 by 39.3 km at an i
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y1 D504 | First version: 50 parts, four launch clamps, a lighter and stronger carrier for the survey payload. Follows the scanner version of Sat Probe 7, which flew in the simulator only. Craft file: [Sat-Probe-8-B3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-8-B3-v1.craft) | 1 live, 2 rehearsals in the simulator |
+| v1 | Y2 D78 | First version: 50 parts, four launch clamps, a lighter and stronger carrier for the survey payload. Follows the scanner version of Sat Probe 7, which flew in the simulator only. Craft file: [Sat-Probe-8-B3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-8-B3-v1.craft) | 1 live, 2 rehearsals in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 

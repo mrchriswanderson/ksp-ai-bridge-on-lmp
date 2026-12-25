@@ -9,7 +9,7 @@ permalink: /careers/01/dust-drone-3-seventh-flight/
 - **Flown:** yes, success: a seventh 20-part uncrewed jet drone of the same design flew about 515 km out over the ocean, took the last temperature reading of a five-point survey, completed the survey and was set down in the sea under its parachutes
 - **Craft flown:** [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/), version v1, the seventh aircraft built to this design, with no launch clamps (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y1 D476 00:30, paid in flight at Y1 D476 01:06
+- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y2 D50 00:30, paid in flight at Y2 D50 01:06
 - **Before this:** [Mission 58: Dust Drone 3 again, one more survey point](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-sixth-flight/)
 - **News story:** [A drone over the ocean](/ksp-ai-bridge-on-lmp/news/a-drone-over-the-ocean/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -43,9 +43,9 @@ Margaret H directed alone, one live flight.
 
 | Phase | What happened |
 | --- | --- |
-| Runway | Rolled out and engine lit at Y1 D476 00:30; in the air at once on heading 188, 20 of 20 parts, with the thrust limit at 60 percent |
+| Runway | Rolled out and engine lit at Y2 D50 00:30; in the air at once on heading 188, 20 of 20 parts, with the thrust limit at 60 percent |
 | Cruise | 6,000 m and 250 m/s over the sea, in three warps of 1,211.5 s in all |
-| Zone W3-10 | The reading counted 297 m from the zone, 2,175 s after the roll-out: paid at Y1 D476 01:06. In the same second the whole survey completed |
+| Zone W3-10 | The reading counted 297 m from the zone, 2,175 s after the roll-out: paid at Y2 D50 01:06. In the same second the whole survey completed |
 | Parachutes | The parachutes opened at 87 m/s over the sea, with the brakes set |
 | Splashdown | The drone touched the water at 6.5 m/s under the parachutes, at latitude -53.4846, longitude -83.7657, with 172.8 units of liquid fuel left |
 
@@ -55,16 +55,16 @@ The server lists the drone as "splashed", at the same position, about 47 km from
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch` | Dust Drone 3 rolled out on the runway (-K$11,620) | Y1 D476 00:30 |
-| `ksp_part_action` set | Engine thrust limit set to 60 percent, before the take-off | Y1 D476 00:30 |
-| `ksp_fly` take-off | Take-off to 6,000 m at 250 m/s, heading 188 | Y1 D476 00:30 |
-| `ksp_fly` goto, `ksp_warp` | Route to Zone W3-10 at 6,000 m and 250 m/s, under physics warp | Y1 D476 00:30 to 01:06 |
-| `ksp_science` run | Temperature reading near Zone W3-10; paid +K$5,500, and the survey completed | Y1 D476 01:06 |
+| `ksp_launch` | Dust Drone 3 rolled out on the runway (-K$11,620) | Y2 D50 00:30 |
+| `ksp_part_action` set | Engine thrust limit set to 60 percent, before the take-off | Y2 D50 00:30 |
+| `ksp_fly` take-off | Take-off to 6,000 m at 250 m/s, heading 188 | Y2 D50 00:30 |
+| `ksp_fly` goto, `ksp_warp` | Route to Zone W3-10 at 6,000 m and 250 m/s, under physics warp | Y2 D50 00:30 to 01:06 |
+| `ksp_science` run | Temperature reading near Zone W3-10; paid +K$5,500, and the survey completed | Y2 D50 01:06 |
 | `ksp_control` stage | Autopilot off, throttle cut, brakes set, parachutes fired at 87 m/s | after the reading |
 
 ## Mission results
 
-- **The payments:** the last measuring point of the survey, +K$5,500, +2 science and +0.25 reputation, at Y1 D476 01:06, taken in flight. In the same second the whole five-point survey completed: +K$18,846.98 and +1.07 reputation, with no science of its own. The survey's advance, K$9,698.28, had been paid earlier, at Y1 D321 00:01.
+- **The payments:** the last measuring point of the survey, +K$5,500, +2 science and +0.25 reputation, at Y2 D50 01:06, taken in flight. In the same second the whole five-point survey completed: +K$18,846.98 and +1.07 reputation, with no science of its own. The survey's advance, K$9,698.28, had been paid earlier, at Y1 D321 00:01.
 - **The survey:** all five measuring points are done.
 - **The aircraft:** the seventh flight of the design. It came down in the sea.
 - **Not recovered.**
@@ -75,9 +75,9 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the seventh Dust Drone 3 out on the runway | -K$11,620 | Y1 D476 00:30 |
-| Contract payment, last measuring point | +K$5,500 | Y1 D476 01:06 |
-| Survey completion | +K$18,846.98 | Y1 D476 01:06 |
+| Rolling the seventh Dust Drone 3 out on the runway | -K$11,620 | Y2 D50 00:30 |
+| Contract payment, last measuring point | +K$5,500 | Y2 D50 01:06 |
+| Survey completion | +K$18,846.98 | Y2 D50 01:06 |
 | **Net of Mission 59, not counting the earlier advance** | **+K$12,726.98** | |
 
 Science from the flight: +2. Reputation: +1.32.
@@ -97,7 +97,7 @@ Science from the flight: +2. Reputation: +1.32.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-59-dust-drone-3-runway.png" alt="Dust Drone 3 standing on its wheels on the runway in daylight">
-  <figcaption>The seventh Dust Drone 3 on the runway in daylight, Y1 D476 00:30.</figcaption>
+  <figcaption>The seventh Dust Drone 3 on the runway in daylight, Y2 D50 00:30.</figcaption>
 </figure>
 
 No picture of the landing or of the sea was taken.

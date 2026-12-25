@@ -9,7 +9,7 @@ permalink: /careers/01/dust-drone-3-ninth-flight/
 - **Flown:** yes, success: a ninth 20-part uncrewed jet drone of the same design took off from the runway, flew to the survey's last open point, came down by parachute upright and whole, took a surface reading that counted and completed the survey
 - **Craft flown:** [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/), version v1, the ninth aircraft built to this design, with no launch clamps (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y1 D508 03:21, paid at Y1 D508 04:29
+- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y2 D82 03:21, paid at Y2 D82 04:29
 - **Before this:** [Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/)
 - **News story:** [The last survey point is reached](/ksp-ai-bridge-on-lmp/news/the-last-survey-point-is-reached/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -43,11 +43,11 @@ Margaret H directed alone, one live flight.
 
 | Phase | What happened |
 | --- | --- |
-| Runway | Rolled out and engine lit at Y1 D508 03:21; in the air at once on heading 143, 20 of 20 parts, with the thrust limit at 60 percent |
+| Runway | Rolled out and engine lit at Y2 D82 03:21; in the air at once on heading 143, 20 of 20 parts, with the thrust limit at 60 percent |
 | Cruise | 6,000 m and 250 m/s under physics warp, in four warps of 1,832.3 s in all |
 | Descent and release | One prepared sequence ran the whole end of the flight: thrust limit to 28 percent, a descent to 1,100 m at 80 m/s, the gear down, the autopilot switched off, the throttle cut, the brakes set and the parachutes fired |
 | Landing | Touchdown upright under the open canopies, with 20 of 20 parts (the Flight Director's file gives about 4.2 m/s and 106.8 units of liquid fuel left; see below) |
-| Reading | A surface reading was taken; the point's objective was met and paid at Y1 D508 04:29 |
+| Reading | A surface reading was taken; the point's objective was met and paid at Y2 D82 04:29 |
 
 The drone was not recovered. The server lists it as landed, with all 20 parts, at latitude -51.90383 and longitude 2.32564. Delta is at latitude -51.88859 and longitude 2.28717, so the drone stands about 295 m from the point, by the server's positions. The server's stored height, 2.39 m, is that of a drone standing on its wheels. Nine Dust Drone 3 craft now exist: eight landed (one of them on its back, Mission 62's) and one in the sea.
 
@@ -55,16 +55,16 @@ The drone was not recovered. The server lists it as landed, with all 20 parts, a
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch` | Dust Drone 3 rolled out on the runway (-K$11,620) | Y1 D508 03:21 |
-| `ksp_part_action` set | Engine thrust limit set to 60 percent, before the take-off | Y1 D508 03:21 |
-| `ksp_fly` take-off | Take-off to 6,000 m at 250 m/s, heading 143 | Y1 D508 03:21 |
-| `ksp_fly` goto, `ksp_warp` | Route toward the aim at 6,000 m and 250 m/s, under physics warp, in four warps | Y1 D508 03:21 onward |
+| `ksp_launch` | Dust Drone 3 rolled out on the runway (-K$11,620) | Y2 D82 03:21 |
+| `ksp_part_action` set | Engine thrust limit set to 60 percent, before the take-off | Y2 D82 03:21 |
+| `ksp_fly` take-off | Take-off to 6,000 m at 250 m/s, heading 143 | Y2 D82 03:21 |
+| `ksp_fly` goto, `ksp_warp` | Route toward the aim at 6,000 m and 250 m/s, under physics warp, in four warps | Y2 D82 03:21 onward |
 | Prepared sequence | Wait for the start of the descent, thrust limit 28 percent, goto to 1,100 m at 80 m/s, gear down, goto to the aim, autopilot off, throttle cut, brakes set, parachutes fired | before the landing |
-| `ksp_science` run | Surface reading near Area FJ-T Delta; the objective was met and paid | Y1 D508 04:29 |
+| `ksp_science` run | Surface reading near Area FJ-T Delta; the objective was met and paid | Y2 D82 04:29 |
 
 ## Mission results
 
-- **The payment, at Y1 D508 04:29, all in one second:** the measuring point, +K$4,400, +2 science and +0.22 reputation, for the surface reading; and the completion of the whole four-point temperature survey, +K$11,241.30 and +0.33 reputation, with no science of its own. The survey's advance of K$6,060 was paid earlier, at Y1 D314.
+- **The payment, at Y2 D82 04:29, all in one second:** the measuring point, +K$4,400, +2 science and +0.22 reputation, for the surface reading; and the completion of the whole four-point temperature survey, +K$11,241.30 and +0.33 reputation, with no science of its own. The survey's advance of K$6,060 was paid earlier, at Y1 D314.
 - **The survey:** complete. Delta was its last open point.
 - **The aircraft:** the ninth flight of the design. All 20 parts survived the landing.
 - **Not recovered:** the drone stands whole on grassland. No recovery pay and no research from a recovery.
@@ -75,9 +75,9 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the ninth Dust Drone 3 out on the runway | -K$11,620 | Y1 D508 03:21 |
-| Contract payment, surface reading | +K$4,400 | Y1 D508 04:29 |
-| Survey completion | +K$11,241.30 | Y1 D508 04:29 |
+| Rolling the ninth Dust Drone 3 out on the runway | -K$11,620 | Y2 D82 03:21 |
+| Contract payment, surface reading | +K$4,400 | Y2 D82 04:29 |
+| Survey completion | +K$11,241.30 | Y2 D82 04:29 |
 | **Net of Mission 65, not counting the survey's earlier advance** | **+K$4,021.30** | |
 
 Science from the flight: +2. Reputation: +0.55 (+0.22 and +0.33).
@@ -101,7 +101,7 @@ Science from the flight: +2. Reputation: +0.55 (+0.22 and +0.33).
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-65-dust-drone-3-runway-night.png" alt="Dust Drone 3 on the runway at night, dark but readable">
-  <figcaption>The ninth Dust Drone 3 on the runway at night, Y1 D508 03:21.</figcaption>
+  <figcaption>The ninth Dust Drone 3 on the runway at night, Y2 D82 03:21.</figcaption>
 </figure>
 
 No picture of the drone after its landing exists.

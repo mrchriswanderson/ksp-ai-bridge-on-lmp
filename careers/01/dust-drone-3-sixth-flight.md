@@ -9,7 +9,7 @@ permalink: /careers/01/dust-drone-3-sixth-flight/
 - **Flown:** yes, success: a sixth 20-part uncrewed jet drone of the same design took off from the runway, flew to a survey point on the grassland, came down by parachute upright and whole, took a surface reading and was paid for one measuring point
 - **Craft flown:** [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/), version v1, the sixth aircraft built to this design, with no launch clamps (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y1 D475 05:22, paid at Y1 D476 00:28 after the landing
+- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out and in the air at Y2 D49 05:22, paid at Y2 D50 00:28 after the landing
 - **Before this:** [Mission 57: Sat Probe 7 v3 in a retrograde orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-retrograde-satellite-v3/)
 - **News story:** [Dust Drone 3 flies a sixth time](/ksp-ai-bridge-on-lmp/news/dust-drone-3-flies-a-sixth-time/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -44,7 +44,7 @@ Margaret H directed alone, one live flight.
 
 | Phase | What happened |
 | --- | --- |
-| Runway | Rolled out and engine lit at Y1 D475 05:22; in the air at once on heading 136, 20 of 20 parts, with the thrust limit at 60 percent |
+| Runway | Rolled out and engine lit at Y2 D49 05:22; in the air at once on heading 136, 20 of 20 parts, with the thrust limit at 60 percent |
 | Cruise | 6,000 m and 250 m/s under physics warp, in five warps of 1,976.5 s in all |
 | Descent | Began 68 km from the aim: a descent to 1,000 m at 80 m/s. At 21 km out the gear went down and the thrust limit was lowered to 28 percent |
 | Parachutes | At the aim the autopilot was switched off, the throttle cut and the brakes set, and the three parachutes fired; they opened at about 80 m/s |
@@ -56,17 +56,17 @@ The drone was not recovered. It stands at the landing point. Six Dust Drone 3 cr
 
 | Command | What happened | When (Kerbin) |
 | --- | --- | --- |
-| `ksp_launch` | Dust Drone 3 rolled out on the runway (-K$11,620) | Y1 D475 05:22 |
-| `ksp_part_action` set | Engine thrust limit set to 60 percent, before the take-off | Y1 D475 05:22 |
-| `ksp_fly` take-off | Take-off to 6,000 m at 250 m/s, heading 136 | Y1 D475 05:22 |
-| `ksp_fly` goto, `ksp_warp` | Route to the aim at 6,000 m and 250 m/s, under physics warp | Y1 D475 05:22 onward |
+| `ksp_launch` | Dust Drone 3 rolled out on the runway (-K$11,620) | Y2 D49 05:22 |
+| `ksp_part_action` set | Engine thrust limit set to 60 percent, before the take-off | Y2 D49 05:22 |
+| `ksp_fly` take-off | Take-off to 6,000 m at 250 m/s, heading 136 | Y2 D49 05:22 |
+| `ksp_fly` goto, `ksp_warp` | Route to the aim at 6,000 m and 250 m/s, under physics warp | Y2 D49 05:22 onward |
 | `ksp_fly` goto, descent | From 68 km out, to 1,000 m at 80 m/s; gear down and thrust limit 28 percent at 21 km | before the landing |
 | `ksp_control` stage | Autopilot off, throttle cut, brakes set, parachutes fired at the aim | before the landing |
-| `ksp_science` run | Surface reading near Area FJ-T Gamma; the objective was met and paid +K$4,400 | Y1 D476 00:28 |
+| `ksp_science` run | Surface reading near Area FJ-T Gamma; the objective was met and paid +K$4,400 | Y2 D50 00:28 |
 
 ## Mission results
 
-- **The payment:** one measuring point of the survey, +K$4,400, +2 science and +0.25 reputation, at Y1 D476 00:28. It is the surface reading, and it counted.
+- **The payment:** one measuring point of the survey, +K$4,400, +2 science and +0.25 reputation, at Y2 D50 00:28. It is the surface reading, and it counted.
 - **The survey:** after the reading, the survey named its last point, Area FJ-T Delta, about 41 km from where the drone stands.
 - **The aircraft:** the sixth flight of the design. All 20 parts survived the landing.
 - **Not recovered:** the drone stands whole on grassland. No recovery pay and no research from a recovery.
@@ -77,8 +77,8 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
-| Rolling the sixth Dust Drone 3 out on the runway | -K$11,620 | Y1 D475 05:22 |
-| Contract payment, surface reading | +K$4,400 | Y1 D476 00:28 |
+| Rolling the sixth Dust Drone 3 out on the runway | -K$11,620 | Y2 D49 05:22 |
+| Contract payment, surface reading | +K$4,400 | Y2 D50 00:28 |
 | **Net of Mission 58** | **-K$7,220** | |
 
 Science from the flight: +2. Reputation: +0.25.
@@ -99,7 +99,7 @@ Science from the flight: +2. Reputation: +0.25.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-58-dust-drone-3-runway.png" alt="Dust Drone 3 standing on its wheels on the runway in daylight">
-  <figcaption>The sixth Dust Drone 3 on the runway in daylight, Y1 D475 05:22.</figcaption>
+  <figcaption>The sixth Dust Drone 3 on the runway in daylight, Y2 D49 05:22.</figcaption>
 </figure>
 
 No picture of the landing was taken.
@@ -108,5 +108,5 @@ No picture of the landing was taken.
 
 - The drone stays where it landed.
 - The survey's last point, Area FJ-T Delta, is open.
-- Three more contracts were accepted at Y1 D475 05:22, with no advance paid that hour: a satellite at the Mun with a survey scanner, a magnetometer and a Science Jr.; a satellite at Minmus with an accelerometer and a Science Jr.; and a new Kerbin temperature survey near Dust Drone 3.
+- Three more contracts were accepted at Y2 D49 05:22, with no advance paid that hour: a satellite at the Mun with a survey scanner, a magnetometer and a Science Jr.; a satellite at Minmus with an accelerometer and a Science Jr.; and a new Kerbin temperature survey near Dust Drone 3.
 - Mission 59 follows on the same day: a seventh Dust Drone 3 flies out over the ocean for the temperature survey's last point. See [Mission 59](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-seventh-flight/).

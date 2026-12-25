@@ -3,17 +3,17 @@ layout: post
 title: "A Satellite Circles the Mun Backward"
 date: 2026-12-25 15:06:08 +0000
 categories: news
-kerbin_date: "Y1 D475 05:20"
+kerbin_date: "Y2 D49 05:20"
 ---
 
-**KERBAL SPACE CENTER, Y1 D475 (Career 1 News)** Sat Probe 7 v3 now circles the Mun the wrong way round, and the contract that asked for it has paid. Flight Director Margaret H directed the flight, the fifth for this satellite, from the pad at Y1 D468 05:25 to a finished contract at Y1 D475 05:20, about seven Kerbin days later.
+**KERBAL SPACE CENTER, Y2 D49 (Career 1 News)** Sat Probe 7 v3 now circles the Mun the wrong way round, and the contract that asked for it has paid. Flight Director Margaret H directed the flight, the fifth for this satellite, from the pad at Y2 D42 05:25 to a finished contract at Y2 D49 05:20, about seven Kerbin days later.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-57-sat-probe-7-v3-pad-clamps.png" alt="Sat Probe 7 v3 on the pad in daylight, held by four launch clamps">
   <figcaption>Sat Probe 7 v3 on the pad in daylight, held by four launch clamps.</figcaption>
 </figure>
 
-The contract wanted a Mystery Goo unit and a thermometer in a set orbit of the Mun, tilted 156 degrees, which means the satellite runs against the Mun's own turning. The satellite left the pad between four launch clamps, which let go at ignition and were recovered, and reached Kerbin orbit by about Y1 D468 05:36.
+The contract wanted a Mystery Goo unit and a thermometer in a set orbit of the Mun, tilted 156 degrees, which means the satellite runs against the Mun's own turning. The satellite left the pad between four launch clamps, which let go at ignition and were recovered, and reached Kerbin orbit by about Y2 D42 05:36.
 
 Then it waited. The Flight Director held the satellite in orbit of Kerbin for 103,041.0 s of Kerbin time until the right departure came round. The reason was fuel: leaving at that moment saved most of a costly plane change at the Mun, which a first plan in the simulator had put at 148 m/s.
 

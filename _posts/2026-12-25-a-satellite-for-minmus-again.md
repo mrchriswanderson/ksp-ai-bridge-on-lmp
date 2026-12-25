@@ -3,10 +3,10 @@ layout: post
 title: "A Satellite Finds Its Orbit at Minmus"
 date: 2026-12-25 17:16:33 +0000
 categories: news
-kerbin_date: "Y1 D488 05:57"
+kerbin_date: "Y2 D62 05:57"
 ---
 
-**KERBAL SPACE CENTER, Y1 D488 (Career 1 News)** Sat Probe 7 v3 now circles Minmus in the orbit a contract asked for, and the contract has paid. Flight Director Margaret H directed the flight, the sixth for this satellite, from the pad at Y1 D481 00:11 to a finished contract at Y1 D488 05:57, about seven Kerbin days later.
+**KERBAL SPACE CENTER, Y2 D62 (Career 1 News)** Sat Probe 7 v3 now circles Minmus in the orbit a contract asked for, and the contract has paid. Flight Director Margaret H directed the flight, the sixth for this satellite, from the pad at Y2 D55 00:11 to a finished contract at Y2 D62 05:57, about seven Kerbin days later.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-61-sat-probe-7-v3-pad-clamps.png" alt="Sat Probe 7 v3 on the pad in daylight, held by four launch clamps">

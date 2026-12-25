@@ -3,10 +3,10 @@ layout: post
 title: "Press release: Dust Drone 3 Lands Under Parachute and Is Paid for a Point of the New Survey"
 date: 2026-12-25 21:17:29 +0000
 categories: press
-kerbin_date: "Y1 D511 05:48"
+kerbin_date: "Y2 D85 05:48"
 ---
 
-**KERBAL SPACE CENTER, Y1 D511 (Career 1 Press Release)** The jet drone Dust Drone 3 came down under parachute near the survey point Area CCH2 Alpha, upright, with all 20 parts intact, and was paid for one measuring point at Y1 D511 05:48. Flight Director Margaret H directed the flight. The time of the landing itself was not read.
+**KERBAL SPACE CENTER, Y2 D85 (Career 1 Press Release)** The jet drone Dust Drone 3 came down under parachute near the survey point Area CCH2 Alpha, upright, with all 20 parts intact, and was paid for one measuring point at Y2 D85 05:48. Flight Director Margaret H directed the flight. The time of the landing itself was not read.
 
 No picture of the landing was taken.
 

@@ -3,10 +3,10 @@ layout: post
 title: "Press release: Dust Drone 3 Takes Off a Ninth Time"
 date: 2026-12-25 19:02:34 +0000
 categories: press
-kerbin_date: "Y1 D508 03:21"
+kerbin_date: "Y2 D82 03:21"
 ---
 
-**KERBAL SPACE CENTER, Y1 D508 (Career 1 Press Release)** The uncrewed jet drone Dust Drone 3 rolled out on the runway and was in the air at Y1 D508 03:21. Flight Director Margaret H is directing the flight. It is the ninth drone of this design and flies for the survey's last open point, Area FJ-T Delta, after the miss of Mission 62.
+**KERBAL SPACE CENTER, Y2 D82 (Career 1 Press Release)** The uncrewed jet drone Dust Drone 3 rolled out on the runway and was in the air at Y2 D82 03:21. Flight Director Margaret H is directing the flight. It is the ninth drone of this design and flies for the survey's last open point, Area FJ-T Delta, after the miss of Mission 62.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-65-dust-drone-3-runway-night.png" alt="Dust Drone 3 on the runway at night, dark but readable">
