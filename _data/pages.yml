@@ -55,6 +55,8 @@
     - {url: /careers/01/first-crewed-docking/, title: "Mission 38: Crew Ferry 1 v2, the first crewed docking", what: "A crew of three docks with a station core flown by the other Flight Director, and comes home"}
     - {url: /careers/01/mun-satellite-polar-orbit/, title: "Mission 39: a third Sat Probe 7 v2, a polar orbit of the Mun", what: "A satellite waits for its window and reaches a polar orbit of the Mun"}
     - {url: /careers/01/minmus-synchronous-satellite/, title: "Mission 40: a second Sat Probe 7 v3, a synchronous orbit of Minmus", what: "A satellite reaches the synchronous orbit of Minmus that a contract names"}
+    - {url: /careers/01/farside-crater-flag/, title: "Mission 41: B5D2 v2, the first spacewalk at the Mun and a flag at Farside Crater", what: "A crew of three takes the first spacewalk at the Mun, lands on its far side and plants a flag"}
+    - {url: /careers/01/minmus-polar-satellite/, title: "Mission 42: a fourth Sat Probe 7 v2, a polar orbit of Minmus", what: "A satellite reaches a polar orbit of Minmus that a contract names; two older satellites at the Mun are moved first"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

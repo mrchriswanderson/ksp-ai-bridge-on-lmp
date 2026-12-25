@@ -4,16 +4,16 @@ title: "Bill Kerman"
 permalink: /careers/01/kerbals/bill-kerman/
 ---
 
-**Bill Kerman** is an engineer, one of the four kerbals on the roster when Career 1 began. Bill Kerman flew once, on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v3 at the first science kit on Minmus, and took the career's first spacewalk at Minmus, on the ladder in orbit at Y1 D263 00:52. As of Y1 D274 03:44 Bill Kerman is level 1 and available.
+**Bill Kerman** is an engineer, one of the four kerbals on the roster when Career 1 began. Bill Kerman flew first on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v3 at the first science kit on Minmus, and took the career's first spacewalk at Minmus, on the ladder in orbit at Y1 D263 00:52. Bill Kerman flew a second time on [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2 at [Mission 41](/ksp-ai-bridge-on-lmp/careers/01/farside-crater-flag/), took the first spacewalk at the Mun and planted the flag "Farside Crater". As of Y1 D320 05:59 Bill Kerman is level 2 and available.
 
 | Bill Kerman | |
 | --- | --- |
 | Role | Engineer |
 | Traits (read at Y1 D06 02:21) | Courage 0.5, stupidity 0.8; veteran; "badass" flag not set |
-| Experience (the Flight Directors' reading, as of Y1 D274 03:44) | Level 1 (level 0 before the flight, read at Y1 D06 02:21) |
-| Flights | 1 |
+| Experience (the Flight Directors' reading, as of Y1 D320 05:59) | Level 2 (level 1 as of Y1 D274 03:44; level 0 before the first flight, read at Y1 D06 02:21) |
+| Flights | 2 |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, as of Y1 D274 03:44 |
+| Status | Available at the Space Center, as of Y1 D320 05:59 |
 
 ## Contents
 
@@ -39,12 +39,13 @@ Bill Kerman was on the roster when Career 1 began, so there was no hire, no hire
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
 | 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v3, [mission 29](/ksp-ai-bridge-on-lmp/careers/01/minmus-science-kit/) | The first science kit on Minmus, directed by Senior Flight Director Jack G with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) aboard. A first flight. Bill Kerman went out onto the ladder in orbit of Minmus, the career's first spacewalk there, and was back aboard 8 s later; the contract "Explore Minmus" and the first-time award "Spacewalk (Minmus)" paid at once. Touched down on land and recovered | Lift-off Y1 D258 00:02; spacewalk Y1 D263 00:52; landed Y1 D263 03:18; recovered Y1 D274 03:44 |
+| 2: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [mission 41](/ksp-ai-bridge-on-lmp/careers/01/farside-crater-flag/) | Engineer, with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) in command and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) aboard, directed by Senior Flight Director Jack G. Bill Kerman went out onto the ladder in orbit of the Mun, the first spacewalk at the Mun; the contract "Explore The Mun" and the first-time award "Spacewalk (Mun)" paid at once. After the landing at Farside Crater, Bill Kerman planted the flag "Farside Crater" (the contract paid K$156,373); the first boarding call failed with the flag in the way, and after a walk of 0.7 m the second worked. Touched down on land at night at 3.2 m/s and recovered | Lift-off Y1 D317 01:02; spacewalk Y1 D318 04:43; landed Y1 D318 05:14; recovered Y1 D320 05:59 |
 
-Every crewed flight before this one had a pilot and, at most, a scientist or an engineer on a first flight. An engineer is still wanted for station building, repairs and docking, which come later.
+The second flight brought the first spacewalk at the Mun and a flag at Farside Crater. An engineer is still wanted for station building, repairs and docking, which come later.
 
 ## Career
 
-Bill Kerman's first flight carried the first science kit to Minmus. After the flight the Flight Directors read Bill Kerman as level 1, up from level 0, and available. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table.
+Bill Kerman's first flight carried the first science kit to Minmus. After the flight the Flight Directors read Bill Kerman as level 1, up from level 0, and available. After the second flight, the first spacewalk at the Mun, they read Bill Kerman as level 2 (the reading may lag). The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) keeps the running table.
 
 ## Backstory (fiction)
 
