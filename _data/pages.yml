@@ -78,6 +78,8 @@
     - {url: /careers/01/northwest-crater-flag/, title: "Mission 60: B5D2 v2 lands at Northwest Crater and plants a flag", what: "A crew with two first-time flyers lands at Northwest Crater on the Mun and plants a flag; the escape tower stays on the pod all the way"}
     - {url: /careers/01/minmus-specific-orbit-satellite-v3/, title: "Mission 61: Sat Probe 7 v3 in a specific orbit of Minmus", what: "A satellite with an accelerometer reaches the orbit of Minmus that a contract names"}
     - {url: /careers/01/dust-drone-3-eighth-flight/, title: "Mission 62: Dust Drone 3 misses the last survey point", what: "A jet drone comes down too far from its survey point and rolls over; the reading does not count"}
+    - {url: /careers/01/minmus-highlands-landing/, title: "Mission 63: B4J-D v2 lands at the Minmus Highlands", what: "Three new kerbals land at the Highlands of Minmus and bring home surface science for two contracts"}
+    - {url: /careers/01/mun-survey-satellite-b3/, title: "Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun", what: "A new satellite design with a survey scanner reaches the orbit of the Mun that a contract names"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -104,6 +106,7 @@
     - {url: /careers/01/crafts/test-hop-2/, title: "Test Hop 2", what: "An 18-part rocket for three part tests, held by two launch clamps"}
     - {url: /careers/01/crafts/crew-ferry-1/, title: "Crew Ferry 1 v2", what: "A three-seat ferry with a docking port, flown to the career's first crewed docking"}
     - {url: /careers/01/crafts/jetpack-drop-1-b/, title: "Jetpack Drop 1 b", what: "A small uncrewed lander with a spare jetpack and parachute in a low box, landed on Minmus"}
+    - {url: /careers/01/crafts/sat-probe-8-b3/, title: "Sat Probe 8 B3", what: "A new satellite design with a survey scanner and a magnetometer, flown to a survey orbit of the Mun"}
     - {url: /careers/01/crafts/dust-drone-3/, title: "Dust Drone 3", what: "A 20-part uncrewed jet drone: the first aircraft of the career"}
     - {url: /careers/01/crafts/manifold-probe-3/, title: "Manifold Probe 3", what: "A 33-part probe built around a pair of radial decouplers for a part test at the Mun"}
     - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}

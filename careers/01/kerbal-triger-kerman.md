@@ -4,17 +4,18 @@ title: "Triger Kerman"
 permalink: /careers/01/kerbals/triger-kerman/
 ---
 
-**Triger Kerman** is a pilot, recruited for Career 1 from the Astronaut Complex at Y1 D445 01:49, the thirteenth kerbal on the roster and the fourth pilot. Triger Kerman started at level 0 and flew for the first time in [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), in command of B5D2 v2 on a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun). By the Flight Directors' reading, Triger Kerman is now level 1.
+**Triger Kerman** is a pilot, recruited for Career 1 from the Astronaut Complex at Y1 D445 01:49, the thirteenth kerbal on the roster and the fourth pilot. Triger Kerman started at level 0 and flew for the first time in [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), in command of B5D2 v2 on a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun). Triger Kerman flew a second time in [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/), in command of B4J-D v2 on a landing at the Highlands of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus). By the Flight Directors' reading, Triger Kerman is now level 2.
 
 | Triger Kerman | |
 | --- | --- |
 | Role | Pilot |
 | Traits (as recruited) | Courage 0.99, stupidity 0.27 |
-| Experience Level | 1 (the Flight Directors' reading, after flight 1; level 0 as recruited) |
-| Flights | 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y1 D476 01:15 to Y1 D481 00:09 |
+| Experience Level | 2 (the Flight Directors' reading, after flight 2; level 0 as recruited) |
+| Flights | 2: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y1 D476 01:15 to Y1 D481 00:09; [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y1 D489 01:11 to Y1 D504 03:53 |
 | Mun landings | 1 (Mission 60) |
+| Minmus landings | 1 (Mission 63) |
 | Hired and cost | Y1 D445 01:49, K$115,268 |
-| Status | Available at the Space Center, as of Y1 D481 00:09 |
+| Status | Available at the Space Center, as of Y1 D504 03:53 |
 
 ## Contents
 
@@ -33,6 +34,7 @@ Triger Kerman was recruited from the [Astronaut Complex](https://wiki.kerbalspac
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
 | 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/) | Pilot, in command, with Bob Kerman and Photon Kerman aboard, directed by Jack G. Landed at Northwest Crater by Y1 D478 04:25, the first Mun landing for Triger Kerman, and stayed aboard while the other two went out; touched down on land at 3.6 m/s | Rolled out Y1 D476 01:15; recovered Y1 D481 00:09 |
+| 2: B4J-D v2, [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/) | Pilot, in command, with Thompdous Kerman and Photon Kerman aboard, directed by Jack G. Landed at the Highlands of Minmus by Y1 D497 00:26, the first Minmus landing for Triger Kerman, and stayed aboard while Thompdous Kerman went out; splashed down at sea at dusk at about 3.6 m/s | Rolled out Y1 D489 01:11; recovered Y1 D504 03:53 |
 
 ## Role in the program
 
