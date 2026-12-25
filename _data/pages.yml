@@ -80,6 +80,8 @@
     - {url: /careers/01/dust-drone-3-eighth-flight/, title: "Mission 62: Dust Drone 3 misses the last survey point", what: "A jet drone comes down too far from its survey point and rolls over; the reading does not count"}
     - {url: /careers/01/minmus-highlands-landing/, title: "Mission 63: B4J-D v2 lands at the Minmus Highlands", what: "Three new kerbals land at the Highlands of Minmus and bring home surface science for two contracts"}
     - {url: /careers/01/mun-survey-satellite-b3/, title: "Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun", what: "A new satellite design with a survey scanner reaches the orbit of the Mun that a contract names"}
+    - {url: /careers/01/dust-drone-3-ninth-flight/, title: "Mission 65: Dust Drone 3 reaches the last survey point", what: "A ninth jet drone lands beside the last point of a four-point survey and completes it"}
+    - {url: /careers/01/td-06-runway-test/, title: "Mission 66: TD-06 decoupler test on the runway", what: "A four-part craft fires a TD-06 decoupler on the runway for a part-test contract and is recovered"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 3 (so far) | 2026-12-25 (read at 19:08:30 UTC) | Y1 D508 03:27 (UT 10,963,638) | 3,045 h 27 min 18 s (10,963,638 s) | 64 h 14 min 55 s since the start (231,295 s) | 2,981 h 12 min 23 s since the start (10,732,343 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
+| Run day 3 (so far) | 2026-12-25 (read at 20:08:30 UTC) | Y1 D508 05:05 (UT 10,969,540) | 3,047 h 5 min 40 s (10,969,540 s) | 65 h 14 min 55 s since the start (234,895 s) | 2,981 h 50 min 45 s since the start (10,734,645 s) warped | Seven satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid, the first spacewalk at the Mun, a Minmus lander with a crew of three in orbit of Minmus |
 | Run day 2 | 2026-12-24 (ended 00:00:00 UTC on 25 December) | Y1 D277 04:31 (UT 5,977,908) | 1,660 h 31 min 48 s (5,977,908 s) | 45 h 6 min 25 s (162,385 s) | 1,615 h 25 min 23 s (5,815,523 s) | Five crewed Mun landings and two crewed Minmus landings in all, with crews of three, the first surface science kits on Minmus and on the Mun, launch clamps made the standard, the first aircraft and its survey contract completed, sixteen satellites in orbit |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
@@ -27,6 +27,11 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| The test craft of the TD-06 test is recovered, +K$530.00 (mission 66) | UTC 2026-12-25 19:46:00<br>PST 2026-12-25 11:46:00 | Y1 D508 04:35 |
+| The contract "Test TD-06 Decoupler landed at Kerbin" completes: +K$4,725, +1 science and +0.11 reputation (mission 66) | UTC 2026-12-25 19:45:39<br>PST 2026-12-25 11:45:39 | Y1 D508 04:34 |
+| The TD-06 test craft rolls out on the runway, -K$784.10 (mission 66) | UTC 2026-12-25 19:45:28<br>PST 2026-12-25 11:45:28 | Y1 D508 04:34 |
+| The ninth Dust Drone 3 is paid for the last survey point, +K$4,400, +2 science and +0.22 reputation, and in the same second the four-point temperature survey completes, +K$11,241.30 and +0.33 reputation; the drone stands about 295 m from Area FJ-T Delta by the server's positions (mission 65) | UTC 2026-12-25 19:39:48<br>PST 2026-12-25 11:39:48 | Y1 D508 04:29 |
+| The ninth Dust Drone 3 rolls out on the runway, -K$11,620, and takes off for the survey's last open point (mission 65) | UTC 2026-12-25 19:02:34<br>PST 2026-12-25 11:02:34 | Y1 D508 03:21 |
 | Sat Probe 8 B3 completes the contract "Position satellite in a specific orbit of The Mun": +K$184,721.58, +16 science and +2.94 reputation, in an orbit of 442.6 by 39.3 km (mission 64) | UTC 2026-12-25 19:01:48<br>PST 2026-12-25 11:01:48 | Y1 D508 03:20 |
 | Sat Probe 8 B3 lifts off held by four launch clamps, which are recovered, +K$800 (mission 64) | UTC 2026-12-25 18:40:27<br>PST 2026-12-25 10:40:27 | Y1 D504 03:56 |
 | Sat Probe 8 B3 rolls out to the pad, -K$30,250 (mission 64) | UTC 2026-12-25 18:40:18<br>PST 2026-12-25 10:40:18 | Y1 D504 03:56 |
