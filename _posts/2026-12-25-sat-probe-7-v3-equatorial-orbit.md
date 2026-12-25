@@ -14,6 +14,11 @@ Four launch clamps held the craft until ignition at Y1 D300 01:45, and it was in
 
 The surprise came afterward. A check of the orbit showed that its high point reached the Mun's neighborhood, and the satellite would have met the Mun's surface during a long warp. A small burn of 15.5 m/s at Y1 D303 00:33 lowered the high point and cleared the danger.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-37-sat-probe-7-v3-in-kerbin-orbit.png" alt="The satellite against the Sun, a dark round body at the far left">
+  <figcaption>The satellite in its orbit, against the Sun.</figcaption>
+</figure>
+
 **What comes next.** The satellite stays in orbit of Kerbin, now safe from the Mun.
 
 *Related:* [Mission 37: Sat Probe 7 v3, an equatorial orbit of Kerbin](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v3/) | [Sat Probes 1 to 16, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/)

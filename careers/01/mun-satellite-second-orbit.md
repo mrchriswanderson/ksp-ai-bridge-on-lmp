@@ -103,6 +103,9 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 
 ## Pictures
 
-No picture was taken for publication.
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-36-sat-probe-7-v2-in-mun-orbit.png" alt="The satellite dark against the Sun, the edge of the Mun at the right">
+  <figcaption>The satellite in its orbit, dark against the Sun, with the edge of the Mun at the right.</figcaption>
+</figure>
 
 **What comes next:** the satellite stays in orbit of the Mun; the next satellite flight is [mission 37](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v3/).

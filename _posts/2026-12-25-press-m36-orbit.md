@@ -6,7 +6,12 @@ categories: press
 kerbin_date: "Y1 D300 01:43"
 ---
 
-**KERBAL SPACE CENTER, Y1 D300 (Career 1 Press Release)** The second Sat Probe 7 v2 reached its circular orbit of the Mun at Y1 D300 01:43. Flight Director Margaret H directed the flight. The contract "Position satellite in a specific orbit of The Mun" was completed. No picture was taken for publication.
+**KERBAL SPACE CENTER, Y1 D300 (Career 1 Press Release)** The second Sat Probe 7 v2 reached its circular orbit of the Mun at Y1 D300 01:43. Flight Director Margaret H directed the flight. The contract "Position satellite in a specific orbit of The Mun" was completed.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-36-sat-probe-7-v2-in-mun-orbit.png" alt="The satellite dark against the Sun, the edge of the Mun at the right">
+  <figcaption>The satellite in its orbit, dark against the Sun, with the edge of the Mun at the right.</figcaption>
+</figure>
 
 A 43 s transfer burn at Y1 D298 04:29 and a 10 s mid-course burn at Y1 D298 04:35 sent the satellite to the Mun. A 15 s capture burn at Y1 D300 01:42 set its orbit at 203.6 by 203.5 km at an inclination of 177.8 degrees, inside every limit of the contract. The contract paid +K$90,405, +9 science and +4.46 reputation. With the roll-out at -K$22,685 and the four clamps recovered at +K$800, the net was +K$68,520. The satellite is not recovered and stays in orbit.
 

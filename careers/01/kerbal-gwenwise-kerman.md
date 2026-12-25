@@ -4,16 +4,16 @@ title: "Gwenwise Kerman"
 permalink: /careers/01/kerbals/gwenwise-kerman/
 ---
 
-**Gwenwise Kerman** is an engineer, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Gwenwise Kerman flew once, as the engineer on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the first crewed landing on Minmus. As of Y1 D189 00:58 Gwenwise Kerman is level 1 and available.
+**Gwenwise Kerman** is an engineer, hired for Career 1 from the Astronaut Complex on Y1 D118, one of four kerbals hired together once the complex reached level 2. Gwenwise Kerman flew once, as the engineer on [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), the first crewed landing on Minmus. A second flight followed on [Mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the first crewed docking, as the engineer on [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v2, recovered at Y1 D303 05:48. Gwenwise Kerman is level 1 as last read (Y1 D189 00:58) and available.
 
 | Gwenwise Kerman | |
 | --- | --- |
 | Role | Engineer |
 | Traits (read at Y1 D118 02:59) | Courage 0.47, stupidity 0.37; "badass" flag not set; not a veteran |
 | Experience Level (the Flight Director's report, as of Y1 D189 00:58) | Level 1 |
-| Flights | 1 |
+| Flights | 2 |
 | Hired and cost | Y1 D118 02:56, K$79,054 |
-| Status | Available at the Space Center, as of Y1 D189 00:58 |
+| Status | Available at the Space Center, as of Y1 D303 05:48 |
 
 ## Contents
 
@@ -34,8 +34,9 @@ Gwenwise Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspacep
 | Flight and craft | Result | When (Kerbin) |
 | --- | --- | --- |
 | 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/), [mission 19](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/) | The first crewed landing on Minmus, directed by Jack G with Jebediah Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer). Landed on the Great Flats of Minmus and recovered | Lift-off Y1 D166 03:32; landed Y1 D182 01:40; lift-off from Minmus Y1 D182 01:50; recovered Y1 D189 00:58 |
+| 2: [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v2, [mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) | The first crewed docking, directed by Jack G with Matgel Kerman (pilot, in command), Nelfield Kerman (scientist) and Gwenwise Kerman (engineer). Docked with the station core Dock Target 1 at Y1 D303 05:27, undocked at Y1 D303 05:28, splashed down at sea at night and was recovered | Lift-off Y1 D303 00:36; docked Y1 D303 05:27; splashdown Y1 D303 05:47; recovered Y1 D303 05:48 |
 
-After the flight the Flight Director's report gives Gwenwise Kerman level 1.
+After the first flight the Flight Director's report gives Gwenwise Kerman level 1. The level was not read again after the second flight.
 
 ## Role in the program
 
@@ -64,3 +65,4 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 1. [Career 1: astronauts](/ksp-ai-bridge-on-lmp/careers/01/astronauts/), the roster record, with the hires read at Y1 D118 02:59.
 2. [Career 1: buildings](/ksp-ai-bridge-on-lmp/careers/01/buildings/), the Astronaut Complex and Research and Development levels.
 3. [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the mission article with the flight log.
+4. [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the second flight.

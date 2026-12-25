@@ -52,6 +52,9 @@
     - {url: /careers/01/minmus-first-flag/, title: "Mission 35: B4J-D v2, the first flag on Minmus", what: "Three kerbals land at Greater Flats, plant the first flag on Minmus and splash down at home"}
     - {url: /careers/01/mun-satellite-second-orbit/, title: "Mission 36: a second Sat Probe 7 v2, a circular orbit of the Mun", what: "A second clamp-launched satellite reaches a near-circular retrograde orbit of the Mun"}
     - {url: /careers/01/sat-probe-7-v3/, title: "Mission 37: Sat Probe 7 v3, an equatorial orbit of Kerbin", what: "A satellite with an accelerometer aboard reaches a high equatorial orbit of Kerbin"}
+    - {url: /careers/01/first-crewed-docking/, title: "Mission 38: Crew Ferry 1 v2, the first crewed docking", what: "A crew of three docks with a station core flown by the other Flight Director, and comes home"}
+    - {url: /careers/01/mun-satellite-polar-orbit/, title: "Mission 39: a third Sat Probe 7 v2, a polar orbit of the Mun", what: "A satellite waits for its window and reaches a polar orbit of the Mun"}
+    - {url: /careers/01/minmus-synchronous-satellite/, title: "Mission 40: a second Sat Probe 7 v3, a synchronous orbit of Minmus", what: "A satellite reaches the synchronous orbit of Minmus that a contract names"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -76,6 +79,7 @@
     - {url: /careers/01/crafts/b5d2/, title: "B5D2", what: "The three-seat Mun lander: flown uncrewed and then with a crew of three to the Mun and back"}
     - {url: /careers/01/crafts/td-25-hop-1/, title: "TD-25 Hop 1", what: "A nine-part probe for a part test, held by launch clamps from its first version"}
     - {url: /careers/01/crafts/test-hop-2/, title: "Test Hop 2", what: "An 18-part rocket for three part tests, held by two launch clamps"}
+    - {url: /careers/01/crafts/crew-ferry-1/, title: "Crew Ferry 1 v2", what: "A three-seat ferry with a docking port, flown to the career's first crewed docking"}
     - {url: /careers/01/crafts/dust-drone-3/, title: "Dust Drone 3", what: "A 20-part uncrewed jet drone: the first aircraft of the career"}
     - {url: /careers/01/crafts/manifold-probe-3/, title: "Manifold Probe 3", what: "A 33-part probe built around a pair of radial decouplers for a part test at the Mun"}
     - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}

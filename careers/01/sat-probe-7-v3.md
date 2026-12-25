@@ -84,6 +84,8 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 | Contract reward | +K$113,006 | Y1 D301 02:08 |
 | **Net without the advances** | **+K$85,121** | |
 
+The contract's own advance of K$44,100 was paid at Y1 D280 02:25, before the roll-out; with it the contract brought the program +K$129,221.
+
 ### The same moment at Minmus
 
 At Y1 D303 00:33 Sat Probe 15, already in orbit of Minmus, was switched to and completed "Science data from space around Minmus". The probe's instruments were read and sent by the Communotron 16, and the contract paid +K$46,750, +3 science and +2.23 reputation.
@@ -101,6 +103,9 @@ At Y1 D303 00:33 Sat Probe 15, already in orbit of Minmus, was switched to and c
 
 ## Pictures
 
-No picture was taken for publication.
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-37-sat-probe-7-v3-in-kerbin-orbit.png" alt="The satellite against the Sun, a dark round body at the far left">
+  <figcaption>The satellite in its orbit, against the Sun.</figcaption>
+</figure>
 
 **What comes next:** the satellite stays in orbit of Kerbin.

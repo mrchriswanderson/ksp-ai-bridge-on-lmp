@@ -16,6 +16,11 @@ One plan nearly went wrong. The first idea for a mid-course correction would hav
 
 A capture burn at Y1 D300 01:42 settled the satellite into its orbit, and the contract paid a minute later: K$90,405, 9 science and 4.46 reputation. After the roll-out cost and the clamps returned, the flight earned K$68,520 net. The satellite is not recovered and stays in orbit.
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-36-sat-probe-7-v2-in-mun-orbit.png" alt="The satellite dark against the Sun, the edge of the Mun at the right">
+  <figcaption>The satellite in its orbit, dark against the Sun, with the edge of the Mun at the right.</figcaption>
+</figure>
+
 **What comes next.** The program turns to a Kerbin satellite that must sit in an equatorial orbit.
 
 *Related:* [Mission 36: a second Sat Probe 7 v2, a circular orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-satellite-second-orbit/) | [Sat Probes 1 to 16, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/)

@@ -16,7 +16,7 @@ Each row is one Earth day in UTC, read from the server at the end of the day (th
 
 | Run day | Earth date (UTC) | Kerbin date at the end | Kerbin time since the start | of it lived at one-to-one | of it warped | Biggest events |
 | --- | --- | --- | --- | --- | --- | --- |
-| Run day 3 (so far) | 2026-12-25 (read at 02:08:30 UTC) | Y1 D303 05:28 (UT 6,542,893) | 1,817 h 28 min 13 s (6,542,893 s) | 47 h 14 min 55 s since the start (170,095 s) | 1,770 h 13 min 18 s since the start (6,372,798 s) warped | Three satellites in new orbits, the first flag on Minmus, the first crewed docking, with a crew of three |
+| Run day 3 (so far) | 2026-12-25 (read at 03:08:30 UTC) | Y1 D314 01:28 (UT 6,766,135) | 1,879 h 28 min 55 s (6,766,135 s) | 48 h 14 min 55 s since the start (173,695 s) | 1,831 h 14 min 0 s since the start (6,592,440 s) warped | Five satellites in new orbits, the first flag on Minmus, the first crewed docking, both surface science kits paid |
 | Run day 2 | 2026-12-24 (ended 00:00:00 UTC on 25 December) | Y1 D277 04:31 (UT 5,977,908) | 1,660 h 31 min 48 s (5,977,908 s) | 45 h 6 min 25 s (162,385 s) | 1,615 h 25 min 23 s (5,815,523 s) | Five crewed Mun landings and two crewed Minmus landings in all, with crews of three, the first surface science kits on Minmus and on the Mun, launch clamps made the standard, the first aircraft and its survey contract completed, sixteen satellites in orbit |
 | Run day 1 | 2026-12-23 (ended 00:00:00 UTC on 24 December) | Y1 D114 04:25 (UT 2,456,714) | 682 h 25 min 14 s (2,456,714 s) | 21 h 06 min 25 s (75,985 s) | 661 h 18 min 49 s (2,380,729 s) | Sixteen flights by the first Kerbin day 13: the first orbit, the first crewed orbit ([Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/)), a Mun flyby, probes in orbit of the Mun and Minmus and on Minmus; then the first uncrewed Mun landing and return ([mission 12](/ksp-ai-bridge-on-lmp/careers/01/mun-lander-proof/)), the first docking and eight satellite contracts |
 | 0 | 2026-12-22 | (the server is not started yet) | 0 | 0 | 0 | Career 1 announced; site and plan up |
@@ -27,6 +27,15 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| The Mun surface-deployed science kit contract is paid, with no visit needed (mission 32) | UTC 2026-12-25 03:08:30<br>PST 2026-12-24 19:08:30 | Y1 D314 01:28 |
+| The second Sat Probe 7 v3 reaches its synchronous orbit of Minmus and the satellite contract is paid (mission 40) | UTC 2026-12-25 03:05:56<br>PST 2026-12-24 19:05:56 | Y1 D314 01:26 |
+| The second Sat Probe 7 v3 lifts off held by four launch clamps, directed by Flight Director Margaret H (mission 40) | UTC 2026-12-25 02:43:34<br>PST 2026-12-24 18:43:34 | Y1 D307 03:23 |
+| The third Sat Probe 7 v2 reaches its polar orbit of the Mun and the satellite contract is paid (mission 39) | UTC 2026-12-25 02:41:33<br>PST 2026-12-24 18:41:33 | Y1 D307 03:21 |
+| The third Sat Probe 7 v2 lifts off held by four launch clamps, directed by Flight Director Margaret H (mission 39) | UTC 2026-12-25 02:23:22<br>PST 2026-12-24 18:23:22 | Y1 D303 05:52 |
+| The Minmus surface-deployed science kit contract is paid, with no visit needed (mission 29) | UTC 2026-12-25 02:19:39<br>PST 2026-12-24 18:19:39 | Y1 D303 05:49 |
+| Crew Ferry 1 v2 splashes down at sea at night and is recovered with a crew of three, home from the first crewed docking (mission 38) | UTC 2026-12-25 02:18:28<br>PST 2026-12-24 18:18:28 | Y1 D303 05:47 |
+| Crew Ferry 1 v2 docks with Dock Target 1: the first crewed docking (mission 38) | UTC 2026-12-25 02:07:42<br>PST 2026-12-24 18:07:42 | Y1 D303 05:27 |
+| Crew Ferry 1 v2 lifts off held by six launch clamps with Matgel Kerman, Nelfield Kerman and Gwenwise Kerman, directed by Senior Flight Director Jack G (mission 38) | UTC 2026-12-25 01:54:58<br>PST 2026-12-24 17:54:58 | Y1 D303 00:36 |
 | Sat Probe 7 v3 reaches its equatorial orbit of Kerbin and the satellite contract is paid (mission 37) | UTC 2026-12-25 01:48:29<br>PST 2026-12-24 17:48:29 | Y1 D301 02:08 |
 | Sat Probe 7 v3 lifts off held by four launch clamps, directed by Flight Director Margaret H (mission 37) | UTC 2026-12-25 01:34:19<br>PST 2026-12-24 17:34:19 | Y1 D300 01:45 |
 | The second Sat Probe 7 v2 reaches its circular orbit of the Mun and the satellite contract is paid (mission 36) | UTC 2026-12-25 01:32:29<br>PST 2026-12-24 17:32:29 | Y1 D300 01:43 |

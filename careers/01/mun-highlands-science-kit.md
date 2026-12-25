@@ -11,7 +11,7 @@ permalink: /careers/01/mun-highlands-science-kit/
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) in command, [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) aboard; rolled out and lifted off at Y1 D275 00:07, touched down on the Mun at Y1 D276 04:36, touched down on land at Y1 D277 04:12 and recovered at Y1 D277 04:12
 - **Before this:** [Mission 31: the second Dust Drone 3, the survey completed](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-second-flight/)
-- **News story:** [the second science kit on the Mun Highlands](/ksp-ai-bridge-on-lmp/news/second-science-kit-on-the-mun-highlands/)
+- **News story:** [the second science kit on the Mun Highlands](/ksp-ai-bridge-on-lmp/news/second-science-kit-on-the-mun-highlands/); [the two science kits have paid](/ksp-ai-bridge-on-lmp/news/the-two-science-kits-have-paid/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). This flight took about 2.5 Kerbin days, from roll-out to touchdown, much of it warping to the Mun and back. MET is mission elapsed time: [the time elapsed since launch](https://en.wikipedia.org/wiki/Mission_Elapsed_Time). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
@@ -94,9 +94,9 @@ Jack G's warps in this flight (27 on the server's record, fifteen of them small 
 
 - **The profile:** every phase flew with the crew aboard: orbit, transfer, capture, a landing 0 m from the aim at 1 m/s on a ground slope of 3.3 degrees, a kit set out and powered, a surface sample, a flag, lift-off, return, a one-pass entry and a touchdown at 3.3 m/s. All bars were met.
 - **The second surface-deployed science kit:** Nelfield Kerman set out the career's second kit: an experiment control station, a Mystery Goo monitor and two solar panels, all powered, sending its data home by itself. It stands at latitude 10.00, longitude 110.00 in the Mun Highlands.
-- **The kit contract is open:** "Gather Surface Deployed Mystery Goo Observations science from the surface of The Mun" had paid nothing yet. It read 0 % of the 50 % needed when the crew was home, and it completes by itself as Kerbin time passes, with no visit needed. The Mun's limit for this experiment reads 180 (Minmus reads 225), so 50 % is 90 science at the monitor's rate of 35 %.
+- **The kit contract has paid:** "Gather Surface Deployed Mystery Goo Observations science from the surface of The Mun" had paid nothing at the recovery beyond its advance of K$55,310, paid when it was accepted. It read 0 % of the 50 % needed when the crew was home. The contract then completed by itself at Y1 D314 01:28: +K$158,186 and +0.82 reputation, with +18 science at the same moment. No visit was needed. The Mun's limit for this experiment reads 180 (Minmus reads 225), so 50 % is 90 science at the monitor's rate of 35 %.
 - **The flag:** "Jack-G Highlands site", planted by Lisa Kerman. It had no contract and paid nothing.
-- **Nothing paid on the Mun:** the server recorded no contract, no first-time award, and no funds, science or reputation line between the roll-out and the recovery.
+- **Nothing paid at the recovery:** the server recorded no contract, no first-time award, and no funds, science or reputation line between the roll-out and the recovery. The kit contract paid later, by itself.
 - **The crew afterward:** Lisa Kerman reads level 1 (the Flight Directors' reading, up from level 0). Matgel Kerman and Nelfield Kerman stay level 1. All three are available. See [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/).
 - **Science:** +172 over the flight, all at the recovery: the crew report +20, the EVA report +32, the surface sample +120 and the recovery of a craft returned from the Mun's surface +0.
 - **Research bought:** none after the recovery.
@@ -150,7 +150,7 @@ The same profile was flown first in the simulator, with a stand-in crew of the s
 - **Walks that stalled.** Walks toward the north-east of the lander stopped beside the girders. Open ground to the east, south-east and south worked.
 - **Boarding.** From the north-west side the path to the hatch ran through the lander, so boarding failed twice; a walk of 9 m to the north-east side, and it worked.
 - **No water landing.** The return track from the Mun at 10 degrees inclination comes in at about 28 to 32 degrees over land. The aim for water missed by 44 km, so the prediction was accepted and the pod came down on land in the highlands at 3.3 m/s.
-- **Nothing paid on the Mun.** The kit contract is still open, and the flag and the landing earned no award.
+- **Nothing paid at the recovery.** The flag and the landing earned no award, and the kit contract completed later, by itself, at Y1 D314 01:28.
 
 ## Pictures
 
@@ -184,4 +184,4 @@ The same profile was flown first in the simulator, with a stand-in crew of the s
   <figcaption>The pod at the end of its descent, over the shore.</figcaption>
 </figure>
 
-**What comes next:** the kit stays in the Mun Highlands, making science while Kerbin time passes; the contract that asks for its data completes by itself. Lisa Kerman now reads level 1 for the next flights.
+**What comes next:** the kit stays in the Mun Highlands, making science while Kerbin time passes; the contract that asked for its data completed by itself at Y1 D314 01:28. Lisa Kerman now reads level 1 for the next flights.

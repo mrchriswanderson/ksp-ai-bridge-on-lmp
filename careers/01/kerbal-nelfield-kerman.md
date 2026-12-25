@@ -4,16 +4,16 @@ title: "Nelfield Kerman"
 permalink: /careers/01/kerbals/nelfield-kerman/
 ---
 
-**Nelfield Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D189, one of two kerbals hired together when the corps grew to ten. Nelfield Kerman flew for the first time on [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/), the first crew of three on the Mun, and took the surface sample at East Crater. A second flight followed on [Mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/): Nelfield Kerman set out the career's second surface-deployed science kit in the Mun Highlands.
+**Nelfield Kerman** is a scientist, hired for Career 1 from the Astronaut Complex on Y1 D189, one of two kerbals hired together when the corps grew to ten. Nelfield Kerman flew for the first time on [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/), the first crew of three on the Mun, and took the surface sample at East Crater. A second flight followed on [Mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/): Nelfield Kerman set out the career's second surface-deployed science kit in the Mun Highlands. A third flight followed on [Mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the first crewed docking: Nelfield Kerman went out on the ladder while the craft were docked, the first spacewalk in Kerbin orbit that the server paid.
 
 | Nelfield Kerman | |
 | --- | --- |
 | Role | Scientist |
 | Traits (read at Y1 D189 01:10) | Courage 0.70, stupidity 0.31; "badass" flag not set; not a veteran |
 | Experience Level | 1 (the Flight Directors' reading, as of Y1 D277 04:12) |
-| Flights | 2 |
+| Flights | 3 |
 | Hired and cost | Y1 D189 00:59, K$93,027 |
-| Status | Available at the Space Center, as of Y1 D277 04:12 |
+| Status | Available at the Space Center, as of Y1 D303 05:48 |
 
 ## Contents
 
@@ -34,10 +34,13 @@ Nelfield Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspacep
 | --- | --- | --- |
 | 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/) | Scientist, with Jebediah Kerman in command and Tangel Kerman aboard, directed by Jack G. Landed at East Crater at Y1 D255 03:33, went out on the surface, took a surface sample and an EVA report and walked 25 m east before boarding again; lifted off at Y1 D255 03:37 and came home; splashdown at 3.1 m/s | Rolled out and lifted off Y1 D251 01:41; recovered Y1 D257 05:10 |
 | 2: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v3, [mission 32](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/) | Scientist, with Matgel Kerman in command and Lisa Kerman aboard, directed by Jack G. Landed in the Mun Highlands at Y1 D276 04:36, went out on the surface, set out the second surface-deployed science kit (a control station, a Mystery Goo monitor and two solar panels, powered and sending its data by itself), took a surface sample and an EVA report, and was back aboard about three minutes after leaving the ladder; lifted off at Y1 D276 04:42 and came home; touchdown on land at 3.3 m/s | Rolled out and lifted off Y1 D275 00:07; recovered Y1 D277 04:12 |
+| 3: [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v2, [mission 38](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) | Scientist, with Matgel Kerman in command and Gwenwise Kerman aboard, directed by Jack G. The ferry docked with the station core Dock Target 1 at Y1 D303 05:27. Nelfield Kerman went out on the ladder, without letting go, a spacewalk that paid K$12,000, +1 science and +0.88 reputation, and was back aboard in a few seconds; the craft undocked at Y1 D303 05:28 and came home; splashdown at sea at night at 3.2 m/s | Rolled out and lifted off Y1 D303 00:36; recovered Y1 D303 05:48 |
 
 The flight raised Nelfield Kerman from level 0 to level 1, the Flight Directors' reading. The EVA report was filed from just above the crater, because it was run while the kerbal was still floating, so the program now runs it only when the kerbal stands on the ground.
 
 The second flight left Nelfield Kerman at level 1, the Flight Directors' reading. After letting go from the ladder the kerbal came to rest lying down, and the station had to be placed away from the lander's girders. On the ground the surface sample earned 120 science and the EVA report 32.
+
+The third flight was the first crewed docking. The level was not read again after the recovery.
 
 ## Role in the program
 
@@ -62,3 +65,4 @@ This section is fiction written for this career. It is not part of Kerbal Space 
 2. [Mission 19: the first crewed Minmus landing](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-minmus-landing/), the flight after which the corps grew.
 3. [Mission 28: B5D2 v2, the first crew of three on the Mun](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/), the first flight.
 4. [Mission 32: B5D2 v3, the second science kit, on the Mun Highlands](/ksp-ai-bridge-on-lmp/careers/01/mun-highlands-science-kit/), the second flight.
+5. [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the third flight.

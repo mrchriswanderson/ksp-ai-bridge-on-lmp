@@ -3,7 +3,7 @@ layout: page
 title: "Sat Probes 1 to 16"
 permalink: /careers/01/crafts/sat-probes-1-12/
 ---
-**Sat Probes 1 to 16** are the program's standard satellites, a series that grows: one probe is added for each new satellite contract. They share one 38-part uncrewed probe design with an OKTO probe core, an SC-9001 Science Jr., a Mystery Goo container and a Communotron 16 antenna, flown nineteen times so far (sixteen probes, and three flights of the launch-clamp versions of the Sat Probe 7 launcher), each on its own rocket with no carrier craft. Directed by Flight Director Margaret H, the flights placed probes in polar, circular, keosynchronous, equatorial, synchronous and retrograde orbits of Kerbin, the Mun and Minmus, and each completed at least one satellite contract.
+**Sat Probes 1 to 16** are the program's standard satellites, a series that grows: one probe is added for each new satellite contract. They share one 38-part uncrewed probe design with an OKTO probe core, an SC-9001 Science Jr., a Mystery Goo container and a Communotron 16 antenna, flown twenty-one times so far (sixteen probes, and five flights of the launch-clamp versions of the Sat Probe 7 launcher), each on its own rocket with no carrier craft. Directed by Flight Director Margaret H, the flights placed probes in polar, circular, keosynchronous, equatorial, synchronous and retrograde orbits of Kerbin, the Mun and Minmus, and each completed at least one satellite contract.
 
 | Sat Probes 1 to 16 | |
 | --- | --- |
@@ -19,7 +19,7 @@ permalink: /careers/01/crafts/sat-probes-1-12/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad); level not recorded |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building); level not recorded |
-| Launch history | 19 live flights (from Y1 D105): sixteen probes, the Sat Probe 7 v2 flights at missions 34 and 36 and the Sat Probe 7 v3 flight at mission 37 |
+| Launch history | 21 live flights (from Y1 D105): sixteen probes, the Sat Probe 7 v2 flights at missions 34, 36 and 39 and the Sat Probe 7 v3 flights at missions 37 and 40 |
 | Outcome | All sixteen probes reached their contract orbits and stay in orbit; see the table of the probes |
 | Flown in | [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) and the missions of the other probes |
 
@@ -76,6 +76,8 @@ Orbits are the latest on record, given as highest by lowest point above the surf
 | Sat Probe 7 v2 | Mun, 522.1 by 379.9 km, inclination 137.0 (retrograde) | Position satellite in a specific orbit of The Mun (rolled out Y1 D277 04:30 for K$22,685; orbit Y1 D277 04:39; transfer burn of 43 s at Y1 D277 04:50; mid-course burn Y1 D277 05:44; captured at the Mun Y1 D279 02:42; completed Y1 D279 03:28, +21 science, +8.10 reputation) | 178,485 | Margaret H |
 | Sat Probe 7 v2 (second craft) | Mun, 203.6 by 203.5 km, inclination 177.8 (retrograde) | Position satellite in a specific orbit of The Mun, at [Mission 36](/ksp-ai-bridge-on-lmp/careers/01/mun-satellite-second-orbit/) (rolled out Y1 D297 02:36 for K$22,685; orbit Y1 D297 02:45; transfer burn of 43 s at Y1 D298 04:29; mid-course burn Y1 D298 04:35; captured at the Mun Y1 D300 01:42; completed Y1 D300 01:43, +9 science, +4.46 reputation) | 90,405 | Margaret H |
 | Sat Probe 7 v3 | Kerbin, 8,650.8 by 5,131.4 km, inclination 0.1 | Position satellite in an equatorial orbit of Kerbin, at [Mission 37](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v3/) (44 parts; rolled out Y1 D300 01:44 for K$28,685; orbit Y1 D300 01:54; burns at Y1 D300 02:16 and Y1 D301 02:08; completed Y1 D301 02:08, +6 science, +9.49 reputation; clearing burn Y1 D303 00:33) | 113,006 | Margaret H |
+| Sat Probe 7 v2 (third craft) | Mun, 189.5 by 165.9 km, inclination 89.5 (polar) | Position satellite in a polar orbit of The Mun, at [Mission 39](/ksp-ai-bridge-on-lmp/careers/01/mun-satellite-polar-orbit/) (43 parts; rolled out Y1 D303 05:52 for K$22,685; orbit Y1 D304 00:01; transfer burn of 43 s at Y1 D305 04:38; mid-course burn Y1 D305 04:43; captured at the Mun Y1 D307 01:56; completed Y1 D307 03:21, +3.97 reputation, no science) | 86,100 | Margaret H |
+| Sat Probe 7 v3 (second craft) | Minmus, 397.7 by 318.0 km, inclination 18.6 | Position satellite in synchronous orbit of Minmus, at [Mission 40](/ksp-ai-bridge-on-lmp/careers/01/minmus-synchronous-satellite/) (44 parts; rolled out Y1 D307 03:23 for K$28,685; orbit Y1 D307 03:32; transfer burn of 46 s at Y1 D307 03:54; captured at Minmus Y1 D313 02:07; plane change Y1 D314 00:10; completed Y1 D314 01:26, +15 science, +6.22 reputation) | 155,384 | Margaret H |
 | Sat Probe 8 | Minmus, 343.2 by 343.1 km, inclination 176.6 | Minmus retrograde orbit, and a science contract at Minmus | 113,006 and 45,451 | Margaret H |
 | Sat Probe 9 | Kerbin, 3,371.7 by 2,345.9 km, inclination 19.8 | Keosynchronous orbit | 139,471 | Margaret H |
 | Sat Probe 10 | Mun, 487.5 by 399.5 km, inclination 25.6 | Mun satellite, inclined orbit | 142,305 | Margaret H |
@@ -96,7 +98,7 @@ Sat Probe 1 was rehearsed in the simulator before its live flight. In the rehear
 
 ### Live flight
 
-Nineteen live flights, one probe each (sixteen probes, two flights of Sat Probe 7 v2 and one of Sat Probe 7 v3), with no anomaly recorded in the satellite flights themselves. Each launch waited for a window, because the contracts name where the orbit crosses the equator. Longer coasts to the Mun and Minmus were warped with the probe core hibernating, which saves charge; Sat Probe 2 kept only about 94 units of charge and was not woken for long.
+Twenty-one live flights, one probe each (sixteen probes, three flights of Sat Probe 7 v2 and two of Sat Probe 7 v3), with no anomaly recorded in the satellite flights themselves. Each launch waited for a window, because the contracts name where the orbit crosses the equator. Longer coasts to the Mun and Minmus were warped with the probe core hibernating, which saves charge; Sat Probe 2 kept only about 94 units of charge and was not woken for long.
 
 ## Fate
 
@@ -106,9 +108,9 @@ All sixteen probes stay in orbit and are parked: seven around Kerbin (Sat Probes
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y1 D105 onward | The standard satellite: 38 parts; variants with a thermometer in place of the goo | 16 live (the 17th to 19th flights are Sat Probe 7 v2 and v3, below) |
-| Sat Probe 7 v2 | Y1 D251 | The flown Sat Probe 7 with four launch clamps added and nothing else changed: 43 parts. Built and tested in the simulator by Junior Flight Director Don E: a climb to orbit. Flown live once, at [Mission 34](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v2/): 43 parts, four launch clamps, a retrograde orbit of the Mun of 522.1 by 379.9 km at inclination 137.0. Flown live a second time at [Mission 36](/ksp-ai-bridge-on-lmp/careers/01/mun-satellite-second-orbit/): a near-circular retrograde orbit of the Mun of 203.6 by 203.5 km at inclination 177.8 | 2 live |
-| Sat Probe 7 v3 | Y1 D300 | The Sat Probe 7 v2 plus one Double-C seismic accelerometer on the upper-stage tank: 44 parts, four launch clamps, K$6,000 more than the v2. The accelerometer only rides along, because its scan works on a surface, not in orbit; the contract asked for the part aboard. Flown live once, at [Mission 37](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v3/): an equatorial orbit of Kerbin, now 8,650.8 by 5,131.4 km at inclination 0.1. Craft file: [Sat-Probe-7-v3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-7-v3.craft) | 1 live |
+| v1 | Y1 D105 onward | The standard satellite: 38 parts; variants with a thermometer in place of the goo | 16 live (the 17th to 21st flights are Sat Probe 7 v2 and v3, below) |
+| Sat Probe 7 v2 | Y1 D251 | The flown Sat Probe 7 with four launch clamps added and nothing else changed: 43 parts. Built and tested in the simulator by Junior Flight Director Don E: a climb to orbit. Flown live once, at [Mission 34](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v2/): 43 parts, four launch clamps, a retrograde orbit of the Mun of 522.1 by 379.9 km at inclination 137.0. Flown live a second time at [Mission 36](/ksp-ai-bridge-on-lmp/careers/01/mun-satellite-second-orbit/): a near-circular retrograde orbit of the Mun of 203.6 by 203.5 km at inclination 177.8. Flown live a third time at [Mission 39](/ksp-ai-bridge-on-lmp/careers/01/mun-satellite-polar-orbit/): a polar orbit of the Mun of 189.5 by 165.9 km at inclination 89.5 | 3 live |
+| Sat Probe 7 v3 | Y1 D300 | The Sat Probe 7 v2 plus one Double-C seismic accelerometer on the upper-stage tank: 44 parts, four launch clamps, K$6,000 more than the v2. The accelerometer only rides along, because its scan works on a surface, not in orbit; the contract asked for the part aboard. Flown live once, at [Mission 37](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-7-v3/): an equatorial orbit of Kerbin, now 8,650.8 by 5,131.4 km at inclination 0.1. Flown live a second time at [Mission 40](/ksp-ai-bridge-on-lmp/careers/01/minmus-synchronous-satellite/): a synchronous orbit of Minmus of 397.7 by 318.0 km at inclination 18.6. Craft file: [Sat-Probe-7-v3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-7-v3.craft) | 2 live |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-sat-probe-7-v2-pad-simulator.png" alt="Sat Probe 7 v2 held on the launch pad by red-topped lattice clamp towers">

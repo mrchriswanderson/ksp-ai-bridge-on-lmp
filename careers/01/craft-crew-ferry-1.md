@@ -1,0 +1,116 @@
+---
+layout: page
+title: "Crew Ferry 1 v2"
+permalink: /careers/01/crafts/crew-ferry-1/
+---
+
+**Crew Ferry 1** is the three-seat crew ferry of the program: a 52-part, multi-stage craft with a Mk1-3 command pod, a docking port on the pod's nose and RCS for the last metres. Version v2, the one flown, is the original design with six launch clamps added. Directed by Senior Flight Director Jack G, it flew once, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D303 00:36 for K$48,576, it docked with the station core [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) on Y1 D303 05:27, undocked on Y1 D303 05:28, splashed down at sea at night on Y1 D303 05:47 and was recovered on Y1 D303 05:48.
+
+| Crew Ferry 1 v2 | |
+| --- | --- |
+| Function | Crewed ferry; rendezvous and docking with a station, then return to Kerbin |
+| Version | v2 (six launch clamps from its first live version); v1 (46 parts, no clamps), flown in the simulator |
+| Country of origin | Kerbin (Kerbal Space Center) |
+| Mass | 118.655 metric tons (v1: 118.06) |
+| Height | not recorded |
+| Parts | 52 in v2; 46 in v1 |
+| Cost | K$48,576, paid at roll-out; K$1,200 came back with the six clamps |
+| Delta-v | Stage table from the build tool, in a vacuum: 1,620 m/s (first stage), 749, 2,414 and 891 m/s. In orbit: 2,541 m/s left, and 1,048 m/s in the Terrier stage after the Skipper stage was dropped |
+| Stages | 4 in the build tool's stage table |
+| Crew | 3: Matgel Kerman, Nelfield Kerman and Gwenwise Kerman |
+| Launch site | Launch pad, Kerbal Space Center |
+| Built in | Vehicle Assembly Building (VAB) |
+| Launch history | 1 live flight (v2, Y1 D303 00:36); two docking rehearsals, a pad abort and a climb in the simulator |
+| Outcome | Docked with Dock Target 1 at Y1 D303 05:27 (37 parts joined), undocked at Y1 D303 05:28, splashdown at sea at 3.2 m/s at Y1 D303 05:47, crew of three and craft recovered at Y1 D303 05:48 |
+| Flown in | [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) |
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-38-crew-ferry-1-v2-pad-clamps.png" alt="Crew Ferry 1 v2 on the pad in daylight, held in six clamp towers">
+  <figcaption>Crew Ferry 1 v2 on the pad, held in its six clamp towers.</figcaption>
+</figure>
+
+## Contents
+
+1. [Background](#background)
+2. [Design](#design)
+3. [Testing and outcomes](#testing-and-outcomes)
+4. [Fate](#fate)
+5. [Versions](#versions)
+6. [See also](#see-also)
+7. [References](#references)
+
+## Background
+
+A station in orbit needs a way to carry kerbals to it and bring them home. [Mission 24](/ksp-ai-bridge-on-lmp/careers/01/first-docking/) had joined two uncrewed craft, and the next mission was to do it with a crew. The ferry is the craft built for that: it has a docking port, enough engine for a rendezvous and a return burn, and a pod that comes home on parachutes.
+
+## Design
+
+The design has 52 parts. The mass of each part is not recorded. From the top:
+
+| Parts | Role |
+| --- | --- |
+| Mk1-3 command pod, 1.875 m heat shield, six radial parachutes, four RCS blocks | The crew's three seats and the part that comes home |
+| Docking port on the pod's nose, on a decoupler | The way to join the station; the decoupler holds the launch escape system |
+| Launch escape system | The crew's way out of a failed climb |
+| Service stage: a tank with two batteries and a Terrier engine | The rendezvous, the return burn and the trims; dropped before the entry |
+| Upper stage: a Skipper engine with four fins | The last part of the climb; dropped in orbit |
+| Jumbo-64 tank with a Mainsail, three fins and six Thumper boosters on radial decouplers | The first stage of the climb |
+
+The build tool reproduced the 46-part design exactly (118.055 metric tons, stage figures 1,620, 749, 2,414 and 891 m/s in a vacuum, thrust-to-weight ratios 2.49, 2.75, 1.94 and 0.17 at sea level) and then added six launch clamps, which added 0.6 metric tons. The clamps are lattice towers that hold the craft on the pad and let go at ignition. Placed by the angle on the boosters, they stand 3.26 m from the axis at 12, 72, 132, 192, 252 and 312 degrees, and the three nearest the Jumbo-64 tank's fins stand 12 degrees from them with no overlap warning from the build tool. Other angles put clamps inside a booster or within 5 degrees of a fin and were rejected. The Mainsail is the lowest part, 3.3 m below the boosters, so the climb stands on the Mainsail.
+
+The ferry has no probe core, so it cannot fly with no one aboard.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-38-crew-ferry-1-v2-approach.png" alt="A small craft against the stars with Kerbin's blue edge at the left">
+  <figcaption>The ferry close to Dock Target 1 before docking.</figcaption>
+</figure>
+
+## Testing and outcomes
+
+### Simulator
+
+The 46-part design was rebuilt with the build tool and the six clamps were added. A pad abort with the clamps on and the launch escape system at 80 percent thrust gave a crew G budget of 1,980 (3.3 percent of the crew limit, bar 51,000) and a peak of 8.95 g; the parachutes opened 1.3 s after the abort and landed the pod at 3.3 m/s. Without clamps the same abort had given 1,924. A climb with the escape system at 65 percent thrust left a clean lift-off with no tilt, a worst nose-off of 7.3 degrees and an orbit of 93.1 by 90.2 km.
+
+Two docking rehearsals followed against a copy of Dock Target 1 in a 100 km orbit: 16.1 and 15.7 units of monopropellant for the docking, about 150 s from the call, and a crew G budget of 5,775 with the service stage kept and 2,977 with it dropped. The details are on the [mission page](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/).
+
+### Live flight
+
+Jack G launched Crew Ferry 1 v2 once. The climb gave an orbit of 104.0 by 100.6 km, the rendezvous took 41.7 m/s of engine, the docking joined 37 parts with 5.1 units of monopropellant, and Nelfield Kerman stood on the ladder while the craft were joined. After the undocking the pod flew a de-orbit burn of 58.5 m/s, the service stage was dropped by hand before the air, and the pod splashed down at night at 3.2 m/s with a crew G budget of 2,307.
+
+| What | Funds | When (Kerbin) |
+| --- | --- | --- |
+| Rolling Crew Ferry 1 v2 out to the pad | -K$48,576 | Y1 D303 00:36 |
+| Recovery of the six launch clamps | +K$1,200 | Y1 D303 00:36 |
+| An award at the docking | +K$4,800 | Y1 D303 05:27 |
+| The spacewalk | +K$12,000 | Y1 D303 05:27 |
+| Recovery of Crew Ferry 1 v2 | +K$2,770 | Y1 D303 05:48 |
+
+The net for the flight was -K$27,806; the flight log is on the mission page.
+
+## Fate
+
+Recovered on Y1 D303 05:48 with the crew of three. The craft file is kept as the record of the design. Dock Target 1 stayed whole in orbit.
+
+## Versions
+
+| Version | Date | Change | Flights |
+| --- | --- | --- | --- |
+| v1 | not recorded | The design as first built: 46 parts, 118.06 metric tons, no clamps | simulator only |
+| v2 | not recorded | v1 with six launch clamps added and nothing else changed: 52 parts, 118.655 metric tons | 1 live, two rehearsals and a pad abort in the simulator |
+
+Later versions will be listed here, each with its own craft file.
+
+## See also
+
+- [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the mission article
+- [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/), the uncrewed docking
+- [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/), the station core
+- [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/), the crew aboard
+- [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
+- [Space rendezvous](https://en.wikipedia.org/wiki/Space_rendezvous) and [Docking and berthing of spacecraft](https://en.wikipedia.org/wiki/Docking_and_berthing_of_spacecraft) on Wikipedia, for the kind of craft
+
+## References
+
+1. [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the mission article.
+2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
+3. Craft file: [Crew-Ferry-1-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Ferry-1-v2.craft), 52 parts. Save it as `Crew Ferry 1 v2.craft` in your save's `Ships/VAB` folder.
