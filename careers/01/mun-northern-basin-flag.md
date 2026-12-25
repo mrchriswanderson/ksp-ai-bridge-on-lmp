@@ -18,7 +18,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Land the three-seat Mun lander in the region the program calls the Northern Basin on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), take a surface sample and an EVA report, plant a flag for the open flag contract, and bring all three kerbals home. A second contract, for science from the surface of the Mun, was already open and would pay for the same sample and report. It was the first Mun landing for Thompdous Kerman.
+Land the three-seat Mun lander in the region the server names the Northern Basin on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), take a surface sample and an EVA report, plant a flag for the open flag contract, and bring all three kerbals home. A second contract, for science from the surface of the Mun, was already open and would pay for the same sample and report. It was the first Mun landing for Thompdous Kerman.
 
 The craft landed in the Northern Basin (the flag is named Northeast Basin). The plan had called the site the Northeast Basin; the server filed all three science results as "landed at the Mun's Northern Basin", and the flag stands at latitude 30.00, longitude 60.00. The Mun's map holds a Northern Basin and a Northeast Basin as separate regions; the Northeast Basin itself has not been visited. The Northern Basin is new to the program: no earlier flight landed near latitude 30. The area was priced in the simulator as a candidate for [Mission 28](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v2-crewed-mun/) and [Mission 41](/ksp-ai-bridge-on-lmp/careers/01/farside-crater-flag/), and other sites were chosen then.
 

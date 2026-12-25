@@ -8,7 +8,7 @@ kerbin_date: "Y1 D511 04:58"
 
 **KERBAL SPACE CENTER, Y1 D511 (Career 1 News)** A flag now stands in the Mun's Northern Basin, and the scientist Thompdous Kerman has made a first Mun landing. Senior Flight Director Jack G directed the flight of the three-seat lander B5D2 v2 from the pad at Y1 D508 04:45 to a touchdown on grassland, in daylight, at Y1 D511 04:57. Matgel Kerman commanded, with Thompdous Kerman and Tangel Kerman aboard.
 
-The flag is named Northeast Basin, the name the plan used, though the region the program calls the Northern Basin is the one the server wrote on every science result. The Mun's map has a Northeast Basin as a separate region, and it has still not been visited. The Northern Basin is new to the program. The orbit was aimed straight over the site to save fuel, and the Sun was too low on the first pass, so the crew waited in orbit before the lander came down 1 m from its aim, at 1 m/s by the Flight Director's figures.
+The flag is named Northeast Basin, the name the plan used, though the region the server names the Northern Basin is the one the server wrote on every science result. The Mun's map has a Northeast Basin as a separate region, and it has still not been visited. The Northern Basin is new to the program. The orbit was aimed straight over the site to save fuel, and the Sun was too low on the first pass, so the crew waited in orbit before the lander came down 1 m from its aim, at 1 m/s by the Flight Director's figures.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-67-b5d2-v2-landed-at-the-basin.png" alt="The lander on its legs in the Mun's Northern Basin with a small kerbal at its left foot and stars showing through the lower half of the picture">

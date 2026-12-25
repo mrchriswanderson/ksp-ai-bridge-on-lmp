@@ -10,6 +10,6 @@ kerbin_date: "Y1 D508 04:45"
 
 B5D2 v2 rolled out to the pad for K$56,578.72. The six clamps let go at ignition and were recovered for K$1,200. The launch escape tower was dropped on the climb. The craft was in orbit of Kerbin by Y1 D508 04:58 and burned for the Mun by Y1 D508 05:11. The picture of the craft on the pad is on the mission page; no picture of the lift-off exists for this flight.
 
-**What comes next.** The craft coasts to the Mun and lands in the region the program calls the Northern Basin for a surface sample, an EVA report and a flag. It is the first Mun landing for Thompdous Kerman.
+**What comes next.** The craft coasts to the Mun and lands in the region the server names the Northern Basin for a surface sample, an EVA report and a flag. It is the first Mun landing for Thompdous Kerman.
 
 *Related:* [Mission 67: B5D2 v2 lands in the Mun's Northern Basin and plants a flag](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/) | [B5D2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/)
