@@ -67,6 +67,8 @@
     - {url: /careers/01/mun-impactor-for-the-seismic-kit/, title: "Mission 49: B5D2-U v2 crashed into the Mun for the seismic kit", what: "A heavy uncrewed craft is flown into the Mun on purpose so the seismic sensor records, and its contract pays"}
     - {url: /careers/01/canyons-far-side-landing/, title: "Mission 50: B5D2 v2 lands at Canyons on the far side of the Mun", what: "A crew of three lands in a new region on the far side of the Mun for surface science; a first Mun landing for two of them"}
     - {url: /careers/01/minmus-magnetometer-satellite/, title: "Mission 51: Sat Probe 7 v5, a magnetometer satellite at Minmus", what: "A satellite with a magnetometer reaches the orbit of Minmus that a contract names"}
+    - {url: /careers/01/kerbin-polar-satellite/, title: "Mission 52: Sat Probe 7 v3 in a polar orbit of Kerbin", what: "A satellite reaches the polar orbit of Kerbin that a contract names"}
+    - {url: /careers/01/dust-drone-3-fourth-flight/, title: "Mission 53: Dust Drone 3 again, one more survey point", what: "A fourth jet drone flies 850 km and takes a landed temperature reading for a survey contract"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
