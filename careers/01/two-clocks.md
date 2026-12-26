@@ -49,11 +49,16 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 26 December at 05:13:45 UTC (21:13:45 on 25 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 26 December at 06:12:30 UTC (22:12:30 on 25 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y3 D298 00:17 | 26 Dec 05:13:45 UTC<br>25 Dec 21:13:45 PST | 24,819,442 | the time this table was refreshed |
+| Y3 D300 02:42 | 26 Dec 06:12:30 UTC<br>25 Dec 22:12:30 PST | 24,871,332 | the time this table was refreshed |
+| Y3 D300 02:08 | 26 Dec 06:09:24 UTC<br>25 Dec 22:09:24 PST | 24,869,300 | warp +13,544 s (0.6 Kerbin days) |
+| Y3 D299 04:19 | 26 Dec 06:06:07 UTC<br>25 Dec 22:06:07 PST | 24,855,558 | warp +5,433 s (0.3 Kerbin days) |
+| Y3 D299 02:47 | 26 Dec 06:05:21 UTC<br>25 Dec 22:05:21 PST | 24,850,079 | warp +21,332 s (1.0 Kerbin days) |
+| Y3 D298 02:50 | 26 Dec 06:03:28 UTC<br>25 Dec 22:03:28 PST | 24,828,633 | warp +5,402 s (0.3 Kerbin days) |
+| Y3 D298 01:17 | 26 Dec 06:00:00 UTC<br>25 Dec 22:00:00 PST | 24,823,024 | hour mark |
 | Y3 D297 05:57 | 26 Dec 05:00:00 UTC<br>25 Dec 21:00:00 PST | 24,818,220 | hour mark |
 | Y3 D297 04:09 | 26 Dec 04:07:43 UTC<br>25 Dec 20:07:43 PST | 24,811,773 | warp +98,197 s (4.5 Kerbin days) |
 | Y3 D293 00:49 | 26 Dec 04:04:31 UTC<br>25 Dec 20:04:31 PST | 24,713,383 | warp +207,606 s (9.6 Kerbin days) |

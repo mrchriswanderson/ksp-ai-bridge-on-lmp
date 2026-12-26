@@ -97,6 +97,7 @@
     - {url: /careers/01/first-craft-to-duna/, title: "Mission 79: Duna Stack 2C, the first craft to Duna", what: "The first craft of the career leaves Kerbin for Duna: a carrier with four small drop probes for a temperature survey, in flight"}
     - {url: /careers/01/high-retrograde-satellite-v5/, title: "Mission 80: Sat Probe 7 v5 in a high retrograde orbit of Kerbin", what: "A sixth Sat Probe 7 v5 reaches a high retrograde orbit of Kerbin and completes its contract"}
     - {url: /careers/01/sat-probe-6-adjusted-orbit/, title: "Mission 81: Sat Probe 6 moves into an adjusted orbit", what: "A satellite already in a high Kerbin orbit adjusts it with one small burn and completes a contract"}
+    - {url: /careers/01/dust-drone-3-f550-flight/, title: "Mission 82: a long-range Dust Drone 3 completes the Kerbin survey", what: "A long-range drone with more fuel takes the last four points and completes a six-point survey of Kerbin"}
     - {url: /careers/01/eve-science-from-high-space/, title: "Mission 83: a barometer reading from high space over Eve", what: "One barometer reading from the probe parked at Eve completes a science contract"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
