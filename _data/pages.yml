@@ -90,7 +90,9 @@
     - {url: /careers/01/dust-drone-3-thirteenth-flight/, title: "Mission 72: Dust Drone 3 completes the new survey", what: "A thirteenth jet drone lands beside the fourth point and the four-point survey is complete"}
     - {url: /careers/01/two-contracts-without-a-launch/, title: "Mission 73: two contracts paid with no launch", what: "A reading from a lander already on Minmus and a new orbit for a satellite at the Mun complete two contracts with nothing rolled out"}
     - {url: /careers/01/minmus-lander-probe-5-hop/, title: "Mission 74: Minmus Lander Probe 5 hops to a survey point", what: "A lander already on Minmus hops 1.8 km to the first point of a temperature survey"}
+    - {url: /careers/01/keosynchronous-satellite-v5/, title: "Mission 75: Sat Probe 7 v5 in a keosynchronous orbit of Kerbin", what: "A fourth Sat Probe 7 v5 reaches a keosynchronous orbit of Kerbin and completes two contracts"}
     - {url: /careers/01/sat-probe-3-adjusted-orbit/, title: "Mission 76: Sat Probe 3 moves into an adjusted orbit", what: "A satellite already in Kerbin orbit turns its orbit plane with one burn and completes a contract"}
+    - {url: /careers/01/dust-drone-3-long-survey-flight/, title: "Mission 77: Dust Drone 3 flies a long survey and comes down at sea on purpose", what: "A fourteenth jet drone takes two points of a six-point survey in the far south and is set down at sea on purpose"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
