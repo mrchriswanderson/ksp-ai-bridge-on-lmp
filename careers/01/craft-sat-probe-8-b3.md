@@ -125,7 +125,7 @@ The same craft file, with no change, flew twice more. Margaret H directed both.
 | Flight | Contract | Orbit by the server | Net of the flight |
 | --- | --- | --- | --- |
 | Mission 87, rolled out Y3 D308 02:40 | A satellite in a specific orbit of Kerbin, paid Y3 D322 02:38 | 62,281.7 by 30,791.8 km above the surface, inclination 160.1 | +K$119,072 |
-| Mission 88, rolled out Y3 D322 02:39 | A satellite in an orbit of Minmus, paid Y3 D332 05:01 | 733.6 by 728.8 km, inclination 32.0 | +K$125,931.60 |
+| Mission 88, rolled out Y3 D322 02:39 | A satellite in an orbit of Minmus, paid Y3 D332 05:01 | 733.6 by 728.8 km above the surface, inclination 32.0 | +K$125,931.60 |
 
 Mission 87 reached its orbit with two burns and a warp of 13.9 Kerbin days between them, with 292 m/s left by the Flight Director's file. Mission 88 flew to Minmus over about ten Kerbin days with five warps, a correction of 4.9 m/s and a plane turn of 27.6 m/s, with 315 m/s left by the Flight Director's file. Three craft carry the name Sat Probe 8 B3 now: at the Mun, at Kerbin and at Minmus. None is the older Sat Probe 8 that orbits Minmus.
 

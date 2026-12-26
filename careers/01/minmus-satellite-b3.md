@@ -74,7 +74,7 @@ Five warps were made in flight. The Flight Director's file gives the inclination
 ## Mission results
 
 - **The contract:** a satellite in an orbit of Minmus completed at Y3 D332 05:01 and paid +K$155,381.60, +14 science and +1.94 reputation.
-- **The orbit:** 733.6 by 728.8 km at an inclination of 32.0 degrees.
+- **The orbit:** 733.6 by 728.8 km above the surface at an inclination of 32.0 degrees.
 - **Fuel:** 315 m/s were left after the last burn, by the Flight Director's file.
 - **The clamps:** all four let go at lift-off.
 - **No first-time award.**
