@@ -49,11 +49,42 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 26 December at 20:15:39 UTC (12:15:39 on 26 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 26 December at 21:19:09 UTC (13:19:09 on 26 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y4 D287 01:39 | 26 Dec 20:15:39 UTC<br>26 Dec 12:15:39 PST | 33,788,346 | the time this table was refreshed |
+| Y5 D121 00:42 | 26 Dec 21:19:09 UTC<br>26 Dec 13:19:09 PST | 39,400,949 | the time this table was refreshed |
+| Y5 D121 00:23 | 26 Dec 21:00:00 UTC<br>26 Dec 13:00:00 PST | 39,399,800 | hour mark |
+| Y5 D121 00:19 | 26 Dec 20:56:39 UTC<br>26 Dec 12:56:39 PST | 39,399,599 | warp +157,686 s (7.3 Kerbin days) |
+| Y5 D113 04:29 | 26 Dec 20:54:07 UTC<br>26 Dec 12:54:07 PST | 39,241,762 | warp +139,725 s (6.5 Kerbin days) |
+| Y5 D107 01:33 | 26 Dec 20:49:55 UTC<br>26 Dec 12:49:55 PST | 39,101,581 | warp +42,755 s (2.0 Kerbin days) |
+| Y5 D105 01:36 | 26 Dec 20:46:03 UTC<br>26 Dec 12:46:03 PST | 39,058,594 | warp +47,897 s (2.2 Kerbin days) |
+| Y5 D103 00:18 | 26 Dec 20:45:56 UTC<br>26 Dec 12:45:56 PST | 39,010,690 | warp +99,676 s (4.6 Kerbin days) |
+| Y5 D98 02:31 | 26 Dec 20:40:31 UTC<br>26 Dec 12:40:31 PST | 38,910,689 | warp +64,883 s (3.0 Kerbin days) |
+| Y5 D95 02:29 | 26 Dec 20:40:18 UTC<br>26 Dec 12:40:18 PST | 38,845,793 | warp +35,099 s (1.6 Kerbin days) |
+| Y5 D93 04:44 | 26 Dec 20:40:12 UTC<br>26 Dec 12:40:12 PST | 38,810,689 | warp +99,988 s (4.6 Kerbin days) |
+| Y5 D89 00:58 | 26 Dec 20:39:59 UTC<br>26 Dec 12:39:59 PST | 38,710,688 | warp +99,987 s (4.6 Kerbin days) |
+| Y5 D84 03:11 | 26 Dec 20:39:47 UTC<br>26 Dec 12:39:47 PST | 38,610,688 | warp +99,986 s (4.6 Kerbin days) |
+| Y5 D79 05:24 | 26 Dec 20:39:33 UTC<br>26 Dec 12:39:33 PST | 38,510,689 | warp +99,816 s (4.6 Kerbin days) |
+| Y5 D75 01:38 | 26 Dec 20:36:27 UTC<br>26 Dec 12:36:27 PST | 38,410,687 | warp +54,684 s (2.5 Kerbin days) |
+| Y5 D72 04:26 | 26 Dec 20:36:16 UTC<br>26 Dec 12:36:16 PST | 38,355,991 | warp +45,298 s (2.1 Kerbin days) |
+| Y5 D70 03:51 | 26 Dec 20:36:09 UTC<br>26 Dec 12:36:09 PST | 38,310,687 | warp +99,987 s (4.6 Kerbin days) |
+| Y5 D66 00:04 | 26 Dec 20:35:56 UTC<br>26 Dec 12:35:56 PST | 38,210,687 | warp +99,987 s (4.6 Kerbin days) |
+| Y5 D61 02:18 | 26 Dec 20:35:44 UTC<br>26 Dec 12:35:44 PST | 38,110,687 | warp +99,982 s (4.6 Kerbin days) |
+| Y5 D56 04:31 | 26 Dec 20:35:25 UTC<br>26 Dec 12:35:25 PST | 38,010,686 | warp +99,981 s (4.6 Kerbin days) |
+| Y5 D52 00:43 | 26 Dec 20:33:32 UTC<br>26 Dec 12:33:32 PST | 37,910,591 | warp +30,526 s (1.4 Kerbin days) |
+| Y5 D50 04:13 | 26 Dec 20:32:26 UTC<br>26 Dec 12:32:26 PST | 37,880,000 | warp +369,780 s (17.1 Kerbin days) |
+| Y5 D33 03:29 | 26 Dec 20:31:43 UTC<br>26 Dec 12:31:43 PST | 37,510,177 | warp +576,999 s (26.7 Kerbin days) |
+| Y5 D06 05:10 | 26 Dec 20:28:45 UTC<br>26 Dec 12:28:45 PST | 36,933,000 | warp +354,785 s (16.4 Kerbin days) |
+| Y4 D416 02:36 | 26 Dec 20:28:03 UTC<br>26 Dec 12:28:03 PST | 36,578,173 | warp +632,994 s (29.3 Kerbin days) |
+| Y4 D387 00:43 | 26 Dec 20:25:04 UTC<br>26 Dec 12:25:04 PST | 35,945,000 | warp +109,100 s (5.1 Kerbin days) |
+| Y4 D382 00:24 | 26 Dec 20:24:47 UTC<br>26 Dec 12:24:47 PST | 35,835,883 | warp +383,664 s (17.8 Kerbin days) |
+| Y4 D364 01:49 | 26 Dec 20:24:03 UTC<br>26 Dec 12:24:03 PST | 35,452,175 | warp +494,997 s (22.9 Kerbin days) |
+| Y4 D341 02:16 | 26 Dec 20:21:05 UTC<br>26 Dec 12:21:05 PST | 34,957,000 | warp +93,513 s (4.3 Kerbin days) |
+| Y4 D337 00:17 | 26 Dec 20:20:47 UTC<br>26 Dec 12:20:47 PST | 34,863,469 | warp +166,285 s (7.7 Kerbin days) |
+| Y4 D329 02:06 | 26 Dec 20:20:25 UTC<br>26 Dec 12:20:25 PST | 34,697,161 | warp +364,665 s (16.9 Kerbin days) |
+| Y4 D312 02:47 | 26 Dec 20:19:43 UTC<br>26 Dec 12:19:43 PST | 34,332,453 | warp +374,996 s (17.4 Kerbin days) |
+| Y4 D295 00:37 | 26 Dec 20:19:18 UTC<br>26 Dec 12:19:18 PST | 33,957,433 | warp +168,191 s (7.8 Kerbin days) |
 | Y4 D287 01:23 | 26 Dec 20:00:00 UTC<br>26 Dec 12:00:00 PST | 33,787,407 | hour mark |
 | Y4 D287 00:47 | 26 Dec 19:46:48 UTC<br>26 Dec 11:46:48 PST | 33,785,225 | warp +5,001 s (0.2 Kerbin days) |
 | Y4 D286 05:23 | 26 Dec 19:46:04 UTC<br>26 Dec 11:46:04 PST | 33,780,181 | warp +10,466 s (0.5 Kerbin days) |

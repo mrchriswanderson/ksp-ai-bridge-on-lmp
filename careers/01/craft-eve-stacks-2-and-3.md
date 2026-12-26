@@ -9,7 +9,7 @@ permalink: /careers/01/crafts/eve-stacks-2-and-3/
 | | Eve Stack 2 | Eve Stack 3 |
 | --- | --- | --- |
 | Function | Uncrewed interplanetary probe stack for the contract "Position satellite in a specific orbit of Eve" | Uncrewed interplanetary probe stack for the contract "Position satellite in a tundra orbit around Eve" |
-| Flown in | [Mission 91](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-2-flight/) and [Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) | [Mission 90](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-3-flight/) and [Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) |
+| Flown in | [Mission 91](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-2-flight/), [Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/), [Mission 106](/ksp-ai-bridge-on-lmp/careers/01/three-orbit-jobs/) (an adjusted orbit, no launch) and [Mission 115](/ksp-ai-bridge-on-lmp/careers/01/two-adjusted-orbits/) (a second adjusted orbit, no launch) | [Mission 90](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-3-flight/) and [Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) |
 | Instruments | Survey scanner, thermometer | Survey scanner, magnetometer boom, accelerometer |
 | Parts | 45; 18 left in flight after the departure | 46; 19 left in flight after the departure |
 | Mass | 248.35 metric tons at roll-out (from the build tool) | 248.4 metric tons at roll-out (from the build tool) |
@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/eve-stacks-2-and-3/
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 3 | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 3 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 |
 | Launch history | 1 live flight, rehearsed in the simulator | 1 live flight, rehearsed in the simulator |
-| Outcome | In orbit of Eve, 28,350.1 by 24,959.9 km, contract completed; net +K$229,751.92, advance apart | In orbit of Eve, 20,452.6 by 129.5 km, contract completed; net +K$349,933.01, advance apart |
+| Outcome | In orbit of Eve, 28,350.1 by 24,959.9 km, contract completed; net +K$229,751.92, advance apart; moved twice later, now 31,364.5 by 19,702.1 km at inclination 161.0 (Missions 106 and 115) | In orbit of Eve, 20,452.6 by 129.5 km, contract completed; net +K$349,933.01, advance apart |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-91-eve-stack-2-lift-off.png" alt="The stack just off the pad in daylight, engines burning, a short blunt fairing on top, the coast and sea behind">
@@ -127,7 +127,7 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
-Both probes are in orbit of Eve, Eve Stack 2 at 28,350.1 by 24,959.9 km and Eve Stack 3 at 20,452.6 by 129.5 km. Neither is recovered. The launcher's first stage was dropped in orbit of Kerbin and each Rhino stage after the capture at Eve.
+Both probes are in orbit of Eve, Eve Stack 3 at 20,452.6 by 129.5 km and Eve Stack 2, which was first captured at 28,350.1 by 24,959.9 km, moved at [Mission 106](/ksp-ai-bridge-on-lmp/careers/01/three-orbit-jobs/) to 28,253.0 by 22,085.9 km at inclination 161.0 and at [Mission 115](/ksp-ai-bridge-on-lmp/careers/01/two-adjusted-orbits/) to 31,364.5 by 19,702.1 km at inclination 161.0, by two burns of about 14 m/s each (the Flight Director's figures) for +K$82,904.41 and +0.36 reputation, paid at Y5 D121 00:21, with 2,746 m/s left by the Flight Director's file. Neither is recovered. The launcher's first stage was dropped in orbit of Kerbin and each Rhino stage after the capture at Eve.
 
 ## Versions
 
