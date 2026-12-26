@@ -12,7 +12,7 @@ The satellite flew to Minmus with seven warps, each posted first. It arrived on 
 
 The contract paid K$159,651.98. The flight earned K$129,566.98 net, not counting the advances. Five satellites carry the name Sat Probe 7 v5 now, three at Minmus and two at Kerbin. There is no clean picture of this flight: the one picture of the rocket on the pad has the on-screen display drawn across it, so none is published.
 
-In the long warp five offers ran out, as an offer of about three days cannot outlive a warp of about six; no fault was recorded.
+In the long warp five offers ran out; the Explore Eve offer had about three days left, by the Flight Director's reading, and the warp was about six, so it could not outlive it. No fault was recorded.
 
 **What comes next.** Two contracts accepted before the roll-out are open: a satellite in a Kerbin orbit and a new Kerbin orbit for Sat Probe 6. Mission 79, the Duna launch directed by Senior Flight Director Jack G, is under way; not finished.
 

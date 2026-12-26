@@ -107,7 +107,7 @@ Science from the flight: +12 from the contract. Reputation: +2.63. The advances 
 
 ## Offers that ended in the long warp
 
-At Y2 D352 00:59, right after the warp of 132,783.3 s, five offers ended. An offer lasts about three days, and the warp was about six, so an offer cannot outlive it. No fault was recorded. One of the five was an offer called "Explore Eve", on offer since Y2 D344 05:44; its value, K$352,800 in advance and K$2,016,000 in all, is the Flight Directors' reading, not the server's.
+At Y2 D352 00:59, right after the warp of 132,783.3 s, five offers ended. No fault was recorded. One of the five was an offer called "Explore Eve", on offer since Y2 D344 05:44. The Explore Eve offer had about three days left, by the Flight Director's reading, and the warp was about six, so it could not outlive it. Its value, K$352,800 in advance and K$2,016,000 in all, is the Flight Directors' reading, not the server's.
 
 ## What we learned in the simulator
 
