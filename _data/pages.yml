@@ -109,6 +109,8 @@
     - {url: /careers/01/eve-stack-2-flight/, title: "Mission 91: Eve Stack 2 leaves for a specific orbit of Eve", what: "An uncrewed survey satellite leaves Kerbin for an orbit of Eve, in flight"}
     - {url: /careers/01/mun-seismic-survey-hopper/, title: "Mission 92: Minmus Hopper 1 flies the seismic survey at the Mun", what: "An uncrewed lander hops between four points on the Mun and completes a seismic survey"}
     - {url: /careers/01/eve-station-1-flight/, title: "Mission 93: Eve Station 1 leaves for Eve", what: "An uncrewed station with seven empty seats leaves Kerbin for Eve, in flight"}
+    - {url: /careers/01/minmus-stationary-satellite/, title: "Mission 94: a seventh Sat Probe 7 v5 in a stationary orbit of Minmus", what: "A seventh Sat Probe 7 v5 takes a stationary orbit over a site on Minmus and completes its contract"}
+    - {url: /careers/01/kerbin-keosynchronous-satellite/, title: "Mission 95: a fourth Sat Probe 8 B3 in a keosynchronous orbit of Kerbin", what: "A fourth Sat Probe 8 B3 takes a keosynchronous orbit of Kerbin and completes its contract"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
