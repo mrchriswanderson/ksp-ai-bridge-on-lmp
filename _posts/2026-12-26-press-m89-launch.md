@@ -13,7 +13,7 @@ kerbin_date: "Y3 D332 05:03"
   <figcaption>Minmus Hopper 2 on the pad in daylight between four clamps.</figcaption>
 </figure>
 
-Minmus Hopper 2 rolled out to the pad at Y3 D332 05:03 for K$118,823.63, the third dearest roll-out of the career, with no one aboard. It has 53 parts and weighs about 249 metric tons. The four clamps let go at ignition and were recovered for K$800. Three contracts wait for it on Minmus: a three-point seismic survey, a five-point seismic survey and a surface-science contract.
+Minmus Hopper 2 rolled out to the pad at Y3 D332 05:03 for K$118,823.63, at that time the third dearest roll-out of the career, with no one aboard. It has 53 parts and weighs about 249 metric tons. The four clamps let go at ignition and were recovered for K$800. Three contracts wait for it on Minmus: a three-point seismic survey, a five-point seismic survey and a surface-science contract.
 
 **What comes next.** The stack flies to Minmus, and the lander sets down at the first survey point.
 

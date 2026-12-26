@@ -105,6 +105,10 @@
     - {url: /careers/01/high-kerbin-orbit-satellite-b3/, title: "Mission 87: a second Sat Probe 8 B3 in a high orbit of Kerbin", what: "A second Sat Probe 8 B3 reaches a high retrograde orbit of Kerbin and completes its contract"}
     - {url: /careers/01/minmus-satellite-b3/, title: "Mission 88: a third Sat Probe 8 B3 in orbit of Minmus", what: "A third Sat Probe 8 B3 reaches an orbit of Minmus and completes its contract"}
     - {url: /careers/01/minmus-seismic-surveys/, title: "Mission 89: Minmus Hopper 2 flies two seismic surveys on Minmus", what: "One uncrewed lander flies two seismic surveys on Minmus, eight points in all, and completes three contracts"}
+    - {url: /careers/01/eve-stack-3-flight/, title: "Mission 90: Eve Stack 3 leaves for a tundra orbit around Eve", what: "An uncrewed satellite leaves Kerbin for a tundra orbit around Eve, in flight"}
+    - {url: /careers/01/eve-stack-2-flight/, title: "Mission 91: Eve Stack 2 leaves for a specific orbit of Eve", what: "An uncrewed survey satellite leaves Kerbin for an orbit of Eve, in flight"}
+    - {url: /careers/01/mun-seismic-survey-hopper/, title: "Mission 92: Minmus Hopper 1 flies the seismic survey at the Mun", what: "An uncrewed lander hops between four points on the Mun and completes a seismic survey"}
+    - {url: /careers/01/eve-station-1-flight/, title: "Mission 93: Eve Station 1 leaves for Eve", what: "An uncrewed station with seven empty seats leaves Kerbin for Eve, in flight"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -135,6 +139,8 @@
     - {url: /careers/01/crafts/eve-stack-1/, title: "Eve Stack 1", what: "A heavy launcher with a small probe for Eve, the first craft of the career built to leave for another planet"}
     - {url: /careers/01/crafts/duna-stack-2c/, title: "Duna Stack 2C", what: "A heavy launcher with a carrier and four small drop probes for a temperature survey of Duna"}
     - {url: /careers/01/crafts/minmus-hopper-2/, title: "Minmus Hopper 2", what: "A heavy launcher with a small uncrewed lander that hops between survey points on Minmus"}
+    - {url: /careers/01/crafts/eve-stacks-2-and-3/, title: "Eve Stack 2 and Eve Stack 3", what: "One heavy launcher with two satellite payloads for Eve"}
+    - {url: /careers/01/crafts/eve-station-1/, title: "Eve Station 1", what: "An uncrewed station with a cupola and seven seats, built to fly to Eve empty"}
     - {url: /careers/01/crafts/dust-drone-3/, title: "Dust Drone 3", what: "A 20-part uncrewed jet drone: the first aircraft of the career"}
     - {url: /careers/01/crafts/manifold-probe-3/, title: "Manifold Probe 3", what: "A 33-part probe built around a pair of radial decouplers for a part test at the Mun"}
     - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}

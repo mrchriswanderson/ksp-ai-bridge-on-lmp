@@ -93,7 +93,7 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 | Second survey, completion | +K$228,562.50 | Y3 D340 04:21 |
 | **Net of Mission 89** | **+K$543,913.86** | |
 
-The roll-out was the third dearest of the career, after Duna Stack 2C at K$130,637.90 and Eve Stack 1 at K$123,695.34, as the server records show.
+The roll-out was the third dearest of the career when it happened, after Duna Stack 2C at K$130,637.90 and Eve Stack 1 at K$123,695.34, as the server records show; Eve Station 1 at K$119,273.08 later took third place.
 
 ### The contracts
 

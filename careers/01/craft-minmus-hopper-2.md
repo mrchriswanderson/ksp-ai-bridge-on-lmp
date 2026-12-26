@@ -13,13 +13,14 @@ permalink: /careers/01/crafts/minmus-hopper-2/
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | About 249 metric tons at roll-out (249.151 t from the build tool in the simulator); 3.895 metric tons for the lander |
 | Parts | 53; 49 after the four launch clamps let go; 18 on the lander |
-| Cost | K$118,823.63, paid at roll-out; the third dearest roll-out of the career, after Duna Stack 2C at K$130,637.90 and Eve Stack 1 at K$123,695.34 |
+| Cost | K$118,823.63, paid at roll-out; at the time the third dearest roll-out of the career, after Duna Stack 2C at K$130,637.90 and Eve Stack 1 at K$123,695.34; Eve Station 1 at K$119,273.08 later took third place, so it is now the fourth |
 | Delta-v | The lander: 2,438 m/s at separation, by the Flight Director's file; the launcher is the one of Duna Stack 2C and Eve Stack 1 |
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
 | Launch history | 1 live flight (rolled out Y3 D332 05:03), rehearsals in the simulator |
 | Outcome | Success: eight survey points paid in two areas; 779 m/s left by the Flight Director's file; net +K$543,913.86 |
-| Flown in | [Mission 89: Minmus Hopper 2 flies two seismic surveys on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-surveys/) |
+| Flown in | [Mission 89: Minmus Hopper 2 flies two seismic surveys on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-surveys/); the sister craft Minmus Hopper 1 in [Mission 92: Minmus Hopper 1 flies the seismic survey at the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-hopper/) |
+| Sister craft | Minmus Hopper 1: 49 parts, four landing struts, 1 live flight (rolled out Y3 D340 04:30), four survey points paid at the Mun, net +K$117,121; see [below](#minmus-hopper-1-the-sister-craft) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-89-minmus-hopper-2-pad-clamps.png" alt="The tall heavy stack with a long fairing on the pad in daylight between four launch clamps">
@@ -32,9 +33,10 @@ permalink: /careers/01/crafts/minmus-hopper-2/
 2. [Design](#design)
 3. [Testing and outcomes](#testing-and-outcomes)
 4. [Fate](#fate)
-5. [Versions](#versions)
-6. [See also](#see-also)
-7. [References](#references)
+5. [Minmus Hopper 1, the sister craft](#minmus-hopper-1-the-sister-craft)
+6. [Versions](#versions)
+7. [See also](#see-also)
+8. [References](#references)
 
 ## Background
 
@@ -110,13 +112,27 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 The lander stands on Minmus at latitude -37.059 and longitude 0.572, 60 m from the last survey point by the server's positions, with 779 m/s left by the Flight Director's file. One spent piece of the stack orbits Minmus at 62.0 by 61.7 km. Nothing was recovered.
 
+## Minmus Hopper 1, the sister craft
+
+**Minmus Hopper 1** is the first design of the family: the same launcher, fairing and lander as Minmus Hopper 2, with four landing struts instead of eight. It has 49 parts at roll-out, against 53, and its lander weighs 3.495 metric tons and carries 2,873 m/s at separation, against 3.895 metric tons and 2,438 m/s, by the Flight Director's files. In the simulator it stood on a slope of 24.2 degrees and fell over on 27.9 degrees, which is why the steep ground of the Minmus survey went to Hopper 2.
+
+Hopper 1 flew at the Mun in [Mission 92](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-hopper/), where the ground at the survey is gentler. It was rolled out at Y3 D340 04:30 for K$117,429 with four launch clamps (+K$800), waited about 6.2 Kerbin days in a low orbit of the Mun for a lit pass, and landed at the four points of a seismic survey near Lars' Groove, paid at Y3 D348 00:47, 00:49, 00:51 and 00:53, for +K$117,121 net. It stands on the fourth point with 1,562 m/s left by the Flight Director's file; one spent piece orbits the Mun at 15.0 by 14.9 km. Craft file: [Minmus-Hopper-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Hopper-1-v1.craft). Save it as `Minmus Hopper 1.craft` in your save's `Ships/VAB` folder.
+
+| | Minmus Hopper 1 | Minmus Hopper 2 |
+| --- | --- | --- |
+| Parts at roll-out | 49 | 53 |
+| Landing struts | 4 | 8 |
+| Lander mass | 3.495 metric tons | 3.895 metric tons |
+| Lander delta-v at separation | 2,873 m/s | 2,438 m/s |
+| Live flight | Mission 92, the Mun, four points | Mission 89, Minmus, eight points |
+
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
 | v1 | Y3 D332 | First version: 53 parts, four launch clamps, a lander with eight landing struts on a two-stage launcher. Craft file: [Minmus-Hopper-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Hopper-2-v1.craft) | 1 live, rehearsals in the simulator |
 
-Minmus Hopper 1, the four-strut design of 49 parts, is a separate craft and is not a version of this one. Later versions will be listed here, each with its own craft file.
+Minmus Hopper 1, the four-strut design of 49 parts, is a separate craft and is not a version of this one; it is described above. Later versions will be listed here, each with its own craft file.
 
 ## See also
 
