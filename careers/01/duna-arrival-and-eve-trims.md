@@ -75,7 +75,7 @@ The first probe's first point paid +K$66,000, +4 science and +0.46 reputation, a
 - **Eve trims:** three burns of 25.7, 19.8 and 31.1 m/s (the Flight Director's figures); no payment.
 - **Duna:** in orbit of Duna at 60.4 by 60.0 km, inclination 27.0 degrees.
 - **The survey:** two of four points paid, K$132,000, 8 science and 0.91 reputation; a third probe in the air.
-- **No picture:** the program's first arrival at Duna has no picture yet.
+- **Pictures:** three pictures from Duna are shown below; none shows Duna large from orbit.
 
 ### Program funds so far, from the server's record
 
@@ -107,7 +107,22 @@ Nothing has gone wrong in these flights so far. The pause of the server was plan
 
 ## Pictures
 
-The program's first arrival at Duna has no picture yet.
+Three pictures were taken at Duna after the survey's first two points were paid. None shows Duna large from orbit.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-101-probe-on-duna-at-dawn.png" alt="A drop probe lying on its side on dark red ground, a low ridge and a rust-colored dawn sky behind it">
+  <figcaption>A drop probe on the ground of Duna at dawn. It lies on its side, which is how these small probes come to rest. This is the program's first picture from the surface of another planet.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-101-carrier-close-up.png" alt="The carrier close up against stars, with its dish antenna, panels and checkered body">
+  <figcaption>The carrier of Duna Stack 2C close up: its dish antenna, panels and checkered body. No planet is in the frame, because the carrier was over Duna's night side by the Flight Director's word.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-101-carrier-in-duna-orbit.png" alt="The carrier dark against the Milky Way with its dish and panels, and a small dark round body behind it">
+  <figcaption>The carrier in orbit of Duna, with a small round body in the distance.</figcaption>
+</figure>
 
 ## What comes next
 
