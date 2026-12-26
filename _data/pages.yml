@@ -125,7 +125,8 @@
     - {url: /careers/01/sentinel-probe-1-solar-orbit/, title: "Mission 111: Sentinel Probe 1 reaches a solar orbit and completes two telescope contracts", what: "An uncrewed telescope probe flies to an orbit of the Sun and completes a comet contract and an asteroid-mapping contract"}
     - {url: /careers/01/mun-seismic-survey-v7k-9/, title: "Mission 112: Minmus Hopper 1 surveys five points on the Mun near Site V7K-9", what: "An uncrewed hopper lands at five points on the Mun for seismic readings and completes the survey contract"}
     - {url: /careers/01/two-adjusted-orbits/, title: "Missions 114 and 115: two satellites moved into adjusted orbits", what: "A satellite at Kerbin and a satellite at Eve are moved into new orbits for two contracts, with no launch"}
-    - {url: /careers/01/mun-docking-dock-target-1-dock-chaser-7/, title: "Mission 116: Dock Target 1 and Dock Chaser 7 meet at the Mun (under way)", what: "Two uncrewed craft are launched to the Mun to dock in its orbit for an exploration contract"}
+    - {url: /careers/01/mun-docking-dock-target-1-dock-chaser-7/, title: "Mission 116: Dock Chaser 7 and Dock Target 1 dock in orbit of the Mun", what: "Two uncrewed craft are launched to the Mun and dock in its orbit for an exploration contract"}
+    - {url: /careers/01/mun-outpost-m6/, title: "Mission 117: Mun Outpost M6 lands on the Mun and completes the base contract", what: "An uncrewed outpost with a cupola and a crew cabin lands on the Mun for a base contract"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -161,6 +162,7 @@
     - {url: /careers/01/crafts/minmus-cheap-lander-1/, title: "Minmus Cheap Lander 1", what: "A small low-cost uncrewed lander for survey points on Minmus"}
     - {url: /careers/01/crafts/minmus-station-1/, title: "Minmus Station 1", what: "An uncrewed station with a cupola and five seats, in a polar orbit of Minmus"}
     - {url: /careers/01/crafts/mun-cheap-hopper-2/, title: "Mun Cheap Hopper 2", what: "A small low-cost uncrewed hopper for survey points on the Mun"}
+    - {url: /careers/01/crafts/mun-outpost-m6/, title: "Mun Outpost M6", what: "An uncrewed surface outpost for the Mun with a cupola, a crew cabin and a docking port"}
     - {url: /careers/01/crafts/sentinel-probe-1/, title: "Sentinel Probe 1", what: "An uncrewed probe that carries an infrared telescope to an orbit of the Sun"}
     - {url: /careers/01/crafts/dust-drone-3/, title: "Dust Drone 3", what: "A 20-part uncrewed jet drone: the first aircraft of the career"}
     - {url: /careers/01/crafts/manifold-probe-3/, title: "Manifold Probe 3", what: "A 33-part probe built around a pair of radial decouplers for a part test at the Mun"}

@@ -19,7 +19,7 @@ permalink: /careers/01/crafts/sat-probes-1-12/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad); level not recorded |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building); level not recorded |
-| Launch history | 32 live flights (from Y1 D105): sixteen probes, the Sat Probe 7 v2 flights at missions 34, 36, 39 and 42, the Sat Probe 7 v3 flights at missions 37, 40, 47, 52, 57 and 61 and the Sat Probe 7 v5 flights at mission 51, with two probes at mission 56, and at missions 75, 78 and 80; no launch: a Sat Probe 7 v3 moved into an adjusted orbit at mission 114 |
+| Launch history | 32 live flights (from Y1 D105): sixteen probes, the Sat Probe 7 v2 flights at missions 34, 36, 39 and 42, the Sat Probe 7 v3 flights at missions 37, 40, 47, 52, 57 and 61 and the Sat Probe 7 v5 flights at mission 51, with two probes at mission 56, and at missions 75, 78 and 80; no launch: a Sat Probe 7 v3 moved into an adjusted orbit at mission 114, and Sat Probe 2 moved into a second adjusted orbit at Y5 D125 04:39 (on the page of mission 116) |
 | Outcome | All sixteen probes reached their contract orbits; fourteen stay in orbit, and Sat Probes 13 and 16 were crashed into Minmus on purpose at Y1 D385; see the table of the probes |
 | Flown in | [Mission 21: Sat Probe 3, a polar satellite](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3/) and the missions of the other probes |
 
@@ -67,7 +67,7 @@ Orbits are the latest on record, given as highest by lowest point above the surf
 | Probe | Orbit now | Contract it served | Reward (K$) | Directed from |
 | --- | --- | --- | --- | --- |
 | Sat Probe 1 | Kerbin, 33,429.7 by 21,146.1 km, inclination 90.0 | Polar satellite of Kerbin (completed Y1 D105 02:10); later an adjusted orbit | 124,307 and later 16,400 | Margaret H |
-| Sat Probe 2 | Mun, 218.1 by 188.7 km, inclination 178.3 | Mun retrograde orbit; later "Position Sat Probe 2 in an adjusted orbit of The Mun" (one burn of 8 m/s at Y1 D321 00:16, completed Y1 D321 00:16, +0.72 reputation) | 86,100 and 16,400 | Margaret H |
+| Sat Probe 2 | Mun, 218.1 by 218.0 km, inclination 178.3 since Y5 D125 04:39 (218.1 by 188.7 km before) | Mun retrograde orbit; later "Position Sat Probe 2 in an adjusted orbit of The Mun" (one burn of 8 m/s at Y1 D321 00:16, completed Y1 D321 00:16, +0.72 reputation); and a second contract of the same kind (accepted Y5 D105 01:39, advance K$6,464.00) completed at Y5 D125 04:39 by one burn of 7.24 m/s at the high point (the Flight Director's figure), +0.12 reputation, no science, on the page of [Mission 116](/ksp-ai-bridge-on-lmp/careers/01/mun-docking-dock-target-1-dock-chaser-7/#also-in-this-hour-sat-probe-2) | 86,100, 16,400 and 17,392.20 | Margaret H, then Jack G (the second adjusted orbit) |
 | Sat Probe 3 | Kerbin, 3,421.7 by 547.9 km, inclination 90.0 | Polar satellite (low), and a reading of science from space (Y1 D107) | 93,117 and 20,228 | Margaret H |
 | Sat Probe 4 | Kerbin, 4,386.0 by 3,076.0 km, inclination 5.0 | Satellite in a Kerbin orbit of 4,373 by 3,076 km | 82,000 | Margaret H |
 | Sat Probe 5 | Mun, 284.9 by 233.4 km, inclination 90.0 | Mun polar satellite; later an adjusted Mun orbit; then "Position Sat Probe 5 in an adjusted orbit of The Mun" (one burn of 10.4 m/s lowering the low point at Y1 D321 00:23, completed Y1 D321 00:23, +0.55 reputation) | 94,048, 35,855 and 17,051 | Margaret H |
