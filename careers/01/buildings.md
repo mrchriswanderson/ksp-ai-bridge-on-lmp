@@ -12,7 +12,7 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
-**Last read:** Y2 D85 04:59. The Tracking Station was raised to level 3 at Y2 D85 04:59, K$563,000, and the research node Very Heavy Rocketry was bought the same minute for 550 science, with no flight involved, a minute after the recovery of Mission 67. Before this, the read at Y2 D55 00:10. Mission Control was raised to level 3 at Y2 D55 00:10, K$282,000, after the recovery of Mission 60 and with no flight involved. Before this, the read at Y2 D19 01:49. The Astronaut Complex and Research and Development were both raised to level 3 at Y2 D19 01:48, no flight involved; funds after the purchases at the Space Center were about K$6,017,590, from K$8,263,456. Before this, the read at Y1 D118 02:59 (UT 2,537,986): six buildings had been upgraded, and funds after the two upgrades at Y1 D118 02:56 were K$1,157,620. The levels of the Runway, the Space Plane Hangar and the Administration Building were last read at Y1 D06 02:21 (UT 116,507).
+**Last read:** Y3 D301 02:49. No building was upgraded; the research nodes Unmanned Tech (300 science) and Ion Propulsion (550 science) were bought, and the science bank fell from 965.53 to 115.53 (see the research sections below). Before this, Y2 D85 04:59. The Tracking Station was raised to level 3 at Y2 D85 04:59, K$563,000, and the research node Very Heavy Rocketry was bought the same minute for 550 science, with no flight involved, a minute after the recovery of Mission 67. Before this, the read at Y2 D55 00:10. Mission Control was raised to level 3 at Y2 D55 00:10, K$282,000, after the recovery of Mission 60 and with no flight involved. Before this, the read at Y2 D19 01:49. The Astronaut Complex and Research and Development were both raised to level 3 at Y2 D19 01:48, no flight involved; funds after the purchases at the Space Center were about K$6,017,590, from K$8,263,456. Before this, the read at Y1 D118 02:59 (UT 2,537,986): six buildings had been upgraded, and funds after the two upgrades at Y1 D118 02:56 were K$1,157,620. The levels of the Runway, the Space Plane Hangar and the Administration Building were last read at Y1 D06 02:21 (UT 116,507).
 
 ## Levels now
 
@@ -65,3 +65,12 @@ One research node was bought the minute after the recovery of Mission 67, with n
 | Node | Science | The program's note lists |
 | --- | --- | --- |
 | Very Heavy Rocketry | 550 | the program's largest engines, for station parts and the first launcher able to send a probe past Minmus |
+
+## Research bought at the Space Center, Y3 D301 02:49
+
+Two research nodes were bought by Flight Director Margaret H eleven minutes after the recovery of Mission 84, with no flight involved and no building upgraded: Unmanned Tech for 300 science and Ion Propulsion for 550 science, 850 science in all. The science bank fell from 965.53 to 115.53. What they unlock is the program's note, not a server reading: the program now has the IX-6315 Dawn ion engine and xenon tanks.
+
+| Node | Science | Science left | The program's note lists |
+| --- | --- | --- | --- |
+| Unmanned Tech | 300 | 665.53 (from 965.53) | not listed in the note; the node was bought with Ion Propulsion |
+| Ion Propulsion | 550 | 115.53 | the IX-6315 Dawn ion engine and xenon tanks |
