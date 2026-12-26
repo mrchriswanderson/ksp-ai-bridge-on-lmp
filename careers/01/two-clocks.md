@@ -49,11 +49,19 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 26 December at 13:15:25 UTC (05:15:25 on 26 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 26 December at 14:12:54 UTC (06:12:54 on 26 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y4 D57 00:42 | 26 Dec 13:15:25 UTC<br>26 Dec 05:15:25 PST | 28,816,959 | the time this table was refreshed |
+| Y4 D109 03:27 | 26 Dec 14:12:54 UTC<br>26 Dec 06:12:54 PST | 29,950,077 | the time this table was refreshed |
+| Y4 D109 02:11 | 26 Dec 14:02:43 UTC<br>26 Dec 06:02:43 PST | 29,945,502 | warp +96,178 s (4.5 Kerbin days) |
+| Y4 D104 05:26 | 26 Dec 14:00:00 UTC<br>26 Dec 06:00:00 PST | 29,849,161 | hour mark |
+| Y4 D104 03:43 | 26 Dec 13:50:03 UTC<br>26 Dec 05:50:03 PST | 29,842,998 | warp +58,009 s (2.7 Kerbin days) |
+| Y4 D101 03:55 | 26 Dec 13:38:07 UTC<br>26 Dec 05:38:07 PST | 29,778,957 | warp +43,284 s (2.0 Kerbin days) |
+| Y4 D99 03:42 | 26 Dec 13:29:21 UTC<br>26 Dec 05:29:21 PST | 29,734,956 | warp +47,080 s (2.2 Kerbin days) |
+| Y4 D97 02:36 | 26 Dec 13:27:52 UTC<br>26 Dec 05:27:52 PST | 29,687,787 | warp +236,448 s (10.9 Kerbin days) |
+| Y4 D86 02:19 | 26 Dec 13:17:19 UTC<br>26 Dec 05:17:19 PST | 29,449,199 | warp +187,435 s (8.7 Kerbin days) |
+| Y4 D77 04:14 | 26 Dec 13:16:21 UTC<br>26 Dec 05:16:21 PST | 29,261,671 | warp +444,657 s (20.6 Kerbin days) |
 | Y4 D57 00:27 | 26 Dec 13:00:00 UTC<br>26 Dec 05:00:00 PST | 28,816,034 | hour mark |
 | Y4 D57 00:27 | 26 Dec 12:59:49 UTC<br>26 Dec 04:59:49 PST | 28,816,023 | warp +3,979 s (0.2 Kerbin days) |
 | Y4 D56 05:20 | 26 Dec 12:59:08 UTC<br>26 Dec 04:59:08 PST | 28,812,003 | warp +10,678 s (0.5 Kerbin days) |
