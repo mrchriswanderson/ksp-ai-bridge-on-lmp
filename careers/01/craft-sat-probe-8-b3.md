@@ -4,7 +4,7 @@ title: "Sat Probe 8 B3"
 permalink: /careers/01/crafts/sat-probe-8-b3/
 ---
 
-**Sat Probe 8 B3** is a 50-part uncrewed survey satellite of 21.1 metric tons at lift-off, built to reach a specific orbit of the Mun with a survey scanner, a magnetometer and a Science Jr. aboard. Designed and rehearsed in the simulator by Junior Flight Director Don E and directed in a live flight by Flight Director Margaret H, it was held by four launch clamps, lifted off at Y2 D78 03:56, waited in orbit of Kerbin for the transfer window and settled into an orbit of the Mun of 442.6 by 39.3 km at an inclination of 140.9 degrees at Y2 D82 03:20, which completed its contract.
+**Sat Probe 8 B3** is a 50-part uncrewed survey satellite of 21.1 metric tons at lift-off, built to reach a specific orbit of the Mun with a survey scanner, a magnetometer and a Science Jr. aboard. Designed and rehearsed in the simulator by Junior Flight Director Don E and directed in a live flight by Flight Director Margaret H, it was held by four launch clamps, lifted off at Y2 D78 03:56, waited in orbit of Kerbin for the transfer window and settled into an orbit of the Mun of 442.6 by 39.3 km at an inclination of 140.9 degrees at Y2 D82 03:20, which completed its contract. The same craft file flew twice more: at [Mission 87](/ksp-ai-bridge-on-lmp/careers/01/high-kerbin-orbit-satellite-b3/) to a high orbit of Kerbin of 62,281.7 by 30,791.8 km at an inclination of 160.1 degrees, and at [Mission 88](/ksp-ai-bridge-on-lmp/careers/01/minmus-satellite-b3/) to an orbit of Minmus of 733.6 by 728.8 km at an inclination of 32.0 degrees.
 
 **It is a new design.** It is not a version of Sat Probe 7, and it is not the Sat Probe 8 that already orbits Minmus: that older satellite is one of [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/), flown for a retrograde orbit of Minmus.
 
@@ -22,9 +22,9 @@ permalink: /careers/01/crafts/sat-probe-8-b3/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level not recorded |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level not recorded |
-| Launch history | 1 live flight (rolled out Y2 D78 03:56), 2 rehearsals in the simulator |
-| Outcome | In orbit of the Mun at 442.6 by 39.3 km, inclination 140.9, with 222 m/s left; not recovered; net +K$155,271.58 without the advance |
-| Flown in | [Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/) |
+| Launch history | 3 live flights (rolled out Y2 D78 03:56, Y3 D308 02:40 and Y3 D322 02:39), 2 rehearsals in the simulator |
+| Outcome | Three craft of the name in orbit, none recovered: at the Mun, 442.6 by 39.3 km, inclination 140.9, 222 m/s left (net +K$155,271.58 without the advance); at Kerbin, 62,281.7 by 30,791.8 km above the surface, inclination 160.1, 292 m/s left (+K$119,072); at Minmus, 733.6 by 728.8 km, inclination 32.0, 315 m/s left (+K$125,931.60) |
+| Flown in | [Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/), [Mission 87: a second Sat Probe 8 B3 in a high orbit of Kerbin](/ksp-ai-bridge-on-lmp/careers/01/high-kerbin-orbit-satellite-b3/) and [Mission 88: a third Sat Probe 8 B3 in orbit of Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-satellite-b3/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-64-sat-probe-8-b3-pad-clamps-night.png" alt="Sat Probe 8 B3 on the pad at night, held by four launch clamps">
@@ -118,15 +118,26 @@ Margaret H rolled the craft out at Y2 D78 03:56. The four clamps let go at ignit
 
 The advance of K$62,683.74 was paid at Y2 D49 05:22 and is left out. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 64](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/).
 
+### Later live flights
+
+The same craft file, with no change, flew twice more. Margaret H directed both.
+
+| Flight | Contract | Orbit by the server | Net of the flight |
+| --- | --- | --- | --- |
+| Mission 87, rolled out Y3 D308 02:40 | A satellite in a specific orbit of Kerbin, paid Y3 D322 02:38 | 62,281.7 by 30,791.8 km above the surface, inclination 160.1 | +K$119,072 |
+| Mission 88, rolled out Y3 D322 02:39 | A satellite in an orbit of Minmus, paid Y3 D332 05:01 | 733.6 by 728.8 km, inclination 32.0 | +K$125,931.60 |
+
+Mission 87 reached its orbit with two burns and a warp of 13.9 Kerbin days between them, with 292 m/s left by the Flight Director's file. Mission 88 flew to Minmus over about ten Kerbin days with five warps, a correction of 4.9 m/s and a plane turn of 27.6 m/s, with 315 m/s left by the Flight Director's file. Three craft carry the name Sat Probe 8 B3 now: at the Mun, at Kerbin and at Minmus. None is the older Sat Probe 8 that orbits Minmus.
+
 ## Fate
 
-Sat Probe 8 B3 was not recovered. It circles the Mun at 442.6 by 39.3 km at an inclination of 140.9 degrees, with its survey scanner and magnetometer boom aboard and 222 m/s of fuel left.
+The three Sat Probe 8 B3 satellites were not recovered. The first circles the Mun at 442.6 by 39.3 km at an inclination of 140.9 degrees, with its survey scanner and magnetometer boom aboard and 222 m/s of fuel left. The second circles Kerbin at 62,281.7 by 30,791.8 km above the surface at an inclination of 160.1 degrees, with 292 m/s left. The third circles Minmus at 733.6 by 728.8 km at an inclination of 32.0 degrees, with 315 m/s left.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y2 D78 | First version: 50 parts, four launch clamps, a lighter and stronger carrier for the survey payload. Follows the scanner version of Sat Probe 7, which flew in the simulator only. Craft file: [Sat-Probe-8-B3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-8-B3-v1.craft) | 1 live, 2 rehearsals in the simulator |
+| v1 | Y2 D78 | First version: 50 parts, four launch clamps, a lighter and stronger carrier for the survey payload. Follows the scanner version of Sat Probe 7, which flew in the simulator only. Craft file: [Sat-Probe-8-B3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-8-B3-v1.craft) | 3 live (Missions 64, 87 and 88), 2 rehearsals in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 
@@ -134,11 +145,12 @@ Later versions will be listed here, each with its own craft file.
 
 - [Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/), the mission article, with the flight log and the funds record
 - [Sat Probes 1 to 16](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/), the program's standard satellites, which include the older Sat Probe 8 around Minmus
+- [Mission 87](/ksp-ai-bridge-on-lmp/careers/01/high-kerbin-orbit-satellite-b3/) and [Mission 88](/ksp-ai-bridge-on-lmp/careers/01/minmus-satellite-b3/), the second and third flights
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Satellite](https://en.wikipedia.org/wiki/Satellite) on Wikipedia, for the kind of craft
 
 ## References
 
-1. [Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/), the mission article.
+1. [Mission 64: Sat Probe 8 B3 in a survey orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-survey-satellite-b3/), [Mission 87](/ksp-ai-bridge-on-lmp/careers/01/high-kerbin-orbit-satellite-b3/) and [Mission 88](/ksp-ai-bridge-on-lmp/careers/01/minmus-satellite-b3/), the mission articles.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Sat-Probe-8-B3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sat-Probe-8-B3-v1.craft). Save it as `Sat Probe 8 B3.craft` in your save's `Ships/VAB` folder.

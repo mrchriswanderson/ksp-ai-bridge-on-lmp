@@ -102,6 +102,8 @@
     - {url: /careers/01/southwest-crater-flag/, title: "Mission 84: B5D2 v2 lands at Southwest Crater and plants a flag", what: "Three kerbals land at Southwest Crater on the Mun, a region no crew had visited, plant a flag and come home"}
     - {url: /careers/01/minmus-rendezvous/, title: "Mission 85: two satellites meet in orbit of Minmus", what: "One satellite meets another in orbit of Minmus: a first for the program, with nothing rolled out"}
     - {url: /careers/01/sat-probe-12-adjusted-orbit/, title: "Mission 86: Sat Probe 12 moves into an adjusted orbit", what: "A satellite at the Mun adjusts its orbit with one small burn and completes a contract"}
+    - {url: /careers/01/high-kerbin-orbit-satellite-b3/, title: "Mission 87: a second Sat Probe 8 B3 in a high orbit of Kerbin", what: "A second Sat Probe 8 B3 reaches a high retrograde orbit of Kerbin and completes its contract"}
+    - {url: /careers/01/minmus-satellite-b3/, title: "Mission 88: a third Sat Probe 8 B3 in orbit of Minmus", what: "A third Sat Probe 8 B3 reaches an orbit of Minmus and completes its contract"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
