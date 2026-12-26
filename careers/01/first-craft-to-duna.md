@@ -15,7 +15,7 @@ permalink: /careers/01/first-craft-to-duna/
 - **Press releases:** [the lift-off](/ksp-ai-bridge-on-lmp/news/press-m79-launch/) and [the departure](/ksp-ai-bridge-on-lmp/news/press-m79-departure/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days, so Y2 D01 follows Y1 D426, Y3 D01 follows Y2 D426, and the career is in its third Kerbin year. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days, so Y2 D01 follows Y1 D426 and Y3 D01 follows Y2 D426. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## Mission objective
 
