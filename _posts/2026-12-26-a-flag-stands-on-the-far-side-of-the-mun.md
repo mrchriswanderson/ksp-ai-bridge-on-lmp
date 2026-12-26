@@ -15,7 +15,7 @@ Farside Basin was the site that [Mission 84](/ksp-ai-bridge-on-lmp/careers/01/so
   <figcaption>The lander standing on grey ground under a black, starry sky, seen from low down; a rise in the ground hides its legs.</figcaption>
 </figure>
 
-Nelfield Kerman took the first walk, with a surface sample and an EVA report. Gwenwise Kerman took the second walk and planted the flag, which completed the flag contract at Y4 D262 02:58; the program's records show it as a first walk on the Mun and a first flag for Gwenwise Kerman. No picture of the flag or of a kerbal outside was taken for publishing. The lift-off from the Mun left less in the pod stage than planned, 618 m/s against a bar of 1,100, but the crew came home.
+Nelfield Kerman took the first walk, with a surface sample and an EVA report. Gwenwise Kerman took the second walk and planted the flag, which completed the flag contract at Y4 D262 02:58; the program's records show it as a first walk on the Mun and a first flag for Gwenwise Kerman. No picture of the flag or of a kerbal outside was taken for publishing. The lift-off from the Mun left less in the pod stage than planned, 618 m/s against a bar of 1,100, but the crew came home. The program found that staging before the climb had thrown away 370 m/s of the descent stage's fuel, and that the bar had been set from a simulator run with overfilled tanks, so it could not have been met; the return was set with 299 m/s spare.
 
 The flag contract paid +K$125,453.99 and the recovery +K$5,600.42 and 152 science, so the flight earned +K$74,475.69 net, advances apart. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 

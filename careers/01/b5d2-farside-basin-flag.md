@@ -94,7 +94,7 @@ Jack G alone, one live flight. The bridge's programs flew the ascent, the burns 
 | Correction | A warp of 5,467.1 s, then a correction of 12.0 m/s aimed at latitude 22, longitude -110. Transfer and correction together came to 909.9 m/s, against a bar of 880 to 915 (the Flight Director's figures) |
 | Sphere of influence | A warp of 21,186.2 s to the Mun's sphere of influence |
 | Capture | A warp of 5,441.3 s to the capture burn: 275.0 m/s into a Mun orbit of 30.1 by 30.0 km at inclination 29.61, with 2,463 m/s left (the Flight Director's figures) |
-| In Mun orbit | At about Y4 D262 02:4x the Flight Director reported the craft in a 30 km Mun orbit, landing at Farside Basin (22 / -110) next, with the Sun at 66 degrees |
+| In Mun orbit | At Y4 D262 02:33 the Flight Director reported the craft in a 30 km Mun orbit, landing at Farside Basin (22 / -110) next, with the Sun at 66 degrees |
 | Landing | Gear down, the landing program at latitude 22, longitude -110 with a flatness limit of 1,500 m, at most 5 degrees and 1 m/s: 1 m from the aim at 1 m/s, ground slope 1.7 degrees, Sun 66.5 degrees (the Flight Director's figures). The descent used 820 m/s and 1,627 m/s was left. Two warps of 809.2 s and 107.6 s fell in the descent. The landing picture is stamped Y4 D262 02:57 |
 | The walks | Nelfield Kerman out first: a surface sample, an EVA report and a second experiment, filed as landed at the Mun's Farside Basin, then back aboard. Gwenwise Kerman out second: the flag "Farside Basin" planted and the contract completed at Y4 D262 02:58, then back aboard at Y4 D262 02:59. Triger Kerman stayed in the pod |
 | Lift-off | All three aboard, nobody outside. The ascent program to 20 km reached 20.4 by 19.2 km at inclination 21.99 degrees, with 618 m/s left in the pod stage (the Flight Director's figures), below the bar of 1,100 |
@@ -172,7 +172,7 @@ The rehearsal was flown to the same site, with stand-in kerbals of the same role
 
 ## Anomalies in the live flight, and lessons learned
 
-- **The lift-off from the Mun left 618 m/s in the pod stage** against a bar of 1,100 (the Flight Director's figures). The crew still came home: the return burn of 318.1 m/s left 299 m/s. No numbered issue is attached to it.
+- **The lift-off from the Mun left 618 m/s in the pod stage** against a bar of 1,100 (the Flight Director's figures). The crew still came home: the return burn of 318.1 m/s left 299 m/s. By the Flight Director's account, the staging before the Mun climb threw away 370 m/s of the descent stage's fuel. The program also found that the planned minimum for the climb was set from a simulator run with overfilled tanks, so it could not have been met. The crew was never short: the return was set with 299 m/s spare. No numbered issue is attached to it.
 - **No picture of the flag, of a walk or of the return.** The picture taken at the flag shows the lander on the horizon but neither the flag nor a kerbal, so it is shown only as a picture of the lander. No picture of the first walk was taken. No picture of a kerbal outside, of the flag or of the return exists.
 - **The crew's g budget could not be read.** The reading on the ground before the recovery showed zero for all three kerbals, so the bar of 51,000 could not be checked. The flight's peak was 8.6 g by the Flight Director's program.
 - **The landing has no server line,** so its time comes from the picture's stamp, Y4 D262 02:57.
