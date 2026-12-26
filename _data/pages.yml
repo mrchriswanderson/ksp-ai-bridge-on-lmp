@@ -111,6 +111,8 @@
     - {url: /careers/01/eve-station-1-flight/, title: "Mission 93: Eve Station 1 leaves for Eve", what: "An uncrewed station with seven empty seats leaves Kerbin for Eve, in flight"}
     - {url: /careers/01/minmus-stationary-satellite/, title: "Mission 94: a seventh Sat Probe 7 v5 in a stationary orbit of Minmus", what: "A seventh Sat Probe 7 v5 takes a stationary orbit over a site on Minmus and completes its contract"}
     - {url: /careers/01/kerbin-keosynchronous-satellite/, title: "Mission 95: a fourth Sat Probe 8 B3 in a keosynchronous orbit of Kerbin", what: "A fourth Sat Probe 8 B3 takes a keosynchronous orbit of Kerbin and completes its contract"}
+    - {url: /careers/01/minmus-temperature-survey-cheap-lander/, title: "Mission 96: Minmus Cheap Lander 1 flies the temperature survey on Minmus", what: "A small cheap lander takes the last three points of a temperature survey on Minmus"}
+    - {url: /careers/01/minmus-station-1-flight/, title: "Mission 97: Minmus Station 1 takes a polar orbit of Minmus", what: "An uncrewed station with five empty seats reaches a polar orbit of Minmus and completes its contract"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -143,6 +145,8 @@
     - {url: /careers/01/crafts/minmus-hopper-2/, title: "Minmus Hopper 2", what: "A heavy launcher with a small uncrewed lander that hops between survey points on Minmus"}
     - {url: /careers/01/crafts/eve-stacks-2-and-3/, title: "Eve Stack 2 and Eve Stack 3", what: "One heavy launcher with two satellite payloads for Eve"}
     - {url: /careers/01/crafts/eve-station-1/, title: "Eve Station 1", what: "An uncrewed station with a cupola and seven seats, built to fly to Eve empty"}
+    - {url: /careers/01/crafts/minmus-cheap-lander-1/, title: "Minmus Cheap Lander 1", what: "A small low-cost uncrewed lander for survey points on Minmus"}
+    - {url: /careers/01/crafts/minmus-station-1/, title: "Minmus Station 1", what: "An uncrewed station with a cupola and five seats, in a polar orbit of Minmus"}
     - {url: /careers/01/crafts/dust-drone-3/, title: "Dust Drone 3", what: "A 20-part uncrewed jet drone: the first aircraft of the career"}
     - {url: /careers/01/crafts/manifold-probe-3/, title: "Manifold Probe 3", what: "A 33-part probe built around a pair of radial decouplers for a part test at the Mun"}
     - {url: /careers/01/crafts/minmus-lander-probe-6/, title: "Minmus Lander Probe 6", what: "The uncrewed lander of the Lesser Flats science landing"}
