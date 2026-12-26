@@ -113,6 +113,8 @@
     - {url: /careers/01/kerbin-keosynchronous-satellite/, title: "Mission 95: a fourth Sat Probe 8 B3 in a keosynchronous orbit of Kerbin", what: "A fourth Sat Probe 8 B3 takes a keosynchronous orbit of Kerbin and completes its contract"}
     - {url: /careers/01/minmus-temperature-survey-cheap-lander/, title: "Mission 96: Minmus Cheap Lander 1 flies the temperature survey on Minmus", what: "A small cheap lander takes the last three points of a temperature survey on Minmus"}
     - {url: /careers/01/minmus-station-1-flight/, title: "Mission 97: Minmus Station 1 takes a polar orbit of Minmus", what: "An uncrewed station with five empty seats reaches a polar orbit of Minmus and completes its contract"}
+    - {url: /careers/01/minmus-docking-and-crew-transfer/, title: "Mission 98: Crew Ferry 1 v3 docks with Minmus Station 1 and a kerbal crosses by jetpack", what: "Three kerbals fly to Minmus, dock with the new station, cross to it and back, and come home"}
+    - {url: /careers/01/mun-equatorial-satellite-b3/, title: "Mission 99: a fifth Sat Probe 8 B3 in an equatorial orbit of the Mun", what: "A fifth Sat Probe 8 B3 takes a retrograde orbit over the Mun's equator and completes its contract"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -137,7 +139,7 @@
     - {url: /careers/01/crafts/b5d2/, title: "B5D2", what: "The three-seat Mun lander: flown uncrewed and then with a crew of three to the Mun and back"}
     - {url: /careers/01/crafts/td-25-hop-1/, title: "TD-25 Hop 1", what: "A nine-part probe for a part test, held by launch clamps from its first version"}
     - {url: /careers/01/crafts/test-hop-2/, title: "Test Hop 2", what: "An 18-part rocket for three part tests, held by two launch clamps"}
-    - {url: /careers/01/crafts/crew-ferry-1/, title: "Crew Ferry 1 v2", what: "A three-seat ferry with a docking port, flown to the career's first crewed docking"}
+    - {url: /careers/01/crafts/crew-ferry-1/, title: "Crew Ferry 1 v2 and v3", what: "A three-seat ferry with a docking port, flown to the career's first crewed docking"}
     - {url: /careers/01/crafts/jetpack-drop-1-b/, title: "Jetpack Drop 1 b", what: "A small uncrewed lander with a spare jetpack and parachute in a low box, landed on Minmus"}
     - {url: /careers/01/crafts/sat-probe-8-b3/, title: "Sat Probe 8 B3", what: "A new satellite design with a survey scanner and a magnetometer, flown to a survey orbit of the Mun"}
     - {url: /careers/01/crafts/eve-stack-1/, title: "Eve Stack 1", what: "A heavy launcher with a small probe for Eve, the first craft of the career built to leave for another planet"}

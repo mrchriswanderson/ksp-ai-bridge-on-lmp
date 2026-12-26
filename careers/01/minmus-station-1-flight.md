@@ -98,7 +98,7 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 | Station contract payment | +K$242,059.11 | Y4 D23 01:57 |
 | **Net of the flight, not counting the advance** | **+K$208,119.92** | |
 
-By the server's record at Y4 D35 02:25, a later reading, the program held K$11,031,876, 270.53 science and 789.48 reputation, and funds had passed K$11 million at Y4 D35 02:23.
+By the server's record at Y4 D43 00:45, a later reading, the program held K$11,031,876, 270.53 science and 789.48 reputation, and funds had passed K$11 million at Y4 D35 02:23.
 
 ### The contract
 

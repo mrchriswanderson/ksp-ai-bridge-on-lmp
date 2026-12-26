@@ -1,28 +1,28 @@
 ---
 layout: page
-title: "Crew Ferry 1 v2"
+title: "Crew Ferry 1 v2 and v3"
 permalink: /careers/01/crafts/crew-ferry-1/
 ---
 
-**Crew Ferry 1** is the three-seat crew ferry of the program: a 52-part, multi-stage craft with a Mk1-3 command pod, a docking port on the pod's nose and RCS for the last metres. Version v2, the one flown, is the original design with six launch clamps added. Directed by Senior Flight Director Jack G, it flew once, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D303 00:36 for K$48,576, it docked with the station core [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) on Y1 D303 05:27, undocked on Y1 D303 05:28, splashed down at sea at night on Y1 D303 05:47 and was recovered on Y1 D303 05:48.
+**Crew Ferry 1** is the three-seat crew ferry of the program: a 52-part, multi-stage craft with a Mk1-3 command pod, a docking port on the pod's nose and RCS for the last metres. Version v2, the one flown, is the original design with six launch clamps added. Directed by Senior Flight Director Jack G, it flew once, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D303 00:36 for K$48,576, it docked with the station core [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) on Y1 D303 05:27, undocked on Y1 D303 05:28, splashed down at sea at night on Y1 D303 05:47 and was recovered on Y1 D303 05:48. Version v3, with the same parts and a changed staging order, flew once, at [Mission 98](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/), and docked with Minmus Station 1 (see [Crew Ferry 1 v3](#crew-ferry-1-v3)).
 
 | Crew Ferry 1 v2 | |
 | --- | --- |
 | Function | Crewed ferry; rendezvous and docking with a station, then return to Kerbin |
-| Version | v2 (six launch clamps from its first live version); v1 (46 parts, no clamps), flown in the simulator |
+| Version | v2 (six launch clamps from its first live version); v3 (v2 with the decoupler under the heat shield in its own stage); v1 (46 parts, no clamps), flown in the simulator |
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | 118.655 metric tons (v1: 118.06) |
 | Height | not recorded |
-| Parts | 52 in v2; 46 in v1 |
+| Parts | 52 in v2 and v3; 46 in v1 |
 | Cost | K$48,576, paid at roll-out; K$1,200 came back with the six clamps |
 | Delta-v | Stage table from the build tool, in a vacuum: 1,620 m/s (first stage), 749, 2,414 and 891 m/s. In orbit: 2,541 m/s left, and 1,048 m/s in the Terrier stage after the Skipper stage was dropped |
 | Stages | 4 in the build tool's stage table |
 | Crew | 3: Matgel Kerman, Nelfield Kerman and Gwenwise Kerman |
 | Launch site | Launch pad, Kerbal Space Center |
 | Built in | Vehicle Assembly Building (VAB) |
-| Launch history | 1 live flight (v2, Y1 D303 00:36); two docking rehearsals, a pad abort and a climb in the simulator |
+| Launch history | 2 live flights: v2 (Y1 D303 00:36) and v3 (Y4 D23 02:01); two docking rehearsals, a pad abort and a climb in the simulator, and for v3 a pad abort and a return |
 | Outcome | Docked with Dock Target 1 at Y1 D303 05:27 (37 parts joined), undocked at Y1 D303 05:28, splashdown at sea at 3.2 m/s at Y1 D303 05:47, crew of three and craft recovered at Y1 D303 05:48 |
-| Flown in | [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) |
+| Flown in | [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) (v2); [Mission 98: Crew Ferry 1 v3 docks with Minmus Station 1](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/) (v3) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-38-crew-ferry-1-v2-pad-clamps.png" alt="Crew Ferry 1 v2 on the pad in daylight, held in six clamp towers">
@@ -36,8 +36,9 @@ permalink: /careers/01/crafts/crew-ferry-1/
 3. [Testing and outcomes](#testing-and-outcomes)
 4. [Fate](#fate)
 5. [Versions](#versions)
-6. [See also](#see-also)
-7. [References](#references)
+6. [Crew Ferry 1 v3](#crew-ferry-1-v3)
+7. [See also](#see-also)
+8. [References](#references)
 
 ## Background
 
@@ -97,12 +98,38 @@ Recovered on Y1 D303 05:48 with the crew of three. The craft file is kept as the
 | --- | --- | --- | --- |
 | v1 | not recorded | The design as first built: 46 parts, 118.06 metric tons, no clamps | simulator only |
 | v2 | not recorded | v1 with six launch clamps added and nothing else changed: 52 parts, 118.655 metric tons | 1 live, two rehearsals and a pad abort in the simulator |
+| v3 | not recorded | v2 with the decoupler under the heat shield put into its own stage; the parts are the same: 52 parts, 118.655 metric tons | 1 live (Mission 98), a pad abort and a return in the simulator |
 
 Later versions will be listed here, each with its own craft file.
+
+## Crew Ferry 1 v3
+
+Version v3 has the same 52 parts, the same mass and the same stage figures as v2. Only the staging order changed. In v2 the decoupler under the heat shield was in no stage. A rehearsal of the return from Minmus in the simulator, flown by Junior Flight Director Don E, showed what that meant: the service stage, with its tank, its Terrier and its two batteries, was not let go before the entry and rode through the air behind the heat shield, and a battery pack reached 98.4 percent of the heat that destroys it. Letting the decoupler go by hand about five minutes before the air gave 73.4 percent for the hottest part.
+
+In v3 that decoupler is in its own stage, the one before the parachutes, so the landing program lets the service stage go before the air with no hand action.
+
+| Stage | Fires |
+| --- | --- |
+| 5 | The Mainsail, the six Thumper boosters and the six launch clamps |
+| 4 | The six radial decouplers |
+| 3 | The Skipper and its decoupler |
+| 2 | The Terrier and its decoupler, which lets the Skipper stage go |
+| 1 | The decoupler under the heat shield, which lets the tank, the Terrier and the batteries go |
+| 0 | The six parachutes |
+
+The docking port, the decoupler of the launch escape system and the escape system itself are not in the stage list; the abort group also fires the decoupler under the heat shield.
+
+In the simulator v3 passed a pad abort (a peak of 5.81 g, the pod down at 2.3 m/s) and a full return from an orbit of Minmus with its parachutes: heat 70.8 percent of the limit, all six parachutes open and a touchdown at 3.8 m/s. It flew once live, at [Mission 98](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/), rolled out for K$48,576.40 with Jebediah Kerman, Gwenwise Kerman and Lisa Kerman aboard. It docked with [Minmus Station 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-1/) at Y4 D35 02:22, and after a spacewalk across to the station and back it flew home and came down on land at 3.7 to 3.9 m/s with a heat peak of 72.9 percent of the limit (the Flight Director's figure). The crew of three and the capsule were recovered at Y4 D56 01:17.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-98-docked-at-minmus-station-1.png" alt="Two craft joined, very small in the middle of the frame, against the band of the Milky Way">
+  <figcaption>Crew Ferry 1 v3 and Minmus Station 1 joined in orbit of Minmus. The two craft are far from the camera, so they are very small in the middle of the frame, against the band of the Milky Way.</figcaption>
+</figure>
 
 ## See also
 
 - [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the mission article
+- [Mission 98: Crew Ferry 1 v3 docks with Minmus Station 1](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/), the mission article for v3
 - [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/), the uncrewed docking
 - [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/), the station core
 - [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/), the crew aboard
@@ -114,3 +141,5 @@ Later versions will be listed here, each with its own craft file.
 1. [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the mission article.
 2. [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/), with the Kerbal Space Program wiki page for every part.
 3. Craft file: [Crew-Ferry-1-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Ferry-1-v2.craft), 52 parts. Save it as `Crew Ferry 1 v2.craft` in your save's `Ships/VAB` folder.
+4. Craft file: [Crew-Ferry-1-v3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Ferry-1-v3.craft), 52 parts. Save it as `Crew Ferry 1 v3.craft` in your save's `Ships/VAB` folder.
+5. [Mission 98: Crew Ferry 1 v3 docks with Minmus Station 1](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/), the mission article for v3.
