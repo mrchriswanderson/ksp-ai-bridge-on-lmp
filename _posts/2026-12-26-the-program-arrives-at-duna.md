@@ -12,7 +12,7 @@ Before the arrival Jack G corrected the courses of the three craft on their way 
 
 At Y4 D97 02:36 the stack entered Duna's sphere of influence, and at Y4 D99 03:43 it was in orbit of Duna at 60.4 by 60.0 km, inclination 27.0 degrees, after a capture burn of 710.2 m/s (the Flight Director's figure). The first probe landed 4.4 km from its point and the first point was paid at Y4 D101 05:31, +K$66,000, +4 science and +0.46 reputation. The second landed 4.9 km from its point and was paid at Y4 D104 05:23, +K$66,000, +4 science and +0.45 reputation. The thermometer readings count in the air too, so the landing distance is not the measure. Two points remain, named by the Flight Director Engas' Climb and Sector NCV0-F.
 
-From Duna the server has paid K$357,280, 18 science and 3.34 reputation so far, five first-time awards among it. It names none; by the program's own account three world firsts were shown, "Flyby (Duna)", "Orbit (Duna)" and "Landing (Duna)". The program's first arrival at Duna has no picture yet. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+From Duna the server has paid K$357,280, 18 science and 3.34 reputation so far, five first-time awards among it. It names none; by the program's own account four world firsts were shown, "Flyby (Duna)", "Orbit (Duna)", "Suborbit (Duna)" and "Landing (Duna)". The program's first arrival at Duna has no picture yet. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 **What comes next.** The third probe goes on down, and the fourth follows to the last open point.
 

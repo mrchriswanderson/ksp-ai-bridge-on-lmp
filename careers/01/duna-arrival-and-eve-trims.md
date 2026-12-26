@@ -68,7 +68,7 @@ The Flight Director's names for the first two points are "JP-1" and "Zone 83-0R"
 
 The first probe's first point paid +K$66,000, +4 science and +0.46 reputation, and the second point paid +K$66,000, +4 science and +0.45 reputation, with no award line. Besides the two payments the server logged three first-time awards after the capture, at Y4 D101 04:56, 05:22 and 05:34; see the funds table.
 
-**The awards.** The server logs no award names: "achievements: Duna" appears eleven times. By the program's own account three world firsts were shown, "Flyby (Duna)", "Orbit (Duna)" and "Landing (Duna)", the last at the first probe's landing. Five first-time awards are recorded in all, K$225,280, 10 science and 2.43 reputation. The amounts are not matched to names here, and the other two awards are not named.
+**The awards.** The server logs no award names: "achievements: Duna" appears eleven times. By the program's own account four world firsts were shown: "Flyby (Duna)" at the sphere entry, "Orbit (Duna)" at the capture, "Suborbit (Duna)" at the first probe's de-orbit burn and "Landing (Duna)" at its touchdown, with a "world reached: Duna" notice at the entry. Five first-time awards are recorded in all, K$225,280, 10 science and 2.43 reputation. The amounts are not matched to names here, and a fifth name has not been seen.
 
 ## Mission results so far
 
