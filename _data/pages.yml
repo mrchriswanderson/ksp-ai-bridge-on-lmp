@@ -87,6 +87,8 @@
     - {url: /careers/01/dust-drone-3-eleventh-flight/, title: "Mission 69: Dust Drone 3 takes a second point of the new survey", what: "An eleventh jet drone lands beside the second point of the new survey and takes a surface reading"}
     - {url: /careers/01/first-probe-to-eve/, title: "Mission 70: Eve Stack 1, the first probe to Eve", what: "The first craft of the career to leave Kerbin for another planet reaches an orbit of Eve; two science results are lost in sending"}
     - {url: /careers/01/dust-drone-3-twelfth-flight/, title: "Mission 71: Dust Drone 3 takes the third point of the new survey", what: "A twelfth jet drone lands beside the third point of the new survey and takes a surface reading"}
+    - {url: /careers/01/dust-drone-3-thirteenth-flight/, title: "Mission 72: Dust Drone 3 completes the new survey", what: "A thirteenth jet drone lands beside the fourth point and the four-point survey is complete"}
+    - {url: /careers/01/two-contracts-without-a-launch/, title: "Mission 73: two contracts paid with no launch", what: "A reading from a lander already on Minmus and a new orbit for a satellite at the Mun complete two contracts with nothing rolled out"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

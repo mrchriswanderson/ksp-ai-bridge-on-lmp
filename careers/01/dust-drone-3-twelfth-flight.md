@@ -49,7 +49,7 @@ Margaret H directed alone, one live flight.
 | Landing | Touchdown upright under the open canopies, with 20 of 20 parts (the Flight Director's file gives 1.3 m/s on the last reading and 171.7 units of liquid fuel left; see below) |
 | Reading | A surface reading was taken; the point's objective was met and paid at Y2 D342 00:56 |
 
-The drone was not recovered. The server lists it as landed, upright, at latitude -41.69059 and longitude -37.28462. Gamma is at latitude -41.67575 and longitude -37.30523, so the drone stands 224 m from the point, by the server's positions. Thirteen Dust Drone 3 craft now exist: eleven landed (one of them on its back, Mission 62's), one in the sea and one in the air, Mission 72's.
+The drone was not recovered. The server lists it as landed, upright, at latitude -41.69059 and longitude -37.28462. Gamma is at latitude -41.67575 and longitude -37.30523, so the drone stands 224 m from the point, by the server's positions. Thirteen Dust Drone 3 craft now exist: eleven landed (one of them on its back, Mission 62's), one in the sea and one in the air, Mission 72's, which has since landed.
 
 ## Flight log, command by command
 
@@ -109,5 +109,4 @@ No picture of the drone after its landing exists.
 ## What comes next
 
 - The drone stays where it landed.
-- One point of the survey is open, Area CCH2 Delta. Another drone is needed for it.
-- Mission 72: under way; not finished.
+- One point of the survey was open, Area CCH2 Delta. Another drone took it: [Mission 72](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-thirteenth-flight/).

@@ -20,10 +20,10 @@ It was a stack of 52 parts, K$123,695.34 at roll-out, with a small probe under a
   <figcaption>The probe in orbit of Eve. Eve is not in the frame: no picture of the flight shows the planet.</figcaption>
 </figure>
 
-Then the science began: a barometer reading from low space over Eve, a thermometer reading and a Mystery Goo result, 91 science by radio, and a fourth award for science from Eve. Not everything arrived. Two more results, the magnetometer's and the Science Jr.'s, were sent the same minute and never reached Kerbin; they were gone from the probe afterwards. About 250 science was lost through a fault in the software, which is being looked at. Jack G took a second magnetometer reading from high space, a different result, and it paid +135 science.
+Then the science began: a barometer reading from low space over Eve, a thermometer reading and a Mystery Goo result, 91 science by radio, and a fourth award for science from Eve. Not everything arrived. Two more results, the magnetometer's and the Science Jr.'s, were sent the same minute and never reached Kerbin; they were gone from the probe afterwards. About 250 science was lost, and the cause was found the same day: the four results were sent one after another within about four seconds, and a result still on its way when the next send began was cut off. Since then the Flight Directors send one result at a time, and the fault in the software is listed for the next release. Jack G took a second magnetometer reading from high space, a different result, and it paid +135 science. After an ordinary warp to the probe's low point, a further first-time award at Eve paid +K$31,680, and the magnetometer reading from low space, sent alone, arrived: +189 science, which makes good the lost result.
 
-The flight earned K$134,720 in awards and left the program K$11,824.66 ahead after the launcher's price.
+The flight earned K$166,400 in awards and left the program K$43,504.66 ahead after the launcher's price.
 
-**What comes next.** The low-space magnetometer reading can be taken again near the low point of the orbit. The Science Jr. and the Mystery Goo need a scientist to reset them.
+**What comes next.** The Science Jr. result stays lost: that instrument cannot be used again without a scientist aboard. The Mystery Goo needs one too.
 
 *Related:* [Mission 70: Eve Stack 1, the first probe to Eve](/ksp-ai-bridge-on-lmp/careers/01/first-probe-to-eve/) | [Eve Stack 1, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-stack-1/) | [Press release: the arrival at Eve](/ksp-ai-bridge-on-lmp/news/press-m70-arrival/)

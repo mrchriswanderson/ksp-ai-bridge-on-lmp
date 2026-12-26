@@ -6,10 +6,10 @@ permalink: /careers/01/first-probe-to-eve/
 
 # Mission 70: Eve Stack 1, the first probe to Eve
 
-- **Flown:** yes, success with one fault on the radio link: a 52-part uncrewed stack stood on the pad at dusk between four launch clamps, which let go at ignition, reached a 84.7 by 81.1 km orbit of Kerbin, waited for the transfer window, left Kerbin for Eve and let its probe go; the probe crossed to Eve, was captured into an orbit of 10,002.9 by 151.1 km at an inclination of 16.3 degrees and sent three results by radio; two more results were lost on the way to Kerbin (see "What went wrong"); the probe was not recovered and stays in orbit of Eve
+- **Flown:** yes, success with one fault on the radio link: a 52-part uncrewed stack stood on the pad at dusk between four launch clamps, which let go at ignition, reached a 84.7 by 81.1 km orbit of Kerbin, waited for the transfer window, left Kerbin for Eve and let its probe go; the probe crossed to Eve, was captured into an orbit of 10,002.9 by 151.1 km at an inclination of 16.3 degrees and sent three results by radio; two more results were lost on the way to Kerbin (see "What went wrong"), one of them made good by a later reading; the probe was not recovered and stays in orbit of Eve
 - **Craft flown:** [Eve Stack 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-stack-1/), version v1, a new design, the program's first craft built to leave for another planet (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; the probe was designed by Junior Flight Director Don E and the launcher by Jack G. Rolled out and lifted off at Y2 D122 01:20, in orbit of Eve at Y2 D341 05:13, last reading at Y2 D342 00:59
+- **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; the probe was designed by Junior Flight Director Don E and the launcher by Jack G. Rolled out and lifted off at Y2 D122 01:20, in orbit of Eve at Y2 D341 05:13, last reading at Y2 D343 01:40
 - **Before this:** [Mission 69: Dust Drone 3 takes a second point of the new survey](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-eleventh-flight/)
 - **News story:** [The first probe reaches Eve](/ksp-ai-bridge-on-lmp/news/the-first-probe-reaches-eve/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -57,6 +57,7 @@ Jack G directed alone, one live flight.
 | Approach | A correction inside Eve's sphere of influence of 113 m/s (the Flight Director's figure) near Y2 D339 04:17; a warp of 46,386.2 s to the capture, to Y2 D341 05:12 |
 | Capture | The capture burn at Y2 D341 05:13, 455.2 m/s (the Flight Director's figure), into an orbit of 10,002.9 by 151.1 km at an inclination of 16.3 degrees (the server's vessel file), with 4,142 m/s left by the Flight Director's file |
 | Science | Three results sent by radio (Y2 D341 05:14 to Y2 D342 00:06); two results lost; a visit back at Y2 D342 00:59 |
+| Low point | A normal flight warp of 20,824.8 s from Y2 D342 01:53 to Y2 D343 01:40, the probe coasting to its low point over Eve; then a further first-time award and a magnetometer reading from low space, sent alone |
 
 **The window.** The departure had to be timed for the planets, not for the launch, so the stack waited in orbit of Kerbin for the window. The first plan for the departure from an equatorial orbit missed Eve, and a correction after the departure brought the path back to a periapsis of 150 km. The simulator had shown that tilting the parking orbit toward Eve's plane would save only 80 to 130 m/s and was not worth timing the launch for.
 
@@ -67,7 +68,7 @@ The program's clock was moved ahead twice by deliberate warps, each posted in th
 - **The first move, before the launch (Y2 D86 00:40 to Y2 D122 01:20),** was made to reach the transfer window. Nothing was flying and nobody was outside. It was waiting time only.
 - **The second move, during the cruise,** ran ten warps and 4,528,577.7 s in all, from UT 11,971,270 (Y2 D129 01:21) to UT 16,499,999 (Y2 D338 05:19), 209.7 Kerbin days. Jack G posted it with "nobody else in flight, no kerbal outside, no contract deadline inside". Unlike the first, it moved the clock while the probe cruised, so it is flight time for the probe and only waiting for everything else. After it, three more warps reached Y2 D339 04:08.
 
-Together with the other warps of the flight, the server counts 22 warps, 4,746,324.2 s, of which the cruise move is 4,528,577.7 s. A Flight Director's note on the first move: from the Space Center the warp fell to 4x physics warp after the server's first checkpoint, with the tool saying on-rails warp was not allowed because of the atmosphere or thrust; going to the Tracking Station view fixed it and the rest ran in seconds.
+Together with the other warps of the flight up to the return visit at Y2 D342 00:59, the server counts 22 warps, 4,746,324.2 s, of which the cruise move is 4,528,577.7 s. A later warp, of 20,824.8 s at Y2 D342 01:53, was an ordinary flight warp to bring the probe to its low point over Eve; it is not a third clock move. A Flight Director's note on the first move: from the Space Center the warp fell to 4x physics warp after the server's first checkpoint, with the tool saying on-rails warp was not allowed because of the atmosphere or thrust; going to the Tracking Station view fixed it and the rest ran in seconds.
 
 ## Flight log, command by command
 
@@ -84,13 +85,16 @@ Together with the other warps of the flight, the server counts 22 warps, 4,746,3
 | `ksp_plan` set apoapsis | Capture burn at the lowest point, 455.2 m/s, to an apoapsis of 10,000 km | Y2 D341 05:13 |
 | `ksp_science` | Barometer, thermometer and Mystery Goo results sent by radio; two more lost | Y2 D341 05:14 to Y2 D342 00:06 |
 | `ksp_science` | Magnetometer reading from high space sent by radio | Y2 D342 00:59 |
+| `ksp_warp` | One warp of 20,824.8 s, the probe coasting to its low point | Y2 D342 01:53 to Y2 D343 01:40 |
+| `ksp_science` | Magnetometer reading from low space, sent alone by radio | Y2 D343 01:40 |
 
 ## Mission results
 
-- **The awards:** four first-time awards in all, K$134,720, 6 science and 2.68 reputation. At Y2 D339 04:08, in the same second, +K$44,000, +2 science and +0.83 reputation, and +K$27,360, +1 science and +0.62 reputation; the server names no award on these lines, and the Flight Director's names for them are "Flyby (Eve)" and "Escape (Sun)". At Y2 D341 05:13 the capture paid +K$42,240, +2 science and +0.82 reputation ("Orbit (Eve)", the Flight Director's name for it). At Y2 D341 05:14 a fourth, +K$21,120, +1 science and +0.41 reputation ("Science (Eve)", the Flight Director's name for it).
+- **The awards:** five first-time awards in all, K$166,400, 7 science and 3.29 reputation. The first four were K$134,720, 6 science and 2.68 reputation. At Y2 D339 04:08, in the same second, +K$44,000, +2 science and +0.83 reputation, and +K$27,360, +1 science and +0.62 reputation; the server names no award on these lines, and the Flight Director's names for them are "Flyby (Eve)" and "Escape (Sun)". At Y2 D341 05:13 the capture paid +K$42,240, +2 science and +0.82 reputation ("Orbit (Eve)", the Flight Director's name for it). At Y2 D341 05:14 a fourth, +K$21,120, +1 science and +0.41 reputation ("Science (Eve)", the Flight Director's name for it). At Y2 D343 01:40 a further first-time award at Eve paid +K$31,680, +1 science and +0.61 reputation.
 - **The orbit:** 10,002.9 by 151.1 km at an inclination of 16.3 degrees (the server's vessel file). Fuel: 4,142 m/s left after the capture, by the Flight Director's file.
-- **The science by radio, 91 in all:** at Y2 D341 05:14 a barometer reading from low space over Eve, +42 science; a thermometer reading, +28 science; after a warp of 2,996.0 s, at Y2 D342 00:06, Mystery Goo, +21 science. The probe's battery limits how much it can send at once, so the results went one by one, with a warp to let the charge recover.
-- **The return visit, Y2 D342 00:59:** a magnetometer reading from high space over Eve, sent by radio, +135 science. It is a different result from the lost low-space one.
+- **The science by radio, 415 in all, and 422 with the awards:** 42 + 28 + 21 + 135 + 189 by radio, and 7 from the awards. The first three results, 91 in all: at Y2 D341 05:14 a barometer reading from low space over Eve, +42 science; a thermometer reading, +28 science; after a warp of 2,996.0 s, at Y2 D342 00:06, Mystery Goo, +21 science. The probe's battery limits how much it can send at once, so the results went one by one, with a warp to let the charge recover.
+- **The first return visit, Y2 D342 00:59:** a magnetometer reading from high space over Eve, sent by radio, +135 science. It is a different result from the low-space one.
+- **The second return visit, Y2 D343 01:40:** after the warp to the low point, a magnetometer reading from low space over Eve, sent alone by radio, +189 science. The magnetometer result lost earlier is made good.
 - **No contract.** The flight was paid by its awards only.
 - **The clamps:** all four let go at lift-off.
 - **Not recovered:** the probe stays in orbit of Eve. The launcher's upper stage separated at the departure and stays on its own path around the Sun; the server lists it as "Eve Stack 1 Debris".
@@ -107,7 +111,8 @@ Every change of funds the server recorded for this flight, in order. A minus is 
 | First-time award, second of two | +K$27,360 | Y2 D339 04:08 |
 | First-time award for the orbit of Eve | +K$42,240 | Y2 D341 05:13 |
 | First-time award for science from Eve | +K$21,120 | Y2 D341 05:14 |
-| **Net of Mission 70** | **+K$11,824.66** | |
+| A further first-time award at Eve | +K$31,680 | Y2 D343 01:40 |
+| **Net of Mission 70** | **+K$43,504.66** | |
 
 ## What we learned in the simulator
 
@@ -121,7 +126,11 @@ The launcher and the whole stack were flown in the simulator before the live fli
 
 ## What went wrong
 
-**The radio fault.** Two more results, the magnetometer's and the Science Jr.'s, were sent the same minute and never reached Kerbin; they were gone from the probe afterwards. About 250 science was lost through a fault in the software, which is being looked at. The amounts, 189 and 61.2 science, are what the tool showed before sending; the server has no line for those two. The probe's magnetometer was read again from high space over Eve at Y2 D342 00:59, a different result worth +135 science. The low-space reading can be taken again near the low point of the orbit: planned, not done. The Science Jr. and the Mystery Goo need a scientist to reset them (the Flight Director's note).
+**The radio fault.** Two more results, the magnetometer's and the Science Jr.'s, were sent the same minute and never reached Kerbin; they were gone from the probe afterwards.
+
+The cause was found the same day. The four results were sent one after another within about four seconds. A result that was still on its way when the next send began was cut off: it had already left its instrument, the antenna still drew the full charge for it, and no science was credited. The two large results, which take longest to send, were lost that way; the two small ones that followed got through. A test probe in orbit of Kerbin showed the same thing with two sends a quarter of a second apart. Since then the Flight Directors send one result at a time and wait until the science is credited, and the fault in the software is listed for the next release. The magnetometer reading was taken and sent again, alone, and arrived (+189 science). The Science Jr. result (61.2 science by the tool's reading) stays lost: that instrument cannot be used again without a scientist aboard.
+
+The amounts, 189 and 61.2 science, are what the tool showed before sending; the server has no line for the two lost results. The probe's magnetometer was also read from high space over Eve at Y2 D342 00:59, a different result worth +135 science. The Mystery Goo also needs a scientist to reset it (the Flight Director's note).
 
 Other things the live flight showed:
 
@@ -153,5 +162,5 @@ There is no picture of the lift-off, and no picture shows Eve.
 ## What comes next
 
 - The probe stays in orbit of Eve and can take more readings.
-- The low-space magnetometer reading is planned for the low point of the orbit; the Science Jr. and the Mystery Goo need a scientist to reset them.
+- The low-space magnetometer reading is done. The Science Jr. and the Mystery Goo need a scientist to be used again.
 - Mission 71, a Dust Drone 3 flight for the third point of a new survey, followed at once: [Mission 71](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-twelfth-flight/).
