@@ -4,17 +4,17 @@ title: "Photon Kerman"
 permalink: /careers/01/kerbals/photon-kerman/
 ---
 
-**Photon Kerman** is an engineer, recruited for Career 1 from the Astronaut Complex at Y2 D19 01:48, one of three kerbals recruited at the Space Center that day, which brought the corps to thirteen. Photon Kerman started at level 0 and flew for the first time in [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), where the flag was planted. Photon Kerman flew a second time in [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/), aboard B4J-D v2 on a landing at the Highlands of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus). By the Flight Directors' reading, Photon Kerman is now level 2.
+**Photon Kerman** is an engineer, recruited for Career 1 from the Astronaut Complex at Y2 D19 01:48, one of three kerbals recruited at the Space Center that day, which brought the corps to thirteen. Photon Kerman started at level 0 and flew for the first time in [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), a landing at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), where the flag was planted. Photon Kerman flew a second time in [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/), aboard B4J-D v2 on a landing at the Highlands of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus). A third flight followed in [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/), aboard B4J-D v2 again, a landing in the Midlands of Minmus where Photon Kerman planted the flag "Midlands". By the Flight Directors' reading, Photon Kerman is now level 2.
 
 | Photon Kerman | |
 | --- | --- |
 | Role | Engineer |
-| Experience Level | 2 (the Flight Directors' reading, after flight 2; level 0 as recruited) |
-| Flights | 2: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53 |
+| Experience Level | 2 (the Flight Directors' reading, after flight 3; level 0 as recruited) |
+| Flights | 3: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; B4J-D v2, [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/), Y4 D263 03:13 to Y4 D286 00:19 |
 | Mun landings | 1 (Mission 60) |
-| Minmus landings | 1 (Mission 63) |
+| Minmus landings | 2 (Mission 63, Mission 110) |
 | Hired and cost | Y2 D19 01:48, K$110,260 |
-| Status | Available at the Space Center, as of Y2 D78 03:53 |
+| Status | Available at the Space Center, as of Y4 D286 00:31 |
 
 ## Contents
 
@@ -34,6 +34,7 @@ Photon Kerman was recruited from the [Astronaut Complex](https://wiki.kerbalspac
 | --- | --- | --- |
 | 1: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/) | Engineer, with Triger Kerman in command and Bob Kerman aboard, directed by Jack G. Landed at Northwest Crater by Y2 D52 04:25, the first Mun landing for Photon Kerman; went out on the surface after Bob Kerman, floated off the ladder base for about 12 s, then walked 6 m and planted the flag "Northwest Crater" at latitude -0.1553, longitude 20.0918, which completed the flag contract (+K$159,500); touched down on land at 3.6 m/s | Rolled out Y2 D50 01:15; recovered Y2 D55 00:09 |
 | 2: B4J-D v2, [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/) | Engineer, with Triger Kerman in command and Thompdous Kerman aboard, directed by Jack G. Landed at the Highlands of Minmus by Y2 D71 00:26, the first Minmus landing for Photon Kerman; stayed aboard, because no flag contract was open; splashed down at sea at dusk at about 3.6 m/s | Rolled out Y2 D63 01:11; recovered Y2 D78 03:53 |
+| 3: B4J-D v2, [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/) | Engineer, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and Thompdous Kerman aboard, directed by Jack G. Landed in the Midlands of Minmus by Y4 D278 01:49, the second Minmus landing for Photon Kerman; went out second, after Thompdous Kerman was back aboard, and planted the flag "Midlands", which completed the flag contract at Y4 D278 01:51, then boarded again; touched down on land at night. By the Flight Director's reading, Photon Kerman gained 0.4 experience and is still level 2 | Rolled out Y4 D263 03:13; recovered Y4 D286 00:19 |
 
 ## Role in the program
 

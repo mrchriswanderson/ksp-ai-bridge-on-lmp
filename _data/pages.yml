@@ -120,7 +120,8 @@
     - {url: /careers/01/three-craft-captured-at-eve/, title: "Mission 102: three craft are captured at Eve", what: "A station and two satellites are captured into orbits of Eve and complete three contracts"}
     - {url: /careers/01/sat-probe-7-v5-adjusted-orbit/, title: "Mission 103: Sat Probe 7 v5 moves into an adjusted orbit", what: "A satellite already in a high retrograde Kerbin orbit is moved to a new one and completes a contract"}
     - {url: /careers/01/three-orbit-jobs/, title: "Missions 106, 107 and 108: an Eve orbit change, a Minmus satellite and a Mun satellite", what: "A satellite at Eve is moved and two new satellites are placed at Minmus and the Mun: three contracts in one visit"}
-    - {url: /careers/01/b5d2-farside-basin-flag/, title: "Mission 109: B5D2 v2 flies to Farside Basin to plant a flag (under way)", what: "Three kerbals land at Farside Basin on the far side of the Mun, plant a flag and come home"}
+    - {url: /careers/01/b5d2-farside-basin-flag/, title: "Mission 109: B5D2 v2 lands at Farside Basin and plants a flag", what: "Three kerbals land at Farside Basin on the far side of the Mun, plant a flag and come home"}
+    - {url: /careers/01/b4j-d-midlands-flag/, title: "Mission 110: B4J-D v2 lands in the Minmus Midlands and plants a flag", what: "Three kerbals land in the Midlands of Minmus, plant the third Minmus flag and come home"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

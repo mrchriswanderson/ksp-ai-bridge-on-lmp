@@ -4,17 +4,17 @@ title: "Thompdous Kerman"
 permalink: /careers/01/kerbals/thompdous-kerman/
 ---
 
-**Thompdous Kerman** is a scientist, recruited for Career 1 from the Astronaut Complex at Y2 D19 01:48, one of three kerbals recruited at the Space Center that day, which brought the corps to thirteen. Thompdous Kerman started at level 0 and flew for the first time in [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/), aboard B4J-D v2 on a landing at the Highlands of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), where a surface sample and an EVA report were taken. A second flight followed in [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2 on [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/), the first Mun landing for Thompdous Kerman, in the Mun's Northern Basin, where a surface sample and an EVA report were taken again. By the Flight Directors' reading, Thompdous Kerman is now level 2.
+**Thompdous Kerman** is a scientist, recruited for Career 1 from the Astronaut Complex at Y2 D19 01:48, one of three kerbals recruited at the Space Center that day, which brought the corps to thirteen. Thompdous Kerman started at level 0 and flew for the first time in [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/), aboard B4J-D v2 on a landing at the Highlands of [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus), where a surface sample and an EVA report were taken. A second flight followed in [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2 on [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/), the first Mun landing for Thompdous Kerman, in the Mun's Northern Basin, where a surface sample and an EVA report were taken again. A third flight followed in [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/), aboard B4J-D v2 on a landing in the Midlands of Minmus, where a surface sample and an EVA report were taken a third time. By the Flight Directors' reading, Thompdous Kerman is now level 2.
 
 | Thompdous Kerman | |
 | --- | --- |
 | Role | Scientist |
-| Experience Level | 2 (the Flight Directors' reading, after flight 2; level 1 after flight 1, level 0 as recruited) |
-| Flights | 2: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/), Y2 D82 04:45 to Y2 D85 04:58 |
-| Minmus landings | 1 (Mission 63) |
+| Experience Level | 2 (the Flight Directors' reading, after flight 3; level 1 after flight 1, level 0 as recruited) |
+| Flights | 3: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/), Y2 D82 04:45 to Y2 D85 04:58; B4J-D v2, [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/), Y4 D263 03:13 to Y4 D286 00:19 |
+| Minmus landings | 2 (Mission 63, Mission 110) |
 | Mun landings | 1 (Mission 67) |
 | Hired and cost | Y2 D19 01:48, K$104,918 |
-| Status | Available at the Space Center, as of Y2 D85 04:58 |
+| Status | Available at the Space Center, as of Y4 D286 00:31 |
 
 ## Contents
 
@@ -34,6 +34,7 @@ Thompdous Kerman was recruited from the [Astronaut Complex](https://wiki.kerbals
 | --- | --- | --- |
 | 1: B4J-D v2, [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/) | Scientist, with Triger Kerman in command and Photon Kerman aboard, directed by Jack G. Landed at the Highlands of Minmus by Y2 D71 00:26, the first Minmus landing for Thompdous Kerman; went out on the surface for a surface sample and an EVA report, then boarded again; splashed down at sea at dusk at about 3.6 m/s | Rolled out Y2 D63 01:11; recovered Y2 D78 03:53 |
 | 2: B5D2 v2, [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/) | Scientist, with Matgel Kerman in command and Tangel Kerman aboard, directed by Jack G. Landed in the Mun's Northern Basin by Y2 D84 04:40, the first Mun landing for Thompdous Kerman; went out on the surface for a crew report, a surface sample and an EVA report, then boarded again; touched down on land in daylight at about 3.2 m/s. By the Flight Directors' reading, Thompdous Kerman reached level 2 | Rolled out Y2 D82 04:45; recovered Y2 D85 04:58 |
+| 3: B4J-D v2, [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/) | Scientist, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and Photon Kerman aboard, directed by Jack G. Landed in the Midlands of Minmus by Y4 D278 01:49, the second Minmus landing for Thompdous Kerman; went out first and took a surface sample and an EVA report, and was back aboard at Y4 D278 01:50, before the flag; touched down on land at night. By the Flight Director's reading, Thompdous Kerman gained 0.4 experience and is still level 2 | Rolled out Y4 D263 03:13; recovered Y4 D286 00:19 |
 
 ## Role in the program
 
