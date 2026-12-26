@@ -4,7 +4,7 @@ title: "Eve Station 1"
 permalink: /careers/01/crafts/eve-station-1/
 ---
 
-**Eve Station 1** is a 46-part uncrewed orbital station of 276.78 metric tons at roll-out, the program's first station built to leave for another planet. It has seats for seven and no one in them. Directed in a live flight by Senior Flight Director Jack G, it was held by four launch clamps, lifted off at Y3 D373 00:38, waited in orbit of Kerbin for the transfer window and left Kerbin at UT 26,513,783. It is now in orbit of the Sun on its way to [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), for the contract "Build a new orbital station around Eve", and has not arrived.
+**Eve Station 1** is a 46-part uncrewed orbital station of 276.78 metric tons at roll-out, the program's first station built to leave for another planet. It has seats for seven and no one in them. Directed in a live flight by Senior Flight Director Jack G, it was held by four launch clamps, lifted off at Y3 D373 00:38, waited in orbit of Kerbin for the transfer window and left Kerbin at UT 26,513,783. It was captured into orbit of [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) in [Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/), and the contract "Build a new orbital station around Eve" completed.
 
 | Eve Station 1 | |
 | --- | --- |
@@ -19,8 +19,8 @@ permalink: /careers/01/crafts/eve-station-1/
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 3 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 |
 | Launch history | 1 live flight (rolled out Y3 D373 00:38), rehearsed in the simulator |
-| Outcome | In flight, on its way to Eve; not recovered; net so far -K$118,473.08 |
-| Flown in | [Mission 93: Eve Station 1 leaves for Eve](/ksp-ai-bridge-on-lmp/careers/01/eve-station-1-flight/) |
+| Outcome | In orbit of Eve, 10,004.1 by 168.9 km, contract completed; not recovered; net +K$825,694.47, advance apart |
+| Flown in | [Mission 93: Eve Station 1 leaves for Eve](/ksp-ai-bridge-on-lmp/careers/01/eve-station-1-flight/) and [Mission 102: three craft are captured at Eve](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-93-eve-station-1-lift-off.png" alt="The same launcher as the Eve Stacks with a long pointed fairing, just off the pad, engines burning">
@@ -32,10 +32,11 @@ permalink: /careers/01/crafts/eve-station-1/
 1. [Background](#background)
 2. [Design](#design)
 3. [Testing and outcomes](#testing-and-outcomes)
-4. [Fate](#fate)
-5. [Versions](#versions)
-6. [See also](#see-also)
-7. [References](#references)
+4. [Arrival at Eve](#arrival-at-eve)
+5. [Fate](#fate)
+6. [Versions](#versions)
+7. [See also](#see-also)
+8. [References](#references)
 
 ## Background
 
@@ -99,15 +100,29 @@ Jack G rolled the station out at Y3 D373 00:38, after the program's clock was mo
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 93](/ksp-ai-bridge-on-lmp/careers/01/eve-station-1-flight/).
 
+## Arrival at Eve
+
+[Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) captured the station at Eve.
+
+| What | Result |
+| --- | --- |
+| Warp to the capture burn | 44,391.4 s |
+| Capture burn | 354.5 m/s (the Flight Director's figure) |
+| Orbit by the server, above the surface | 10,004.1 by 168.9 km at an inclination of 92.1 degrees |
+| Contract completed | Y4 D155 00:21 |
+| Payment | +K$944,167.55 and +3.62 reputation, no science; the advance of K$316,536.01 was paid at acceptance |
+| Left in the station | 1,302 m/s and 1,510 units of monopropellant (the Flight Director's file) |
+| Crew | None; the server lists no crew aboard and thirteen kerbals at the Space Center |
+
 ## Fate
 
-The station is in orbit of the Sun, about 13.40 million km by 9.22 million km above the Sun's surface, at an inclination of 0.4 degrees, on its way to Eve, with 1,682 m/s left by the Flight Director's file. By the Flight Director's plan it arrives at about Y4 D152 to D156; this is a plan and not yet a result. It is not recovered. The launcher's first stage was dropped in orbit of Kerbin.
+The station is in orbit of Eve, 10,004.1 by 168.9 km above the surface, with no one aboard. It is not recovered. The launcher's first stage was dropped in orbit of Kerbin.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y3 D373 | First version: 46 parts, seats for seven, four launch clamps. Craft file: [Eve-Station-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Station-1-v1.craft) | 1 live, rehearsed in the simulator |
+| v1 | Y3 D373 | First version: 46 parts, seats for seven, four launch clamps. Craft file: [Eve-Station-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Station-1-v1.craft) | 1 live and the capture at Eve, rehearsed in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 

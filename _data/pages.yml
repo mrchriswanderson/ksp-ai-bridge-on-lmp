@@ -116,6 +116,7 @@
     - {url: /careers/01/minmus-docking-and-crew-transfer/, title: "Mission 98: Crew Ferry 1 v3 docks with Minmus Station 1 and a kerbal crosses by jetpack", what: "Three kerbals fly to Minmus, dock with the new station, cross to it and back, and come home"}
     - {url: /careers/01/mun-equatorial-satellite-b3/, title: "Mission 99: a fifth Sat Probe 8 B3 in an equatorial orbit of the Mun", what: "A fifth Sat Probe 8 B3 takes a retrograde orbit over the Mun's equator and completes its contract"}
     - {url: /careers/01/duna-arrival-and-eve-trims/, title: "Mission 101: Duna Stack 2C arrives at Duna and the three Eve craft trim their courses", what: "The first craft of the career reaches Duna, takes an orbit and puts its first two probes on the surface; three Eve craft trim their course"}
+    - {url: /careers/01/three-craft-captured-at-eve/, title: "Mission 102: three craft are captured at Eve", what: "A station and two satellites are captured into orbits of Eve and complete three contracts"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"

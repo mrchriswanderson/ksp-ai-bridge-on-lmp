@@ -4,12 +4,12 @@ title: "Eve Stack 2 and Eve Stack 3"
 permalink: /careers/01/crafts/eve-stacks-2-and-3/
 ---
 
-**Eve Stack 2** and **Eve Stack 3** are two uncrewed interplanetary probe stacks of 45 and 46 parts, built on the same launcher as [Eve Stack 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-stack-1/) and carrying two different probes to [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), one for each of two satellite contracts. The probes were designed by Junior Flight Director Don E. Directed in live flights by Senior Flight Director Jack G, both were held by four launch clamps, lifted off at Y3 D373 00:33 (Eve Stack 2) and Y3 D373 00:28 (Eve Stack 3), waited in orbit of Kerbin for the transfer window and left Kerbin at Y3 D376: Eve Stack 3 at UT 26,513,380 and Eve Stack 2 at UT 26,515,557. Both are now in orbit of the Sun on their way to Eve and have not arrived.
+**Eve Stack 2** and **Eve Stack 3** are two uncrewed interplanetary probe stacks of 45 and 46 parts, built on the same launcher as [Eve Stack 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-stack-1/) and carrying two different probes to [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), one for each of two satellite contracts. The probes were designed by Junior Flight Director Don E. Directed in live flights by Senior Flight Director Jack G, both were held by four launch clamps, lifted off at Y3 D373 00:33 (Eve Stack 2) and Y3 D373 00:28 (Eve Stack 3), waited in orbit of Kerbin for the transfer window and left Kerbin at Y3 D376: Eve Stack 3 at UT 26,513,380 and Eve Stack 2 at UT 26,515,557. Both were captured at Eve in [Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) and completed their contracts.
 
 | | Eve Stack 2 | Eve Stack 3 |
 | --- | --- | --- |
 | Function | Uncrewed interplanetary probe stack for the contract "Position satellite in a specific orbit of Eve" | Uncrewed interplanetary probe stack for the contract "Position satellite in a tundra orbit around Eve" |
-| Mission | [Mission 91](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-2-flight/) | [Mission 90](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-3-flight/) |
+| Flown in | [Mission 91](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-2-flight/) and [Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) | [Mission 90](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-3-flight/) and [Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) |
 | Instruments | Survey scanner, thermometer | Survey scanner, magnetometer boom, accelerometer |
 | Parts | 45; 18 left in flight after the departure | 46; 19 left in flight after the departure |
 | Mass | 248.35 metric tons at roll-out (from the build tool) | 248.4 metric tons at roll-out (from the build tool) |
@@ -22,7 +22,7 @@ permalink: /careers/01/crafts/eve-stacks-2-and-3/
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 3 | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad), level 3 |
 | Built in | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 | [Vehicle Assembly Building](https://wiki.kerbalspaceprogram.com/wiki/Vehicle_Assembly_Building), level 2 |
 | Launch history | 1 live flight, rehearsed in the simulator | 1 live flight, rehearsed in the simulator |
-| Outcome | In flight, on its way to Eve; net so far -K$110,608.99 | In flight, on its way to Eve; net so far -K$117,908.99 |
+| Outcome | In orbit of Eve, 28,350.1 by 24,959.9 km, contract completed; net +K$229,751.92, advance apart | In orbit of Eve, 20,452.6 by 129.5 km, contract completed; net +K$349,933.01, advance apart |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-91-eve-stack-2-lift-off.png" alt="The stack just off the pad in daylight, engines burning, a short blunt fairing on top, the coast and sea behind">
@@ -34,10 +34,11 @@ permalink: /careers/01/crafts/eve-stacks-2-and-3/
 1. [Background](#background)
 2. [Design](#design)
 3. [Testing and outcomes](#testing-and-outcomes)
-4. [Fate](#fate)
-5. [Versions](#versions)
-6. [See also](#see-also)
-7. [References](#references)
+4. [Arrival at Eve](#arrival-at-eve)
+5. [Fate](#fate)
+6. [Versions](#versions)
+7. [See also](#see-also)
+8. [References](#references)
 
 ## Background
 
@@ -109,16 +110,31 @@ Jack G rolled Eve Stack 3 out at Y3 D373 00:28 and Eve Stack 2 at Y3 D373 00:33,
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission pages have the whole record: [Mission 91](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-2-flight/) and [Mission 90](/ksp-ai-bridge-on-lmp/careers/01/eve-stack-3-flight/).
 
+## Arrival at Eve
+
+[Mission 102](/ksp-ai-bridge-on-lmp/careers/01/three-craft-captured-at-eve/) captured both craft at Eve, each with a capture burn by the Rhino stage and then a second burn at the high point of the orbit by the probe's own engine, the route Don E rehearsed in the simulator.
+
+| | Eve Stack 2 | Eve Stack 3 |
+| --- | --- | --- |
+| Capture burn | 757.8 m/s (the Flight Director's figure) | 419.8 m/s (the Flight Director's figure) |
+| Orbit after the capture | 10,298 by 25,036.5 km at 154.25 degrees (the Flight Director's reading) | 1,456.5 by 20,530.8 km at 104.58 degrees (the Flight Director's reading) |
+| Rhino stage dropped | Yes, 18 parts to 10 | Yes, 19 parts to 11 |
+| Burn at the high point | 282.8 m/s after a warp of 53,989.5 s (the Flight Director's figure) | 236.2 m/s after a warp of 31,301.6 s (the Flight Director's figure) |
+| Orbit by the server, above the surface | 28,350.1 by 24,959.9 km at 170.2 degrees | 20,452.6 by 129.5 km at 117.6 degrees |
+| Contract completed | Y4 D159 04:14 | Y4 D157 01:06 |
+| Payment | +K$340,360.91, +11 science, +1.27 reputation | +K$467,842, +21 science, +2.20 reputation |
+| Left in the probe | 2,885 m/s (the Flight Director's file) | 2,854 m/s (the Flight Director's file) |
+
 ## Fate
 
-Both craft are in orbit of the Sun, about 13.40 million km by 9.22 million km above the Sun's surface, at an inclination of 0.4 degrees, on nearly the same path, on their way to Eve. By the Flight Director's plan they arrive at about Y4 D152 to D156; this is a plan and not yet a result. Neither is recovered. The launcher's first stage was dropped in orbit of Kerbin.
+Both probes are in orbit of Eve, Eve Stack 2 at 28,350.1 by 24,959.9 km and Eve Stack 3 at 20,452.6 by 129.5 km. Neither is recovered. The launcher's first stage was dropped in orbit of Kerbin and each Rhino stage after the capture at Eve.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y3 D373 | First version of each: Eve Stack 2, 45 parts, a probe with a survey scanner and a thermometer. Craft file: [Eve-Stack-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Stack-2-v1.craft) | 1 live, rehearsed in the simulator |
-| v1 | Y3 D373 | Eve Stack 3, 46 parts, a probe with a survey scanner, a magnetometer boom and an accelerometer. Craft file: [Eve-Stack-3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Stack-3-v1.craft) | 1 live, rehearsed in the simulator |
+| v1 | Y3 D373 | First version of each: Eve Stack 2, 45 parts, a probe with a survey scanner and a thermometer. Craft file: [Eve-Stack-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Stack-2-v1.craft) | 1 live and the capture at Eve, rehearsed in the simulator |
+| v1 | Y3 D373 | Eve Stack 3, 46 parts, a probe with a survey scanner, a magnetometer boom and an accelerometer. Craft file: [Eve-Stack-3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Stack-3-v1.craft) | 1 live and the capture at Eve, rehearsed in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 
