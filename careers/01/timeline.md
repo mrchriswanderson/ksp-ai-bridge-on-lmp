@@ -28,9 +28,17 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| Mission 109: B5D2 v2 is recovered with its crew of three (UTC 17:56:39); the payment follows at 17:57:05: +K$5,600.42 for the capsule and 152 science | UTC 2026-12-26 17:56:39<br>PST 2026-12-26 09:56:39 | Y4 D263 02:58 |
+| Mission 109: B5D2 v2 enters Kerbin's air (periapsis 32 km by the Flight Director's chat) | UTC 2026-12-26 17:48:00<br>PST 2026-12-26 09:48:00 | Y4 D263 02:46 |
+| Mission 109: B5D2 v2 lifts off from the Mun with all three crew aboard (the Flight Director's chat) | UTC 2026-12-26 17:43:21<br>PST 2026-12-26 09:43:21 | Y4 D262 02:59 |
+| Mission 109: a second "boarded" line | UTC 2026-12-26 17:43:17<br>PST 2026-12-26 09:43:17 | Y4 D262 02:59 |
+| Mission 109: the contract "Plant flag on The Mun" is completed when the flag is planted: +K$125,453.99, +1.17 reputation, no science | UTC 2026-12-26 17:42:35<br>PST 2026-12-26 09:42:35 | Y4 D262 02:58 |
+| Mission 109: a first "boarded" line | UTC 2026-12-26 17:42:04<br>PST 2026-12-26 09:42:04 | Y4 D262 02:58 |
+| Mission 109: B5D2 v2 stands at Farside Basin on the Mun (the time of the landing picture; the server has no line for the landing) | UTC 2026-12-26 17:41:07<br>PST 2026-12-26 09:41:07 | Y4 D262 02:57 |
+| Mission 109: B5D2 v2 is in a 30 km Mun orbit, with the landing at Farside Basin next (the Flight Director's chat) | UTC 2026-12-26 17:32:50<br>PST 2026-12-26 09:32:50 | Y4 D262 02:4x |
 | Mission 109: B5D2 v2 lifts off | UTC 2026-12-26 17:00:11<br>PST 2026-12-26 09:00:11 | Y4 D260 04:39 |
 | Mission 109: B5D2 v2 rolls out (-K$56,578.72) with Triger Kerman, Nelfield Kerman and Gwenwise Kerman assigned as crew | UTC 2026-12-26 16:59:50<br>PST 2026-12-26 08:59:50 | Y4 D260 04:38 |
-| Mission 109: a warp at the Space Center of 52,618.4 s (2.4 Kerbin days) "for the Mun flag launch", ending at Y4 D260 04:38; the real time of its start is not in the record, only that it lies between the contracts below and the roll-out above | UTC 2026-12-26 between 16:58:51 and 16:59:50<br>PST 2026-12-26 between 08:58:51 and 08:59:50 | Y4 D258 02:01 to Y4 D260 04:38 |
+| Mission 109: a warp at the Space Center of 52,618.4 s (2.4 Kerbin days) "for the Mun flag launch", ending at Y4 D260 04:38; it began after the Flight Director's note at 16:58:56 UTC and ended at 16:59:13 UTC by the server's warp line | UTC 2026-12-26 between 16:58:56 and 16:59:13<br>PST 2026-12-26 between 08:58:56 and 08:59:13 | Y4 D258 02:01 to Y4 D260 04:38 |
 | Mission 109: two more contracts are accepted: K$245,654.98 (a second survey at Ike) and K$165,749.99 (a deployed surface experiment) | UTC 2026-12-26 16:58:51<br>PST 2026-12-26 08:58:51 | Y4 D258 02:01 |
 | Mission 109: a contract is accepted, K$15,000 (a surface-feature study with a robot arm, by the server's file) | UTC 2026-12-26 16:56:33<br>PST 2026-12-26 08:56:33 | Y4 D258 01:58 |
 | A planned pause of the server, 1 min 52 s: nobody tried to connect and nothing was lost | UTC 2026-12-26 16:50:23 to 16:52:15<br>PST 2026-12-26 08:50:23 to 08:52:15 | Y4 D258 01:52 |
