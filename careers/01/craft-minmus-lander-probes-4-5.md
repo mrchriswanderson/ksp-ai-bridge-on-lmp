@@ -108,9 +108,13 @@ Probe 5 landed in the dark (the sun stood 2.1 degrees below the horizon) at lati
 | Contract reward (+7 reputation, +3 science) | +K$63,250 | Y1 D88 02:18 |
 | **Net for the mission** | **+K$45,335** | |
 
+### Later use: a hop at Mission 74
+
+At Y2 D343 05:48 Probe 5 was hopped about 1.7 km east on Minmus with a small burn and no warp, to the first point of a temperature survey. It came down at latitude -7.61446 and longitude 41.66806, about 61 m from the point by the server's positions, and the point paid +K$11,000 at Y2 D343 05:52 ([Mission 74](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-5-hop/)). The craft was not rolled out again.
+
 ## Fate
 
-**Probe 4** landed on the Greater Flats of Minmus and stood there until it was found destroyed after a vessel switch (R4-393), recorded on Y1 D88 03:06. **Probe 5** landed on the Highlands of Minmus, with 272 m/s left, and stays there. Neither craft was designed to return.
+**Probe 4** landed on the Greater Flats of Minmus and stood there until it was found destroyed after a vessel switch (R4-393), recorded on Y1 D88 03:06. **Probe 5** landed on the Highlands of Minmus, with 272 m/s left, and was hopped to a new spot on Minmus at Mission 74; it stays on Minmus. Neither craft was designed to return.
 
 ## Versions
 

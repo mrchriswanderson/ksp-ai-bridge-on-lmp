@@ -4,15 +4,15 @@ title: "Career 1: what is happening now"
 permalink: /careers/01/now/
 ---
 
-**Updated: Y2 D343 05:46.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
+**Updated: Y2 D344 03:10.** A short report, refreshed every hour while the run goes on: what Senior Flight Director Jack G, Flight Director Margaret H and Junior Flight Director Don E are working on, what each astronaut and spacecraft is doing, what is next, and what is in the way.
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). A Kerbin year has 426 days, so the career is now in its second Kerbin year: after Y1 D426 comes Y2 D01. The newest time on the server is Y2 D343 05:46. In the last hour there were 6 warps, 34,633.2 s in all, about 1.6 Kerbin days: Margaret H 5 times (13,808.4 s) and Jack G once (20,824.8 s, an ordinary warp to bring the Eve probe to its low point). A quiet hour on the clock. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29). A Kerbin year has 426 days, so the career is now in its second Kerbin year: after Y1 D426 comes Y2 D01. The newest time on the server is Y2 D344 03:10. In the last hour there were 6 warps, 8,618.6 s in all, about 2.4 Kerbin hours, all by Margaret H (6,311.6 s for Sat Probe 3 and five short warps on the drone). A quiet hour on the clock. How Kerbin dates map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 ## The Flight Directors now
 
 | Who | Doing | Where |
 | --- | --- | --- |
-| Margaret H | Flew [mission 68](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-tenth-flight/), [mission 69](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-eleventh-flight/) and [mission 71](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-twelfth-flight/): three Dust Drone 3 drones that each took one point of a new temperature survey (Alpha, Beta and Gamma). Then flew [mission 72](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-thirteenth-flight/), a thirteenth drone that took the fourth point and completed the survey. Completed two more contracts with no launch in [mission 73](/ksp-ai-bridge-on-lmp/careers/01/two-contracts-without-a-launch/) and accepted eight new ones. Missions 74, 76 and 77 are planned and have not started | Space Center |
+| Margaret H | Flew [mission 68](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-tenth-flight/), [mission 69](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-eleventh-flight/) and [mission 71](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-twelfth-flight/): three Dust Drone 3 drones that each took one point of a new temperature survey (Alpha, Beta and Gamma). Then flew [mission 72](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-thirteenth-flight/), a thirteenth drone that took the fourth point and completed the survey. Completed two more contracts with no launch in [mission 73](/ksp-ai-bridge-on-lmp/careers/01/two-contracts-without-a-launch/) and accepted eight new ones. Then flew [mission 74](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-5-hop/), a hop of Minmus Lander Probe 5 to a survey point, and [mission 76](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3-adjusted-orbit/), Sat Probe 3 into an adjusted orbit. Now directing mission 77: a fourteenth Dust Drone 3 on a six-point temperature survey, two points taken; after its second point its parachutes opened and it was descending at the hour's reading, and what happened next is next hour's | Live flight |
 | Jack G | Flew [mission 70](/ksp-ai-bridge-on-lmp/careers/01/first-probe-to-eve/): **Eve Stack 1**, the program's first craft built to leave for another planet, left Kerbin, cruised, was captured into an orbit of Eve and sent science back by radio. Went back to the probe twice for magnetometer readings from high and from low space over Eve. Is designing a Duna survey craft in the simulator: a carrier with four small drop probes | Simulator |
 | Don E, Junior Flight Director | Designed the probe of Eve Stack 1. Tested the radio fault that lost two results from Eve with a small probe in orbit of Kerbin, and is now designing a satellite for Eve in the simulator | Simulator |
 
@@ -38,7 +38,7 @@ All thirteen kerbals are available at the Space Center. Matgel Kerman, Tangel Ke
 
 ## The spacecraft now
 
-One uncrewed craft is in flight: Eve Stack 1 (mission 70), parked in orbit of Eve. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
+One uncrewed craft is parked in flight: Eve Stack 1 (mission 70), in orbit of Eve. A fourteenth Dust Drone 3 (mission 77) was coming straight down, as if under parachutes, at the hour's reading. Orbits are given as highest by lowest point above the surface, and their inclination. A vessel file can lag a recent burn.
 
 | Where | Craft | Orbit or place |
 | --- | --- | --- |
@@ -48,6 +48,7 @@ One uncrewed craft is in flight: Eve Stack 1 (mission 70), parked in orbit of Ev
 | Around Eve | [Eve Stack 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-stack-1/) (uncrewed, mission 70), the program's first craft at another planet | 10,002.9 by 151.1 km above the surface, inclination 16.3 |
 | Around Kerbin and the Sun | Two spent pieces of Eve Stack 1 | one on an escape path from Kerbin, one still falling back |
 | Around the Mun | One of the Sat Probe 7 v2 satellites (moved at mission 73) | 434.4 by 395.7 km, inclination 126.9 |
+| Coming down over Kerbin | A fourteenth [Dust Drone 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/dust-drone-3/) (uncrewed, mission 77), coming straight down at the hour's reading | latitude -59.15, longitude 56.73, 704 m up and sinking at about 7 m/s |
 | On the Mun | The flag "Northeast Basin", planted at mission 67 in the region the server names the Northern Basin | latitude 30.00, longitude 60.00 |
 | Around the Mun | [Sat Probe 8 B3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probe-8-b3/) (mission 64, with a survey scanner) | 442.6 by 39.3 km, inclination 140.9 |
 | Around Minmus | [Sat Probe 7 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) (mission 61) | 825.5 by 555.9 km, inclination 33.0 |
@@ -93,13 +94,16 @@ One uncrewed craft is in flight: Eve Stack 1 (mission 70), parked in orbit of Ev
 | Around Minmus | [Minmus Orbiter M3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-orbiter-m3/) | 25.0 by 25.0 km, inclination 83.2 |
 | Around Minmus | [Sat Probe 8](/ksp-ai-bridge-on-lmp/careers/01/crafts/sat-probes-1-12/) | 343.2 by 343.1 km, inclination 176.6 |
 | On Minmus | [Minmus Lander Probe 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-2/) | latitude 0, longitude 160 |
-| On Minmus | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/) | latitude -8, longitude 40 |
+| On Minmus | [Minmus Lander Probe 5](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probes-4-5/), after its hop at mission 74 | latitude -7.61, longitude 41.67 |
 | On Minmus | [Minmus Lander Probe 6](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-lander-probe-6/) | latitude 6.5, longitude -180 |
 | Around the Sun | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/manifold-probe-3/) | in orbit of the Sun, having left Kerbin's sphere of influence; its orbit is being read |
 | Around Kerbin | Debris | 13 pieces of spent stages from earlier flights (two of them from the crew ferry near 100 km) |
 
 ## Just finished
 
+- **Mission 77 is under way: a fourteenth Dust Drone 3 on a six-point temperature survey.** It rolled out and took off at night at Y2 D344 01:45 (K$11,620) and flew a heading of 163 at 6,000 m. Two points have been paid, +K$6,600, +3 science and +0.39 reputation each, at Y2 D344 02:40 and 02:58; a third point is open. After the second point its parachutes opened, and at the hour's reading the drone was coming down at about 7 m/s. Where and how it landed is next hour's.
+- **Mission 76 is done: Sat Probe 3 was moved into an adjusted orbit of Kerbin ([mission 76](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3-adjusted-orbit/)).** After a warp of 6,311.6 s, one burn of 311.8 m/s (the Flight Director's figure) turned the plane of its orbit, and the contract paid +K$16,400 and +0.40 reputation at Y2 D344 01:40. The orbit's heights (3,421.7 by 548.0 km) and inclination (90.0) are the same as before. Nothing was rolled out.
+- **Mission 74 is done: Minmus Lander Probe 5 hopped to the first point of a Minmus survey ([mission 74](/ksp-ai-bridge-on-lmp/careers/01/minmus-lander-probe-5-hop/)).** At Y2 D343 05:48 the probe hopped about 1.7 km (1.79 km by the server's positions) and landed about 61 m from the point (by the server's positions). The first point paid +K$11,000, +2 science and +0.20 reputation at Y2 D343 05:52. The second point is open, about 1.9 km away. Nothing was rolled out.
 - **Eight new contracts were accepted at Y2 D343 01:44 and 01:48,** among them a satellite with a survey scanner in an orbit of Eve, a temperature survey of Duna, a satellite with a magnetometer in a Kerbin orbit, a temperature survey near Minmus Lander Probe 5, a new Kerbin orbit for Sat Probe 3 and a new Kerbin temperature survey. Six are active.
 - **Mission 73 is done: two contracts paid with no launch ([mission 73](/ksp-ai-bridge-on-lmp/careers/01/two-contracts-without-a-launch/)).** Margaret H sent a thermometer reading by radio from Minmus Lander Probe 5 at Y2 D343 01:47, and a science contract for Minmus paid +K$61,493, +3 science and +1.46 reputation. Then Sat Probe 7 v2 was moved into a new orbit of the Mun with two burns, 61.4 m/s in all by the Flight Director's figure, and its contract paid +K$35,882 and +0.64 reputation at Y2 D343 05:24. Nothing was rolled out, so the flight cost nothing.
 - **Mission 72 is done: a thirteenth Dust Drone 3 took the fourth point and completed the new survey ([mission 72](/ksp-ai-bridge-on-lmp/careers/01/dust-drone-3-thirteenth-flight/)).** It rolled out and took off at Y2 D342 01:02 (K$11,620) and came down about 218 m from Area CCH2 Delta (by the server's positions). At Y2 D342 01:49 the point paid +K$4,400, +2 science and +0.20 reputation, and in the same second the whole survey completed: +K$11,466 and +0.29 reputation. The net of the flight was +K$4,246.
@@ -153,7 +157,7 @@ One uncrewed craft is in flight: Eve Stack 1 (mission 70), parked in orbit of Ev
 - **Mission 35 is done: the first flag on Minmus ([mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/)).** B4J-D v2 landed at Greater Flats at Y1 D289 00:00, where Tangel Kerman planted the first flag on Minmus (+K$199,375), and splashed down at sea at Y1 D297 02:33. The net of the flight was +K$180,353.
 - **Earlier missions:** see [all missions](/ksp-ai-bridge-on-lmp/careers/01/).
 
-Program totals by the server's record at Y2 D343 05:46: funds K$6,852,220, science 665.03, reputation 736.66. At Y2 D342 01:09 they were funds K$6,223,393, science 470.03 and reputation 733.46.
+Program totals by the server's record at Y2 D344 03:10: funds K$6,881,200, science 673.03, reputation 738.04. At Y2 D343 05:46 they were funds K$6,852,220, science 665.03 and reputation 736.66.
 
 ## Decided (crew and craft safety)
 
@@ -167,7 +171,8 @@ Program totals by the server's record at Y2 D343 05:46: funds K$6,852,220, scien
 
 ## Next
 
-- Margaret H's plans: a short hop of Minmus Lander Probe 5, a new orbit for Sat Probe 3 and a chain of drone survey readings (missions 74, 76 and 77); none has started.
+- Mission 77's landing and the rest of its six-point survey, and the second point of the Minmus survey (about 1.9 km from Minmus Lander Probe 5).
+- A new keosynchronous satellite of Kerbin, planned by Margaret H in the simulator.
 - The next phase, planned in the simulator only: a Duna survey craft (a carrier with four small drop probes, for a window that opens around UT 24.70 million), and a satellite for Eve.
 - The next point of the new temperature survey, Area CCH2 Gamma.
 - The open contracts: a flag on the Mun, and the new probes and surveys the Flight Directors plan, including a relay satellite for the Mun's far side that Don E is designing.

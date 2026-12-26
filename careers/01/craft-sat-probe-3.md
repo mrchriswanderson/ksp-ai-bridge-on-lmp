@@ -74,9 +74,13 @@ Margaret H rolled the craft out on Y1 D107 00:36 and directed it alone. The laun
 
 A contract advance, if one was paid when the contract was accepted, is not in this record.
 
+### Later use: an adjusted orbit at Mission 76
+
+At Y2 D344 01:38, after one warp of 6,311.6 s, Sat Probe 3 made one burn of 311.8 m/s that turned the plane of its orbit about Kerbin's axis, and at Y2 D344 01:40 the contract "Position Sat Probe 3 in an adjusted orbit of Kerbin" paid +K$16,400 ([Mission 76](/ksp-ai-bridge-on-lmp/careers/01/sat-probe-3-adjusted-orbit/)). The heights and the inclination are the same as before the burn. The craft was not rolled out again.
+
 ## Fate
 
-Sat Probe 3 stays in its polar orbit of Kerbin, 3,421.7 by 547.9 km, with 714 m/s and 569 units of charge left.
+Sat Probe 3 stays in its orbit of Kerbin, 3,421.7 by 548.0 km at an inclination of 90.0 degrees.
 
 ## Versions
 
