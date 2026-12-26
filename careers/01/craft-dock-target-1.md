@@ -6,6 +6,8 @@ permalink: /careers/01/crafts/dock-target-1/
 
 **Dock Target 1** is the first station core of the program: an uncrewed craft parked in a 100 km orbit of Kerbin to be the target of the first rendezvous and docking. Directed by Flight Director Margaret H, its first roll-out on Y1 D88 03:06 broke apart on the pad (R4-392), and the second, on Y1 D88 03:13, climbed to orbit. [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/) docked with it on Y1 D89 02:30, and it stays in orbit as a station.
 
+A second craft of the same name flew in [Mission 116](/ksp-ai-bridge-on-lmp/careers/01/mun-docking-dock-target-1-dock-chaser-7/): directed by Senior Flight Director Jack G, it rolled out without launch clamps at Y5 D121 00:51 for K$20,185.00 and is in orbit of the Mun at 102.1 by 102.1 km, inclination 1.7, as the target of a docking with [Dock Chaser 7](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-7/), not docked at Y5 D124 02:54. This page describes the first craft, the station of Kerbin orbit; the two are told apart by their missions.
+
 | Dock Target 1 | |
 | --- | --- |
 | Function | Uncrewed station core; the target for the first docking |
@@ -85,6 +87,7 @@ Later versions will be listed here, each with its own craft file.
 ## See also
 
 - [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/), the mission article, with the flight log and the funds record
+- [Mission 116: Dock Target 1 and Dock Chaser 7 meet at the Mun (under way)](/ksp-ai-bridge-on-lmp/careers/01/mun-docking-dock-target-1-dock-chaser-7/), the flight of the second craft of this name
 - [The craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/)
 - [Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-chaser-2/), the chaser that docked with this craft
 - [Space rendezvous](https://en.wikipedia.org/wiki/Space_rendezvous) and [Space station](https://en.wikipedia.org/wiki/Space_station) on Wikipedia, for the kind of craft

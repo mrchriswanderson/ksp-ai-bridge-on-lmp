@@ -12,7 +12,7 @@ permalink: /careers/01/sentinel-probe-1-solar-orbit/
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out at Y4 D287 01:35 and launched at Y4 D287 01:36, the comet contract completed at Y4 D337 00:17, the circular orbit announced at Y5 D52 00:44 and the mapping contract completed at Y5 D105 01:36
 - **Before this:** [Mission 112: Minmus Hopper 1 flies the five-point seismic survey near Site V7K-9](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-v7k-9/)
 - **News story:** [A Telescope Probe Reaches a Solar Orbit](/ksp-ai-bridge-on-lmp/news/a-telescope-probe-reaches-a-solar-orbit/)
-- **Press release:** [Mission 111 is complete](/ksp-ai-bridge-on-lmp/news/press-m111-done/)
+- **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m111-launch/), [Mission 111 is complete](/ksp-ai-bridge-on-lmp/news/press-m111-done/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days, so Y5 D01 follows Y4 D426. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). This flight took about 244 Kerbin days from roll-out to the second contract, almost all of it warping: 28 warps, 5,268,423.5 s in all (about 243.9 Kerbin days), all of them Margaret H's. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
@@ -21,8 +21,8 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 Fly one uncrewed probe with a SENTINEL infrared telescope to a near-circular orbit of the Sun, switch the telescope on, and be paid for two contracts. The telescope is a part that maps the asteroids and comets that pass near Kerbin's orbit, and it works only from an orbit of the Sun.
 
-- **Detect comets:** a contract to detect comets with a telescope (the Flight Director's title: "Detect 2 comets with a SENTINEL Infrared Telescope"). Its advance of K$44,134.62 was paid at the start of [Mission 112](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-v7k-9/), at Y4 D286.
-- **Map asteroids:** the telescope mapping contract (the Flight Director's title: "Map ten asteroids threatening Kerbin"). Its advance of K$127,500.00 was paid earlier. Its three objectives, from the Flight Director's file: a SENTINEL telescope on the craft, an orbit of the Sun of 11,380,502 by 11,237,868 km above the Sun's surface at inclination 0, within 7 percent on each of the two heights and within 6.3 degrees on the inclination, and the mapping of ten asteroids. The direction of the low point is not checked, because the orbit is nearly round.
+- **Detect comets:** a contract to detect comets with a telescope (the Flight Director's title: "Detect 2 comets with a SENTINEL Infrared Telescope"). Its advance of K$44,134.62 was paid at the start of [Mission 112](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-v7k-9/), at Y4 D286 01:01.
+- **Map asteroids:** the telescope mapping contract (the Flight Director's title: "Map ten asteroids threatening Kerbin"). Its advance of K$127,500.00 was paid when it was accepted, at Y4 D23 02:01. Its three objectives, from the Flight Director's file: a SENTINEL telescope on the craft, an orbit of the Sun of 11,380,502 by 11,237,868 km above the Sun's surface at inclination 0, within 7 percent on each of the two heights and within 6.3 degrees on the inclination, and the mapping of ten asteroids. The direction of the low point is not checked, because the orbit is nearly round.
 
 The server has no mission numbers: 111 is the program's own number.
 
@@ -90,8 +90,8 @@ The server's record holds the payments and their times, not the commands, so the
 
 ## Mission results
 
-- **Comet detection:** completed at Y4 D337 00:17 and paid +K$70,125.00, +11 science and +1.54 reputation. It completed during the cruise, with the telescope on, 906,000 s after the telescope started tracking (the Flight Director's file). The advance of K$44,134.62 had been paid at Y4 D286.
-- **Telescope mapping:** completed at Y5 D105 01:36 and paid +K$200,812.49, +4 science and +0.64 reputation. The advance of K$127,500.00 had been paid earlier, so the contract paid K$328,312.49 in all. The contract's own offer showed a reputation of 7.6; the server paid 0.64.
+- **Comet detection:** completed at Y4 D337 00:17 and paid +K$70,125.00, +11 science and +1.54 reputation. It completed during the cruise, with the telescope on, 906,000 s after the telescope started tracking (the Flight Director's file). The advance of K$44,134.62 had been paid at Y4 D286 01:01.
+- **Telescope mapping:** completed at Y5 D105 01:36 and paid +K$200,812.49, +4 science and +0.64 reputation. The advance of K$127,500.00 had been paid at Y4 D23 02:01, so the contract paid K$328,312.49 in all. The contract's own offer showed a reputation of 7.6; the server paid 0.64.
 - **The orbit, by the server:** the Sun, 11,347,612.5 by 11,347,529.2 km at inclination 0.0. The Flight Director's figures against the contract: the high point 0.29 percent under its figure and the low point 1.0 percent over, inside the 7 percent.
 - **The mapping count:** the server lists no object that the telescope found. "Ten" comes from the contract, and nothing more is said here about which objects were counted.
 - **The telescope:** the Flight Director's statement is that the probe stays in its orbit with the telescope on.
