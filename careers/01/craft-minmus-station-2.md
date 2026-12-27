@@ -95,7 +95,7 @@ Destroyed in the climb over Kerbin at Y5 D129 05:38, with eighteen pieces remove
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y5 D129 | New design: a nine-seat station on the Crew Ferry 1 launcher stack, with four launch clamps. Craft file: not yet on the site | 1 live, lost in the climb; rehearsals in the simulator |
+| v1 | Y5 D129 | New design: a nine-seat station on the Crew Ferry 1 launcher stack, with four launch clamps. Craft file, kept as the record of the design that was lost: [Minmus-Station-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Station-2-v1.craft) | 1 live, lost in the climb; rehearsals in the simulator |
 
 A redesign, Minmus Station 3, sits under a fairing on the proven lower stages of Crew Ferry 1 v3 with tail fins at the bottom, and reached orbit three times of three in the simulator with no part lost. It has its own craft article when it flies.
 

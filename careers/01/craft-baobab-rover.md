@@ -4,7 +4,7 @@ title: "Baobab Rover"
 permalink: /careers/01/crafts/baobab-rover/
 ---
 
-**Baobab Rover** is an uncrewed rover for a scan of a Baobab Tree on Kerbin with a robot arm. By the Flight Director's file its rehearsed design has 13 parts and weighs 0.79 metric tons: a probe core, a structural fuselage, four wheels, batteries, two solar panels and a scanning arm on top. Designed in the simulator and directed in a live flight by Flight Director Margaret H, it was rolled out to the runway at Y5 D129 04:01 for K$7,890.00, with no launch clamps, and set off on its drive at Y5 D129 04:25. By the Flight Director's file it scanned a tree but had no antenna that can transmit science, and it was recovered at Y5 D129 05:27 for K$7,699.86 with no science. A second rover of the same design with an antenna added, **Baobab Rover 2**, rolled out at Y5 D129 05:46 and is driving to a second tree. At the time of writing no scan is claimed.
+**Baobab Rover** is an uncrewed rover for a scan of a Baobab Tree on Kerbin with a robot arm. By the Flight Director's file its rehearsed design has 13 parts and weighs 0.79 metric tons: a probe core, a structural fuselage, four wheels, batteries, two solar panels and a scanning arm on top. Designed in the simulator and directed in a live flight by Flight Director Margaret H, it was rolled out to the runway at Y5 D129 04:01 for K$7,890.00, with no launch clamps, and set off on its drive at Y5 D129 04:25. By the Flight Director's file it scanned a tree but had no antenna that can transmit science, and it was recovered at Y5 D129 05:27 for K$7,699.86 with no science. A second rover of the same design with an antenna added, **Baobab Rover 2**, rolled out at Y5 D129 05:46, drove to a tree and scanned it. The server paid the rover-arm contract at Y5 D130 01:15: +K$31,500.00, +12 science and +0.24 reputation. Baobab Rover 2 was not recovered and stands at the tree.
 
 | Baobab Rover | |
 | --- | --- |
@@ -17,9 +17,14 @@ permalink: /careers/01/crafts/baobab-rover/
 | Electric charge | 3,050 units (EC) in the batteries (the Flight Director's figure) |
 | Crew | None |
 | Launch site | Runway |
-| Launch history | 2 live flights: Baobab Rover (rolled out Y5 D129 04:01, recovered Y5 D129 05:27) and Baobab Rover 2 (rolled out Y5 D129 05:46, driving); rehearsals in the simulator |
-| Outcome | Baobab Rover: recovered with no science, K$190.14 short of its price. Baobab Rover 2: under way. No scan is claimed |
+| Launch history | 2 live flights: Baobab Rover (rolled out Y5 D129 04:01, recovered Y5 D129 05:27) and Baobab Rover 2 (rolled out Y5 D129 05:46, left at the tree); rehearsals in the simulator |
+| Outcome | Baobab Rover: recovered with no science, K$190.14 short of its price. Baobab Rover 2: scanned a tree and the contract was paid at Y5 D130 01:15 (+K$31,500.00, +12 science, +0.24 reputation) |
 | Flown in | [Mission 113: Baobab Rover drives to the Baobab Tree for the rover-arm scan](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/) |
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-113-baobab-rover-2-at-the-second-tree.png" alt="Baobab Rover 2 beside a tree's trunk at dusk with its arm raised and its antenna up">
+  <figcaption>Baobab Rover 2 beside the trunk at dusk, its arm raised and its antenna up, about Y5 D130 01:15.</figcaption>
+</figure>
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-113-baobab-rover-at-the-tree.png" alt="Baobab Rover in the shade at the foot of a Baobab Tree's trunk with its arm raised">
@@ -90,27 +95,28 @@ All figures in the table are the Flight Director's, from the simulator.
 
 Margaret H rolled Baobab Rover out to the runway at Y5 D129 04:01 for K$7,890.00. One warp of 1,226.3 s (server) waited on the ground for sunrise, and the drive west was announced at Y5 D129 04:25 at 4 m/s. By the Flight Director's file the arm took its scan from 5.5 m from the trunk and held 18 science, and the transmit was refused, because the rover had no antenna that can transmit science. At Y5 D129 05:19 the server listed the rover as landed on Kerbin at latitude 0.18, longitude -75.42. It was recovered at Y5 D129 05:27, and the server paid K$7,699.86 at Y5 D129 05:28, with no science line and no contract line.
 
-Baobab Rover 2 rolled out to the runway at Y5 D129 05:46 for K$8,190.00, and its drive west to a second tree was announced at Y5 D129 05:47. At Y5 D130 00:15 the server lists it as landed on Kerbin at latitude 0.11, longitude -75.36.
+Baobab Rover 2 rolled out to the runway at Y5 D129 05:46 for K$8,190.00, and its drive west to a second tree was announced at Y5 D129 05:47. At Y5 D130 00:15 the server lists it as landed on Kerbin at latitude 0.11, longitude -75.36. At Y5 D130 01:15, nine seconds before the hourly tick, the server paid the rover-arm contract: +K$31,500.00, +0.24 reputation and +12 science for the subject "Baobab Tree, Kerbin, landed". The same reading lists Baobab Rover 2 landed on Kerbin at latitude 0.49, longitude -75.30, not recovered.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Rolling Baobab Rover out to the runway | -K$7,890.00 | Y5 D129 04:01 |
 | Recovering Baobab Rover | +K$7,699.86 | Y5 D129 05:28 |
 | Rolling Baobab Rover 2 out to the runway | -K$8,190.00 | Y5 D129 05:46 |
-| **Net so far** | **-K$8,380.14** | |
+| The rover-arm contract completed | +K$31,500.00 | Y5 D130 01:15 |
+| **Net for the mission** | **+K$23,119.86** | |
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 113](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/).
 
 ## Fate
 
-Baobab Rover was recovered at Y5 D129 05:27 and is no longer on the server. Baobab Rover 2 is under way: at Y5 D130 00:15 it is on the ground of Kerbin, driving west. Its fate will be written when the mission ends.
+Baobab Rover was recovered at Y5 D129 05:27 and is no longer on the server. Baobab Rover 2 was not recovered: at Y5 D130 01:15 the server lists it landed on Kerbin at latitude 0.49, longitude -75.30, where it was left at the tree after the contract was paid.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
 | v1 | Y5 D129 | New design: a rover with a scanning arm on top and no launch clamps. Craft file: [Baobab-Rover-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Baobab-Rover-v1.craft) | 1 live, recovered with no science; rehearsals in the simulator |
-| Baobab Rover 2 | Y5 D129 | The same design with a Communotron 16 antenna added, so that the science can be sent. Saved under the name Baobab Rover 2; its craft file is not yet on the site | 1 live, under way |
+| Baobab Rover 2 | Y5 D129 | The same design with a Communotron 16 antenna added, so that the science can be sent. Saved under the name Baobab Rover 2; craft file: [Baobab-Rover-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Baobab-Rover-2-v1.craft) | 1 live, scanned a tree and the contract was paid; left at the tree |
 
 Later versions will be listed here, each with its own craft file.
 
