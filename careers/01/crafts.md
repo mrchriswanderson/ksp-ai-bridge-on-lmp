@@ -65,6 +65,7 @@ The craft file for each craft is on its article page.
 | [Baobab Rover](/ksp-ai-bridge-on-lmp/careers/01/crafts/baobab-rover/) | v1 (a new design, an uncrewed rover with a scanning arm, no launch clamps) | [Mission 113](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/) | craft file on the craft page |
 | [Baobab Rover 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/baobab-rover/) | v1 of the same design with an antenna added (14 parts, K$8,190.00 at roll-out, no launch clamps) | [Mission 113](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/) | craft file on the craft page |
 | [Minmus Station 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-2/) | v1 (a new design, 51 parts, with four launch clamps, seats for nine and a docking port; K$75,360.00 at roll-out) | [Mission 118](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-2-lost/) | craft file on the craft page, kept as the record of the design that was lost |
+| [Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-3/) | v1 (a redesign of Minmus Station 2: 50 parts, a fairing, six launch clamps, seats for nine and a docking port; K$74,222.89 at roll-out) | [Mission 118b](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-in-orbit/) | craft file on the craft page |
 
 ## Fate of each craft
 
@@ -125,5 +126,6 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Baobab Rover](/ksp-ai-bridge-on-lmp/careers/01/crafts/baobab-rover/) | Scanned a Baobab Tree by the Flight Director's file but could not send the science; recovered at Y5 D129 05:27 for K$7,699.86 with no science ([Mission 113](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/)) |
 | [Baobab Rover 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/baobab-rover/) | Scanned a tree and the rover-arm contract was paid at Y5 D130 01:15; not recovered, landed on Kerbin at latitude 0.49, longitude -75.30 ([Mission 113](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/)) |
 | [Minmus Station 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-2/) | Destroyed in the climb over Kerbin at Y5 D129 05:38 ([Mission 118](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-2-lost/)); nothing of it is on the server |
+| [Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-3/) | In orbit of Minmus, 99.9 by 99.9 km at inclination 87.1 since Y5 D135 ([Mission 118b](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-in-orbit/)), uncrewed; not recovered |
 
 Three craft kept their first names in the program's files and in their file names (TD12 Lob, Science Lob 2 and Sounding Lob 1), from before we called these flights soundings.

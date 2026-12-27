@@ -11,6 +11,7 @@ permalink: /careers/01/minmus-station-2-lost/
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; joined at Y5 D129 05:34, rolled out at Y5 D129 05:35, the launch announced at Y5 D129 05:36, left at Y5 D129 05:39
 - **Before this:** [Mission 117: Mun Outpost M6 lands on the Mun and completes the base contract](/ksp-ai-bridge-on-lmp/careers/01/mun-outpost-m6/)
+- **Next flight:** [Mission 118b: Minmus Station 3 reaches orbit of Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-in-orbit/)
 - **News story:** [A Station Is Lost in the Climb](/ksp-ai-bridge-on-lmp/news/a-station-is-lost-in-the-climb/)
 - **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m118-launch/), [the loss](/ksp-ai-bridge-on-lmp/news/press-m118-lost/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
