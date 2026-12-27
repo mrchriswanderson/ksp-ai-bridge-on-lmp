@@ -49,11 +49,15 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 27 December at 04:15:53 UTC (20:15:53 on 26 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 27 December at 05:15:24 UTC (21:15:24 on 26 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y5 D181 02:17 | 27 Dec 04:15:53 UTC<br>26 Dec 20:15:53 PST | 40,702,654 | the time this table was refreshed |
+| Y5 D186 01:31 | 27 Dec 05:15:24 UTC<br>26 Dec 21:15:24 PST | 40,807,887 | the time this table was refreshed |
+| Y5 D186 01:16 | 27 Dec 05:00:00 UTC<br>26 Dec 21:00:00 PST | 40,806,963 | hour mark |
+| Y5 D186 00:59 | 27 Dec 04:43:47 UTC<br>26 Dec 20:43:47 PST | 40,805,990 | warp +65,268 s (3.0 Kerbin days) |
+| Y5 D182 05:51 | 27 Dec 04:21:04 UTC<br>26 Dec 20:21:04 PST | 40,737,100 | warp +5,281 s (0.2 Kerbin days) |
+| Y5 D182 04:23 | 27 Dec 04:20:55 UTC<br>26 Dec 20:20:55 PST | 40,731,810 | warp +27,105 s (1.3 Kerbin days) |
 | Y5 D181 02:01 | 27 Dec 04:00:00 UTC<br>26 Dec 20:00:00 PST | 40,701,701 | hour mark |
 | Y5 D181 01:56 | 27 Dec 03:55:11 UTC<br>26 Dec 19:55:11 PST | 40,701,412 | warp +72,324 s (3.3 Kerbin days) |
 | Y5 D177 05:51 | 27 Dec 03:54:58 UTC<br>26 Dec 19:54:58 PST | 40,629,075 | warp +433,258 s (20.1 Kerbin days) |

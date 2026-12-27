@@ -8,7 +8,7 @@ kerbin_date: "Y5 D181 02:10"
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-119-docked-at-minmus-against-the-sun.png" alt="A dark shape, the docked ferry and station, in front of the Sun">
-  <figcaption>The docked Crew Ferry 1 v4 and Minmus Station 3 as a silhouette, a dark shape in front of the Sun, taken while the two craft were docked, between Y5 D152 00:18 and Y5 D152 01:40.</figcaption>
+  <figcaption>The docked Crew Ferry 1 v4 and Minmus Station 3 as a silhouette, a dark shape in front of the Sun, taken in the last moments docked, at Y5 D152 01:40, just before the undocking was announced.</figcaption>
 </figure>
 
 <figure>

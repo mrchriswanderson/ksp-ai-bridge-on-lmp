@@ -131,6 +131,8 @@
     - {url: /careers/01/minmus-station-2-lost/, title: "Mission 118: Minmus Station 2 is lost in the climb", what: "An uncrewed station for Minmus is lost in the climb two minutes after lift-off; nobody was aboard"}
     - {url: /careers/01/minmus-station-3-in-orbit/, title: "Mission 118b: Minmus Station 3 reaches orbit of Minmus", what: "The redesigned uncrewed station is launched again and reaches a 100 km orbit of Minmus"}
     - {url: /careers/01/minmus-station-3-crew-docking/, title: "Mission 119: Crew Ferry 1 v4 takes two pilots to Minmus Station 3 and completes the station contract", what: "Two pilots fly the crew ferry to the station at Minmus, dock, complete the station contract and come home"}
+    - {url: /careers/01/mun-station-2/, title: "Missions 120 and 121: Mun Station 2 completes the Kerbin and Mun station contracts", what: "One uncrewed station completes a station contract in orbit of Kerbin and a second one in orbit of the Mun"}
+    - {url: /careers/01/mun-hopper-hop-southwest-crater/, title: "Missions 122 and 122b: Minmus Hopper 1 sends a reading and hops to Southwest Crater", what: "A hopper already on the Mun hops 27 km to a new crater and one temperature reading completes a science contract"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -167,6 +169,7 @@
     - {url: /careers/01/crafts/minmus-station-1/, title: "Minmus Station 1", what: "An uncrewed station with a cupola and five seats, in a polar orbit of Minmus"}
     - {url: /careers/01/crafts/minmus-station-2/, title: "Minmus Station 2", what: "An uncrewed station design for Minmus that was lost in the climb"}
     - {url: /careers/01/crafts/minmus-station-3/, title: "Minmus Station 3", what: "The redesigned uncrewed station for Minmus, under a fairing with six tail fins"}
+    - {url: /careers/01/crafts/mun-station-2/, title: "Mun Station 2", what: "The Minmus Station 3 design flown again, to orbit of the Mun"}
     - {url: /careers/01/crafts/mun-cheap-hopper-2/, title: "Mun Cheap Hopper 2", what: "A small low-cost uncrewed hopper for survey points on the Mun"}
     - {url: /careers/01/crafts/mun-outpost-m6/, title: "Mun Outpost M6", what: "An uncrewed surface outpost for the Mun with a cupola, a crew cabin and a docking port"}
     - {url: /careers/01/crafts/baobab-rover/, title: "Baobab Rover", what: "A small uncrewed rover with a robot arm scanner for a surface feature on Kerbin"}

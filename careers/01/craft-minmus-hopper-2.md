@@ -19,8 +19,8 @@ permalink: /careers/01/crafts/minmus-hopper-2/
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
 | Launch history | 1 live flight (rolled out Y3 D332 05:03), rehearsals in the simulator |
 | Outcome | Success: eight survey points paid in two areas; 779 m/s left by the Flight Director's file; net +K$543,913.86 |
-| Flown in | [Mission 89: Minmus Hopper 2 flies two seismic surveys on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-surveys/); the sister craft Minmus Hopper 1 in [Mission 92: Minmus Hopper 1 flies the seismic survey at the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-hopper/) and, as a second stack, in [Mission 112: Minmus Hopper 1 flies the five-point seismic survey near Site V7K-9](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-v7k-9/) |
-| Sister craft | Minmus Hopper 1: 49 parts, four landing struts, 2 live flights, two stacks (rolled out Y3 D340 04:30 and Y4 D286 01:01), four survey points paid at the Mun at Mission 92, net +K$117,121, and five at Mission 112, net +K$174,371.00; see [below](#minmus-hopper-1-the-sister-craft) |
+| Flown in | [Mission 89: Minmus Hopper 2 flies two seismic surveys on Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-seismic-surveys/); the sister craft Minmus Hopper 1 in [Mission 92: Minmus Hopper 1 flies the seismic survey at the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-hopper/) and, as a second stack, in [Mission 112: Minmus Hopper 1 flies the five-point seismic survey near Site V7K-9](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-v7k-9/) and [Missions 122 and 122b: Minmus Hopper 1 sends a reading and hops to Southwest Crater](/ksp-ai-bridge-on-lmp/careers/01/mun-hopper-hop-southwest-crater/) |
+| Sister craft | Minmus Hopper 1: 49 parts, four landing struts, 2 live flights, two stacks (rolled out Y3 D340 04:30 and Y4 D286 01:01), four survey points paid at the Mun at Mission 92, net +K$117,121, and five at Mission 112, net +K$174,371.00; the second stack later hopped to Southwest Crater at Mission 122b, +K$55,271.13; see [below](#minmus-hopper-1-the-sister-craft) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-89-minmus-hopper-2-pad-clamps.png" alt="The tall heavy stack with a long fairing on the pad in daylight between four launch clamps">
@@ -118,7 +118,7 @@ The lander stands on Minmus at latitude -37.059 and longitude 0.572, 60 m from t
 
 Hopper 1 flew at the Mun in [Mission 92](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-hopper/), where the ground at the survey is gentler. It was rolled out at Y3 D340 04:30 for K$117,429 with four launch clamps (+K$800), waited about 6.2 Kerbin days in a low orbit of the Mun for a lit pass, and landed at the four points of a seismic survey near Lars' Groove, paid at Y3 D348 00:47, 00:49, 00:51 and 00:53, for +K$117,121 net. It stands on the fourth point with 1,562 m/s left by the Flight Director's file; one spent piece orbits the Mun at 15.0 by 14.9 km.
 
-A second stack of the same design, unchanged, flew [Mission 112](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-v7k-9/), the five-point seismic survey near Site V7K-9. It was rolled out at Y4 D286 01:01 for K$117,429.00 with four launch clamps (+K$800), needed no wait in orbit for a lit pass, landed at the five points and was paid at Y4 D287 01:18, 01:21, 01:23, 01:25 and 01:28, for +K$174,371.00 net. It stands on the Mun at latitude -18.28, longitude 0.27, with 1,150 m/s left by the Flight Director's file; two craft of this name now stand on the Mun. No picture of it exists.
+A second stack of the same design, unchanged, flew [Mission 112](/ksp-ai-bridge-on-lmp/careers/01/mun-seismic-survey-v7k-9/), the five-point seismic survey near Site V7K-9. It was rolled out at Y4 D286 01:01 for K$117,429.00 with four launch clamps (+K$800), needed no wait in orbit for a lit pass, landed at the five points and was paid at Y4 D287 01:18, 01:21, 01:23, 01:25 and 01:28, for +K$174,371.00 net. It stands on the Mun at latitude -18.28, longitude 0.27, with 1,150 m/s left by the Flight Director's file; two craft of this name now stand on the Mun. It later sent a reading from the Mun's surface at [Mission 122](/ksp-ai-bridge-on-lmp/careers/01/mun-hopper-hop-southwest-crater/), which paid nothing, and in Mission 122b hopped about 27 km by the server's positions to Southwest Crater, where one reading by radio completed the Mun surface science contract (+K$55,271.13, +19 science, no roll-out); it now stands landed at latitude -26.00, longitude 1.00, with 575 m/s left by the Flight Director's file. A picture of it on the crater floor is on the [mission page](/ksp-ai-bridge-on-lmp/careers/01/mun-hopper-hop-southwest-crater/#pictures).
 
 Craft file: [Minmus-Hopper-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Hopper-1-v1.craft). Save it as `Minmus Hopper 1.craft` in your save's `Ships/VAB` folder.
 
@@ -128,7 +128,7 @@ Craft file: [Minmus-Hopper-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mi
 | Landing struts | 4 | 8 |
 | Lander mass | 3.495 metric tons | 3.895 metric tons |
 | Lander delta-v at separation | 2,873 m/s | 2,438 m/s |
-| Live flight | Mission 92, the Mun, four points; Mission 112, the Mun, five points | Mission 89, Minmus, eight points |
+| Live flight | Mission 92, the Mun, four points; Mission 112, the Mun, five points; Missions 122 and 122b, the Mun, a reading sent and a hop | Mission 89, Minmus, eight points |
 
 ## Versions
 

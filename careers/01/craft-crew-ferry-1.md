@@ -139,7 +139,7 @@ In the simulator v4 climbed cleanly three times, with the swing at the engine-of
   <figcaption>Crew Ferry 1 v4 on the pad in daylight in its six launch clamps, about Y5 D135 05:02.</figcaption>
 </figure>
 
-The craft file of v4 is not yet on the site.
+Craft file of v4: [Crew-Ferry-1-v4.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Crew-Ferry-1-v4.craft).
 
 ## See also
 
