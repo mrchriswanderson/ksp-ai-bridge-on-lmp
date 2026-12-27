@@ -94,7 +94,7 @@ The lander stands on the Mun at latitude -0.02, longitude -80.00 by the server's
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y5 D125 | First version: 62 parts, no launch clamps, an outpost lander with four Spark engines on a quad coupler. Craft file: not yet on the site | 1 live, rehearsals in the simulator |
+| v1 | Y5 D125 | First version: 62 parts, no launch clamps, an outpost lander with four Spark engines on a quad coupler. Craft file: [Mun-Outpost-M6-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Outpost-M6-v1.craft) | 1 live, rehearsals in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 

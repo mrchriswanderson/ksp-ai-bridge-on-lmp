@@ -11,6 +11,7 @@ permalink: /careers/01/mun-outpost-m6/
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; joined at Y5 D125 05:03, rolled out and launched at Y5 D125 05:04, the contract paid at Y5 D129 03:55, left at Y5 D129 03:57
 - **Before this:** [Mission 116: Dock Chaser 7 and Dock Target 1 dock in orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-docking-dock-target-1-dock-chaser-7/)
+- **News story:** [An Outpost Stands on the Mun](/ksp-ai-bridge-on-lmp/news/an-outpost-stands-on-the-mun/)
 - **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m117-launch/), [the outpost is on the Mun](/ksp-ai-bridge-on-lmp/news/press-m117-done/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 

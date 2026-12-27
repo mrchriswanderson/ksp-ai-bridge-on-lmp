@@ -61,7 +61,8 @@ The craft file for each craft is on its article page.
 | [Minmus Station 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-1/) | v1 (a new design, 38 parts, with four launch clamps, seats for five and a docking port) | [Mission 97](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-1-flight/) | `Minmus Station 1.craft` (file: `Minmus-Station-1-v1.craft`) |
 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/manifold-probe-3/) | v1 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/manifold-probe-3/) | `Manifold Probe 3.craft` (file `Manifold-Probe-3-v1.craft`) |
 | [Sentinel Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sentinel-probe-1/) | v1 (a new design, 44 parts, with four launch clamps and a SENTINEL infrared telescope on the probe) | [Mission 111](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1-solar-orbit/) | `Sentinel Probe 1.craft` (file: `Sentinel-Probe-1-v1.craft`) |
-| [Mun Outpost M6](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-outpost-m6/) | v1 (a new design, 62 parts, no launch clamps, an uncrewed surface outpost) | [Mission 117](/ksp-ai-bridge-on-lmp/careers/01/mun-outpost-m6/) | `Mun Outpost M6.craft` (craft file not yet on the site) |
+| [Mun Outpost M6](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-outpost-m6/) | v1 (a new design, 62 parts, no launch clamps, an uncrewed surface outpost) | [Mission 117](/ksp-ai-bridge-on-lmp/careers/01/mun-outpost-m6/) | craft file: [Mun-Outpost-M6-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Outpost-M6-v1.craft) |
+| [Baobab Rover](/ksp-ai-bridge-on-lmp/careers/01/crafts/baobab-rover/) | v1 (a new design, an uncrewed rover with a scanning arm, no launch clamps) | [Mission 113](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/), under way | craft file: not yet on the site |
 
 ## Fate of each craft
 
@@ -119,5 +120,6 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Manifold Probe 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/manifold-probe-3/) | Left Kerbin's sphere of influence and went on to orbit the Sun; not recovered |
 | [Sentinel Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sentinel-probe-1/) | In a near-circular orbit of the Sun, 11,347,612.5 by 11,347,529.2 km at inclination 0.0 since [Mission 111](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1-solar-orbit/), with its telescope on by the Flight Director's statement; not recovered |
 | [Mun Outpost M6](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-outpost-m6/) | Landed on the Mun at latitude -0.02, longitude -80.00 at Y5 D129 03:55 ([Mission 117](/ksp-ai-bridge-on-lmp/careers/01/mun-outpost-m6/)), where it stands as an uncrewed outpost; a spent stage of it is in orbit of the Mun at 56.3 by 56.0 km; not recovered |
+| [Baobab Rover](/ksp-ai-bridge-on-lmp/careers/01/crafts/baobab-rover/) | Under way: driving west on the ground of Kerbin, at latitude 0.16, longitude -75.45 at Y5 D129 05:15 ([Mission 113](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/)); it has not reached the Baobab Tree and no scan is claimed |
 
 Three craft kept their first names in the program's files and in their file names (TD12 Lob, Science Lob 2 and Sounding Lob 1), from before we called these flights soundings.
