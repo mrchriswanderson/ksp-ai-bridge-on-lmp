@@ -1,28 +1,28 @@
 ---
 layout: page
-title: "Crew Ferry 1 v2 and v3"
+title: "Crew Ferry 1 v2, v3 and v4"
 permalink: /careers/01/crafts/crew-ferry-1/
 ---
 
-**Crew Ferry 1** is the three-seat crew ferry of the program: a 52-part, multi-stage craft with a Mk1-3 command pod, a docking port on the pod's nose and RCS for the last metres. Version v2, the one flown, is the original design with six launch clamps added. Directed by Senior Flight Director Jack G, it flew once, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D303 00:36 for K$48,576, it docked with the station core [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) on Y1 D303 05:27, undocked on Y1 D303 05:28, splashed down at sea at night on Y1 D303 05:47 and was recovered on Y1 D303 05:48. Version v3, with the same parts and a changed staging order, flew once, at [Mission 98](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/), and docked with Minmus Station 1 (see [Crew Ferry 1 v3](#crew-ferry-1-v3)).
+**Crew Ferry 1** is the three-seat crew ferry of the program: a 52-part, multi-stage craft with a Mk1-3 command pod, a docking port on the pod's nose and RCS for the last metres. Version v2, the one flown, is the original design with six launch clamps added. Directed by Senior Flight Director Jack G, it flew once, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard. Rolled out on Y1 D303 00:36 for K$48,576, it docked with the station core [Dock Target 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/dock-target-1/) on Y1 D303 05:27, undocked on Y1 D303 05:28, splashed down at sea at night on Y1 D303 05:47 and was recovered on Y1 D303 05:48. Version v3, with the same parts and a changed staging order, flew once, at [Mission 98](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/), and docked with Minmus Station 1 (see [Crew Ferry 1 v3](#crew-ferry-1-v3)). Version v4, with six tail fins in place of three small fins, flew once, at [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) aboard, and docked with [Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-3/) (see [Crew Ferry 1 v4](#crew-ferry-1-v4)).
 
 | Crew Ferry 1 v2 | |
 | --- | --- |
 | Function | Crewed ferry; rendezvous and docking with a station, then return to Kerbin |
-| Version | v2 (six launch clamps from its first live version); v3 (v2 with the decoupler under the heat shield in its own stage); v1 (46 parts, no clamps), flown in the simulator |
+| Version | v2 (six launch clamps from its first live version); v3 (v2 with the decoupler under the heat shield in its own stage); v4 (v3 with six tail fins in place of three small fins); v1 (46 parts, no clamps), flown in the simulator |
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | 118.655 metric tons (v1: 118.06) |
 | Height | not recorded |
-| Parts | 52 in v2 and v3; 46 in v1 |
+| Parts | 52 in v2 and v3; 55 in v4; 46 in v1 |
 | Cost | K$48,576, paid at roll-out; K$1,200 came back with the six clamps |
 | Delta-v | Stage table from the build tool, in a vacuum: 1,620 m/s (first stage), 749, 2,414 and 891 m/s. In orbit: 2,541 m/s left, and 1,048 m/s in the Terrier stage after the Skipper stage was dropped |
 | Stages | 4 in the build tool's stage table |
 | Crew | 3: Matgel Kerman, Nelfield Kerman and Gwenwise Kerman |
 | Launch site | Launch pad, Kerbal Space Center |
 | Built in | Vehicle Assembly Building (VAB) |
-| Launch history | 2 live flights: v2 (Y1 D303 00:36) and v3 (Y4 D23 02:01); two docking rehearsals, a pad abort and a climb in the simulator, and for v3 a pad abort and a return |
+| Launch history | 3 live flights: v2 (Y1 D303 00:36), v3 (Y4 D23 02:01) and v4 (Y5 D135 05:02); two docking rehearsals, a pad abort and a climb in the simulator, for v3 a pad abort and a return, and for v4 three climbs and a test abort |
 | Outcome | Docked with Dock Target 1 at Y1 D303 05:27 (37 parts joined), undocked at Y1 D303 05:28, splashdown at sea at 3.2 m/s at Y1 D303 05:47, crew of three and craft recovered at Y1 D303 05:48 |
-| Flown in | [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) (v2); [Mission 98: Crew Ferry 1 v3 docks with Minmus Station 1](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/) (v3) |
+| Flown in | [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/) (v2); [Mission 98: Crew Ferry 1 v3 docks with Minmus Station 1](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/) (v3); [Mission 119: Crew Ferry 1 v4 takes two pilots to Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/) (v4) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-38-crew-ferry-1-v2-pad-clamps.png" alt="Crew Ferry 1 v2 on the pad in daylight, held in six clamp towers">
@@ -37,8 +37,9 @@ permalink: /careers/01/crafts/crew-ferry-1/
 4. [Fate](#fate)
 5. [Versions](#versions)
 6. [Crew Ferry 1 v3](#crew-ferry-1-v3)
-7. [See also](#see-also)
-8. [References](#references)
+7. [Crew Ferry 1 v4](#crew-ferry-1-v4)
+8. [See also](#see-also)
+9. [References](#references)
 
 ## Background
 
@@ -99,6 +100,7 @@ Recovered on Y1 D303 05:48 with the crew of three. The craft file is kept as the
 | v1 | not recorded | The design as first built: 46 parts, 118.06 metric tons, no clamps | simulator only |
 | v2 | not recorded | v1 with six launch clamps added and nothing else changed: 52 parts, 118.655 metric tons | 1 live, two rehearsals and a pad abort in the simulator |
 | v3 | not recorded | v2 with the decoupler under the heat shield put into its own stage; the parts are the same: 52 parts, 118.655 metric tons | 1 live (Mission 98), a pad abort and a return in the simulator |
+| v4 | Y5 D135 | v3 with the three basic fins at the bottom of the Jumbo tank replaced by six tail fins: 55 parts, about 119.1 metric tons | 1 live (Mission 119), three climbs and a test abort in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 
@@ -126,8 +128,23 @@ In the simulator v3 passed a pad abort (a peak of 5.81 g, the pod down at 2.3 m/
   <figcaption>Crew Ferry 1 v3 and Minmus Station 1 joined in orbit of Minmus. The two craft are far from the camera, so they are very small in the middle of the frame, against the band of the Milky Way.</figcaption>
 </figure>
 
+## Crew Ferry 1 v4
+
+Version v4 is the program's own improvement of v3 before a crewed flight: six tail fins at the bottom of the Jumbo tank in place of the three basic fins that were there, the same tail fins that rated [Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-3/) stable. The basic fins could not stay beside them, because they overlapped the tail fins by 88 percent. The rest of the 55 parts is v3. By the Flight Director's figures from the build tool the lift-off margin went from -1.26 m to +0.06 m and the Mainsail stage on the Jumbo tank from -2.23 m to +1.26 m (positive is stable); the Skipper stage still reads -1.58 m, so the overall verdict stays "unstable", on a stage that flies above about 29 km where the figure no longer matters.
+
+In the simulator v4 climbed cleanly three times, with the swing at the engine-off coast larger than v3's (31 degrees at Mach 3.9 against 23 degrees at Mach 4.5) and about 71 m/s less left in orbit (2,386 m/s against 2,457). A test abort at 1,505 m worked: the escape tower pulled the pod clear and the pod splashed down at about 1 m/s. It flew once live, at [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/), rolled out for K$52,066.40 with Triger Kerman and Matgel Kerman, both pilots, aboard. It docked with Minmus Station 3 at Y5 D152 00:18, completing the station contract at Y5 D152 00:20, undocked at Y5 D152 01:40 and came down in water at 3.3 m/s; it was recovered at Y5 D181 02:08.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-119-crew-ferry-1-v4-pad-clamps.png" alt="The crewed ferry standing on the pad in daylight in its six launch clamps">
+  <figcaption>Crew Ferry 1 v4 on the pad in daylight in its six launch clamps, about Y5 D135 05:02.</figcaption>
+</figure>
+
+The craft file of v4 is not yet on the site.
+
 ## See also
 
+- [Mission 119: Crew Ferry 1 v4 takes two pilots to Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/), the mission article for v4
+- [Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-station-3/), the station it docked with
 - [Mission 38: Crew Ferry 1 v2, the first crewed docking](/ksp-ai-bridge-on-lmp/careers/01/first-crewed-docking/), the mission article
 - [Mission 98: Crew Ferry 1 v3 docks with Minmus Station 1](/ksp-ai-bridge-on-lmp/careers/01/minmus-docking-and-crew-transfer/), the mission article for v3
 - [Mission 24: the first docking, Dock Target 1 and Dock Chaser 2](/ksp-ai-bridge-on-lmp/careers/01/first-docking/), the uncrewed docking

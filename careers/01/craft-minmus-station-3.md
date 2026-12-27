@@ -17,9 +17,9 @@ permalink: /careers/01/crafts/minmus-station-3/
 | Delta-v | 1,551 m/s left in low orbit of Kerbin after the live climb (the Flight Director's figure) |
 | Crew | None; room for nine (the cupola one seat, the cabins four each) |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
-| Launch history | 1 live flight (rolled out Y5 D130 01:26), in orbit of Minmus; rehearsals in the simulator |
+| Launch history | 1 live flight (rolled out Y5 D130 01:26), in orbit of Minmus, then a docking with a crewed ferry (Mission 119); rehearsals in the simulator |
 | Outcome | In orbit of Minmus, 99.9 by 99.9 km at inclination 87.1, by the server's vessel list |
-| Flown in | [Mission 118b: Minmus Station 3 reaches orbit of Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-in-orbit/) |
+| Flown in | [Mission 118b: Minmus Station 3 reaches orbit of Minmus](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-in-orbit/); docked with a crewed ferry in [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/) |
 | Craft file | Not yet on the site |
 
 <figure>
@@ -92,13 +92,13 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
-In orbit of Minmus, 99.9 by 99.9 km at inclination 87.1 by the server's vessel list, uncrewed and not recovered. The Flight Director reads the orbit as 99.89 by 99.87 km, period 9,558.8 s, with the Skipper stage still attached. It waits for a ferry with two pilots, which the station contract still needs.
+In orbit of Minmus, 99.9 by 99.9 km at inclination 87.1 by the server's vessel list, uncrewed and not recovered. The Flight Director reads the orbit as 99.89 by 99.87 km, period 9,558.8 s, with the Skipper stage still attached. It waited for a ferry with two pilots, which the station contract needed. [Crew Ferry 1 v4](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/#crew-ferry-1-v4) docked with it at Y5 D152 00:18 with Triger Kerman and Matgel Kerman aboard, both pilots, and the contract was complete at Y5 D152 00:20 (+K$356,487.99, +1.78 reputation) at [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/); nobody went outside. The ferry undocked at Y5 D152 01:40. By the server's vessel list the station is in orbit of Minmus at 100.0 by 99.9 km, inclination 87.1, uncrewed again.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y5 D130 | Redesign of Minmus Station 2: the same station under a fairing on the lower stages of Crew Ferry 1 v3, with six tail fins and six launch clamps. Craft file: not yet on the site | 1 live, in orbit of Minmus; rehearsals in the simulator |
+| v1 | Y5 D130 | Redesign of Minmus Station 2: the same station under a fairing on the lower stages of Crew Ferry 1 v3, with six tail fins and six launch clamps. Craft file: [Minmus-Station-3-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Station-3-v1.craft) | 1 live, in orbit of Minmus; rehearsals in the simulator |
 
 ## See also
 

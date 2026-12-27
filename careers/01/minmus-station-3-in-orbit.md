@@ -11,6 +11,7 @@ permalink: /careers/01/minmus-station-3-in-orbit/
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; joined at Y5 D130 01:25, rolled out at Y5 D130 01:26, the launch announced at Y5 D130 01:26, left at Y5 D135 04:16
 - **Before this:** [Mission 118: Minmus Station 2 is lost in the climb](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-2-lost/), the earlier flight of the same job, and [Mission 113: Baobab Rover 2 scans the Baobab Tree and the rover-arm contract is paid](/ksp-ai-bridge-on-lmp/careers/01/baobab-rover-arm-scan/)
+- **Next flight:** [Mission 119: Crew Ferry 1 v4 takes two pilots to Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/), which brought the crew and completed the station contract
 - **News story:** [A Station Reaches Minmus](/ksp-ai-bridge-on-lmp/news/a-station-reaches-minmus/)
 - **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m118b-launch/), [the orbit of Minmus](/ksp-ai-bridge-on-lmp/news/press-m118b-orbit/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -153,6 +154,6 @@ No picture of the pad or of the lift-off exists for this flight.
 
 ## What comes next
 
-- **The crew.** The station contract waits for its crew of two pilots. By the program's account the ferry, Crew Ferry 1 v3, flies after the station, in the next launch window, because the station's orbit plane moves about 25.7 degrees a day. In the simulator the ferry has made three clean climbs, and the program plans to give it six tail fins for a stable rating before the two pilots fly; that change is planned and not yet live.
+- **The crew (since flown).** The crew has since docked: [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/) completed the station contract at Y5 D152 00:20. At the time of this flight the station contract waited for its crew of two pilots. By the program's account the ferry, Crew Ferry 1 v3, flies after the station, in the next launch window, because the station's orbit plane moves about 25.7 degrees a day. In the simulator the ferry has made three clean climbs, and the program plans to give it six tail fins for a stable rating before the two pilots fly; that change is planned and not yet live.
 - **The new contracts.** The station contract at Kerbin and the survey contract at the Mun were accepted; the survey needs kerbals on the Mun, so it is to be planned and rehearsed first.
 - All thirteen kerbals are available at the Space Center, and thirteen contracts are active.

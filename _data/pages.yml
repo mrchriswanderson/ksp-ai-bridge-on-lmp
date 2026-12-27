@@ -130,6 +130,7 @@
     - {url: /careers/01/mun-outpost-m6/, title: "Mission 117: Mun Outpost M6 lands on the Mun and completes the base contract", what: "An uncrewed outpost with a cupola and a crew cabin lands on the Mun for a base contract"}
     - {url: /careers/01/minmus-station-2-lost/, title: "Mission 118: Minmus Station 2 is lost in the climb", what: "An uncrewed station for Minmus is lost in the climb two minutes after lift-off; nobody was aboard"}
     - {url: /careers/01/minmus-station-3-in-orbit/, title: "Mission 118b: Minmus Station 3 reaches orbit of Minmus", what: "The redesigned uncrewed station is launched again and reaches a 100 km orbit of Minmus"}
+    - {url: /careers/01/minmus-station-3-crew-docking/, title: "Mission 119: Crew Ferry 1 v4 takes two pilots to Minmus Station 3 and completes the station contract", what: "Two pilots fly the crew ferry to the station at Minmus, dock, complete the station contract and come home"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
