@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/mun-station-2/
 | Launch history | 1 live flight (rolled out Y5 D181 02:14); the Mun part rehearsed in the simulator |
 | Outcome | Success: two station contracts paid, +K$272,850.28; in orbit of the Mun, 92.8 by 92.8 km at inclination 0.4, by the server's vessel list |
 | Flown in | [Missions 120 and 121: Mun Station 2 completes the Kerbin and Mun station contracts](/ksp-ai-bridge-on-lmp/careers/01/mun-station-2/) |
-| Craft file | Not yet on the site |
+| Craft file | [Mun-Station-2-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Station-2-v1.craft) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-120-mun-station-2-at-the-mun.png" alt="Mun Station 2 beside the Mun with its solar panels out">
