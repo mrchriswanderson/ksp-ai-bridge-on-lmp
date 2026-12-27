@@ -128,6 +128,7 @@
     - {url: /careers/01/two-adjusted-orbits/, title: "Missions 114 and 115: two satellites moved into adjusted orbits", what: "A satellite at Kerbin and a satellite at Eve are moved into new orbits for two contracts, with no launch"}
     - {url: /careers/01/mun-docking-dock-target-1-dock-chaser-7/, title: "Mission 116: Dock Chaser 7 and Dock Target 1 dock in orbit of the Mun", what: "Two uncrewed craft are launched to the Mun and dock in its orbit for an exploration contract"}
     - {url: /careers/01/mun-outpost-m6/, title: "Mission 117: Mun Outpost M6 lands on the Mun and completes the base contract", what: "An uncrewed outpost with a cupola and a crew cabin lands on the Mun for a base contract"}
+    - {url: /careers/01/minmus-station-2-lost/, title: "Mission 118: Minmus Station 2 is lost in the climb", what: "An uncrewed station for Minmus is lost in the climb two minutes after lift-off; nobody was aboard"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}
 - section: "Career 1: the record"
@@ -162,6 +163,7 @@
     - {url: /careers/01/crafts/eve-station-1/, title: "Eve Station 1", what: "An uncrewed station with a cupola and seven seats, built to fly to Eve empty"}
     - {url: /careers/01/crafts/minmus-cheap-lander-1/, title: "Minmus Cheap Lander 1", what: "A small low-cost uncrewed lander for survey points on Minmus"}
     - {url: /careers/01/crafts/minmus-station-1/, title: "Minmus Station 1", what: "An uncrewed station with a cupola and five seats, in a polar orbit of Minmus"}
+    - {url: /careers/01/crafts/minmus-station-2/, title: "Minmus Station 2", what: "An uncrewed station design for Minmus that was lost in the climb"}
     - {url: /careers/01/crafts/mun-cheap-hopper-2/, title: "Mun Cheap Hopper 2", what: "A small low-cost uncrewed hopper for survey points on the Mun"}
     - {url: /careers/01/crafts/mun-outpost-m6/, title: "Mun Outpost M6", what: "An uncrewed surface outpost for the Mun with a cupola, a crew cabin and a docking port"}
     - {url: /careers/01/crafts/baobab-rover/, title: "Baobab Rover", what: "A small uncrewed rover with a robot arm scanner for a surface feature on Kerbin"}
