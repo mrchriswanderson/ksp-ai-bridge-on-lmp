@@ -38,7 +38,7 @@ By the server: the join, the payments and the landing place at the end. The land
 | Second survey, first place | At Y6 D216 04:40: +K$66,000.00, +4 science and +0.23 reputation; its reading was received the same minute: +72 science, new ground |
 | Second survey, two more places | At Y6 D216 04:44: +K$66,000.00, +4 science and +0.23 reputation each; a reading was received: +3.24 science. By Margaret H's account one reading at the second of these places counted for the next place as well, which lies about 400 m away |
 | A further reading | At Y6 D216 04:52: 0 science |
-| Second survey, fourth place | At Y6 D216 04:56, 87 seconds after the tick of Y6 D216 04:55: +K$66,000.00, +4 science and +0.23 reputation; the second survey contract was complete the same minute: +K$499,089.02 and +0.63 reputation; its reading brought 0 science |
+| Second survey, fourth place | At Y6 D216 04:56, 87 seconds after the tick of Y6 D216 04:55: +K$66,000.00, +4 science and +0.23 reputation; the second survey contract was complete the same minute: +K$499,089.02 and +0.63 reputation; its reading, received at Y6 D216 05:01, brought 0 science |
 | After the second survey | Margaret H left the server at Y6 D216 05:07. By the server's file the hopper stands landed on Ike at latitude 38.58, longitude 0.70, asleep; by Margaret H's figures it has 2,322 m/s of fuel left (the server's file shows about a fifth of its tanks) and the electricity read 790 of 1,010 at parking |
 
 ## Flight log, in order
@@ -53,12 +53,14 @@ By the server: the join, the payments and the landing place at the end. The land
 | A further reading | 0 science | Y6 D216 04:52 |
 | The tick | The hopper in a hop; funds K$24,275,537.55, science 928.84, reputation 849.33; 12 contracts active, 4 offered | Y6 D216 04:55 (UT 50,669,726) |
 | Fourth place paid, second survey complete | +K$66,000.00, +4 science, +0.23 reputation, and the contract +K$499,089.02, +0.63 reputation; the reading 0 science | Y6 D216 04:56 |
-| Margaret H leaves the server | The hopper stands on Ike, asleep | Y6 D216 05:07 |
+| Last reading | The reading from the fourth place of the second survey: 0 science | Y6 D216 05:01 |
+| Margaret H leaves the server | The hopper stands on Ike, asleep; 11 contracts active, 5 offered | Y6 D216 05:07 |
 
 ## Mission results
 
 - **Result: success.** Two contracts are complete in one visit: the first Ike seismic survey at Y6 D216 04:14 and the second at Y6 D216 04:56. The third survey, another group of places, is next.
 - **The hopper:** by the server's file landed on Ike at latitude 38.58, longitude 0.70, asleep; by Margaret H's figures 2,322 m/s of fuel left and 790 of 1,010 units of electricity at parking.
+- **Contracts at her leaving:** 11 active, 5 offered, at Y6 D216 05:07.
 - **Warps:** none in the whole mission.
 - **Program totals, from the server, at Y6 D216 05:07:** funds K$24,840,626.58, science 932.84, reputation 850.19. They moved by +K$1,286,214.02, +95.24 and +2.48 from the totals of K$23,554,412.56, 837.60 and 847.71 at the start of the visit; the lines of the mission add to +K$1,286,214.01, the cent being rounding.
 - **No hire, no research, no building** in the visit.
@@ -89,4 +91,4 @@ No picture was taken in this visit. The pictures of the hopper on Ike are on the
 
 ## What comes next
 
-The third Ike seismic survey, another group of places, is next, as Mission 141.
+The third Ike seismic survey, another group of places, followed in [Mission 141](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-third-visit/), which completed it.
