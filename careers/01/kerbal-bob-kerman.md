@@ -4,17 +4,17 @@ title: "Bob Kerman"
 permalink: /careers/01/kerbals/bob-kerman/
 ---
 
-**Bob Kerman** is a scientist, one of the four kerbals on the roster when Career 1 began. Bob Kerman flew for the first time on [Mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/), the first flag on Minmus, as the scientist of the crew of three in [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, directed by Senior Flight Director Jack G, and took a surface sample and an EVA report at Greater Flats. Before that flight the program waited for a mission where a scientist was wanted. Bob Kerman flew a second time in [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), the first Mun landing, at Northwest Crater, taking a surface sample and an EVA report again.
+**Bob Kerman** is a scientist, one of the four kerbals on the roster when Career 1 began. Bob Kerman flew for the first time on [Mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/), the first flag on Minmus, as the scientist of the crew of three in [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, directed by Senior Flight Director Jack G, and took a surface sample and an EVA report at Greater Flats. Before that flight the program waited for a mission where a scientist was wanted. Bob Kerman flew a second time in [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), the first Mun landing, at Northwest Crater, taking a surface sample and an EVA report again. A third flight followed in [Mission 129](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-gamma/), aboard B5D2 v5, a landing at Site Gamma on the Mun where Bob Kerman's EVA report was paid and completed the observational survey of the Mun.
 
 | Bob Kerman | |
 | --- | --- |
 | Role | Scientist |
 | Traits (read at Y1 D06 02:21) | Courage 0.3, stupidity 0.1; veteran; "badass" flag not set |
 | Experience (after flight 1) | Level 2, the Flight Directors' reading, as of Y1 D297 02:33 (level 0 before the flight); still level 2 after flight 2 |
-| Flights | 2: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, [mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/), Y1 D280 02:31 to Y1 D297 02:33; [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09 |
-| Mun landings | 1 (Mission 60) |
+| Flights | 3: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, [mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/), Y1 D280 02:31 to Y1 D297 02:33; [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; B5D2 v5, [Mission 129](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-gamma/), Y5 D417 05:51 to Y6 D10 04:26 (counted from the pages) |
+| Mun landings | 2 (Mission 60, Mission 129) |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | Available at the Space Center, after the recovery at Y2 D55 00:09 |
+| Status | Available at the Space Center, after the recovery at Y6 D10 04:26 |
 
 ## Contents
 
@@ -41,12 +41,13 @@ Bob Kerman was on the roster when Career 1 began, so there was no hire, no hire 
 | --- | --- | --- |
 | 1: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, [mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/) | Scientist, with Matgel Kerman in command and Tangel Kerman aboard, directed by Jack G. Landed at Greater Flats on [Minmus](https://wiki.kerbalspaceprogram.com/wiki/Minmus) at Y1 D289 00:00, went out on the surface and took a surface sample and an EVA report, then was back aboard by jetpack; lifted off Minmus at Y1 D289 00:02; splashdown at sea at 3.6 m/s | Rolled out and lifted off Y1 D280 02:31; recovered Y1 D297 02:33 |
 | 2: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/) | Scientist, with Triger Kerman in command and Photon Kerman aboard, directed by Jack G. Landed at Northwest Crater on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun) by Y2 D52 04:25, the first Mun landing for Bob Kerman; went out on the surface and took a surface sample and an EVA report, then was back aboard by jetpack; lifted off the Mun about Y2 D52 04:28; touched down on land at 3.6 m/s | Rolled out Y2 D50 01:15; recovered Y2 D55 00:09 |
+| 3: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v5, [Mission 129](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-gamma/) | Scientist, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) aboard, directed by Jack G. Landed at Site Gamma on the [Mun](https://wiki.kerbalspaceprogram.com/wiki/Mun), the survey's fifth place, by the server's file at latitude -1.858, longitude -0.347; the server credits Bob Kerman's EVA report there, paid at Y6 D08 03:46 (+K$21,600.00, +4 science, +0.27 reputation), and the survey contract was complete at the same minute (+K$205,285.69, +0.76 reputation); recovered | Rolled out Y5 D417 05:51; recovered Y6 D10 04:26 |
 
 The first flight paid +150 science for the surface sample and +40 for the EVA report at the recovery. It raised Bob Kerman from level 0 to level 2, the Flight Directors' reading. The crewed flights of the first day needed a pilot: the first hops relied on the pilot's stability assist, and the crewed orbiter needed a pilot for the entry. The recovery of the second flight paid for the crew report, the EVA report and the surface sample (+20, +32 and +120 science, all landed at the Mun's Northwest Crater).
 
 ## Career
 
-Flight 1 took Bob Kerman from level 0 to level 2, as the Flight Directors read it, on a first flight; flight 2 left the level at 2. Status now: available at the Space Center, as of Y2 D55 00:09. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) shows the flight. The pilots so far are [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) and [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
+Flight 1 took Bob Kerman from level 0 to level 2, as the Flight Directors read it, on a first flight; flight 2 left the level at 2. On flight 3 ([Mission 129](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-gamma/)) the EVA report at Site Gamma finished the observational survey of the Mun; no experience and no level are stated for it. Status now: available at the Space Center, as of Y6 D10 04:32. The [astronaut record](/ksp-ai-bridge-on-lmp/careers/01/astronauts/) shows the flight. The pilots so far are [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) and [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/).
 
 ## Backstory (fiction)
 
