@@ -87,13 +87,13 @@ The records read for this page show no failure. The server shows the hopper in o
 
 ## Pictures
 
-One picture was taken for publishing and has been cleared: the hopper in orbit of Ike, seen from its shaded side, with a red globe behind it and the Milky Way.
+One picture was taken for publishing and has been cleared: the hopper in orbit of Ike, seen from its shaded side, with Duna behind it.
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-136-ike-orbit.png" alt="The hopper in orbit of Ike seen from its shaded side, with a red globe behind it and the Milky Way">
-  <figcaption>Ike Seismic 3D in orbit of Ike, seen from its shaded side, with a red globe behind it and the Milky Way.</figcaption>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-136-ike-orbit.png" alt="The hopper in orbit of Ike seen from its shaded side, with Duna behind it">
+  <figcaption>Ike Seismic 3D in orbit of Ike, seen from its shaded side, with Duna behind it.</figcaption>
 </figure>
 
 ## What comes next
 
-The hopper lands on Ike and hops for the three seismic contracts, in [Mission 139](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-landing/), which is under way.
+Later: the hopper landed on Ike at Y6 D216 02:30 and three survey places were paid, in [Mission 139](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-landing/); the fourth place follows on a later visit.

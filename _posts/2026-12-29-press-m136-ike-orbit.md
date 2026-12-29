@@ -11,8 +11,8 @@ kerbin_date: "Y6 D205 04:57"
 At Y6 D205 03:53 two progress awards were paid, +K$44,000.00, +2 science and +0.24 reputation, and +K$31,680.00, +1 science and +0.18 reputation; the Flight Planning reads them as the first flyby of Ike and the first craft sent out of Duna's hold, but the server's lines say only "progress". The three awards come to +K$117,920.00. No contract is paid yet: the three Ike seismic contracts need the landings of [Mission 139](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-landing/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-136-ike-orbit.png" alt="The hopper in orbit of Ike seen from its shaded side, with a red globe behind it and the Milky Way">
-  <figcaption>Ike Seismic 3D in orbit of Ike, seen from its shaded side, with a red globe behind it and the Milky Way.</figcaption>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-136-ike-orbit.png" alt="The hopper in orbit of Ike seen from its shaded side, with Duna behind it">
+  <figcaption>Ike Seismic 3D in orbit of Ike, seen from its shaded side, with Duna behind it.</figcaption>
 </figure>
 
 **What comes next.** The hopper lands on Ike.
