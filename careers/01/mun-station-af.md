@@ -6,7 +6,7 @@ permalink: /careers/01/mun-station-af/
 
 # Mission 134: Mun Station Af, the first half of a station for the Mun, reaches orbit of the Mun
 
-- **Flown:** under way, contract not complete: the first half of a station for the Mun, [Mun Station Af](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-af/), was rolled out at Y6 D162 00:21 for K$65,607.06 with six launch clamps, lifted off at Y6 D162 00:24, flew to the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) and, by the server's file, is in orbit of the Mun at 60.2 by 59.7 km at an inclination of 0.3. The contract for a station at the Mun, with a laboratory, a cupola and many seats, is not complete: the seats come with a second module to be docked to it. The second half follows. Nobody was aboard
+- **Flown:** success, finished with Mission 135: the first half of a station for the Mun, [Mun Station Af](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-af/), was rolled out at Y6 D162 00:21 for K$65,607.06 with six launch clamps, lifted off at Y6 D162 00:24, flew to the [Mun](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) and, by the server's file, is in orbit of the Mun at 60.2 by 59.7 km at an inclination of 0.3. The contract for a station at the Mun, with a laboratory, a cupola and many seats, was not complete with this flight alone: the seats came with a second module to be docked to it. The second half, flown in [Mission 135](/ksp-ai-bridge-on-lmp/careers/01/mun-station-b3f/), docked with it at Y6 D176 01:38 and completed the contract. The two halves are [Mun Station 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-3/), and with Mission 135 the one station comes to +K$149,180.28 net, +26 science and +1.97 reputation (the advance of K$118,003.02 paid on Y6 D21). The visit had 4 warps, 25,677.2 s. Nobody was aboard
 - **Craft flown:** [Mun Station Af](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-af/), version v1, 46 parts at roll-out with six launch clamps, a new design (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; joined at Y6 D162 00:21, rolled out at Y6 D162 00:21, lifted off at Y6 D162 00:24 and left the server at about Y6 D172 05:21
@@ -15,15 +15,15 @@ permalink: /careers/01/mun-station-af/
 - **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m134-launch/) and [at the Mun](/ksp-ai-bridge-on-lmp/news/press-m134-mun/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 134 is the program's own number for this flight. The flight was made together with [Mission 132](/ksp-ai-bridge-on-lmp/careers/01/minmus-cheap-lander-2/), after [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/) was finished: while one was climbing, the other held its clock still until the climber was safely in orbit. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is not finished: this page records the launch, the flight to the Mun and the orbit, and the second half follows.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 134 is the program's own number for this flight. The flight was made together with [Mission 132](/ksp-ai-bridge-on-lmp/careers/01/minmus-cheap-lander-2/), after [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/) was finished: while one was climbing, the other held its clock still until the climber was safely in orbit. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is finished: this page records the launch, the flight to the Mun and the orbit; the second half followed in Mission 135.
 
 ## Mission objective
 
-Build a station at the Mun, with a laboratory, a cupola and many seats, for the contract for a new station in orbit of the Mun. Jack G accepted it at Y6 D21 01:33 with an advance of K$118,003.02, which was paid then and is not counted again here. The seats come with a second module, to be docked to this first half, so the contract is not complete.
+Build a station at the Mun, with a laboratory, a cupola and many seats, for the contract for a new station in orbit of the Mun. Jack G accepted it at Y6 D21 01:33 with an advance of K$118,003.02, which was paid then and is not counted again here. The seats come with a second module, to be docked to this first half, so the contract was not complete with this flight alone; it was paid when [Mission 135](/ksp-ai-bridge-on-lmp/careers/01/mun-station-b3f/) docked.
 
 ## The vehicle, and why it was chosen
 
-**Mun Station Af** is the first half of the station: a new uncrewed craft of 46 parts on the pad, held by six launch clamps. It rolled out for K$65,607.06, and the six clamps paid back K$1,200.00 at lift-off. The parts are on the [craft page](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-af/). The second half follows.
+**Mun Station Af** is the first half of the station: a new uncrewed craft of 46 parts on the pad, held by six launch clamps. It rolled out for K$65,607.06, and the six clamps paid back K$1,200.00 at lift-off. The parts are on the [craft page](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-af/). The second half followed in Mission 135.
 
 ## What it takes
 
@@ -63,9 +63,9 @@ By the server: the join, the roll-out, the payments and the orbits. By Jack G's 
 
 ## Mission results
 
-- **Result: under way, contract not complete.** The first half is in orbit of the Mun. The second half follows.
+- **Result: success, with Mission 135.** The first half reached orbit of the Mun and the second half docked with it at Y6 D176 01:38; the contract is complete and paid in Mission 135. The flight of this mission is finished.
 - **Program totals, from the server:** at the tick of Y6 D173 02:06 (UT 49,730,770): funds K$21,869,989.54, science 680.36, reputation 840.83; 13 contracts active, 2 offered. The totals also carry the other flights of the hour.
-- **Warps:** the hour's 12 warps, 392,547.1 s in all, belong to Missions 132, 133 and 134; the split comes at each mission's end.
+- **Warps:** 4 in the visit, 25,677.2 s in all, all Jack G's.
 - **No hire, no research, no building** in the visit.
 
 ### Program funds, from the server's record
@@ -100,4 +100,4 @@ Two pictures were taken for publishing and have been cleared: the rocket on the 
 
 ## What comes next
 
-The second half of the station follows, to be docked to Mun Station Af.
+The second half flew in [Mission 135](/ksp-ai-bridge-on-lmp/careers/01/mun-station-b3f/) and docked with Mun Station Af at Y6 D176 01:38. This mission's own flight is finished.

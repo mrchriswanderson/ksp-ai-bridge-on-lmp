@@ -16,9 +16,9 @@ permalink: /careers/01/crafts/minmus-expansion-1-v3/
 | Cost | K$58,453.02, paid at roll-out; K$1,200.00 came back for the six clamps at lift-off |
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
-| Launch history | 1 live flight (rolled out Y6 D138 05:11) |
+| Launch history | 2 live flights: Minmus (rolled out Y6 D138 05:11) and a station in low orbit of Kerbin (rolled out Y6 D176 01:45) |
 | Outcome | Success: docked with Minmus Station 3 at the first try at Y6 D154 05:39; the contract for the expansion paid +K$256,726.44; the station now has 39 parts, and by Jack G's word 14 seats and a cupola |
-| Flown in | [Mission 130b: Minmus Expansion 1 v3, the module without the dish, lifts off for Minmus Station 3](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/) |
+| Flown in | [Mission 130b: Minmus Expansion 1 v3 docks with Minmus Station 3 and completes the expansion contract](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/) and [Mission 137: a second module docks with Kerbin Station 1 and completes its enlargement contract](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1-enlarged/) |
 | Craft file | [Minmus-Expansion-1-v3.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Expansion-1-v3.craft), the version that docked |
 
 <figure>
@@ -58,6 +58,10 @@ Jack G rolled the module out at Y6 D138 05:11 for K$58,453.02, and the six launc
 | **Net of the flight** | **+K$199,473.42** | |
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 130b](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/).
+
+### Second flight, Mission 137
+
+The same design flew again in [Mission 137](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1-enlarged/), this time to a station in low orbit of Kerbin. Jack G rolled it out at Y6 D176 01:45 for K$58,453.02, with 57 parts and six launch clamps (+K$1,200.00 at lift-off). By the server's file it reached an orbit of Kerbin of 104.0 by 101.2 km and docked with [Kerbin Station 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/kerbin-station-1/) at the first try at Y6 D177 00:50 (Jack G's account); the contract to enlarge the station paid +K$88,021.50 and +1.05 reputation, for a net of +K$30,768.48. The craft file on this page is the design of both flights.
 
 ## Fate
 

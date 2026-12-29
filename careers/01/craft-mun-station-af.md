@@ -18,7 +18,7 @@ permalink: /careers/01/crafts/mun-station-af/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
 | Launch history | 1 live flight (rolled out Y6 D162 00:21) |
-| Outcome | Under way: in orbit of the Mun at 60.2 by 59.7 km, inclination 0.3, by the server's file; the contract is not complete |
+| Outcome | Success: in orbit of the Mun at 60.2 by 59.7 km, inclination 0.3, by the server's file, and joined by its second half at Y6 D176 01:38; the station contract is complete |
 | Flown in | [Mission 134: Mun Station Af, the first half of a station for the Mun, reaches orbit of the Mun](/ksp-ai-bridge-on-lmp/careers/01/mun-station-af/) |
 | Craft file | [Mun-Station-Af-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Station-Af-v1.craft) |
 
@@ -66,7 +66,7 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
-The station half is in orbit of the Mun at 60.2 by 59.7 km at an inclination of 0.3 by the server's file, waiting for its second half. It is not recovered.
+The station half was in orbit of the Mun at 60.2 by 59.7 km at an inclination of 0.3 by the server's file until its second half, [Mun Station B3f](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-b3f/), docked with it at Y6 D176 01:38 in [Mission 135](/ksp-ai-bridge-on-lmp/careers/01/mun-station-b3f/). The two are [Mun Station 3](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-3/). The craft file on this page is the first half as launched. It is not recovered.
 
 ## Versions
 

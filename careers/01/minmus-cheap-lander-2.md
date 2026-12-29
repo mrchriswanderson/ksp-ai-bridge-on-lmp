@@ -15,7 +15,7 @@ permalink: /careers/01/minmus-cheap-lander-2/
 - **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m132-launch/), [the space-science reading](/ksp-ai-bridge-on-lmp/news/press-m132-space-science/) and [the landing](/ksp-ai-bridge-on-lmp/news/press-m132-landing/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 132 is the program's own number for this flight. The flight was made together with [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/) and then together with [Mission 134](/ksp-ai-bridge-on-lmp/careers/01/mun-station-af/), never with both at once, because Mission 133 was finished before Mission 134 rolled out: while one was climbing, the other held its clock still until the climber was safely in orbit. The mission's warps are not totalled here: the split comes with the next values. After the tick of Y6 D173 02:06 two more warps, 5,204.2 s to the de-orbit burn and 1,124.1 s to the arrival, were made. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is finished: this page records the launch, the flight to Minmus, the orbit, the two readings, the landing and the payments.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 132 is the program's own number for this flight. The flight was made together with [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/) and then together with [Mission 134](/ksp-ai-bridge-on-lmp/careers/01/mun-station-af/), never with both at once, because Mission 133 was finished before Mission 134 rolled out: while one was climbing, the other held its clock still until the climber was safely in orbit. The mission had 8 warps, 366,869.9 s in all, all Margaret H's. After the tick of Y6 D173 02:06 two more warps, 5,204.2 s to the de-orbit burn and 1,124.1 s to the arrival, were made. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is finished: this page records the launch, the flight to Minmus, the orbit, the two readings, the landing and the payments.
 
 ## Mission objective
 
@@ -73,8 +73,8 @@ By the server: the joins, the roll-out, the payments, the warps, the orbits and 
 ## Mission results
 
 - **Result: success.** The lander is on the Great Flats of Minmus and both contracts are paid. Nobody was aboard.
-- **Program totals, from the server, at 14:20 UTC:** funds K$21,933,239.54, science 703.36, reputation 841.28; 12 contracts active, 3 offered. The clock at that reading was not given. Against the tick of Y6 D173 02:06 (K$21,869,989.54, science 680.36, reputation 840.83) funds rose K$63,250.00, science 23 and reputation 0.45, which is the surface contract, with its 20 science for the reading. The totals also carry the other flights of the hour.
-- **Warps:** the split comes with the next values; this page gives no total.
+- **Program totals, from the server, at Y6 D173 02:15:** funds K$21,933,239.54, science 703.36, reputation 841.28; 12 contracts active, 3 offered. Against the tick of Y6 D173 02:06 (K$21,869,989.54, science 680.36, reputation 840.83) funds rose K$63,250.00, science 23 and reputation 0.45, which is the surface contract, with its 20 science for the reading. The totals also carry the other flights of the hour.
+- **Warps, by the server:** 8 in the mission, 366,869.9 s in all, all Margaret H's.
 - **No hire, no research, no building** in the visits.
 
 ### Program funds, from the server's record

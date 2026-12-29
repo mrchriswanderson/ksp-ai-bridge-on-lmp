@@ -64,7 +64,7 @@ By the server: the join, the roll-out, the payments and the orbit. By Jack G's a
 
 - **Result: success.** The station is in orbit of Kerbin and the contract is complete. Nobody was aboard.
 - **Program totals, from the server:** at the tick of Y6 D173 02:06 (UT 49,730,770): funds K$21,869,989.54, science 680.36, reputation 840.83; 13 contracts active, 2 offered. The totals also carry the other flights of the hour; this mission's own part is in the table below.
-- **Warps:** the hour's 12 warps, 392,547.1 s in all, belong to Missions 132, 133 and 134; the split comes at each mission's end.
+- **Warps:** none in this flight.
 - **No hire, no research, no building** in the visit.
 
 ### Program funds, from the server's record

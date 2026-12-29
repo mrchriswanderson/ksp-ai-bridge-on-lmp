@@ -67,7 +67,7 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
-The station is in orbit of Kerbin at 102.0 by 99.2 km at an inclination of 0.4 by the server's file. It is not recovered.
+The station was in orbit of Kerbin at 102.0 by 99.2 km at an inclination of 0.4 by the server's file. It was enlarged at Y6 D177 00:50 by the docked module of [Mission 137](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1-enlarged/): it now has 35 parts by the server's file, in orbit at 101.8 by 99.4 km, and 12 seats by the contract's figure. The craft file on this page is the station as launched. It is not recovered.
 
 ## Versions
 
