@@ -49,11 +49,29 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 29 December at 04:32:59 UTC (20:32:59 on 28 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 29 December at 05:37:44 UTC (21:37:44 on 28 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y5 D313 02:38 | 29 Dec 04:32:59 UTC<br>28 Dec 20:32:59 PST | 43,555,087 | the time this table was refreshed |
+| Y5 D402 00:43 | 29 Dec 05:37:44 UTC<br>28 Dec 21:37:44 PST | 45,470,634 | the time this table was refreshed |
+| Y5 D402 00:33 | 29 Dec 05:27:10 UTC<br>28 Dec 21:27:10 PST | 45,470,000 | warp +14,011 s (0.6 Kerbin days) |
+| Y5 D401 02:36 | 29 Dec 05:24:14 UTC<br>28 Dec 21:24:14 PST | 45,455,784 | warp +24,233 s (1.1 Kerbin days) |
+| Y5 D400 01:50 | 29 Dec 05:22:55 UTC<br>28 Dec 21:22:55 PST | 45,431,447 | warp +6,017 s (0.3 Kerbin days) |
+| Y5 D400 00:09 | 29 Dec 05:21:57 UTC<br>28 Dec 21:21:57 PST | 45,425,347 | warp +20,615 s (1.0 Kerbin days) |
+| Y5 D399 00:18 | 29 Dec 05:16:29 UTC<br>28 Dec 21:16:29 PST | 45,404,290 | warp +3,680 s (0.2 Kerbin days) |
+| Y5 D398 05:13 | 29 Dec 05:14:39 UTC<br>28 Dec 21:14:39 PST | 45,400,408 | warp +20,036 s (0.9 Kerbin days) |
+| Y5 D397 05:39 | 29 Dec 05:14:15 UTC<br>28 Dec 21:14:15 PST | 45,380,349 | warp +39,598 s (1.8 Kerbin days) |
+| Y5 D396 00:35 | 29 Dec 05:10:04 UTC<br>28 Dec 21:10:04 PST | 45,340,500 | warp +16,014 s (0.7 Kerbin days) |
+| Y5 D395 01:46 | 29 Dec 05:06:53 UTC<br>28 Dec 21:06:53 PST | 45,323,192 | warp +7,331 s (0.3 Kerbin days) |
+| Y5 D394 05:41 | 29 Dec 05:04:39 UTC<br>28 Dec 21:04:39 PST | 45,315,702 | warp +35,498 s (1.6 Kerbin days) |
+| Y5 D393 01:46 | 29 Dec 05:01:15 UTC<br>28 Dec 21:01:15 PST | 45,280,000 | warp +219,876 s (10.2 Kerbin days) |
+| Y5 D383 00:40 | 29 Dec 05:00:00 UTC<br>28 Dec 21:00:00 PST | 45,060,048 | hour mark |
+| Y5 D383 00:39 | 29 Dec 04:59:11 UTC<br>28 Dec 20:59:11 PST | 45,059,999 | warp +219,873 s (10.2 Kerbin days) |
+| Y5 D372 05:33 | 29 Dec 04:57:05 UTC<br>28 Dec 20:57:05 PST | 44,840,000 | warp +377,879 s (17.5 Kerbin days) |
+| Y5 D355 02:19 | 29 Dec 04:49:43 UTC<br>28 Dec 20:49:43 PST | 44,461,184 | warp +73,439 s (3.4 Kerbin days) |
+| Y5 D351 05:53 | 29 Dec 04:47:44 UTC<br>28 Dec 20:47:44 PST | 44,387,626 | warp +86,940 s (4.0 Kerbin days) |
+| Y5 D347 05:33 | 29 Dec 04:36:18 UTC<br>28 Dec 20:36:18 PST | 44,300,000 | warp +372,356 s (17.2 Kerbin days) |
+| Y5 D330 04:05 | 29 Dec 04:33:54 UTC<br>28 Dec 20:33:54 PST | 43,927,500 | warp +372,358 s (17.2 Kerbin days) |
 | Y5 D313 02:36 | 29 Dec 04:31:32 UTC<br>28 Dec 20:31:32 PST | 43,555,000 | warp +372,310 s (17.2 Kerbin days) |
 | Y5 D296 01:06 | 29 Dec 04:27:15 UTC<br>28 Dec 20:27:15 PST | 43,182,379 | warp +48,297 s (2.2 Kerbin days) |
 | Y5 D293 05:41 | 29 Dec 04:27:04 UTC<br>28 Dec 20:27:04 PST | 43,134,072 | warp +388,600 s (18.0 Kerbin days) |

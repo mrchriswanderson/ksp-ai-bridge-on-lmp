@@ -6,17 +6,17 @@ permalink: /careers/01/gilly-probe-1/
 
 # Mission 124: Gilly Probe 1 is launched for Eve
 
-- **Flown:** Mission 124 is under way and nothing is paid. An uncrewed probe, [Gilly Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/gilly-probe-1/), was rolled out at Y5 D206 04:20 for -K$16,452.00, lifted off from four launch clamps at the same minute, reached a low orbit of Kerbin at 107.3 by 101.4 km, left Kerbin for [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at Y5 D208 02:50 and was corrected onto its course at about Y5 D212 05:24. By the server it now circles the Sun at 13,339,579 by 9,561,875 km. Its contract, a satellite at [Gilly](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), the moon of Eve, is active and unpaid. No kerbal is aboard
+- **Flown:** success: an uncrewed probe, [Gilly Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/gilly-probe-1/), was rolled out at Y5 D206 04:20 for -K$16,452.00, lifted off from four launch clamps at the same minute, reached a low orbit of Kerbin at 107.3 by 101.4 km, left Kerbin for [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at Y5 D208 02:50, was corrected onto its course at about Y5 D212 05:24, braked into orbit of Eve at Y5 D394 05:42, flew by [Gilly](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds), the moon of Eve, at Y5 D398 05:13 and entered orbit of it at Y5 D398 05:16. Trimmed into the orbit its contract asked for, it completed the satellite contract at Y5 D401 02:37: +K$442,879.44, +15 science and +1.09 reputation. By the server's file the orbit is 38.1 by 45.9 km above Gilly at an inclination of 172.3 degrees. No kerbal is aboard
 - **Craft flown:** [Gilly Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/gilly-probe-1/), version v1, 27 parts, 29.48 metric tons (the Flight Director's figures from the build tool; all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; joined at Y5 D186 02:44, rolled out Y5 D206 04:20, left the server at Y5 D206 04:34, joined again at Y5 D206 04:37, left at about Y5 D212 05:46
 - **Before this:** [Missions 122 and 122b](/ksp-ai-bridge-on-lmp/careers/01/mun-hopper-hop-southwest-crater/), the last flights before this one
 - **Flown in the same window:** [Mission 123: Eve Station 2C](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/)
-- **News story:** [A Small Probe Leaves for Gilly](/ksp-ai-bridge-on-lmp/news/a-small-probe-leaves-for-gilly/)
-- **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m124-launch/) and [the departure](/ksp-ai-bridge-on-lmp/news/press-m124-departure/)
+- **News stories:** [A Small Probe Leaves for Gilly](/ksp-ai-bridge-on-lmp/news/a-small-probe-leaves-for-gilly/) and [Gilly Probe 1 Reaches Orbit of Gilly](/ksp-ai-bridge-on-lmp/news/gilly-probe-1-reaches-orbit-of-gilly/)
+- **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m124-launch/), [the departure](/ksp-ai-bridge-on-lmp/news/press-m124-departure/), [the orbit of Eve](/ksp-ai-bridge-on-lmp/news/press-m124-eve-orbit/) and [Gilly](/ksp-ai-bridge-on-lmp/news/press-m124-gilly/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 123 and 124 are the program's own numbers for the two craft. Both flew in one visit by Margaret H, with 9 warps and 570,079.2 s warped in all, about 26.4 Kerbin days. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). Eve is about 175 Kerbin days away, so this page records the launch and the departure only.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 123 and 124 are the program's own numbers for the two craft. Both flew in one visit by Margaret H, with 9 warps and 570,079.2 s warped in all, about 26.4 Kerbin days. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The cruise to Eve took about 186 Kerbin days, from Y5 D208 to Y5 D394, and the visit to Eve and Gilly took four burns in all (the capture at Eve, the burn toward Gilly, the capture at Gilly and the trims), by Margaret H's account. While both craft cruised and nothing was flown, the clock was moved forward in steps; see [Mission 123](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/) and [Mission 126](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d/).
 
 ## Mission objective
 
@@ -30,7 +30,7 @@ Complete a contract for a satellite in a synchronous orbit of Gilly. By the Flig
 | Longitude of the ascending node | 10.517 degrees | 18 degrees |
 | Argument of periapsis | 273.778 degrees | 18 degrees |
 
-An inclination of 172.9 degrees is a retrograde orbit, so the probe must arrive at Eve in a plane that suits it. The server shows the contract active and unpaid.
+An inclination of 172.9 degrees is a retrograde orbit, so the probe must arrive at Eve in a plane that suits it. The contract completed at Y5 D401 02:37 (see The arrival).
 
 ## The vehicle, and why it was chosen
 
@@ -83,6 +83,21 @@ Margaret H planned the probe's departure at the server's own clock before anythi
 
 The probe's warp to the Sun's sphere stopped at the predicted time, with the escape moved by 400 s, and a second warp entered the sphere at UT 41,382,779. In the simulator the correction had put the probe into a prograde plane at Eve. On the server the departure plane differed from the rehearsal by 0.3 degrees, and that removed the plane the rehearsal had used: the planner offered only a retrograde plane at Eve for 44.2 m/s. Margaret H asked for another prograde plane within 25 degrees and got one at 25.0 degrees, 40.1 m/s, flown at UT 41,383,445 about Y5 D212 05:24, with the burn given as planned. The probe then read a closest pass of Eve of 287.8 km, an inclination of 25.05 degrees and 2,604 m/s left. All are the Flight Director's figures. The legs at Gilly are planned again at Eve, because the arrival plane differs from the rehearsal's (25 degrees against 13.7).
 
+## The arrival
+
+**Eve.** The probe braked into orbit of Eve at Y5 D394 05:42 with a burn of 163 m/s (Margaret H's figure); the server's file gives an orbit of 204 by 30,811 km at an inclination of 26.3 degrees. The prediction had been a pass 287.8 km above Eve; the file's low point is 204 km. The server's record has four warps at Eve before the next reading, 42,865.8 s in all. At Y5 D395 02:07 a burn of 167 m/s (Margaret H's figure) sent the probe toward Gilly.
+
+**Gilly.** At Y5 D398 05:13 the probe entered Gilly's sphere of influence and flew by the moon, the career's first flyby of Gilly: +K$50,000, +2 science and +0.30 reputation, an award for progress. At Y5 D398 05:16 a burn of 759 m/s (Margaret H's figure) put it in orbit of Gilly, the career's first: +K$48,000, +2 science and +0.29 reputation, also an award for progress. The server's file gave 16.8 by 46.6 km above Gilly at an inclination of 161.8 degrees. Read against the contract's table above, the high point was within its tolerance and the low point and the inclination were not.
+
+**The trims.** Trim burns of 6.6 m/s in all (Margaret H's figure) brought the orbit to 38.1 by 45.9 km above Gilly at an inclination of 172.3 degrees by the server's file. At Y5 D401 02:37 the satellite contract completed: +K$442,879.44, +15 science and +1.09 reputation. The burns differ from the rehearsal's table above, as the page said they would: the legs at Gilly were planned again at Eve. Margaret H left the server at Y5 D402 00:34.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-124-gilly-orbit.png" alt="Gilly Probe 1 small at the centre, Gilly's lit face at the left and the Milky Way behind">
+  <figcaption>Gilly Probe 1 in orbit of Gilly: the probe small at the centre, Gilly's lit face at the left, the Milky Way behind.</figcaption>
+</figure>
+
+No picture of the burns themselves exists.
+
 ## Flight log, in order
 
 | What | Detail | When (Kerbin) |
@@ -96,14 +111,21 @@ The probe's warp to the Sun's sphere stopped at the predicted time, with the esc
 | Departure burn | 1,031.8 m/s planned, 1,031.2 given (the Flight Director's figures) | Y5 D208 02:50 |
 | Correction | 40.1 m/s, to a pass 287.8 km above Eve | about Y5 D212 05:24 |
 | Margaret H leaves | | about Y5 D212 05:46 |
+| The probe brakes into orbit of Eve | 163 m/s (Margaret H's figure); 204 by 30,811 km at inclination 26.3 (the server's file) | Y5 D394 05:42 |
+| Burn toward Gilly | 167 m/s (Margaret H's figure) | Y5 D395 02:07 |
+| Flyby of Gilly | +K$50,000, +2 science, +0.30 reputation | Y5 D398 05:13 |
+| In orbit of Gilly | 759 m/s (Margaret H's figure); 16.8 by 46.6 km at inclination 161.8; +K$48,000, +2 science, +0.29 reputation | Y5 D398 05:16 |
+| The contract completes | After trims of 6.6 m/s in all; 38.1 by 45.9 km at inclination 172.3; +K$442,879.44, +15 science, +1.09 reputation | Y5 D401 02:37 |
+| Margaret H leaves | | Y5 D402 00:34 |
 
 ## Mission results
 
-- **Where the probe is now:** by the server, in orbit of the Sun at 13,339,579 by 9,561,875 km, on its way to Eve, uncrewed, not recovered.
-- **Arrival, the Flight Director's prediction:** its closest pass of Eve about Y5 D394 05:04, 287.8 km above Eve. It is a prediction and not a result.
-- **Contract:** the Gilly satellite contract is active, and nothing is paid.
+- **Where the probe is now:** by the server's file, in orbit of Gilly at 38.1 by 45.9 km above it, inclination 172.3 degrees, uncrewed, not recovered.
+- **Arrival:** in orbit of Eve at Y5 D394 05:42, and in orbit of Gilly at Y5 D398 05:16.
+- **Contract:** the Gilly satellite contract completed at Y5 D401 02:37: +K$442,879.44, +15 science, +1.09 reputation.
 - **Warps, by the server:** 9 in the visit, 570,079.2 s in all, all Margaret H's.
 - **Program totals at Y5 D219 04:11, from the server:** funds K$17,915,759, science 522.86, reputation 828.45; science and reputation have not changed since Y5 D186 about 02:46. Fourteen contracts are active and one is offered.
+- **Program totals at Y5 D402 00:36, from the server:** funds K$19,674,174.38, science 613.86, reputation 834.15; thirteen contracts are active and two are offered.
 
 ### Program funds, from the server's record
 
@@ -117,11 +139,22 @@ A minus is funds spent and a plus is funds earned.
 
 The station of [Mission 123](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/) cost -K$344,893.41 net, so the two roll-outs less their clamps came to -K$360,545.41. With the three contract advances of the visit, +K$160,300.00, the change since the earlier reading of K$18,116,004.43 is -K$200,245.41.
 
-Science from the mission: none. Reputation: none.
+The arrival adds three lines:
+
+| What | Funds | When (Kerbin) |
+| --- | --- | --- |
+| The flyby of Gilly | +K$50,000.00 | Y5 D398 05:13 |
+| The first orbit of Gilly | +K$48,000.00 | Y5 D398 05:16 |
+| The satellite contract completes | +K$442,879.44 | Y5 D401 02:37 |
+| **Net of Mission 124** (the advance apart) | **+K$525,227.44** | |
+
+The net is the sum of the roll-out, the clamps and the three lines, worked out from the server's lines.
+
+Science from the mission: +19 (2, 2 and 15). Reputation: +1.68 (0.30, 0.29 and 1.09), worked out from the lines.
 
 ## What we learned
 
-- **A rehearsal's arrival plane is not a given.** A difference of 0.3 degrees in the departure plane removed the plane the rehearsal used. The cheap fix was to ask for another inclination: 25 degrees at 40.1 m/s, cheaper than the 74.8 m/s of the rehearsal. The legs at Gilly are planned again at Eve.
+- **A rehearsal's arrival plane is not a given.** A difference of 0.3 degrees in the departure plane removed the plane the rehearsal used. The cheap fix was to ask for another inclination: 25 degrees at 40.1 m/s, cheaper than the 74.8 m/s of the rehearsal. The legs at Gilly were planned again at Eve and flew.
 - **Plan the plane where the speed is low.** At Gilly a 19-degree turn costs 4.3 m/s; at Eve's periapsis it would cost hundreds.
 - **Save charge before the first warp.** The probe has 110 units of charge and two fixed panels; with the core set to hibernate during a warp before the first warp, a 195-day cruise held 110 of 110 in the simulator, and on the server the probe held full charge. Without it the warp stopped at about 5 percent of the charge.
 - **A correction's estimate is not its cost.** The planner's second node read 96.2 m/s in the simulator; after the first burn the real values were 161.8, 291.4 and 207.5 m/s depending on when the burn was made. Read the correction after the burn.
@@ -139,4 +172,4 @@ Nothing was lost. The build tool reads the Terrier stage alone as aerodynamicall
 
 ## What comes next
 
-By the Flight Director's prediction the probe passes Eve at about Y5 D394 05:04, 287.8 km above it. By the plan from the rehearsal it then captures at Eve with a burn of about 198 m/s, transfers to Gilly, corrects, captures there, and turns and trims the orbit to the contract's numbers, each leg planned again at Eve. The station of [Mission 123](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/) follows it, about 5 Kerbin days later.
+The probe stays in orbit of Gilly, uncrewed. The station of [Mission 123](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/) reached orbit of Eve about 5 Kerbin days after it and completed its contract, so the visit to Eve is over.

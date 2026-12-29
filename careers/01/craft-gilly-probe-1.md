@@ -4,7 +4,7 @@ title: "Gilly Probe 1"
 permalink: /careers/01/crafts/gilly-probe-1/
 ---
 
-**Gilly Probe 1** is a 27-part uncrewed probe of 29.48 metric tons, built for a contract to put a satellite in orbit of Gilly, the small moon of [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds). Directed in a live flight by Flight Director Margaret H, it was rolled out at Y5 D206 04:20 for K$16,452.00, held by four launch clamps, lifted off at the same minute, reached a low orbit of Kerbin at 107.3 by 101.4 km, left Kerbin for Eve at Y5 D208 02:50 and is now in orbit of the Sun on its way. Nobody is aboard. Nothing is paid yet.
+**Gilly Probe 1** is a 27-part uncrewed probe of 29.48 metric tons, built for a contract to put a satellite in orbit of Gilly, the small moon of [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds). Directed in a live flight by Flight Director Margaret H, it was rolled out at Y5 D206 04:20 for K$16,452.00, held by four launch clamps, lifted off at the same minute, reached a low orbit of Kerbin at 107.3 by 101.4 km, left Kerbin for Eve at Y5 D208 02:50, braked into orbit of Eve at Y5 D394 05:42 and into orbit of Gilly at Y5 D398 05:16, and completed its contract at Y5 D401 02:37. Nobody is aboard.
 
 | Gilly Probe 1 | |
 | --- | --- |
@@ -18,7 +18,7 @@ permalink: /careers/01/crafts/gilly-probe-1/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
 | Launch history | 1 live flight (rolled out Y5 D206 04:20); the climb three times and the whole route once in the simulator |
-| Outcome | Under way: in orbit of the Sun at 13,339,579 by 9,561,875 km, by the server's vessel list; its closest pass of Eve is predicted at about Y5 D394 05:04, 287.8 km above Eve (the Flight Director's prediction); contract active and unpaid |
+| Outcome | Success: in orbit of Gilly at 38.1 by 45.9 km above it, inclination 172.3 degrees, by the server's file; the satellite contract completed at Y5 D401 02:37: +K$442,879.44, +15 science, +1.09 reputation |
 | Flown in | [Mission 124: Gilly Probe 1 is launched for Eve](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/) |
 | Craft file | [Gilly-Probe-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Gilly-Probe-1-v1.craft) |
 
@@ -73,18 +73,29 @@ Margaret H rolled the probe out at Y5 D206 04:20 for K$16,452.00, and the launch
 | Rolling the probe out to the pad | -K$16,452.00 | Y5 D206 04:20 |
 | Four launch clamps paid back at lift-off | +K$800.00 | Y5 D206 04:20 |
 | **Net so far** | **-K$15,652.00** | |
+| The flyby of Gilly, an award for progress | +K$50,000.00 | Y5 D398 05:13 |
+| The orbit of Gilly, an award for progress | +K$48,000.00 | Y5 D398 05:16 |
+| The satellite contract completes | +K$442,879.44 | Y5 D401 02:37 |
+| **Net with the three payments** (the advance apart; worked out from the server's lines) | **+K$525,227.44** | |
+
+At Eve the probe braked with a burn of 163 m/s (Margaret H's figure) into 204 by 30,811 km at inclination 26.3 by the server's file, burned 167 m/s toward Gilly at Y5 D395 02:07 and 759 m/s into orbit of Gilly at Y5 D398 05:16 (Margaret H's figures), where the server's file first gave 16.8 by 46.6 km at inclination 161.8. Trims of 6.6 m/s in all (Margaret H's figure) brought it to the contract's orbit. The flyby of Gilly and the orbit of Gilly were the career's first.
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 124](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/).
 
 ## Fate
 
-In orbit of the Sun, 13,339,579 by 9,561,875 km by the server's vessel list, on its way to Eve, uncrewed and not recovered. By the Flight Director's file 2,604 m/s of delta-v is left. The closest pass of Eve is predicted at about Y5 D394 05:04. The antenna is folded and must be unfolded for any later call home.
+In orbit of Gilly, 38.1 by 45.9 km above it at inclination 172.3 degrees by the server's file, uncrewed and not recovered. Its contract is complete. The antenna was folded before the cruise and must be unfolded for any later call home.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-124-gilly-orbit.png" alt="Gilly Probe 1 small at the centre, Gilly's lit face at the left and the Milky Way behind">
+  <figcaption>Gilly Probe 1 in orbit of Gilly: the probe small at the centre, Gilly's lit face at the left, the Milky Way behind.</figcaption>
+</figure>
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y5 D206 | First version: 27 parts, four launch clamps | 1 live, under way to Eve; the whole route in the simulator |
+| v1 | Y5 D206 | First version: 27 parts, four launch clamps | 1 live, in orbit of Gilly, contract complete; the whole route in the simulator |
 
 ## See also
 

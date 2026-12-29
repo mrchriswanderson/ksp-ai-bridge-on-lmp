@@ -6,21 +6,21 @@ permalink: /careers/01/eve-station-2c/
 
 # Mission 123: Eve Station 2C is launched for Eve
 
-- **Flown:** Mission 123 is under way and nothing is paid. An uncrewed station, [Eve Station 2C](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-station-2c/), was rolled out at Y5 D206 04:25 for -K$348,493.41, lifted off from eighteen launch clamps at Y5 D206 04:27, reached a low orbit of Kerbin at 92.1 by 89.4 km, left Kerbin for [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at Y5 D208 03:11 and was trimmed onto its course at about Y5 D212 05:24. By the server it now circles the Sun at 13,337,439 by 9,513,424 km. The contract for an Eve station is active and unpaid. No kerbal is aboard
+- **Flown:** success: an uncrewed station, [Eve Station 2C](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-station-2c/), was rolled out at Y5 D206 04:25 for -K$348,493.41, lifted off from eighteen launch clamps at Y5 D206 04:27, reached a low orbit of Kerbin at 92.1 by 89.4 km, left Kerbin for [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) at Y5 D208 03:11, was trimmed onto its course at about Y5 D212 05:24 and braked into orbit of Eve at Y5 D399 00:22. By the server's file the orbit is 291 by 20,003 km at an inclination of 126.4 degrees. The contract for an Eve station completed the same minute: +K$1,115,834.37 and +2.07 reputation. No kerbal is aboard
 - **Craft flown:** [Eve Station 2C](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-station-2c/), version v1, 103 parts on the pad, about 1,316 metric tons by the Flight Director's figure (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; joined at Y5 D186 02:44, rolled out Y5 D206 04:25, left the server at Y5 D206 04:34, joined again at Y5 D206 04:37, left at about Y5 D212 05:46. The station was designed by Junior Flight Director [Don E](/ksp-ai-bridge-on-lmp/about/names/)
 - **Before this:** [Mission 93: Eve Station 1 leaves for Eve](/ksp-ai-bridge-on-lmp/careers/01/eve-station-1-flight/), the earlier station sent to Eve, and [Missions 122 and 122b](/ksp-ai-bridge-on-lmp/careers/01/mun-hopper-hop-southwest-crater/), the last flights before this one
 - **Flown in the same window:** [Mission 124: Gilly Probe 1](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/)
-- **News story:** [Eighteen Clamps Hold a Station for Eve](/ksp-ai-bridge-on-lmp/news/eighteen-clamps-hold-a-station-for-eve/)
-- **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m123-launch/) and [the departure](/ksp-ai-bridge-on-lmp/news/press-m123-departure/)
+- **News stories:** [Eighteen Clamps Hold a Station for Eve](/ksp-ai-bridge-on-lmp/news/eighteen-clamps-hold-a-station-for-eve/) and [Eve Station 2C Is in Orbit of Eve](/ksp-ai-bridge-on-lmp/news/eve-station-2c-is-in-orbit-of-eve/)
+- **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m123-launch/), [the departure](/ksp-ai-bridge-on-lmp/news/press-m123-departure/) and [the arrival at Eve](/ksp-ai-bridge-on-lmp/news/press-m123-eve-orbit/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 123 and 124 are the program's own numbers for the two craft. Both flew in one visit by Margaret H, with 9 warps and 570,079.2 s warped in all, about 26.4 Kerbin days. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). Eve is about 175 to 180 Kerbin days away, so this page records the launch and the departure only.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 123 and 124 are the program's own numbers for the two craft. Both flew in one visit by Margaret H, with 9 warps and 570,079.2 s warped in all, about 26.4 Kerbin days. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The cruise to Eve took about 191 Kerbin days, from Y5 D208 to Y5 D399, and this page ends with the arrival. While both craft cruised and nothing was flown, the clock was moved forward in steps; the cruise had 14 warps of 2,585,965.1 s in all before [Mission 126](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d/) and 3 warps of 817,628.8 s after it.
 
 ## Mission objective
 
-Complete a contract for a new orbital station around Eve, accepted by Margaret H at Y4 D160 03:28 with an advance of K$374,088.01. By the Flight Director's file the contract asks for a station launched whole, with an antenna, a docking port and a way to make power; room for at least six kerbals; 6,000 units of liquid fuel and 2,000 units of xenon aboard; ten steady seconds; and an orbit of Eve. It needs no kerbal aboard. The server shows the contract active and unpaid.
+Complete a contract for a new orbital station around Eve, accepted by Margaret H at Y4 D160 03:28 with an advance of K$374,088.01. By the Flight Director's file the contract asks for a station launched whole, with an antenna, a docking port and a way to make power; room for at least six kerbals; 6,000 units of liquid fuel and 2,000 units of xenon aboard; ten steady seconds; and an orbit of Eve. It needs no kerbal aboard. The contract completed at Y5 D399 00:22 (see The arrival).
 
 ## The vehicle, and why it was chosen
 
@@ -74,6 +74,14 @@ A picture taken after the burn shows the station as a dark shape against the sta
 
 The station was already in the Sun's sphere of influence, so Margaret H planned the correction there. Of the options, a burn of 78.6 m/s at once, later ones of 56.9 m/s and 31.4 m/s costing days of waiting, the first was taken. It was flown at UT 41,384,089, about Y5 D212 05:24, with the burn given as planned. The preview then read a pass 671 km above Eve, not the 300 km that was wanted, so a trim of 0.37 m/s followed, and the encounter read 300.0 km. All are the Flight Director's figures. Margaret H left at about Y5 D212 05:46.
 
+## The arrival
+
+By the server the station was in orbit of the Sun until it entered Eve's sphere of influence, which Margaret H read at UT 45,340,508, Y5 D396 00:35. At Y5 D399 00:22 the station braked into orbit of Eve at its low point with a burn of 234 m/s (Margaret H's figure). The rehearsal's plan had been a pass 300 km above Eve and a capture burn of about 264 m/s. The server's file gives an orbit of 291 by 20,003 km at an inclination of 126.4 degrees, so the station circles Eve against the planet's spin.
+
+The contract for a new orbital station around Eve completed the same minute and paid +K$1,115,834.37 and +2.07 reputation, with no science. Together with the advance of K$374,088.01, paid at Y4 D160 03:28, the contract paid K$1,489,922.38 (the sum of the two server lines).
+
+A picture of the station in orbit of Eve is under Pictures. No picture of the burn itself exists.
+
 ## Flight log, in order
 
 | What | Detail | When (Kerbin) |
@@ -89,14 +97,18 @@ The station was already in the Sun's sphere of influence, so Margaret H planned 
 | Departure burn | 1,042.7 m/s planned, 1,046.9 given (the Flight Director's figures) | Y5 D208 03:11 |
 | Correction | 78.6 m/s, then a trim of 0.37 m/s | about Y5 D212 05:24 |
 | Margaret H leaves | | about Y5 D212 05:46 |
+| The station enters Eve's sphere of influence | Read by Margaret H at UT 45,340,508 | Y5 D396 00:35 |
+| The station brakes into orbit of Eve | 234 m/s at its low point (Margaret H's figure); 291 by 20,003 km at inclination 126.4 (the server's file) | Y5 D399 00:22 |
+| The station contract completes | +K$1,115,834.37, +2.07 reputation | Y5 D399 00:22 |
 
 ## Mission results
 
-- **Where the station is now:** by the server, in orbit of the Sun at 13,337,439 by 9,513,424 km, on its way to Eve, uncrewed, not recovered.
-- **Arrival, the Flight Director's prediction:** its closest pass of Eve about Y5 D399 00:22, 300 km above Eve. It is a prediction and not a result.
-- **Contract:** the Eve station contract is active, and nothing is paid.
+- **Where the station is now:** by the server's file, in orbit of Eve at 291 by 20,003 km, inclination 126.4 degrees, uncrewed, not recovered.
+- **Arrival:** at Y5 D399 00:22, the Flight Director's prediction was a pass 300 km above Eve and an orbit of about 300 by 20,000 km; the server's orbit is 291 by 20,003 km.
+- **Contract:** the Eve station contract completed at Y5 D399 00:22: +K$1,115,834.37 and +2.07 reputation.
 - **Warps, by the server:** 9 in the visit, 570,079.2 s in all, all Margaret H's, of which the two from the Space Center were 437,600.1 s.
 - **Program totals at Y5 D219 04:11, from the server:** funds K$17,915,759, science 522.86, reputation 828.45; science and reputation have not changed since Y5 D186 about 02:46. Fourteen contracts are active and one is offered. The totals close against the earlier K$18,116,004.43.
+- **Program totals at Y5 D402 00:36, from the server:** funds K$19,674,174.38, science 613.86, reputation 834.15; thirteen contracts are active and two are offered. The changes since Y5 D395 01:48 come from the arrivals of Missions 123 and 124 and one new advance.
 
 ### Program funds, from the server's record
 
@@ -112,7 +124,16 @@ Every change of funds the server recorded for this mission. A minus is funds spe
 | The three advances of the visit | +K$160,300.00 | Y5 D186 02:45 |
 | **Net of the visit** | **-K$200,245.41** | |
 
-Science from the mission: none. Reputation: none.
+The arrival adds one line:
+
+| What | Funds | When (Kerbin) |
+| --- | --- | --- |
+| The Eve station contract completes | +K$1,115,834.37 | Y5 D399 00:22 |
+| **Net of Mission 123 with the completion** (the advance apart) | **+K$770,940.96** | |
+
+The last net is the sum of the roll-out, the clamps and the completion, worked out from the server's lines. The advance of K$374,088.01 was paid at Y4 D160 03:28, long before the roll-out, and is apart, as in earlier missions; with it the net would be +K$1,145,028.97.
+
+Science from the mission: none. Reputation: +2.07, from the completion.
 
 ## What we learned
 
@@ -121,11 +142,12 @@ Science from the mission: none. Reputation: none.
 - **The live pad read higher than the rehearsal.** The simulator's last design read 6.5 percent; the pad read 8.0. The margin held, but the live number is the one that counts.
 - **A correction's result is sensitive.** 78.6 m/s on the first try left the pass 671 km above Eve instead of 300, and a trim of 0.37 m/s put it right. Read the encounter after every correction.
 - **Eighteen clamps in three rings (Don E's lesson).** On this weight clamps carry the load only on the outer face of each booster, and three rings of them.
+- **The rehearsal's plan held at Eve.** The prediction was a pass 300 km above Eve and an orbit of about 300 by 20,000 km; the server's orbit is 291 by 20,003 km, and the capture burn was 234 m/s (Margaret H's figure) against about 264 in the rehearsal.
 - **Save charge before the first warp.** Both probe cores were set to hibernate during a warp before the first warp began, and both craft kept full charge.
 
 ## What went wrong, and what we learned
 
-Nothing was lost. The structure check planned for 1 s after ignition came at 5.2 s because the call waited behind the climb program's first step; to read at 1 s, the check must be part of the same plan as the climb. The planner's lost second pass is described above.
+Nothing was lost in the launch or the arrival. The structure check planned for 1 s after ignition came at 5.2 s because the call waited behind the climb program's first step; to read at 1 s, the check must be part of the same plan as the climb. The planner's lost second pass is described above.
 
 ## Pictures
 
@@ -139,6 +161,11 @@ Nothing was lost. The structure check planned for 1 s after ignition came at 5.2
   <figcaption>Eve Station 2C as a dark shape against the stars after its departure burn, about Y5 D208 03:11. The picture is dim.</figcaption>
 </figure>
 
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-123-eve-orbit.png" alt="Eve Station 2C in sunlight in orbit of Eve, with a small purple globe at the right">
+  <figcaption>Eve Station 2C in sunlight, in orbit of Eve; Eve is the purple globe at the right, seen from about 13,400 km.</figcaption>
+</figure>
+
 ## What comes next
 
-By the Flight Director's plan from the rehearsal, the station reaches Eve about Y5 D399 00:22 and is captured into an orbit of about 300 by 20,000 km, with a capture burn of about 264 m/s. The nuclear engine then keeps at least 6,500 units of liquid fuel aboard, 500 above the contract's 6,000, and the contract needs ten steady seconds in orbit. Both craft keep cruising while the Space Center does other work. [Mission 124](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/) is the second craft in the same window.
+The station stays in its orbit of Eve, uncrewed, and its contract is complete. [Mission 124](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/), the second craft of the same window, is in orbit of Gilly and its contract is complete too, so the visit to Eve is over.

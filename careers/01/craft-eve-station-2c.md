@@ -4,7 +4,7 @@ title: "Eve Station 2C"
 permalink: /careers/01/crafts/eve-station-2c/
 ---
 
-**Eve Station 2C** is a 103-part uncrewed orbital station stack of about 1,316 metric tons, built for a second station contract at [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) and held on the pad by eighteen launch clamps in three rings. By the program's account it is the Eve Station 2 design with clamps added. Directed in a live flight by Flight Director Margaret H, it was rolled out at Y5 D206 04:25 for K$348,493.41, lifted off at Y5 D206 04:27, reached a low orbit of Kerbin at 92.1 by 89.4 km, left Kerbin for Eve at Y5 D208 03:11 and is now in orbit of the Sun on its way to Eve. Nobody is aboard. Nothing is paid yet.
+**Eve Station 2C** is a 103-part uncrewed orbital station stack of about 1,316 metric tons, built for a second station contract at [Eve](/ksp-ai-bridge-on-lmp/careers/01/game-terms/#worlds) and held on the pad by eighteen launch clamps in three rings. By the program's account it is the Eve Station 2 design with clamps added. Directed in a live flight by Flight Director Margaret H, it was rolled out at Y5 D206 04:25 for K$348,493.41, lifted off at Y5 D206 04:27, reached a low orbit of Kerbin at 92.1 by 89.4 km, left Kerbin for Eve at Y5 D208 03:11 and braked into orbit of Eve at Y5 D399 00:22, where its contract completed. Nobody is aboard.
 
 | Eve Station 2C | |
 | --- | --- |
@@ -18,7 +18,7 @@ permalink: /careers/01/crafts/eve-station-2c/
 | Crew | None; room for at least six, as the contract asks |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
 | Launch history | 1 live flight (rolled out Y5 D206 04:25); the climb and the departure rehearsed in the simulator |
-| Outcome | Under way: in orbit of the Sun at 13,337,439 by 9,513,424 km, by the server's vessel list; its closest pass of Eve is predicted at about Y5 D399 00:22, 300 km above Eve (the Flight Director's prediction); contract active and unpaid |
+| Outcome | Success: in orbit of Eve at 291 by 20,003 km, inclination 126.4 degrees, by the server's file, since Y5 D399 00:22; the station contract completed that minute: +K$1,115,834.37 and +2.07 reputation |
 | Flown in | [Mission 123: Eve Station 2C is launched for Eve](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/) |
 | Craft file | [Eve-Station-2C-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Station-2C-v1.craft) |
 
@@ -70,25 +70,32 @@ All figures in the table are the Flight Directors', from the simulator. By Don E
 
 ### Live flight
 
-Margaret H rolled the station out at Y5 D206 04:25 for K$348,493.41, and the launch was announced at Y5 D206 04:27; eighteen launch clamps paid back K$3,600.00 at lift-off. On the pad the joints read 8.0 percent of their breaking load at most once the stack had settled, with 10.9 percent at the moment of roll-out. After lift-off 85 parts remained. The climb reached 92.1 by 89.4 km by the server, with 11,406 m/s left against about 11,407 in the rehearsal. The departure burn at Y5 D208 03:11 was built by hand, planned at 1,042.7 m/s and given at 1,046.9, and a correction of 78.6 m/s and a trim of 0.37 m/s at about Y5 D212 05:24 set the pass of Eve to 300.0 km.
+Margaret H rolled the station out at Y5 D206 04:25 for K$348,493.41, and the launch was announced at Y5 D206 04:27; eighteen launch clamps paid back K$3,600.00 at lift-off. On the pad the joints read 8.0 percent of their breaking load at most once the stack had settled, with 10.9 percent at the moment of roll-out. After lift-off 85 parts remained. The climb reached 92.1 by 89.4 km by the server, with 11,406 m/s left against about 11,407 in the rehearsal. The departure burn at Y5 D208 03:11 was built by hand, planned at 1,042.7 m/s and given at 1,046.9, and a correction of 78.6 m/s and a trim of 0.37 m/s at about Y5 D212 05:24 set the pass of Eve to 300.0 km. At Y5 D399 00:22 the station braked into orbit of Eve at its low point with a burn of 234 m/s (Margaret H's figure), into 291 by 20,003 km at inclination 126.4 by the server's file, so it circles Eve against the planet's spin.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
 | Rolling the station out to the pad | -K$348,493.41 | Y5 D206 04:25 |
 | Eighteen launch clamps paid back at lift-off | +K$3,600.00 | Y5 D206 04:27 |
 | **Net so far** | **-K$344,893.41** | |
+| The station contract completes at Eve | +K$1,115,834.37 | Y5 D399 00:22 |
+| **Net with the completion** (the advance apart; worked out from the server's lines) | **+K$770,940.96** | |
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 123](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/).
 
 ## Fate
 
-In orbit of the Sun, 13,337,439 by 9,513,424 km by the server's vessel list, on its way to Eve, uncrewed and not recovered. By the Flight Director's file 13,321 units of liquid fuel and 5,700 units of xenon are aboard, and 10,280 m/s of delta-v is left. The closest pass of Eve is predicted at about Y5 D399 00:22.
+In orbit of Eve, 291 by 20,003 km at inclination 126.4 degrees by the server's file, uncrewed and not recovered. Its contract is complete. By the Flight Director's file before the capture 13,321 units of liquid fuel and 5,700 units of xenon were aboard.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-123-eve-orbit.png" alt="Eve Station 2C in sunlight in orbit of Eve, with a small purple globe at the right">
+  <figcaption>Eve Station 2C in sunlight, in orbit of Eve; Eve is the purple globe at the right, seen from about 13,400 km.</figcaption>
+</figure>
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y5 D206 | Eve Station 2 with eighteen launch clamps in three rings | 1 live, under way to Eve |
+| v1 | Y5 D206 | Eve Station 2 with eighteen launch clamps in three rings | 1 live, in orbit of Eve, contract complete |
 
 ## See also
 
