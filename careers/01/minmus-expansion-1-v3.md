@@ -102,4 +102,6 @@ One picture was taken for publishing and has been cleared: the rocket on the pad
 
 ## What comes next
 
+**Later.** The same design flew again in [Mission 137](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1-enlarged/), with no panel lost, and in [Mission 144](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3-mun-station-2/), where the module's two large panels were found broken as in this flight; the cause is not established, and the design will not fly again until it has been changed and tested.
+
 The mission is complete. A small lander for science on and around Minmus is on the pad next, as Mission 132.

@@ -83,6 +83,8 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 In orbit of the Mun, 92.8 by 92.8 km at inclination 0.4 by the server's vessel list, uncrewed and not recovered. By the Flight Director's file both solar arrays are extended and 455 m/s is left; the Skipper stage is still attached.
 
+**Enlarged by Mission 144.** At Y6 D233 02:00 a module, [Minmus Expansion 1 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v3/), docked with the station at the first try ([Mission 144](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3-mun-station-2/)) and the contract to enlarge it was complete. The joined craft keeps the name "Mun Station 2": by the server's file it has 39 parts and no crew, at 93.4 by 92.8 km around the Mun, with room for 14 kerbals (9 + 5). The craft file on this page stays the station as launched.
+
 ## Versions
 
 | Version | Date | Change | Flights |
