@@ -24,7 +24,7 @@ permalink: /careers/01/crafts/minmus-module-m1k/
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-143-docked.png" alt="The joined craft in sunlight against the stars and the band of the galaxy, with four long solar panels out; the craft is small in the frame">
-  <figcaption>The joined craft, Minmus Expansion 1 v2 with Minmus Module M1k docked, in sunlight against the stars and the band of the galaxy, its four long solar panels out, about Y6 D229 05:27.</figcaption>
+  <figcaption>The joined craft, Minmus Expansion 1 v2 with Minmus Module M1k docked, in sunlight against the stars and the band of the galaxy, its four long solar panels out, at Y6 D229 05:28.</figcaption>
 </figure>
 
 ## Contents
