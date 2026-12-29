@@ -19,7 +19,7 @@ permalink: /careers/01/crafts/ike-seismic-3d/
 | Launch history | 1 live flight (rolled out Y5 D347 05:36); the earlier versions and the climb in the simulator |
 | Outcome | Under way: in orbit of the Sun at about 13.32 by 21.70 million km from the Sun's centre, at an inclination of 0.2 degrees, by the server's vessel list; arrival at Duna planned for about Y6 D201 (Margaret H's plan); contracts active and unpaid |
 | Flown in | [Mission 126: Ike Seismic 3D is launched for Duna](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d/) |
-| Craft file | Not yet published |
+| Craft file | [Ike-Seismic-3D-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Ike-Seismic-3D-v1.craft) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-126-pad.png" alt="Ike Seismic 3D on the pad in its eight launch clamps">
