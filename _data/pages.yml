@@ -138,6 +138,7 @@
     - {url: /careers/01/b5d2-v5-landing-delta/, title: "Mission 125: B5D2 v5 lands a crew of three at Site Delta on the Mun", what: "Three kerbals fly to the Mun, land, plant a flag, make survey reports on foot and come home"}
     - {url: /careers/01/ike-seismic-3d/, title: "Mission 126: Ike Seismic 3D is launched for Duna", what: "An uncrewed hopper for seismic surveys on Ike is launched and leaves Kerbin for Duna"}
     - {url: /careers/01/mun-outpost-m6d/, title: "Mission 127: Mun Outpost M6D lands on the Mun and completes a new outpost contract", what: "An uncrewed outpost with more electricity is launched, flown to the Mun and landed near the first outpost"}
+    - {url: /careers/01/sentinel-probe-1b/, title: "Mission 128: Sentinel Probe 1 flies again and leaves Kerbin for the asteroid-mapping contract", what: "A second telescope probe is launched and leaves Kerbin for a solar orbit near Eve's, to map asteroids"}
     - {url: /careers/01/b5d2-v5-landing-gamma/, title: "Mission 129: B5D2 v5 lands a crew of three at Site Gamma on the Mun and completes the survey", what: "Three kerbals fly to the Mun, make the survey's last two reports and come home; the survey contract is complete"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
     - {url: /careers/01/decoupler-pad-test/, title: "The decoupler pad test", what: "Two part-test contracts completed on the launch pad with no flight"}

@@ -4,7 +4,7 @@ title: "Sentinel Probe 1"
 permalink: /careers/01/crafts/sentinel-probe-1/
 ---
 
-**Sentinel Probe 1** is a 44-part uncrewed probe stack of about 249 metric tons at roll-out, built to carry a SENTINEL infrared telescope into a circular orbit of the Sun: a Mammoth first stage and a Rhino second stage under a closed fairing, with a small probe on top that has the telescope on its core. Directed in a live flight by Flight Director Margaret H, it was held by four launch clamps, lifted off at Y4 D287 01:36, was put into a near-circular orbit of the Sun, announced at Y5 D52 00:44, and completed two telescope contracts, one at Y4 D337 00:17 and one at Y5 D105 01:36, for +K$157,860.11 net. The probe stays in orbit of the Sun.
+**Sentinel Probe 1** is a 44-part uncrewed probe stack of about 249 metric tons at roll-out, built to carry a SENTINEL infrared telescope into a circular orbit of the Sun: a Mammoth first stage and a Rhino second stage under a closed fairing, with a small probe on top that has the telescope on its core. Directed in a live flight by Flight Director Margaret H, it was held by four launch clamps, lifted off at Y4 D287 01:36, was put into a near-circular orbit of the Sun, announced at Y5 D52 00:44, and completed two telescope contracts, one at Y4 D337 00:17 and one at Y5 D105 01:36, for +K$157,860.11 net. The probe stays in orbit of the Sun. The design flew a second time in [Mission 128](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/), directed by Margaret H with no one aboard: it lifted off at Y6 D19 01:42 and left Kerbin's sphere at Y6 D21 00:38 for an orbit of the Sun of 5.66 by 13.40 million km, for the contract to map asteroids, which is not paid yet. The server names that vessel "Sentinel Probe 1B".
 
 | Sentinel Probe 1 | |
 | --- | --- |
@@ -17,9 +17,9 @@ permalink: /careers/01/crafts/sentinel-probe-1/
 | Delta-v | 10,147 m/s in a vacuum on the pad by the build tool: 3,267 m/s for the Mammoth stage, 3,536 m/s for the Rhino stage and 3,345 m/s for the probe; from a low orbit of Kerbin 6,792 m/s (the build tool's reading in the simulator) and 6,789 m/s (the Flight Director's file) |
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
-| Launch history | 1 live flight (rolled out Y4 D287 01:35), rehearsals in the simulator |
-| Outcome | Success: a circular orbit of the Sun of 11,347,612.5 by 11,347,529.2 km at inclination 0.0 by the server, 5,451 m/s left by the Flight Director's file, two contracts paid; net +K$157,860.11 |
-| Flown in | [Mission 111: Sentinel Probe 1 reaches a solar orbit and completes two telescope contracts](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1-solar-orbit/) |
+| Launch history | 2 live flights (rolled out Y4 D287 01:35 and Y6 D19 01:41), rehearsals in the simulator |
+| Outcome | Success: a circular orbit of the Sun of 11,347,612.5 by 11,347,529.2 km at inclination 0.0 by the server, 5,451 m/s left by the Flight Director's file, two contracts paid; net +K$157,860.11. The second flight, [Mission 128](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/), is under way: in orbit of the Sun at 5.66 by 13.40 million km, nothing paid |
+| Flown in | [Mission 111: Sentinel Probe 1 reaches a solar orbit and completes two telescope contracts](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1-solar-orbit/) and [Mission 128: Sentinel Probe 1 flies again and leaves Kerbin for the asteroid-mapping contract](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-111-sentinel-probe-1-in-sun-orbit.png" alt="The probe lit by the Sun, with its solar panels and the telescope">
@@ -106,15 +106,17 @@ Margaret H rolled the stack out at Y4 D287 01:35 for K$113,877.38 and launched a
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 111](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1-solar-orbit/).
 
+**Second flight, Mission 128.** Directed by Flight Director Margaret H, with no one aboard. After a warp of 183,959.9 s at the Space Center to time the launch, the craft rolled out at Y6 D19 01:41 for the same K$113,877.38, with 44 parts, four launch clamps and 248.6 t (Margaret H's figures), and lifted off at Y6 D19 01:42; the four clamps were recovered for K$800.00. By the server's file it reached an orbit of Kerbin of 85.3 by 80.6 km. The burn to leave Kerbin was 1,635 m/s at Y6 D19 02:01 (Margaret H's figure); by Margaret H's account the planned burn was raised a little so that the low point of the orbit of the Sun comes out at 5.66 million km, inside the band the new asteroid-mapping contract asks for. The probe left Kerbin's sphere at Y6 D21 00:38 and is in orbit of the Sun at 5.66 by 13.40 million km at an inclination of 2.0, named "Sentinel Probe 1B" by the server. By Margaret H's plan a burn at the low point, about Y6 D138, makes the orbit circular, and then the telescope maps the asteroids. Nothing is paid yet; the net so far is -K$113,077.38. No picture of the departure exists. See [Mission 128](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/).
+
 ## Fate
 
-The probe is in a near-circular orbit of the Sun, 11,347,612.5 by 11,347,529.2 km at inclination 0.0 by the server, and stays there with its telescope on, by the Flight Director's statement. It is not recovered.
+The probe is in a near-circular orbit of the Sun, 11,347,612.5 by 11,347,529.2 km at inclination 0.0 by the server, and stays there with its telescope on, by the Flight Director's statement. It is not recovered. The second probe, "Sentinel Probe 1B" of [Mission 128](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/), is in orbit of the Sun at 5.66 by 13.40 million km and is not recovered.
 
 ## Versions
 
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
-| v1 | Y4 D287 | First version: 44 parts, four launch clamps, a telescope probe on a Mammoth and Rhino launcher. Craft file: [Sentinel-Probe-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sentinel-Probe-1-v1.craft) | 1 live, rehearsals in the simulator |
+| v1 | Y4 D287 | First version: 44 parts, four launch clamps, a telescope probe on a Mammoth and Rhino launcher. Craft file: [Sentinel-Probe-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Sentinel-Probe-1-v1.craft) | 2 live ([Mission 111](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1-solar-orbit/) and [Mission 128](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/), the second under way), rehearsals in the simulator |
 
 Later versions will be listed here, each with its own craft file.
 
