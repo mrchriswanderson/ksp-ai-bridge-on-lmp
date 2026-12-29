@@ -12,6 +12,6 @@ The reading from the fourth place, received at Y6 D216 04:16, brought 0 science,
 
 At the tick of Y6 D216 04:55 the second survey has three of its four places done, the third survey none yet, and the hopper is in a hop. The visit's sums so far are +K$721,124.99, +91.24 science and +1.62 reputation, and there were no warps. This is [Mission 140](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-second-visit/), which is not finished. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). No picture was taken in this visit so far; the hopper on Ike is on [the page of Mission 139](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-landing/).
 
-**What comes next.** The second survey's fourth place and the third survey follow.
+**What comes next.** The second survey's fourth place was paid at Y6 D216 04:56 and the second survey is complete (see [the second survey](/ksp-ai-bridge-on-lmp/news/the-second-seismic-survey-of-ike-is-complete/)); the third survey follows.
 
 *Related:* [Mission 140: Ike Seismic 3D completes the first Ike survey and starts the second](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-second-visit/) | [Press release: the first Ike survey is complete](/ksp-ai-bridge-on-lmp/news/press-m140-survey-complete/) | [Ike Seismic 3D, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/ike-seismic-3d/)
