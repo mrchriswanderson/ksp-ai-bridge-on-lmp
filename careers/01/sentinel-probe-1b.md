@@ -6,16 +6,16 @@ permalink: /careers/01/sentinel-probe-1b/
 
 # Mission 128: Sentinel Probe 1 flies again and leaves Kerbin for the asteroid-mapping contract
 
-- **Flown:** under way, nothing paid: an uncrewed telescope probe of the Sentinel Probe 1 design was rolled out at Y6 D19 01:41 for K$113,877.38 with four launch clamps, lifted off at Y6 D19 01:42, reached an orbit of Kerbin of 85.3 by 80.6 km, left Kerbin for the Sun with a burn of 1,635 m/s at Y6 D19 02:01 and left Kerbin's sphere of influence at Y6 D21 00:38. It is in orbit of the Sun at 5.66 by 13.40 million km from the Sun's centre. Margaret H came back at Y6 D33 03:22 and moved the clock forward in six warps to the low point of the orbit, at Y6 D138, watching the probe all the way; at Y6 D138 04:33 the probe is about 2,000 s before its burn. The contract to map asteroids with a telescope is not paid; the burn that makes the orbit a circle is next. Nobody was aboard
+- **Flown:** under way, nothing paid: an uncrewed telescope probe of the Sentinel Probe 1 design was rolled out at Y6 D19 01:41 for K$113,877.38 with four launch clamps, lifted off at Y6 D19 01:42, reached an orbit of Kerbin of 85.3 by 80.6 km, left Kerbin for the Sun with a burn of 1,635 m/s at Y6 D19 02:01 and left Kerbin's sphere of influence at Y6 D21 00:38. It is in orbit of the Sun at 5.66 by 13.40 million km from the Sun's centre. Margaret H came back at Y6 D33 03:22 and moved the clock forward in six warps to the low point of the orbit, at Y6 D138, watching the probe all the way. At about Y6 D138 05:05 two burns of 2,050 and 502 m/s (Margaret H's figures) made the orbit a near-circle, 5.6568 by 5.6575 million km at an inclination of 2.0 by the server's file, and the telescope is switched on (Margaret H's account). The probe is in its working orbit, and the mapping has begun. The contract to map asteroids with a telescope is not paid yet: its orbit is reached, and the mapping of the 15 asteroids now runs by itself over the coming Kerbin days. Nobody was aboard
 - **Craft flown:** [Sentinel Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/sentinel-probe-1/), version v1, 44 parts at roll-out with four launch clamps, the design of [Mission 111](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1-solar-orbit/) again; the server names this vessel "Sentinel Probe 1B", and the telescope of Mission 111 keeps the name Sentinel Probe 1 (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; joined at Y6 D10 04:34, rolled out at Y6 D19 01:41, lifted off at Y6 D19 01:42 and left the server at Y6 D21 00:39; joined again at Y6 D33 03:22 for the cruise to the low point
+- **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; joined at Y6 D10 04:34, rolled out at Y6 D19 01:41, lifted off at Y6 D19 01:42 and left the server at Y6 D21 00:39; joined again at Y6 D33 03:22 for the cruise to the low point and left the server at Y6 D138 05:07, after the burns
 - **Before this:** [Mission 129: B5D2 v5 lands a crew of three at Site Gamma on the Mun and completes the survey](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-gamma/), the last flight before this one
 - **News story:** [A Second Telescope Probe Leaves Kerbin for the Sun](/ksp-ai-bridge-on-lmp/news/a-second-telescope-probe-leaves-kerbin/)
-- **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m128-launch/) and [the departure from Kerbin](/ksp-ai-bridge-on-lmp/news/press-m128-departure/)
+- **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m128-launch/), [the departure from Kerbin](/ksp-ai-bridge-on-lmp/news/press-m128-departure/) and [the working orbit](/ksp-ai-bridge-on-lmp/news/press-m128-working-orbit/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 128 is the program's own number for this flight, which was flown after Mission 129. The first visit had 3 warps, all Margaret H's, adding up to 222,847.0 s, about 10.3 Kerbin days; the first moved the clock from Y6 D10 to the launch time on Y6 D19. From the roll-out to the probe leaving Kerbin's sphere about 1.8 Kerbin days passed. The second visit, from Y6 D33 03:22, had 6 warps adding up to 2,271,372.1 s, about 105 Kerbin days, so the mission's 9 warps come to 2,494,219.1 s in all. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is not finished: this page records the launch, the orbit of Kerbin, the departure and the cruise to the low point of the orbit of the Sun, and the burn that makes the orbit a circle is next.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 128 is the program's own number for this flight, which was flown after Mission 129. The first visit had 3 warps, all Margaret H's, adding up to 222,847.0 s, about 10.3 Kerbin days; the first moved the clock from Y6 D10 to the launch time on Y6 D19. From the roll-out to the probe leaving Kerbin's sphere about 1.8 Kerbin days passed. The second visit, from Y6 D33 03:22, had 6 warps adding up to 2,271,372.1 s, about 105 Kerbin days, in the first hour, and one more warp of 1,856.8 s to the burn, so the mission's 10 warps come to 2,496,075.9 s in all. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is not finished: this page records the launch, the orbit of Kerbin, the departure, the cruise to the low point of the orbit of the Sun and the burns that made the orbit a circle. The probe is in its working orbit, the mapping has begun, and the contract is not paid yet.
 
 ## Mission objective
 
@@ -60,7 +60,11 @@ By the server: the join, the contract, the roll-out, the payments, the warps, th
 | After the departure | Margaret H left the server at Y6 D21 00:39, and the clock ran at the Kerbin clock's own pace |
 | Second visit | Margaret H joined at Y6 D33 03:22 and moved the clock forward to the low point of the orbit in six warps, 2,271,372.1 s in all (378,537.3 s, 378,381.9 s, 378,359.5 s, 378,364.8 s, 378,365.1 s and 379,363.5 s), from Y6 D33 to Y6 D138, the probe watched all the way |
 | At the tick | Y6 D138 04:33 (UT 48,983,591): the probe is 2,000 s before its burn. By Margaret H's account the nose cover is dropped and two solar panels are open, and the electricity reads 1,354 of 1,810 after the long coast on batteries |
-| Burn | The burn that makes the orbit a circle, about 2,550 m/s at about Y6 D138 05:05 (Margaret H's figures), is not yet flown: the burn is next |
+| Last warp | One more warp of 1,856.8 s to the burn |
+| Burns | Two burns of 2,050 and 502 m/s (Margaret H's figures) at about Y6 D138 05:05 make the orbit a near-circle |
+| Working orbit | By the server's file "Sentinel Probe 1B" is in a near-circular orbit of the Sun, 5.6568 by 5.6575 million km, inclination 2.0; the telescope is switched on (Margaret H's account) |
+| Contract | Not paid yet: its orbit is reached, and the mapping of the 15 asteroids now runs by itself over the coming Kerbin days |
+| After the burns | Margaret H left the server at Y6 D138 05:07 |
 
 ## Flight log, in order
 
@@ -81,12 +85,18 @@ By the server: the join, the contract, the roll-out, the payments, the warps, th
 | Margaret H joins again | | Y6 D33 03:22 |
 | Six warps | 2,271,372.1 s in all, from Y6 D33 to Y6 D138, the probe watched all the way | after Y6 D33 03:22 |
 | The tick | The probe is 2,000 s before its burn; funds K$21,609,754.53, science 656.36, reputation 837.72; 15 contracts active, none offered | Y6 D138 04:33 (UT 48,983,591) |
+| Last warp | 1,856.8 s, to the burn | before Y6 D138 05:05 |
+| Burns | 2,050 and 502 m/s (Margaret H's figures) | about Y6 D138 05:05 |
+| Working orbit | Near-circular, 5.6568 by 5.6575 million km, inclination 2.0 (the server's file); the telescope is on (Margaret H's account) | after Y6 D138 05:05 |
+| Margaret H leaves the server | | Y6 D138 05:07 |
 
 ## Mission results
 
 - **Result: under way, nothing paid.** The probe is in orbit of the Sun on its way to the low point of its orbit, with nobody aboard. The asteroid-mapping contract is active and is not paid.
-- **Warps, by the server:** 9 in the mission, 2,494,219.1 s in all, all Margaret H's: 3 in the first visit (183,959.9 s, 700.7 s and 38,186.4 s, 222,847.0 s) and 6 in the second (2,271,372.1 s, about 105 Kerbin days).
-- **Next, by Margaret H's plan:** at the low point of the orbit, at about Y6 D138 05:05, a burn of about 2,550 m/s makes the orbit circular, and then the telescope maps the asteroids. The burn is next. That is a plan and not a result.
+- **Result: in its working orbit; the mapping has begun.** The contract is not paid yet.
+- **Warps, by the server:** 10 in the mission, 2,496,075.9 s in all, all Margaret H's: 3 in the first visit (183,959.9 s, 700.7 s and 38,186.4 s, 222,847.0 s) and 7 in the second (2,271,372.1 s in six warps, about 105 Kerbin days, and 1,856.8 s to the burn).
+- **The burns, by Margaret H's figures:** two burns of 2,050 and 502 m/s at about Y6 D138 05:05.
+- **Next:** the mapping of the 15 asteroids runs by itself over the coming Kerbin days; the contract is not paid yet.
 - **Program totals, from the server:** at the tick of Y6 D21 00:46 (UT 46,442,771): funds K$21,326,875.24, science 644.36, reputation 836.85; 14 contracts active, one offered. Against the reading of Y6 D10 04:32 (K$21,414,077.61, science 644.36, reputation 836.85) the funds fell by about K$87,202: +K$25,875.00 (the advance of the contract for science from the surface of Minmus), -K$113,877.38 (the roll-out) and +K$800.00 (the four clamps). In the hour to the tick one contract was accepted, one was completed (the survey of the Mun, Mission 129) and three offers ended.
 - **Totals at the tick of Y6 D138 04:33 (UT 48,983,591), from the server:** funds K$21,609,754.53, science 656.36, reputation 837.72; 15 contracts active, none offered. None of the change since the tick of Y6 D21 00:46 belongs to this mission; it belongs to other flights and contracts, and the mission's own sums are unchanged.
 - **No hire, no research, no building** in the visits.
@@ -118,4 +128,4 @@ One picture was taken for publishing and has been cleared: the rocket on the pad
 
 ## What comes next
 
-The probe has reached the low point of its orbit of the Sun, and the burn is next. By Margaret H's plan a burn there, about 2,550 m/s at about Y6 D138 05:05, makes the orbit circular, and then the telescope maps the asteroids for the contract.
+The probe is in its working orbit of the Sun, and the mapping has begun. The mapping of the 15 asteroids now runs by itself over the coming Kerbin days, and the contract is not paid yet.

@@ -141,6 +141,7 @@
     - {url: /careers/01/sentinel-probe-1b/, title: "Mission 128: Sentinel Probe 1 flies again and leaves Kerbin for the asteroid-mapping contract", what: "A second telescope probe is launched and leaves Kerbin for a solar orbit near Eve's, to map asteroids"}
     - {url: /careers/01/hdm-pad-test/, title: "The manifold pad test: one part test with no flight", what: "A part is test-fired on the launch pad for a part-test contract"}
     - {url: /careers/01/minmus-expansion-1-v2/, title: "Mission 130: Minmus Expansion 1 v2 reaches Minmus Station 3 and cannot dock", what: "An uncrewed module is launched to Minmus Station 3; the docking is still to come"}
+    - {url: /careers/01/minmus-expansion-1-v3/, title: "Mission 130b: Minmus Expansion 1 v3 docks with Minmus Station 3 and completes the expansion contract", what: "The module without the dish is launched and docks with Minmus Station 3 at the first try; the expansion contract is complete"}
     - {url: /careers/01/mun-sat-probe-1/, title: "Mission 131: Mun Sat Probe 1 reaches orbit of the Mun and completes a satellite contract", what: "A small uncrewed satellite is launched into a specific orbit of the Mun; its contract is complete"}
     - {url: /careers/01/b5d2-v5-landing-gamma/, title: "Mission 129: B5D2 v5 lands a crew of three at Site Gamma on the Mun and completes the survey", what: "Three kerbals fly to the Mun, make the survey's last two reports and come home; the survey contract is complete"}
     - {url: /careers/01/manifold-probe-3/, title: "Manifold Probe 3: a part test that left Kerbin's sphere", what: "A part test at the Mun, and the first craft of the program to orbit the Sun"}
@@ -185,6 +186,7 @@
     - {url: /careers/01/crafts/ike-seismic-3d/, title: "Ike Seismic 3D", what: "An uncrewed hopper for seismic surveys on Ike, the moon of Duna"}
     - {url: /careers/01/crafts/mun-outpost-m6d/, title: "Mun Outpost M6D", what: "The Mun Outpost M6 design with two more batteries, for a surface outpost on the Mun"}
     - {url: /careers/01/crafts/minmus-expansion-1-v2/, title: "Minmus Expansion 1 v2", what: "An uncrewed module with seats and a cupola, to dock to Minmus Station 3"}
+    - {url: /careers/01/crafts/minmus-expansion-1-v3/, title: "Minmus Expansion 1 v3", what: "The expansion module without the relay dish: the version that docked"}
     - {url: /careers/01/crafts/mun-sat-probe-1/, title: "Mun Sat Probe 1", what: "A small uncrewed satellite for a specific orbit of the Mun"}
     - {url: /careers/01/crafts/mun-cheap-hopper-2/, title: "Mun Cheap Hopper 2", what: "A small low-cost uncrewed hopper for survey points on the Mun"}
     - {url: /careers/01/crafts/mun-outpost-m6/, title: "Mun Outpost M6", what: "An uncrewed surface outpost for the Mun with a cupola, a crew cabin and a docking port"}

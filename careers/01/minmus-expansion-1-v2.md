@@ -79,7 +79,7 @@ By the server: the join, the roll-out, the payments, the warps, the orbit and th
 - **Result: ended without its docking, not a success.** The module reached Minmus Station 3 and lined up with its port, but could not dock as built: its fixed antenna dish, beside the docking port, is in the way and meets the station before the ports can close. It stays parked in orbit of Minmus; a module without the dish follows.
 - **How it is known:** rehearsals on the ground after the two tries showed it: with the dish the ports stop 0.2 m apart; without it the same module docked twice in a row.
 - **The tries:** two docking tries between about Y6 D30 04:27 and 04:41 (Jack G's report), each ending with the ports about 0.2 m apart. Nothing was damaged, and nobody was aboard either craft.
-- **The contract:** the station-expansion contract is not paid and stays open.
+- **The contract:** the station-expansion contract was not paid by this mission and stayed open; it was paid later, at Y6 D154 05:39, when the module of Mission 130b docked.
 - **Warps, by the server:** 10 in the visit, 203,777.8 s in all, all Jack G's, about 9.4 Kerbin days.
 - **Program totals, from the server:** at the tick of Y6 D28 03:45 (UT 46,604,710): funds K$21,437,483.89, science 645.36, reputation 836.88; 15 contracts active, none offered. Against the tick of Y6 D21 00:46 (K$21,326,875.24, science 644.36, reputation 836.85) the funds rose K$110,608.65: the manifold pad test (-K$1,970.00, +K$4,725.00 and +K$1,120.00), the advance of the contract for a new station in orbit of the Mun (+K$118,003.02), the roll-out of this mission (-K$61,060.92), the advance of a contract for science data from space around Duna (+K$48,591.55) and the six clamps (+K$1,200.00); science rose 1 and reputation 0.03, both from the pad test. In the hour one contract was completed (the pad test) and two were accepted.
 - **No hire, no research, no building** in the visit.
@@ -113,4 +113,6 @@ One picture was taken for publishing and has been cleared: the rocket on the pad
 
 ## What comes next
 
-The module stays parked in orbit of Minmus, and a module without the dish follows. The expansion contract stays open.
+The module stays parked in orbit of Minmus, and a module without the dish follows: [Mission 130b](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/), [Minmus Expansion 1 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v3/), docked with the station at the first try at Y6 D154 05:39 and completed the contract. The module of this mission stays parked in the same orbit as its own craft.
+
+**The two tries together,** Mission 130 and [Mission 130b](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/): -K$61,060.92, +K$1,200.00, -K$58,453.02, +K$1,200.00 and +K$256,726.44, which is +K$139,612.50.

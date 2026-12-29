@@ -45,7 +45,7 @@ permalink: /careers/01/crafts/minmus-expansion-1-v2/
 
 The design is a module of 58 parts on the pad, with six launch clamps. The part list and the stage table are not recorded on this page; the part list is in the craft file, [Minmus-Expansion-1-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Expansion-1-v2.craft), the version that could not dock.
 
-**The fault.** The relay dish, a fixed antenna dish beside the docking port, was the fault: it is in the way and meets the station before the ports can close. A third version without the dish is in preparation.
+**The fault.** The relay dish, a fixed antenna dish beside the docking port, was the fault: it is in the way and meets the station before the ports can close. A third version without the dish, [Minmus Expansion 1 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v3/), docked with the station at the first try in [Mission 130b](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/).
 **Lesson:** check the space in front of a docking port for the craft's own parts before it flies.
 
 ## Testing and outcomes
@@ -71,7 +71,7 @@ The module stays parked in orbit of Minmus beside Minmus Station 3, undocked. It
 | Version | Date | Change | Flights |
 | --- | --- | --- | --- |
 | v2 | Y6 D21 | 58 parts on the pad, with six launch clamps and the fixed antenna dish beside the docking port. Craft file: [Minmus-Expansion-1-v2.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Minmus-Expansion-1-v2.craft), the version that could not dock | 1 live, ended without its docking ([Mission 130](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v2/)) |
-| v3 | in preparation | The same module without the dish | none yet |
+| v3 | Y6 D138 | The same module without the dish, see [Minmus Expansion 1 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v3/) | 1 live, docked with the station at the first try ([Mission 130b](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/)) |
 
 ## See also
 
