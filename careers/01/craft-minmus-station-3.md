@@ -94,6 +94,8 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 In orbit of Minmus, 99.9 by 99.9 km at inclination 87.1 by the server's vessel list, uncrewed and not recovered. The Flight Director reads the orbit as 99.89 by 99.87 km, period 9,558.8 s, with the Skipper stage still attached. It waited for a ferry with two pilots, which the station contract needed. [Crew Ferry 1 v4](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/#crew-ferry-1-v4) docked with it at Y5 D152 00:18 with Triger Kerman and Matgel Kerman aboard, both pilots, and the contract was complete at Y5 D152 00:20 (+K$356,487.99, +1.78 reputation) at [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/); nobody went outside. The ferry undocked at Y5 D152 01:40. By the server's vessel list the station is in orbit of Minmus at 100.0 by 99.9 km, inclination 87.1, uncrewed again.
 
+The station was enlarged on Y6 D154 by the docked module of [Mission 130b](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/): it now has 39 parts by the server's file, and 14 seats and a cupola by the Flight Director's word. The craft file on this page is the station as launched.
+
 ## Versions
 
 | Version | Date | Change | Flights |

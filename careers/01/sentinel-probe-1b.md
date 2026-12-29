@@ -119,7 +119,12 @@ The records read for this page show no failure. The server shows the probe in or
 
 ## Pictures
 
-One picture was taken for publishing and has been cleared: the rocket on the pad at night. No picture of the departure exists.
+Two pictures were taken for publishing and have been cleared: the rocket on the pad at night, and the telescope probe in its working orbit, seen from its shadowed side against the Milky Way. No picture of the departure exists.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-128-working-orbit.png" alt="The telescope probe in its working orbit of the Sun, seen from its shadowed side against the Milky Way">
+  <figcaption>Sentinel Probe 1B in its working orbit of the Sun, seen from its shadowed side against the Milky Way, after the burns of about Y6 D138 05:05.</figcaption>
+</figure>
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-128-pad.png" alt="The telescope probe's rocket standing on the launch pad at night, lit by the pad's lights, with its launch clamps and the flag">
