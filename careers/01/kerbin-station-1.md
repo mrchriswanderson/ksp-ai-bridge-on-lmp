@@ -15,7 +15,7 @@ permalink: /careers/01/kerbin-station-1/
 - **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m133-launch/) and [the contract paid in orbit](/ksp-ai-bridge-on-lmp/news/press-m133-station/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 133 is the program's own number for this flight. The flight was made at the same time as [Mission 132](/ksp-ai-bridge-on-lmp/careers/01/minmus-cheap-lander-2/) and [Mission 134](/ksp-ai-bridge-on-lmp/careers/01/mun-station-af/): when one was climbing, the other held its clock still until the climber was safely in orbit. From the roll-out to the payment about 8 Kerbin minutes passed. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is finished: this page records the launch, the orbit and the payment.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 133 is the program's own number for this flight. The flight was made together with [Mission 132](/ksp-ai-bridge-on-lmp/careers/01/minmus-cheap-lander-2/): while one was climbing, the other held its clock still until the climber was safely in orbit. From the roll-out to the payment about 8 Kerbin minutes passed. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is finished: this page records the launch, the orbit and the payment.
 
 ## Mission objective
 
@@ -63,8 +63,8 @@ By the server: the join, the roll-out, the payments and the orbit. By Jack G's a
 ## Mission results
 
 - **Result: success.** The station is in orbit of Kerbin and the contract is complete. Nobody was aboard.
-- **Program totals, from the server:** at the tick of Y6 D173 02:06 (UT 49,730,770): funds K$21,869,989.54, science 680.36, reputation 840.83; 13 contracts active, 2 offered. The totals carry three missions of the hour; this mission's own part is in the table below.
-- **Warps:** the hour's 12 warps, 392,547.1 s in all, belong to the missions flown together; the split comes at each mission's end.
+- **Program totals, from the server:** at the tick of Y6 D173 02:06 (UT 49,730,770): funds K$21,869,989.54, science 680.36, reputation 840.83; 13 contracts active, 2 offered. The totals also carry the other flights of the hour; this mission's own part is in the table below.
+- **Warps:** the hour's 12 warps, 392,547.1 s in all, belong to Missions 132, 133 and 134; the split comes at each mission's end.
 - **No hire, no research, no building** in the visit.
 
 ### Program funds, from the server's record

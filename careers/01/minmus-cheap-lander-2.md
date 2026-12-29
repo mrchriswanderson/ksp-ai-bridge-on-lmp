@@ -14,11 +14,13 @@ permalink: /careers/01/minmus-cheap-lander-2/
 - **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m132-launch/) and [the space-science reading](/ksp-ai-bridge-on-lmp/news/press-m132-space-science/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 132 is the program's own number for this flight. The flight was made at the same time as [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/) and [Mission 134](/ksp-ai-bridge-on-lmp/careers/01/mun-station-af/): when one was climbing, the other held its clock still until the climber was safely in orbit. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is not finished: this page records the launch, the flight to Minmus, the orbit, the space-science reading and the landing that is under way.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 132 is the program's own number for this flight. The flight was made together with [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/) and then together with [Mission 134](/ksp-ai-bridge-on-lmp/careers/01/mun-station-af/), never with both at once, because Mission 133 was finished before Mission 134 rolled out: while one was climbing, the other held its clock still until the climber was safely in orbit. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight is not finished: this page records the launch, the flight to Minmus, the orbit, the space-science reading and the landing that is under way.
 
 ## Mission objective
 
 Fly one small uncrewed lander to Minmus for two contracts. The first asks for science data from space around Minmus, and it completed with a temperature reading from low space. The second asks for science from the surface of Minmus (transmit or recover): Margaret H accepted it at Y6 D10 04:35 with an advance of K$25,875.00, which was paid then and is not counted again here. It rides on the landing.
+
+At the join, Y6 D155 00:07, Margaret H also accepted a contract for a temperature survey on the ground of Duna, with an advance of K$30,000.00; it is not part of this flight.
 
 ## The vehicle, and why it was chosen
 
@@ -63,8 +65,8 @@ By the server: the joins, the roll-out, the payments and the orbits.
 ## Mission results
 
 - **Result: under way.** The space-science contract is complete. The landing is not finished, and the contract for science from the surface of Minmus is not paid.
-- **Program totals, from the server:** at the tick of Y6 D173 02:06 (UT 49,730,770): funds K$21,869,989.54, science 680.36, reputation 840.83; 13 contracts active, 2 offered. The totals carry three missions of the hour.
-- **Warps:** the hour's 12 warps, 392,547.1 s in all, belong to the missions flown together; the split comes at each mission's end.
+- **Program totals, from the server:** at the tick of Y6 D173 02:06 (UT 49,730,770): funds K$21,869,989.54, science 680.36, reputation 840.83; 13 contracts active, 2 offered. The totals also carry the other flights of the hour.
+- **Warps:** the hour's 12 warps, 392,547.1 s in all, belong to Missions 132, 133 and 134; the split comes at each mission's end.
 - **No hire, no research, no building** in the visit.
 
 ### Program funds, from the server's record
