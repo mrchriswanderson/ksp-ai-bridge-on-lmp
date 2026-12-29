@@ -17,4 +17,4 @@ The lander stands in four launch clamps, which paid back K$800.00 at lift-off. I
 
 **What comes next.** The lander flies to Minmus.
 
-*Related:* [Mission 132: Minmus Cheap Lander 2 flies to Minmus and is on its way down](/ksp-ai-bridge-on-lmp/careers/01/minmus-cheap-lander-2/) | [Minmus Cheap Lander 2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-cheap-lander-2/)
+*Related:* [Mission 132: Minmus Cheap Lander 2 lands at the Great Flats of Minmus and completes two contracts](/ksp-ai-bridge-on-lmp/careers/01/minmus-cheap-lander-2/) | [Minmus Cheap Lander 2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-cheap-lander-2/)
