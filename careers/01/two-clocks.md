@@ -49,11 +49,16 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 29 December at 21:12:22 UTC (13:12:22 on 29 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 29 December at 21:33:29 UTC (13:33:29 on 29 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y6 D218 02:33 | 29 Dec 21:12:22 UTC<br>29 Dec 13:12:22 PST | 50,704,382 | the time this table was refreshed |
+| Y6 D229 05:34 | 29 Dec 21:33:29 UTC<br>29 Dec 13:33:29 PST | 50,952,852 | the time this table was refreshed |
+| Y6 D229 05:13 | 29 Dec 21:20:54 UTC<br>29 Dec 13:20:54 PST | 50,951,597 | warp +40,655 s (1.9 Kerbin days) |
+| Y6 D227 05:54 | 29 Dec 21:19:28 UTC<br>29 Dec 13:19:28 PST | 50,910,856 | warp +6,131 s (0.3 Kerbin days) |
+| Y6 D227 04:08 | 29 Dec 21:16:40 UTC<br>29 Dec 13:16:40 PST | 50,904,537 | warp +4,121 s (0.2 Kerbin days) |
+| Y6 D227 02:58 | 29 Dec 21:14:28 UTC<br>29 Dec 13:14:28 PST | 50,900,284 | warp +9,542 s (0.4 Kerbin days) |
+| Y6 D227 00:18 | 29 Dec 21:13:35 UTC<br>29 Dec 13:13:35 PST | 50,890,690 | warp +186,234 s (8.6 Kerbin days) |
 | Y6 D218 02:22 | 29 Dec 21:10:11 UTC<br>29 Dec 13:10:11 PST | 50,703,744 | warp +23,117 s (1.1 Kerbin days) |
 | Y6 D217 01:46 | 29 Dec 21:00:00 UTC<br>29 Dec 13:00:00 PST | 50,680,016 | hour mark |
 | Y6 D217 00:46 | 29 Dec 20:00:00 UTC<br>29 Dec 12:00:00 PST | 50,676,416 | hour mark |

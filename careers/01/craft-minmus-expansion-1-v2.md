@@ -64,7 +64,9 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
-The module stays parked in orbit of Minmus beside Minmus Station 3, undocked. It is not recovered. The station's expansion contract is not paid and stays open.
+The module stays parked in orbit of Minmus beside Minmus Station 3, undocked. It is not recovered. The station's expansion contract was not paid by this flight; it was paid later, when the module without the dish docked ([Mission 130b](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/)).
+
+**Enlarged by Mission 143.** At Y6 D229 05:27 a new module, [Minmus Module M1k](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-module-m1k/), docked with this craft at the first try ([Mission 143](/ksp-ai-bridge-on-lmp/careers/01/minmus-module-m1k/)), and the contract to enlarge it was complete. The joined craft keeps the name "Minmus Expansion 1 v2"; by the server's file it is now a station of 39 parts with no crew, at 102.5 by 98.8 km around Minmus, inclination 87.2.
 
 ## Versions
 
