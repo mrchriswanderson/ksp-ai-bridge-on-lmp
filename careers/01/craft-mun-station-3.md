@@ -20,7 +20,12 @@ permalink: /careers/01/crafts/mun-station-3/
 | Craft file | None of its own; see [Mun Station Af](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-af/) and [Mun Station B3f](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-b3f/) |
 
 <figure>
-  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-135-docked.png" alt="The joined station half lit against the Milky Way, with the Mun's edge below">
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-134-mun-orbit.png" alt="The first half in orbit close over the Mun's craters, its solar panels out, with the Milky Way behind">
+  <figcaption>The first half, Mun Station Af, in orbit over the Mun's craters with its panels out, before the second half joined it.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-135-docked.png" alt="The joined station lit against the Milky Way, with the Mun's edge below">
   <figcaption>The joined Mun station lit against the Milky Way, with the Mun's edge, about Y6 D176 01:38.</figcaption>
 </figure>
 

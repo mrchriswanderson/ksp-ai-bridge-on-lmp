@@ -64,6 +64,13 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
+**Update, Mission 136.** The hopper reached Duna and then Ike. Flight Director Margaret H joined at Y6 D177 00:56 and moved the clock forward in two long warps (379,956.2 s and 86,897.4 s) to Duna's sphere at Y6 D199 00:02. The capture at Duna was at Y6 D201 03:40, a burn of 327 m/s (Margaret H's figure), into an orbit of Duna of 102 by 2,877 km by the server's file; three small burns (11, 29 and 104 m/s, her figures) took it on to Ike. At Y6 D205 03:53 two progress awards were paid, +K$44,000.00, +2 science and +0.24 reputation, and +K$31,680.00, +1 science and +0.18 reputation; the Flight Planning reads them as the first flyby of Ike and the first craft sent out of Duna's hold, but the server's lines say only "progress". At Y6 D205 04:57 the hopper was in orbit of Ike, the career's first: +K$42,240.00, +2 science and +0.24 reputation, a polar orbit of 99.8 by 300.1 km at an inclination of 90.0 by the server's file. The flight is [Mission 136](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-at-ike/); the three Ike seismic contracts are not paid and wait for the landings of [Mission 139](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-landing/), which is under way: at the tick of Y6 D216 02:30 the hopper is on its way down to Ike.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-136-ike-orbit.png" alt="The hopper in orbit of Ike seen from its shaded side, with a red globe behind it and the Milky Way">
+  <figcaption>Ike Seismic 3D in orbit of Ike, seen from its shaded side, with a red globe behind it and the Milky Way.</figcaption>
+</figure>
+
 In orbit of the Sun, about 13.32 by 21.70 million km from the Sun's centre by the server's vessel list, on its way to Duna, uncrewed and not recovered. Margaret H's plan has the closest pass of Duna at about Y6 D201 (UT 50,341,279), about 102 km from it. That is a plan and not a result.
 
 ## Versions

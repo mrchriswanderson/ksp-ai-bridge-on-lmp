@@ -84,6 +84,8 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
+**Update, Mission 138.** The probe was given up on purpose, its Gilly contract long paid. Flight Director Margaret H joined at Y6 D205 05:04 and burned out of Gilly's orbit (her account). At Y6 D210 01:59 the probe was back in Eve's sphere (a progress award, +K$36,000.00, +1 science, +0.18 reputation). At Y6 D215 04:35 it passed through Eve's upper air, and the contract to explore Eve paid in two parts, +K$192,000.00 and +K$124,800.00, each with +4 science and +0.48 reputation, with a progress award of +K$42,240.00, +2 science and +0.24 reputation. The probe was destroyed in the pass at about 86 km (the Flight Planning's figure; the server no longer lists it). The probe was not built to survive Eve's air and was spent for the contract. See [Mission 138](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1-eve-air/). No picture of the pass exists; it lasted about 20 seconds.
+
 In orbit of Gilly, 38.1 by 45.9 km above it at inclination 172.3 degrees by the server's file, uncrewed and not recovered. Its contract is complete. The antenna was folded before the cruise and must be unfolded for any later call home.
 
 <figure>

@@ -14,6 +14,7 @@ permalink: /careers/01/ike-seismic-3d/
 - **Flown while it cruised:** the arrivals at Eve of [Mission 123](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/) and [Mission 124](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/)
 - **News story:** [A Survey Hopper Leaves for Duna](/ksp-ai-bridge-on-lmp/news/a-survey-hopper-leaves-for-duna/)
 - **Press releases:** [the launch](/ksp-ai-bridge-on-lmp/news/press-m126-launch/) and [the departure](/ksp-ai-bridge-on-lmp/news/press-m126-departure/)
+- **Later:** the hopper reached Duna and Ike in [Mission 136](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-at-ike/), and its landing is [Mission 139](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-landing/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). The server has no mission numbers: 126 is the program's own number for this flight. The visit was Margaret H's, with 3 warps and 160,874.4 s warped in all, about 7.4 Kerbin days. Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). Duna is about 276 Kerbin days away by Margaret H's plan, so this page records the launch and the departure only.
