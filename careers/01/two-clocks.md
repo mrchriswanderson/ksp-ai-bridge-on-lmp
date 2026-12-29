@@ -49,11 +49,18 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 29 December at 09:25:26 UTC (01:25:26 on 29 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 29 December at 10:34:38 UTC (02:34:38 on 29 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y6 D21 01:03 | 29 Dec 09:25:26 UTC<br>29 Dec 01:25:26 PST | 46,443,787 | the time this table was refreshed |
+| Y6 D30 04:48 | 29 Dec 10:34:38 UTC<br>29 Dec 02:34:38 PST | 46,651,717 | the time this table was refreshed |
+| Y6 D30 04:24 | 29 Dec 10:12:48 UTC<br>29 Dec 02:12:48 PST | 46,650,269 | warp +39,017 s (1.8 Kerbin days) |
+| Y6 D28 05:02 | 29 Dec 10:09:14 UTC<br>29 Dec 02:09:14 PST | 46,609,362 | warp +4,608 s (0.2 Kerbin days) |
+| Y6 D28 03:43 | 29 Dec 10:07:00 UTC<br>29 Dec 02:07:00 PST | 46,604,620 | warp +9,006 s (0.4 Kerbin days) |
+| Y6 D28 01:12 | 29 Dec 10:06:07 UTC<br>29 Dec 02:06:07 PST | 46,595,561 | warp +84,064 s (3.9 Kerbin days) |
+| Y6 D24 01:50 | 29 Dec 10:04:38 UTC<br>29 Dec 02:04:38 PST | 46,511,408 | warp +59,857 s (2.8 Kerbin days) |
+| Y6 D21 02:49 | 29 Dec 10:00:00 UTC<br>29 Dec 02:00:00 PST | 46,450,198 | hour mark |
+| Y6 D21 02:45 | 29 Dec 09:55:42 UTC<br>29 Dec 01:55:42 PST | 46,449,940 | warp +4,336 s (0.2 Kerbin days) |
 | Y6 D21 00:38 | 29 Dec 09:00:43 UTC<br>29 Dec 01:00:43 PST | 46,442,304 | warp +38,186 s (1.8 Kerbin days) |
 | Y6 D19 02:01 | 29 Dec 09:00:00 UTC<br>29 Dec 01:00:00 PST | 46,404,075 | hour mark |
 | Y6 D19 01:41 | 29 Dec 08:52:04 UTC<br>29 Dec 00:52:04 PST | 46,402,898 | warp +183,960 s (8.5 Kerbin days) |

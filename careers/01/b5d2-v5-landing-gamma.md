@@ -152,4 +152,4 @@ Two pictures were taken for publishing, and both have been cleared: the craft on
 
 ## What comes next
 
-The mission is complete and the crew is home. The observational survey of the Mun is complete. The program's next flight is a telescope probe for the asteroid-mapping contract, which is being made ready.
+The mission is complete and the crew is home. The observational survey of the Mun is complete. The program's next flight was a telescope probe for the asteroid-mapping contract; it has flown, see [Mission 128](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/).

@@ -72,6 +72,7 @@ The craft file for each craft is on its article page.
 | [Gilly Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/gilly-probe-1/) | v1 (a new design, 27 parts, with four launch clamps, an uncrewed probe; K$16,452.00 at roll-out) | [Mission 124](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/) | craft file on the craft page |
 | [Ike Seismic 3D](/ksp-ai-bridge-on-lmp/careers/01/crafts/ike-seismic-3d/) | The clamped hopper that flew (62 parts, eight launch clamps; K$119,360.02 at roll-out) | [Mission 126](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d/) | craft file on the craft page |
 | [Mun Outpost M6D](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-outpost-m6d/) | v1 (a new version of the Mun Outpost M6 design: two large batteries added, 68 parts with eight launch clamps, an uncrewed surface outpost; K$60,932.19 at roll-out) | [Mission 127](/ksp-ai-bridge-on-lmp/careers/01/mun-outpost-m6d/) | craft file on the craft page |
+| [Minmus Expansion 1 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v2/) | v2 (an uncrewed module, 58 parts with six launch clamps, to give Minmus Station 3 seats and a cupola; K$61,060.92 at roll-out) | [Mission 130](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v2/), under way | craft file will follow with the end of the mission |
 
 ## Fate of each craft
 
@@ -139,5 +140,6 @@ In the manner of the list of Apollo Lunar Modules, here is where each craft ende
 | [Gilly Probe 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/gilly-probe-1/) | In orbit of Gilly at 38.1 by 45.9 km above it, inclination 172.3, since Y5 D398 05:16 ([Mission 124](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/)), uncrewed, its contract complete; not recovered |
 | [Ike Seismic 3D](/ksp-ai-bridge-on-lmp/careers/01/crafts/ike-seismic-3d/) | Under way: in orbit of the Sun at about 13.32 by 21.70 million km from the Sun's centre since its departure from Kerbin at about Y5 D351 05:55 ([Mission 126](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d/)), uncrewed; Margaret H's plan is the closest pass of Duna at about Y6 D201; not recovered |
 | [Mun Outpost M6D](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-outpost-m6d/) | Landed on the Mun at latitude -0.0084, longitude -80.5070 at about Y5 D417 00:06 ([Mission 127](/ksp-ai-bridge-on-lmp/careers/01/mun-outpost-m6d/)), about 1.8 km from the outpost of Mission 117, where it stands as an uncrewed outpost; its contract is complete; not recovered |
+| [Minmus Expansion 1 v2](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v2/) | In orbit of Minmus beside Minmus Station 3 at about 100 km, inclination 87.2, at Y6 D30 04:42 ([Mission 130](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v2/)), uncrewed; the docking is still to come; not recovered |
 
 Three craft kept their first names in the program's files and in their file names (TD12 Lob, Science Lob 2 and Sounding Lob 1), from before we called these flights soundings.
