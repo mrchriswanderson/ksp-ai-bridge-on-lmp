@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/eve-station-2c/
 | Launch history | 1 live flight (rolled out Y5 D206 04:25); the climb and the departure rehearsed in the simulator |
 | Outcome | Under way: in orbit of the Sun at 13,337,439 by 9,513,424 km, by the server's vessel list; its closest pass of Eve is predicted at about Y5 D399 00:22, 300 km above Eve (the Flight Director's prediction); contract active and unpaid |
 | Flown in | [Mission 123: Eve Station 2C is launched for Eve](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/) |
-| Craft file | Not yet published |
+| Craft file | [Eve-Station-2C-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Station-2C-v1.craft) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-123-eve-station-2c-pad-clamps.png" alt="The stack of Eve Station 2C on the pad in its eighteen launch clamps, the top out of the frame">

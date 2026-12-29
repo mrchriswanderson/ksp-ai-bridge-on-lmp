@@ -20,7 +20,7 @@ permalink: /careers/01/crafts/gilly-probe-1/
 | Launch history | 1 live flight (rolled out Y5 D206 04:20); the climb three times and the whole route once in the simulator |
 | Outcome | Under way: in orbit of the Sun at 13,339,579 by 9,561,875 km, by the server's vessel list; its closest pass of Eve is predicted at about Y5 D394 05:04, 287.8 km above Eve (the Flight Director's prediction); contract active and unpaid |
 | Flown in | [Mission 124: Gilly Probe 1 is launched for Eve](/ksp-ai-bridge-on-lmp/careers/01/gilly-probe-1/) |
-| Craft file | Not yet published |
+| Craft file | [Gilly-Probe-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Gilly-Probe-1-v1.craft) |
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-124-gilly-probe-1-pad-clamps.png" alt="Gilly Probe 1 on the pad in its four launch clamps">
