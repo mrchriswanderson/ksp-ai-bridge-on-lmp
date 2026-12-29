@@ -14,7 +14,7 @@ By Jack G's figures the craft was captured at the Mun into 30.1 by 30.0 km, wait
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-125-robal-at-the-lander-delta.png" alt="A kerbal standing beside a leg of the lander on the Mun in low light, the lander's ladders above">
-  <figcaption>Robal Kerman beside a leg of the lander on the Mun, in low light, the lander's ladders above. The picture is dim.</figcaption>
+  <figcaption>A kerbal beside a leg of the lander on the Mun (Robal Kerman, by the picture's file), in low light, the lander's ladders above. The picture is dim.</figcaption>
 </figure>
 
 *Related:* [Mission 125: B5D2 v5 lands a crew of three at Site Delta on the Mun](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-delta/) | [B5D2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | [Press release: B5D2 v5 reaches orbit](/ksp-ai-bridge-on-lmp/news/press-m125-orbit/)
