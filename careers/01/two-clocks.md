@@ -49,11 +49,12 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 30 December at 00:14:20 UTC (16:14:20 on 29 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 30 December at 01:09:36 UTC (17:09:36 on 29 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y6 D233 03:38 | 30 Dec 00:14:20 UTC<br>29 Dec 16:14:20 PST | 51,032,316 | the time this table was refreshed |
+| Y6 D233 04:33 | 30 Dec 01:09:36 UTC<br>29 Dec 17:09:36 PST | 51,035,632 | the time this table was refreshed |
+| Y6 D233 04:24 | 30 Dec 01:00:00 UTC<br>29 Dec 17:00:00 PST | 51,035,056 | hour mark |
 | Y6 D233 03:24 | 30 Dec 00:00:00 UTC<br>29 Dec 16:00:00 PST | 51,031,456 | hour mark |
 | Y6 D233 02:24 | 29 Dec 23:00:00 UTC<br>29 Dec 15:00:00 PST | 51,027,856 | hour mark |
 | Y6 D233 01:36 | 29 Dec 22:20:17 UTC<br>29 Dec 14:20:17 PST | 51,025,000 | warp +32,645 s (1.5 Kerbin days) |
