@@ -17,8 +17,8 @@ permalink: /careers/01/crafts/ike-seismic-3d/
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
 | Launch history | 1 live flight (rolled out Y5 D347 05:36); the earlier versions and the climb in the simulator |
-| Outcome | Under way: in orbit of the Sun at about 13.32 by 21.70 million km from the Sun's centre, at an inclination of 0.2 degrees, by the server's vessel list; arrival at Duna planned for about Y6 D201 (Margaret H's plan); contracts active and unpaid |
-| Flown in | [Mission 126: Ike Seismic 3D is launched for Duna](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d/) |
+| Outcome | Landed on Ike and flown on four visits: the first three Ike seismic surveys complete (Missions 139 to 141) and two places of the fourth paid (Mission 145); it stands asleep at latitude 54.01, longitude 1.33 by the server's file with 112 m/s of fuel left (Margaret H's report) |
+| Flown in | [Mission 126: Ike Seismic 3D is launched for Duna](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d/), then [Mission 136](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-at-ike/), [Mission 139](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-landing/), [Mission 140](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-second-visit/), [Mission 141](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-third-visit/) and [Mission 145](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-fourth-visit/) |
 | Craft file | [Ike-Seismic-3D-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Ike-Seismic-3D-v1.craft) |
 
 <figure>
@@ -63,6 +63,8 @@ Margaret H rolled the hopper out at Y5 D347 05:36 for K$119,360.02, and the laun
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 126](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d/).
 
 ## Fate
+
+**Update, Mission 145.** On its fourth visit to Ike ([Mission 145](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-fourth-visit/)), Flight Director Margaret H joined at Y6 D233 05:00. After one warp of 8,896.9 s with the hopper landed and asleep, to wait for daylight, it hopped to two places of the fourth Ike seismic survey, paid at Y6 D234 01:39 and 01:42, +K$66,000.00, +4 science and +0.21 reputation each. The survey stands at two of its four places and the contract is not complete. Margaret H left at Y6 D234 01:44. By the server's file the hopper stands landed on Ike at latitude 54.01, longitude 1.33, asleep, panels out; by Margaret H's report the electricity is full (1,010 units) and 112 m/s of fuel is left; the program judges that too little for the last two places. The hop figures and the landing errors are not read.
 
 **Update, Mission 141, finished.** On its third visit to Ike, Flight Director Margaret H joined at Y6 D216 05:18. The hopper flew a long hop of 84 km (Margaret H's account) to a third group of four places and three short hops, and the four places were paid at Y6 D216 05:32, 05:36, 05:40 and 05:45, +K$66,000.00, +4 science and +0.22 reputation each; the third Ike seismic survey was complete at Y6 D216 05:45 (+K$499,089.02, +0.61 reputation), and with it all three Ike seismic surveys are complete. No reading was sent from this group, every reading there showing 0 science by Margaret H's account. Margaret H left at Y6 D216 05:46. By the server's file the hopper stands landed on Ike at latitude 73.13, longitude -1.94, asleep, panels out; by Margaret H's figures the electricity is full (1,010 units) and 862 m/s of fuel is left. See [Mission 141](/ksp-ai-bridge-on-lmp/careers/01/ike-seismic-3d-third-visit/).
 
