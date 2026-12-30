@@ -10,6 +10,8 @@ permalink: /careers/01/kerbin-station-2/
 - **Craft flown:** "Kerbin Station 2", 46 parts at roll-out with 6 launch clamps. The design is that of Kerbin Station 1, whose [craft page](/ksp-ai-bridge-on-lmp/careers/01/crafts/kerbin-station-1/) covers it, with its first flight, [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/); there is no craft page of its own (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; joined at Y7 D241 03:55, alone on the server, rolled out at Y7 D241 03:56 and left the server at Y7 D241 04:03
+- **News story:** [A Second Kerbin Station Is in Orbit and Its Contract Is Paid](/ksp-ai-bridge-on-lmp/news/a-second-kerbin-station-is-in-orbit-and-its-contract-is-paid/)
+- **Press release:** [a station is launched and reaches orbit](/ksp-ai-bridge-on-lmp/news/press-m153-launch-and-orbit/)
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The flight had no warp. The flight is finished.
@@ -79,7 +81,21 @@ Reputation +0.82; science did not change.
 
 ## What went wrong
 
-Nothing. The climb used a little more propellant than the same design's first flight, [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/); this is under study, and no cause is given.
+Nothing was lost and the contract was met. The climb used more propellant than [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/)'s (about 80 m/s less was left in orbit) because this time the launch was commanded in a different way, which makes the automatic climb fly a steeper path.
+
+## Pictures
+
+Two pictures were taken for publishing and have been cleared: the stack on the pad at night, with its six boosters and the fairing, and the station in orbit over the night side of Kerbin with its solar panels out.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-153-pad.png" alt="The station's stack on the launch pad at night, with its six boosters and the fairing">
+  <figcaption>The stack of Mission 153 on the pad at night, with its six boosters and the fairing, at about Y7 D241 03:56.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-153-in-orbit.png" alt="The station in orbit over the night side of Kerbin, its solar panels out">
+  <figcaption>Kerbin Station 2 in orbit over the night side of Kerbin, its solar panels out, at about Y7 D241 04:02.</figcaption>
+</figure>
 
 ## What comes next
 

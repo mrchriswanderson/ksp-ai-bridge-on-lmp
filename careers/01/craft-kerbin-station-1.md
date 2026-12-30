@@ -67,7 +67,17 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ### Second flight, Mission 153
 
-The design flew again as "Kerbin Station 2" in [Mission 153](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-2/): 46 parts with 6 launch clamps and 7 seats flying empty, rolled out at Y7 D241 03:56 and lifted off the same minute. By the server's file it is in orbit of Kerbin at 103.6 by 100.9 km, inclination 0.03 degrees, with 19 parts, and its contract was paid at Y7 D241 04:01. The craft file on this page is the design of both flights.
+The design flew again as "Kerbin Station 2" in [Mission 153](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-2/): 46 parts with 6 launch clamps and 7 seats flying empty, rolled out at Y7 D241 03:56 and lifted off the same minute. By the server's file it is in orbit of Kerbin at 103.6 by 100.9 km, inclination 0.03 degrees, with 19 parts, and its contract was paid at Y7 D241 04:01. The craft file on this page is the design of both flights. Nothing was lost and the contract was met; the climb used more propellant than that of Mission 133 (about 80 m/s less was left in orbit) because this time the launch was commanded in a different way, which makes the automatic climb fly a steeper path.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-153-pad.png" alt="The station's stack on the launch pad at night, with its six boosters and the fairing">
+  <figcaption>The stack of Mission 153 on the pad at night, with its six boosters and the fairing, at about Y7 D241 03:56.</figcaption>
+</figure>
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-153-in-orbit.png" alt="The station in orbit over the night side of Kerbin, its solar panels out">
+  <figcaption>Kerbin Station 2 in orbit over the night side of Kerbin, its solar panels out, at about Y7 D241 04:02.</figcaption>
+</figure>
 
 ## Fate
 
