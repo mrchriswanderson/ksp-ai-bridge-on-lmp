@@ -155,6 +155,7 @@
     - {url: /careers/01/ike-seismic-3d-fourth-visit/, title: "Mission 145: Ike Seismic 3D pays two more places of the fourth Ike seismic survey", what: "The Ike hopper reaches two places of the fourth Ike seismic survey; the survey stands at two of four"}
     - {url: /careers/01/mun-sat-probe-1-polar-orbit/, title: "Mission 146: Mun Sat Probe 1 flies again into a polar orbit of Kerbin and completes a satellite contract", what: "A small satellite is placed in a polar orbit of Kerbin and its contract is paid"}
     - {url: /careers/01/b5d2-v5-flag-on-the-mun/, title: "Mission 147: B5D2 v5 plants a flag on the Mun and brings a crew of three home", what: "A crew of three lands on the Mun, plants a flag and comes home"}
+    - {url: /careers/01/mun-station-2-to-19-seats/, title: "Mission 148: A new module joins Mun Station 2, and the station now has 19 seats", what: "An uncrewed module docks with Mun Station 2, the older module moves to its tail, and the contract for 19 seats is paid."}
     - {url: /careers/01/minmus-module-m1k/, title: "Mission 143: Minmus Module M1k docks with the parked Minmus Expansion 1 v2 and completes the contract to enlarge it", what: "A new module docks with the craft parked at Minmus since Mission 130 and completes the contract to enlarge it"}
     - {url: /careers/01/minmus-expansion-1-v3-mun-station-2/, title: "Mission 144: Minmus Expansion 1 v3 docks with Mun Station 2 and completes the contract to enlarge it", what: "A third module of the same design docks with Mun Station 2 and completes the contract to enlarge it; its own solar panels broke on the way"}
     - {url: /careers/01/mun-sat-probe-1/, title: "Mission 131: Mun Sat Probe 1 reaches orbit of the Mun and completes a satellite contract", what: "A small uncrewed satellite is launched into a specific orbit of the Mun; its contract is complete"}
@@ -202,6 +203,7 @@
     - {url: /careers/01/crafts/mun-outpost-m6d/, title: "Mun Outpost M6D", what: "The Mun Outpost M6 design with two more batteries, for a surface outpost on the Mun"}
     - {url: /careers/01/crafts/minmus-expansion-1-v2/, title: "Minmus Expansion 1 v2", what: "An uncrewed module with seats and a cupola, to dock to Minmus Station 3"}
     - {url: /careers/01/crafts/minmus-expansion-1-v3/, title: "Minmus Expansion 1 v3", what: "The expansion module without the relay dish: the version that docked"}
+    - {url: /careers/01/crafts/minmus-expansion-1-v3f/, title: "Minmus Expansion 1 v3f", what: "The uncrewed five-seat module with two small docking ports that took Mun Station 2 to 19 seats."}
     - {url: /careers/01/crafts/minmus-module-m1k/, title: "Minmus Module M1k", what: "The module built to enlarge the craft parked in Minmus orbit"}
     - {url: /careers/01/crafts/minmus-cheap-lander-2/, title: "Minmus Cheap Lander 2", what: "A small uncrewed lander for science at Minmus, with its core under a fairing"}
     - {url: /careers/01/crafts/kerbin-station-1/, title: "Kerbin Station 1", what: "An uncrewed station with a laboratory, a cupola and a crew cabin for orbit of Kerbin"}

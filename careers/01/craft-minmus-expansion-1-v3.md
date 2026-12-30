@@ -74,7 +74,7 @@ The same design flew a third time in [Mission 144](/ksp-ai-bridge-on-lmp/careers
 
 ## Fate
 
-The module of Mission 130b is docked with Minmus Station 3 and is part of the station, which has 39 parts by the server's file. The module of Mission 137 is docked with Kerbin Station 1. The module of Mission 144 is docked with [Mun Station 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-2/), which keeps its name and by the server's file has 39 parts, no crew, 93.4 by 92.8 km around the Mun and room for 14 kerbals (9 + 5). None is recovered.
+The module of Mission 130b is docked with Minmus Station 3 and is part of the station, which has 39 parts by the server's file. The module of Mission 137 is docked with Kerbin Station 1. The module of Mission 144 is docked with [Mun Station 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-2/), which keeps its name and by the server's file has 39 parts, no crew, 93.4 by 92.8 km around the Mun and room for 14 kerbals (9 + 5). None is recovered. In [Mission 148](/ksp-ai-bridge-on-lmp/careers/01/mun-station-2-to-19-seats/) the module of Mission 144 undocked from Mun Station 2 and docked again to the tail port of the new module [Minmus Expansion 1 v3f](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v3f/), which now sits at the station in its place.
 
 **Known problem.** The module's large solar panels were lost in two of the three flights: one of the two in [Mission 130b](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3/), both in Mission 144, none in Mission 137. The cause is not established. The design will not fly again until it has been changed and tested.
 
