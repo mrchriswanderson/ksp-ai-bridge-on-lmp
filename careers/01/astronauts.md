@@ -22,12 +22,12 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 | --- | --- | --- | --- | --- | --- |
 | [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) | pilot | 2 | 11 (5 Mun landings; the table below lists ten, and the crew file counts one more entry) | available | Space Center |
 | [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) | pilot | 2 | 8 (counted from the pages) | available | Space Center |
-| [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 2 | 3 (counted from the pages) | available | Space Center |
-| [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) | engineer | 2 | 4 (3 Mun landings) | available | Space Center |
+| [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) | scientist | 2 | 3 (counted from the pages; [mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/) under way) | on mission 152, at the Mun | B5D2 v5 |
+| [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) | engineer | 2 | 4 (3 Mun landings; [mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/) under way) | on mission 152, at the Mun | B5D2 v5 |
 | [Lisa Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/lisa-kerman/) | scientist | 2 | 5 | home | home |
 | [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) | scientist | 2 | 6 (3 Mun landings) | available | Space Center |
 | [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 2 | 6 | home | home |
-| [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 2 | 6 | available | Space Center |
+| [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 2 | 6 (counted from the pages; [mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/) under way) | on mission 152, at the Mun | B5D2 v5 |
 | [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 2 | 6 | home | home |
 | [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 2 | 4 (counted from the pages; the fourth is [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), where Tangel Kerman planted the flag on the Mun) | available | Space Center (home from mission 147) |
 | [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) | scientist | 2 | 4 (counted from the pages; the fourth is [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/)) | available | Space Center (home from mission 147) |
