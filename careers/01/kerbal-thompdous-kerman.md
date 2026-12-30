@@ -10,11 +10,11 @@ permalink: /careers/01/kerbals/thompdous-kerman/
 | --- | --- |
 | Role | Scientist |
 | Experience Level | 2 (the Flight Directors' reading, after flight 3; level 1 after flight 1, level 0 as recruited) |
-| Flights | 3: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/), Y2 D82 04:45 to Y2 D85 04:58; B4J-D v2, [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/), Y4 D263 03:13 to Y4 D286 00:19 |
+| Flights | 4, counted from the pages (the first three are listed here; the fourth is [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/)): [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/), Y2 D82 04:45 to Y2 D85 04:58; B4J-D v2, [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/), Y4 D263 03:13 to Y4 D286 00:19 |
 | Minmus landings | 2 (Mission 63, Mission 110) |
-| Mun landings | 1 (Mission 67) |
+| Mun landings | 2 (Mission 67, Mission 147) |
 | Hired and cost | Y2 D19 01:48, K$104,918 |
-| Status | On [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), on its way to the Mun, at the tick of Y6 D235 02:19 |
+| Status | Available at the Space Center, after the recovery from [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) at Y6 D237 05:37 |
 
 ## Contents
 
@@ -36,9 +36,9 @@ Thompdous Kerman was recruited from the [Astronaut Complex](https://wiki.kerbals
 | 2: B5D2 v2, [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/) | Scientist, with Matgel Kerman in command and Tangel Kerman aboard, directed by Jack G. Landed in the Mun's Northern Basin by Y2 D84 04:40, the first Mun landing for Thompdous Kerman; went out on the surface for a crew report, a surface sample and an EVA report, then boarded again; touched down on land in daylight at about 3.2 m/s. By the Flight Directors' reading, Thompdous Kerman reached level 2 | Rolled out Y2 D82 04:45; recovered Y2 D85 04:58 |
 | 3: B4J-D v2, [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/) | Scientist, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and Photon Kerman aboard, directed by Jack G. Landed in the Midlands of Minmus by Y4 D278 01:49, the second Minmus landing for Thompdous Kerman; went out first and took a surface sample and an EVA report, and was back aboard at Y4 D278 01:50, before the flag; touched down on land at night. By the Flight Director's reading, Thompdous Kerman gained 0.4 experience and is still level 2 | Rolled out Y4 D263 03:13; recovered Y4 D286 00:19 |
 
-## Under way
+## Mission 147
 
-Thompdous Kerman is the scientist of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft rolled out at Y6 D235 01:22, lifted off at Y6 D235 01:23 and was on its way to the Mun at the tick of Y6 D235 02:19. The flight is not counted in the flights above, and no experience and no level are stated for it.
+Flight 4, counted from the pages, and the second Mun landing: Thompdous Kerman was the scientist of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft landed on the Mun at Y6 D237 00:11. Tangel Kerman went out alone and planted the flag; Thompdous Kerman stayed aboard. The craft landed on Kerbin at Y6 D237 05:36 and was recovered at Y6 D237 05:37. No level is stated for the flight.
 
 ## Role in the program
 

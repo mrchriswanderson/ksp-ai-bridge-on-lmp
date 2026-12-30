@@ -11,11 +11,11 @@ permalink: /careers/01/kerbals/triger-kerman/
 | Role | Pilot |
 | Traits (as recruited) | Courage 0.99, stupidity 0.27 |
 | Experience Level | 2 (the Flight Directors' reading, after flight 2; level 0 as recruited) |
-| Flights | 4: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; B5D2 v2, [Mission 109](/ksp-ai-bridge-on-lmp/careers/01/b5d2-farside-basin-flag/), Y4 D260 04:38 to Y4 D263 02:58; [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v4, [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/), Y5 D135 05:02 to Y5 D181 02:08 |
-| Mun landings | 2 (Mission 60, Mission 109) |
+| Flights | 5, counted from the pages (the first four are listed here; the fifth is [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/)): [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; B5D2 v2, [Mission 109](/ksp-ai-bridge-on-lmp/careers/01/b5d2-farside-basin-flag/), Y4 D260 04:38 to Y4 D263 02:58; [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v4, [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/), Y5 D135 05:02 to Y5 D181 02:08 |
+| Mun landings | 3 (Mission 60, Mission 109, Mission 147) |
 | Minmus landings | 1 (Mission 63) |
 | Hired and cost | Y2 D19 01:49, K$115,268 |
-| Status | On [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), on its way to the Mun, at the tick of Y6 D235 02:19 |
+| Status | Available at the Space Center, after the recovery from [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) at Y6 D237 05:37 |
 
 ## Contents
 
@@ -38,9 +38,9 @@ Triger Kerman was recruited from the [Astronaut Complex](https://wiki.kerbalspac
 | 3: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 109](/ksp-ai-bridge-on-lmp/careers/01/b5d2-farside-basin-flag/) | Pilot, in command, with [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard, directed by Jack G. Landed at Farside Basin at Y4 D262 02:57, the second Mun landing for Triger Kerman, and stayed aboard while Nelfield Kerman and then Gwenwise Kerman walked and planted the flag "Farside Basin"; recovered | Rolled out Y4 D260 04:38; recovered Y4 D263 02:58 |
 | 4: [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v4, [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/) | Pilot, with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/), the other pilot, aboard, directed by Jack G. Flew to orbit of Kerbin, past and into orbit of Minmus, and docked with Minmus Station 3 at Y5 D152 00:18, which completed the station contract at Y5 D152 00:20; nobody went outside, and there was no landing on Minmus this time; undocked at Y5 D152 01:40, splashed down at 3.3 m/s and was recovered | Rolled out Y5 D135 05:02; recovered Y5 D181 02:08 |
 
-## Under way
+## Mission 147
 
-Triger Kerman is the pilot of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft rolled out at Y6 D235 01:22, lifted off at Y6 D235 01:23 and was on its way to the Mun at the tick of Y6 D235 02:19. The flight is not counted in the flights above, and no experience and no level are stated for it.
+Flight 5, counted from the pages, and the third Mun landing: Triger Kerman was the pilot of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft rolled out at Y6 D235 01:22 and landed on the Mun at Y6 D237 00:11. Tangel Kerman went out alone and planted the flag; Triger Kerman stayed aboard. The craft landed on Kerbin at Y6 D237 05:36 and was recovered at Y6 D237 05:37. No level is stated for the flight.
 
 ## Role in the program
 

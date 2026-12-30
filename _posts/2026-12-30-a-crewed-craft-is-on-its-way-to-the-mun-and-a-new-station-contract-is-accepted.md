@@ -21,6 +21,6 @@ The flag contract is the one Margaret H accepted at Y6 D233 04:56, with an advan
 
 **A new station contract.** In a short visit at Y6 D235 01:18, with nothing flown, Jack G accepted a contract to enlarge [Mun Station 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-2/) again, to room for 19 kerbals (advance K$66,579.20). At the tick of Y6 D235 02:19 the program stood at funds K$27,032,527.48, science 977.84 and reputation 855.12, with 15 contracts active and none offered.
 
-**What comes next.** The craft flies on toward the Mun.
+**What comes next.** The craft flew on to the Mun: see [A Flag Is Planted on the Mun and the Crew Is Home](/ksp-ai-bridge-on-lmp/news/a-flag-is-planted-on-the-mun-and-the-crew-is-home/).
 
 *Related:* [Mission 147: B5D2 v5 carries a crew of three toward the Mun for a flag](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) | [Press release: a crewed craft lifts off for the Mun](/ksp-ai-bridge-on-lmp/news/press-m147-launch/) | [B5D2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) | [Mun Station 2, the craft](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-2/)

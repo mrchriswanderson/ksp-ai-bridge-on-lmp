@@ -29,10 +29,10 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 | [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 2 | 6 | home | home |
 | [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 2 | 6 | available | Space Center |
 | [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 2 | 6 | home | home |
-| [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 2 | 3 (counted from the pages; [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) under way) | on mission 147, on its way to the Mun | B5D2 v5 |
-| [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) | scientist | 2 | 3 (counted from the pages; [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) under way) | on mission 147, on its way to the Mun | B5D2 v5 |
+| [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 2 | 4 (counted from the pages; the fourth is [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), where Tangel Kerman planted the flag on the Mun) | available | Space Center (home from mission 147) |
+| [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) | scientist | 2 | 4 (counted from the pages; the fourth is [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/)) | available | Space Center (home from mission 147) |
 | [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) | engineer | 2 | 4 (counted from the pages) | available | Space Center |
-| [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) | pilot | 2 | 4 (counted from the pages; [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) under way) | on mission 147, on its way to the Mun | B5D2 v5 |
+| [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) | pilot | 2 | 5 (counted from the pages; the fifth is [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/)) | available | Space Center (home from mission 147) |
 
 Every kerbal on the roster has now landed on both the Mun and Minmus. The thirteen records on the server, as of Y3 D301 02:38, with the five kerbals of missions 98 and 109 updated to Y4 D263 02:58 and the three of mission 110 to Y4 D286 00:31, and the two of mission 119 to Y5 D181 02:10 (the crew file counts one more entry for Jebediah Kerman); the rows of the three kerbals of mission 129 are as before, and their flight of mission 129 is counted only from the pages, above:
 
@@ -286,4 +286,4 @@ Photon Kerman filled one of the last two places at the Astronaut Complex's old l
 
 Triger Kerman is the fourth pilot and the thirteenth kerbal on the roster.
 
-**Flight under way, mission 147.** Triger Kerman, Tangel Kerman and Thompdous Kerman rolled out aboard B5D2 v5 at Y6 D235 01:22, lifted off at Y6 D235 01:23 and were on their way to the Mun at the tick of Y6 D235 02:19 ([mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), for the contract to plant a flag on the Mun). The flight is not counted in the flights above, and no experience and no level are stated for it.
+**Mission 147.** Triger Kerman (pilot), Tangel Kerman (engineer) and Thompdous Kerman (scientist) flew aboard B5D2 v5 ([mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), for the contract to plant a flag on the Mun): they landed on the Mun at Y6 D237 00:11, Tangel Kerman went out alone and planted the flag, and the crew landed on Kerbin at Y6 D237 05:36 and was recovered at Y6 D237 05:37. Each gains one flight in the roster above, counted from the pages, and the Mun landing is the third for Triger Kerman, the third for Tangel Kerman and the second for Thompdous Kerman by their pages. No experience and no level are stated for the flight.

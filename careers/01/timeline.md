@@ -32,8 +32,22 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 
 | Event | Earth time (UTC / PST) | Kerbin date |
 | --- | --- | --- |
+| Jack G leaves the server; Mission 147 is complete. Totals: funds K$27,164,741.61 (K$27,164,742), science 977.84, reputation 855.77; 14 contracts active, 1 offered; the mission's sums from his join +K$73,310.41, no science, +0.65 reputation, exactly the move from K$27,091,431.20, 977.84, 855.12; 11 warps, 54,356.5 s | UTC 2026-12-30 04:49:13<br>PST 2026-12-29 20:49:13 | Y6 D237 05:38 |
+| Mission 147: the craft is recovered, +K$6,735.78 (science 0); all 13 kerbals read available | UTC 2026-12-30 04:48:50<br>PST 2026-12-29 20:48:50 | Y6 D237 05:37 |
+| Mission 147: the craft lands on Kerbin on land (latitude -0.05, longitude -76.64; 0.9 m/s by Jack G's figure); picture of the crew capsule on the grass taken (career-147-landed, cleared) | UTC 2026-12-30 04:47:31<br>PST 2026-12-29 20:47:31 | Y6 D237 05:36 |
+| Mission 147: the warp of 12,251.5 s to the entry ends (a warp of 40.4 s follows) | UTC 2026-12-30 04:38:25<br>PST 2026-12-29 20:38:25 | Y6 D237 05:26 |
+| Mission 147: the warps of 1,382.7 s (to the return burn) and 4,569.1 s (out of the Mun's sphere) end | Earth time not read | Y6 D237 00:40 and Y6 D237 02:00 |
+| Mission 147: lift-off from the Mun, three aboard; 20.3 by 19.3 km (Jack G's report) | UTC 2026-12-30 04:27:36<br>PST 2026-12-29 20:27:36 | Y6 D237 00:12 |
+| Picture of Tangel Kerman beside the planted flag taken (career-147-flag, cleared) | UTC 2026-12-30 04:27:02<br>PST 2026-12-29 20:27:02 | Y6 D237 00:11 |
+| Mission 147: the contract to plant a flag on the Mun is complete, +K$125,478.35, +0.65 reputation, no science (advance +K$47,389.20 paid at its acceptance at Y6 D233 04:56) | UTC 2026-12-30 04:26:49<br>PST 2026-12-29 20:26:49 | Y6 D237 00:11 |
+| Mission 147: B5D2 v5 lands on the Mun (latitude 0.00, longitude 90.00; on the aim, 1 m/s, leaning 3.1 degrees by Jack G's report); Tangel Kerman plants the flag | UTC 2026-12-30 04:26:09<br>PST 2026-12-29 20:26:09 | Y6 D237 00:11 |
+| Mission 147: the warps of 1,361.6, 928.9 and 103.4 s to the landing end | Earth time not read | before Y6 D237 00:11 |
+| Mission 147: in orbit of the Mun, 30.2 by 30.1 km (Jack G's report; the server's file the same at UTC 04:16) | UTC 2026-12-30 04:16<br>PST 2026-12-29 20:16 | after Y6 D236 05:18 |
+| Mission 147: the warp of 5,465.2 s to the capture burn ends | UTC 2026-12-30 04:13:52<br>PST 2026-12-29 20:13:52 | Y6 D236 05:18 |
+| Mission 147: the warp of 21,046.0 s ends | UTC 2026-12-30 04:13:02<br>PST 2026-12-29 20:13:02 | Y6 D236 03:46 |
+| Mission 147: the warp of 5,508.7 s ends | UTC 2026-12-30 04:09:41<br>PST 2026-12-29 20:09:41 | Y6 D235 03:52 |
 | The tick: funds K$27,032,527.48 (K$27,032,527), science 977.84, reputation 855.12; the hour's lines were +K$66,579.20 (an advance), -K$60,103.72 (a roll-out) and six of +K$200.00 (launch clamps), +K$7,675.48 in all, and the totals moved from the tick of Y6 D235 00:51 (K$27,024,852.01) by +K$7,675.47 (a cent of rounding); science and reputation unchanged; 1 contract accepted, none completed, no offer ended; 15 contracts active, none offered; 1 warp, 1,699.0 s (Jack G, Mission 147); Jack G on the server, Mission 147 under way, the craft on its way to the Mun with three aboard; no hire, research or building | UTC 2026-12-30 04:08:30<br>PST 2026-12-29 20:08:30 | Y6 D235 02:19 (UT 51,070,789) |
-| Mission 147: the warp of 1,699.0 s to the transfer burn ends | UTC 2026-12-30 04:02:10<br>PST 2026-12-29 20:02:10 | Kerbin time not read |
+| Mission 147: the warp of 1,699.0 s to the transfer burn ends | UTC 2026-12-30 04:02:10<br>PST 2026-12-29 20:02:10 | Y6 D235 02:13 (UT 51,070,409) |
 | Mission 147: B5D2 v5 in orbit of Kerbin, 99.8 by 98.5 km (Jack G's report; the server's file reads the same) | UTC 2026-12-30 04:01:23<br>PST 2026-12-29 20:01:23 | Y6 D235 01:44 |
 | Mission 147: lift-off, six launch clamps paid back, six lines of +K$200.00 | UTC 2026-12-30 03:40:50<br>PST 2026-12-29 19:40:50 | Y6 D235 01:23 |
 | Picture of the crewed craft on its launch clamps on the pad at dusk taken (career-147-pad, cleared) | UTC 2026-12-30 03:40:19<br>PST 2026-12-29 19:40:19 | Y6 D235 01:23 |

@@ -11,9 +11,9 @@ permalink: /careers/01/kerbals/tangel-kerman/
 | Role | Engineer |
 | Traits (read at Y1 D189 01:10) | Courage 0.53, stupidity 0.21; "badass" flag not set; not a veteran |
 | Experience Level | 2 (the Flight Directors' reading, as of Y1 D297 02:33; unchanged after flight 3) |
-| Flights | 3 (2 Mun landings, 1 Minmus landing) |
+| Flights | 4, counted from the pages (3 Mun landings, 1 Minmus landing; the fourth flight is [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/)) |
 | Hired and cost | Y1 D189 00:59, K$99,193 |
-| Status | On [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), on its way to the Mun, at the tick of Y6 D235 02:19 |
+| Status | Available at the Space Center, after the recovery from [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) at Y6 D237 05:37 |
 
 ## Contents
 
@@ -38,9 +38,9 @@ Tangel Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspacepro
 
 The flag on the Mun paid the contract "Plant flag on The Mun": K$137,500 and 12.84 reputation. The flight raised Tangel Kerman from level 0 to level 1, the Flight Directors' reading. The flag on Minmus paid the contract "Plant flag on Minmus": +K$199,375 and +8.16 reputation, with a first-time award of +K$13,920. The second flight raised Tangel Kerman to level 2.
 
-## Under way
+## Mission 147
 
-Tangel Kerman is the engineer of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft rolled out at Y6 D235 01:22, lifted off at Y6 D235 01:23 and was on its way to the Mun at the tick of Y6 D235 02:19. The flight is not counted in the flights above, and no experience and no level are stated for it.
+Flight 4, counted from the pages, and the third Mun landing: Tangel Kerman was the engineer of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft landed on the Mun at Y6 D237 00:11, and Tangel Kerman went out alone and planted the flag, which stands on the server as a marker at latitude 0.00, longitude 90.00; the contract was complete at the same moment. Tangel Kerman boarded again, and the craft landed on Kerbin at Y6 D237 05:36 and was recovered at Y6 D237 05:37. No level is stated for the flight.
 
 ## Role in the program
 
