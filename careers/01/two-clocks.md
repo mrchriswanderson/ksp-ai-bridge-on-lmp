@@ -49,11 +49,17 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 30 December at 18:10:48 UTC (10:10:48 on 30 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 30 December at 18:39:18 UTC (10:39:18 on 30 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y7 D225 00:38 | 30 Dec 18:10:48 UTC<br>30 Dec 10:10:48 PST | 60,050,285 | the time this table was refreshed |
+| Y7 D241 03:57 | 30 Dec 18:39:18 UTC<br>30 Dec 10:39:18 PST | 60,407,828 | the time this table was refreshed |
+| Y7 D241 03:01 | 30 Dec 18:23:44 UTC<br>30 Dec 10:23:44 PST | 60,404,515 | warp +38,708 s (1.8 Kerbin days) |
+| Y7 D239 04:15 | 30 Dec 18:22:20 UTC<br>30 Dec 10:22:20 PST | 60,365,724 | warp +3,770 s (0.2 Kerbin days) |
+| Y7 D239 03:01 | 30 Dec 18:19:45 UTC<br>30 Dec 10:19:45 PST | 60,361,299 | warp +155,354 s (7.2 Kerbin days) |
+| Y7 D232 01:50 | 30 Dec 18:18:06 UTC<br>30 Dec 10:18:06 PST | 60,205,846 | warp +72,309 s (3.3 Kerbin days) |
+| Y7 D228 05:43 | 30 Dec 18:15:41 UTC<br>30 Dec 10:15:41 PST | 60,133,393 | warp +45,075 s (2.1 Kerbin days) |
+| Y7 D226 05:09 | 30 Dec 18:13:22 UTC<br>30 Dec 10:13:22 PST | 60,088,179 | warp +37,739 s (1.7 Kerbin days) |
 | Y7 D225 00:37 | 30 Dec 18:10:41 UTC<br>30 Dec 10:10:41 PST | 60,050,278 | warp +78,301 s (3.6 Kerbin days) |
 | Y7 D221 02:51 | 30 Dec 18:09:27 UTC<br>30 Dec 10:09:27 PST | 59,971,903 | warp +306,758 s (14.2 Kerbin days) |
 | Y7 D207 01:36 | 30 Dec 18:07:20 UTC<br>30 Dec 10:07:20 PST | 59,665,019 | warp +45,166 s (2.1 Kerbin days) |

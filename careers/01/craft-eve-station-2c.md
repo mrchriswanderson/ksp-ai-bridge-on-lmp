@@ -12,14 +12,14 @@ permalink: /careers/01/crafts/eve-station-2c/
 | Version | v1, with eighteen launch clamps |
 | Country of origin | Kerbin (Kerbal Space Center) |
 | Mass | 1,315.88 metric tons on the pad; 1,276.3 at lift-off (the Flight Director's figures from the build tool) |
-| Parts | 103 on the pad; 85 after the clamps let go; 37 on the orbital craft |
+| Parts | 103 on the pad; 85 after the clamps let go; 37 on the orbital craft; 26 before the docking of Mission 151 and 50 after it (the server's file) |
 | Cost | K$348,493.41, paid at roll-out; K$3,600.00 came back for the clamps at lift-off |
 | Delta-v | 11,406 m/s left in low orbit of Kerbin; 10,280 m/s left on its way to Eve, of which about 8,832 m/s is the nuclear stage, unburned (the Flight Director's figures) |
 | Crew | None; room for at least six, as the contract asks |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
 | Launch history | 1 live flight (rolled out Y5 D206 04:25); the climb and the departure rehearsed in the simulator |
 | Outcome | Success: in orbit of Eve at 291 by 20,003 km, inclination 126.4 degrees, by the server's file, since Y5 D399 00:22; the station contract completed that minute: +K$1,115,834.37 and +2.07 reputation |
-| Flown in | [Mission 123: Eve Station 2C is launched for Eve](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/) |
+| Flown in | [Mission 123: Eve Station 2C is launched for Eve](/ksp-ai-bridge-on-lmp/careers/01/eve-station-2c/), and enlarged by [Mission 151](/ksp-ai-bridge-on-lmp/careers/01/eve-module-e2c-v8s/) |
 | Craft file | [Eve-Station-2C-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Eve-Station-2C-v1.craft) |
 
 <figure>
@@ -84,7 +84,9 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
-In orbit of Eve, 291 by 20,003 km at inclination 126.4 degrees by the server's file, uncrewed and not recovered. Its contract is complete. By the Flight Director's file before the capture 13,321 units of liquid fuel and 5,700 units of xenon were aboard.
+**Enlarged by Mission 151.** At Y7 D241 03:51 the uncrewed [Eve Module E2C v8s](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-module-e2c-v8s/) docked with the station ([Mission 151](/ksp-ai-bridge-on-lmp/careers/01/eve-module-e2c-v8s/)) and the contract to enlarge it was complete and paid (+K$787,462.00, +26.00 science, +1.66 reputation). By the server's file the station is now one craft of 50 parts (it had 26) in orbit of Eve at 291 by 20,005 km, inclination 126.44 degrees, with nobody aboard and 19 seats (it had 8): 1 cupola, 4 crew cabins and 1 Mobile Processing Lab, with 1, 16 and 2 seats. The module's spent propulsion stage, 8 parts, is debris in the same orbit. The craft file on this page stays the station as launched.
+
+In orbit of Eve, 291 by 20,003 km at inclination 126.4 degrees by the server's file at the time of Mission 123, uncrewed and not recovered. Its contract of Mission 123 is complete. By the Flight Director's file before the capture 13,321 units of liquid fuel and 5,700 units of xenon were aboard.
 
 <figure>
   <img src="/ksp-ai-bridge-on-lmp/assets/images/career-123-eve-orbit.png" alt="Eve Station 2C in sunlight in orbit of Eve, with a small purple globe at the right">
