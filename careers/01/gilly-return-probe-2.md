@@ -6,7 +6,7 @@ permalink: /careers/01/gilly-return-probe-2/
 
 # Mission 150: Gilly Return Probe 2 lifts off after a long wait for the launch window for Eve
 
-- **Flown:** under way: an uncrewed craft, "Gilly Return Probe 2", with no seats, 31 parts and 4 launch clamps, was rolled out at Y7 D27 02:27 for K$17,500.32 and lifted off in the same minute. Before it, Margaret H made twelve warps from the Space Center, with no craft in flight, to reach the launch window for Eve. At the tick of Y7 D27 02:29 the craft was climbing; after it, by the server's file, it was in orbit of Kerbin at 107.2 by 101.4 km, inclination 0.09 degrees. Margaret H came back, warped to the departure time and made the departure burn for Eve, and after a mid-course correction the probe is in orbit of the Sun, 15 parts, on its way to Eve. It flies for the exploration contract for Gilly, "Explore Gilly", accepted by Margaret H at Y6 D216 05:14 (advance +K$134,400.00; the acceptance is told on the [now-page](/ksp-ai-bridge-on-lmp/careers/01/now/) and on [the timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)): active, objectives not yet done. Nobody is aboard
+- **Flown:** under way: an uncrewed craft, "Gilly Return Probe 2", with no seats, 31 parts and 4 launch clamps, was rolled out at Y7 D27 02:27 for K$17,500.32 and lifted off in the same minute. Before it, Margaret H made twelve warps from the Space Center, with no craft in flight, to reach the launch window for Eve. At the tick of Y7 D27 02:29 the craft was climbing; after it, by the server's file, it was in orbit of Kerbin at 107.2 by 101.4 km, inclination 0.09 degrees. Margaret H came back, warped to the departure time and made the departure burn for Eve, and after a mid-course correction the probe is in orbit of the Sun, 15 parts, on its way to Eve; Margaret H later joined at Y7 D194 03:19, warped 9,209.5 s to the capture burn (the warp ended at Y7 D194 05:54), captured the probe at Eve, where by the server's file it is in orbit of Eve at 293 by 31,211 km, inclination 155.0 degrees. It flies for the exploration contract for Gilly, "Explore Gilly", accepted by Margaret H at Y6 D216 05:14 (advance +K$134,400.00; the acceptance is told on the [now-page](/ksp-ai-bridge-on-lmp/careers/01/now/) and on [the timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)): active, objectives not yet done. Nobody is aboard
 - **Craft flown:** "Gilly Return Probe 2", 31 parts at roll-out with 4 launch clamps, no seats (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard, alone on the server
@@ -71,14 +71,18 @@ Margaret H made twelve warps from the Space Center, with no craft in flight, 4,3
 | The warp ends | 88,201.3 s | Y7 D36 05:01 |
 | The warp ends | 496.0 s | Y7 D36 05:10 |
 | Margaret H leaves the server | After a mid-course correction of 3.75 m/s (her report); by the server's file the probe is in orbit of the Sun, 15 parts | Y7 D36 05:13 |
+| Margaret H joins | Alone on the server | Y7 D194 03:19 |
+| The warp ends | 9,209.5 s, to the capture burn | Y7 D194 05:54 |
+| The capture burn | The burn at Eve: 157.2 m/s at UT 59,399,723, with 1,783 m/s left (Margaret H's report) | UT 59,399,723 |
+| Margaret H leaves the server | By the server's file the probe is in orbit of Eve at 293 by 31,211 km, inclination 155.0 degrees | Y7 D194 05:56 (UT 59,399,786) |
 
 ## Mission results so far
 
-- **Result: under way.** The probe is in orbit of the Sun on its way to Eve; the mission is not finished. Nothing is paid by the mission yet, and the contract "Explore Gilly" is active, objectives not yet done.
+- **Result: under way.** The probe was captured at Eve and is in orbit of Eve, by the server's file at 293 by 31,211 km, inclination 155.0 degrees; by Margaret H's report the capture burn was 157.2 m/s at UT 59,399,723 and 1,783 m/s are left. The mission is not finished. Nothing is paid by the mission yet, and the contract "Explore Gilly" is active, objectives not yet done.
 - **Waiting in orbit of Kerbin, by the server's file:** 107.2 by 101.4 km, inclination 0.09 degrees, with 27 parts (what remains of the 31 after the launch stages), its solar panels and antenna extended. By Margaret H's report 2,965 m/s were left.
 - **The departure, by Margaret H's report:** the burn for Eve was 1,020.2 m/s, with 1,944 m/s left; by the server's file the probe then escaped Kerbin with 15 parts, having left the burn's stage behind. A mid-course correction of 3.75 m/s followed. By the server's file the probe is now in orbit of the Sun, 15 parts.
 - **A small thing:** by Margaret H's report a first correction, planned for after the probe left Kerbin's sphere, was refused, so she warped into the Sun's sphere and planned it again there. It cost one more warp.
-- **Warps since the lift-off, all Margaret H's:** 109,378.6 s to the departure time, then 88,201.3 s and 496.0 s.
+- **Warps since the lift-off, all Margaret H's:** 109,378.6 s to the departure time, then 88,201.3 s and 496.0 s, and, at Eve, 9,209.5 s to the capture burn.
 - **Warps:** twelve in the visit so far, 4,312,370.3 s, about 199.6 Kerbin days.
 - **The mission's funds so far, from the server:** -K$17,500.32 for the roll-out and four lines of +K$200.00, which make -K$16,700.32.
 - **Program totals, from the server, at the tick of Y7 D27 02:29:** funds K$27,631,408.50 (K$27,631,409), science 999.84, reputation 857.62; 14 contracts active, none offered.
