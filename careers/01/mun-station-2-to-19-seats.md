@@ -6,7 +6,7 @@ permalink: /careers/01/mun-station-2-to-19-seats/
 
 # Mission 148: A new module joins Mun Station 2, and the station now has 19 seats
 
-- **Flown:** success: an uncrewed module, [Minmus Expansion 1 v3f](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v3f/), a new version of the module design of [Mission 144](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3-mun-station-2/), was rolled out at Y6 D238 01:20 for K$59,267.46 with six launch clamps, flew to the Mun and joined [Mun Station 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-2/). In the same flight the module of Mission 144 was moved: it undocked from the station, the new module docked in its place, and the old module docked to the new one's tail port. The contract to expand the station to 19 seats was complete at Y6 D241 02:45 and paid +K$181,324.28 and +0.84 reputation, no science. Both solar panels of the new module were whole after the fairing, where the module of Mission 144 had lost both. Nobody was aboard
+- **Flown:** success: an uncrewed module, [Minmus Expansion 1 v3f](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v3f/), a new version of the module design of [Mission 144](/ksp-ai-bridge-on-lmp/careers/01/minmus-expansion-1-v3-mun-station-2/), was rolled out at Y6 D238 01:20 for K$59,267.46 with six launch clamps, flew to the Mun and joined [Mun Station 2](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-2/). In the same flight the module of Mission 144 was moved: it undocked from the station, the new module docked in its place, and the old module docked to the new one's tail port. The contract to expand the station to 19 seats was complete at Y6 D241 02:45 and paid +K$181,324.28 and +0.84 reputation, no science. It is the same contract that Jack G accepted at Y6 D235 01:18 (advance +K$66,579.20; see [the news item of Mission 147](/ksp-ai-bridge-on-lmp/news/a-crewed-craft-is-on-its-way-to-the-mun-and-a-new-station-contract-is-accepted/)): K$247,903.48 all told. Both solar panels of the new module were whole after the fairing, where the module of Mission 144 had lost both. Nobody was aboard
 - **Craft flown:** [Minmus Expansion 1 v3f](/ksp-ai-bridge-on-lmp/careers/01/crafts/minmus-expansion-1-v3f/), 58 parts at roll-out with six launch clamps; its ship name on the server was "Minmus Expansion 1 v3f up 2Jr S" (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; rolled out at Y6 D238 01:20 and left the server at Y6 D241 03:36
@@ -19,7 +19,7 @@ Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin da
 
 ## Mission objective
 
-Fly a new module to Mun Station 2 and join it there, so that the station has 19 seats, for the contract to expand the station that the program had open. In the flight the module of Mission 144 is undocked from the station and docked again to the new module's tail port.
+Fly a new module to Mun Station 2 and join it there, so that the station has 19 seats, for the contract to expand the station to 19 seats that Jack G accepted at Y6 D235 01:18 with an advance of +K$66,579.20. In the flight the module of Mission 144 is undocked from the station and docked again to the new module's tail port.
 
 ## The vehicle, and why it was chosen
 
@@ -81,7 +81,7 @@ By the server: the roll-out, the payments, the panels, the station's file and th
 | Contract to expand Mun Station 2 to 19 seats, complete | +K$181,324.28 | Y6 D241 02:45 |
 | **Net of Mission 148** | **+K$123,256.82** | |
 
-Reputation +0.84; science did not change.
+Reputation +0.84; science did not change. The advance of +K$66,579.20 was paid at the acceptance and is not part of this net; with it the contract came to K$247,903.48.
 
 ## What went wrong
 

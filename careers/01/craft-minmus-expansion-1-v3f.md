@@ -42,7 +42,7 @@ The modules of [Minmus Expansion 1 v3](/ksp-ai-bridge-on-lmp/careers/01/crafts/m
 
 ### Live flight
 
-Margaret H rolled the module out at Y6 D238 01:20 for K$59,267.46, and the six launch clamps paid back K$1,200.00 at lift-off. Both solar panels were whole after the fairing let go, by her report and by the server's file (2 of 2 retracted). By her report the orbit of Kerbin was 104.5 by 101.7 km with 2,914 m/s of fuel left, the transfer burn was 844.9 m/s, and the plane match and the phasing burn together were 10.3 m/s; by the server's file the capture at the Mun gave 93.0 by 93.0 km. At the station the module of Mission 144 undocked, this module docked in its place, and the old module docked to this module's tail port. The contract was complete at Y6 D241 02:45.
+Margaret H rolled the module out at Y6 D238 01:20 for K$59,267.46, and the six launch clamps paid back K$1,200.00 at lift-off. Both solar panels were whole after the fairing let go, by her report and by the server's file (2 of 2 retracted). By her report the orbit of Kerbin was 104.5 by 101.7 km with 2,914 m/s of fuel left, the transfer burn was 844.9 m/s, and the plane match and the phasing burn together were 10.3 m/s; by her report the capture at the Mun gave 93.0 by 93.0 km. At the station the module of Mission 144 undocked, this module docked in its place, and the old module docked to this module's tail port. The contract was complete at Y6 D241 02:45.
 
 | What | Funds | When (Kerbin) |
 | --- | --- | --- |
