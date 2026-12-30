@@ -38,10 +38,10 @@ By the server: the join, the roll-out, the payments, the warps and the craft's f
 | Phase | What happened |
 | --- | --- |
 | Joined | Margaret H joined at Y7 D242 01:52; at the same minute she accepted a new contract (see the log) |
-| Roll-out | The station rolled out at Y7 D242 01:53 for K$88,058.30; the six launch clamps paid back +K$1,200.00 as six lines of +K$200.00 at the lift-off |
+| Roll-out | The station rolled out at Y7 D242 01:53 for K$88,058.30; the six launch clamps paid back +K$1,200.00 as six lines of +K$200.00 at the lift-off, at Y7 D242 01:53 |
 | The flight | By Margaret H's report the order was: the transfer burn, a small correction, the Mun's sphere and the capture burn |
-| The warps | Four warps of the hour to the tick of Y7 D243 05:47: 1,150.4 s to the transfer burn for the Mun, 501.9 s to the correction burn, 26,599.1 s to the Mun's sphere and 5,387.4 s to the capture burn |
-| In orbit of the Mun | By Margaret H's report the station was in orbit of the Mun at 60.7 by 60.6 km. By the server's file the station is in orbit of the Mun at about 60.6 km, 25 parts, no crew |
+| The warps | Four warps of the hour to the tick of Y7 D243 05:47: 1,150.4 s to the transfer burn for the Mun (ended at Y7 D242 02:18), 501.9 s to the correction burn (Y7 D242 02:33), 26,599.1 s to the Mun's sphere (Y7 D243 03:58) and 5,387.4 s to the capture burn (Y7 D243 05:30) |
+| In orbit of the Mun | By Margaret H's report at Y7 D243 05:32 the station was in orbit of the Mun at 60.7 by 60.6 km. By the server's file the station is in orbit of the Mun at about 60.6 km, 25 parts, no crew |
 | After the capture | Margaret H left the server at Y7 D243 05:33 |
 
 ## Flight log, in order
@@ -49,10 +49,12 @@ By the server: the join, the roll-out, the payments, the warps and the craft's f
 | What | Detail | When (Kerbin) |
 | --- | --- | --- |
 | Margaret H joins | | Y7 D242 01:52 |
-| A contract accepted | Plant a flag on Minmus, advance +K$57,500.00 (a contract event, not part of the mission) | Y7 D242 01:52 |
+| A contract accepted | Plant a flag on Minmus, advance +K$57,500.00 (a contract event, accepted at Y7 D242 01:52, not part of the mission) | Y7 D242 01:52 |
 | Roll-out | Mun Station 4 rolled out (-K$88,058.30) | Y7 D242 01:53 |
-| Launch | Six launch clamps paid back, six lines of +K$200.00 | after the roll-out; the time is not read |
-| Warps | 1,150.4 s, 501.9 s, 26,599.1 s and 5,387.4 s | the Kerbin times of their ends are not read |
+| Launch | Six launch clamps paid back, six lines of +K$200.00 | Y7 D242 01:53 |
+| Warps end | 1,150.4 s, to the transfer burn for the Mun; 501.9 s, to the correction burn | Y7 D242 02:18; Y7 D242 02:33 |
+| Warps end | 26,599.1 s, to the Mun's sphere; 5,387.4 s, to the capture burn | Y7 D243 03:58; Y7 D243 05:30 |
+| Margaret H reads the station in orbit of the Mun | 60.7 by 60.6 km (her report) | Y7 D243 05:32 |
 | Margaret H leaves the server | The station in orbit of the Mun | Y7 D243 05:33 |
 | The tick | Funds K$28,856,724.66, science 121.84, reputation 861.88; 13 contracts active, 1 offered | Y7 D243 05:47 (UT 60,457,620) |
 
