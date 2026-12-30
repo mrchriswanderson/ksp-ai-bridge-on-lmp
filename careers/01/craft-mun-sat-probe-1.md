@@ -18,9 +18,9 @@ permalink: /careers/01/crafts/mun-sat-probe-1/
 | Electricity | Full at every check, 101.6 to 110 of 110 units (Margaret H's account) |
 | Crew | None |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
-| Launch history | 1 live flight (rolled out Y6 D31 01:28) |
+| Launch history | 2 live flights: the Mun (rolled out Y6 D31 01:28) and a polar orbit of Kerbin (rolled out Y6 D234 04:12) |
 | Outcome | Success: in orbit of the Mun at 471 by 672 km, inclination 167.6, by the server's file; contract paid at Y6 D33 03:16 |
-| Flown in | [Mission 131: Mun Sat Probe 1 reaches orbit of the Mun and completes a satellite contract](/ksp-ai-bridge-on-lmp/careers/01/mun-sat-probe-1/) |
+| Flown in | [Mission 131: Mun Sat Probe 1 reaches orbit of the Mun and completes a satellite contract](/ksp-ai-bridge-on-lmp/careers/01/mun-sat-probe-1/) and [Mission 146: Mun Sat Probe 1 flies again into a polar orbit of Kerbin and completes a satellite contract](/ksp-ai-bridge-on-lmp/careers/01/mun-sat-probe-1-polar-orbit/) |
 | Craft file | [Mun-Sat-Probe-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Mun-Sat-Probe-1-v1.craft) |
 
 <figure>
@@ -63,7 +63,11 @@ Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/
 
 ## Fate
 
-The satellite is in orbit of the Mun at 471 by 672 km at an inclination of 167.6 by the server's file. It is not recovered.
+The satellite of Mission 131 is in orbit of the Mun at 471 by 672 km at an inclination of 167.6 by the server's file. It is not recovered.
+
+## Second flight, Mission 146
+
+The same design flew a second time in [Mission 146](/ksp-ai-bridge-on-lmp/careers/01/mun-sat-probe-1-polar-orbit/), this time into a polar orbit of Kerbin for the satellite contract Margaret H accepted at Y6 D233 04:56 (advance K$32,000.00). She rolled it out at Y6 D234 04:12 for K$18,842.85, with 29 parts and four launch clamps (four lines of +K$200.00 at lift-off at Y6 D234 04:19). It was in a polar orbit of Kerbin by Y6 D234 04:23 (107.0 by 101.5 km, inclination 90.0, by the server's file), and after two more warps for the burns that raised the orbit the contract was complete at Y6 D235 00:18 (+K$86,100.00, +0.59 reputation, no science), for a net of +K$68,057.15. By the server's file the satellite is now 3,061.3 by 2,775.1 km above Kerbin at an inclination of 90.0 degrees; by Margaret H's report it has 1,969 m/s of fuel left, panels and antenna out, asleep. The craft file on this page is the design of both flights. It is not recovered.
 
 ## Versions
 
