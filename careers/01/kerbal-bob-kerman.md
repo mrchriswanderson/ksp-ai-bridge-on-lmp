@@ -11,10 +11,10 @@ permalink: /careers/01/kerbals/bob-kerman/
 | Role | Scientist |
 | Traits (read at Y1 D06 02:21) | Courage 0.3, stupidity 0.1; veteran; "badass" flag not set |
 | Experience (after flight 1) | Level 2, the Flight Directors' reading, as of Y1 D297 02:33 (level 0 before the flight); still level 2 after flight 2 |
-| Flights | 3: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, [mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/), Y1 D280 02:31 to Y1 D297 02:33; [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; B5D2 v5, [Mission 129](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-gamma/), Y5 D417 05:51 to Y6 D10 04:26 (counted from the pages) |
-| Mun landings | 2 (Mission 60, Mission 129) |
+| Flights | 4: [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, [mission 35](/ksp-ai-bridge-on-lmp/careers/01/minmus-first-flag/), Y1 D280 02:31 to Y1 D297 02:33; [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; B5D2 v5, [Mission 129](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-gamma/), Y5 D417 05:51 to Y6 D10 04:26; B5D2 v5, [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/), Y7 D37 01:14 to Y7 D39 05:47 (counted from the pages; the server's crew record agrees: 4 flights, 3 Mun landings) |
+| Mun landings | 3 (Mission 60, Mission 129, Mission 152) |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | On [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/), at the Mun, at the tick of Y7 D38 05:57 |
+| Status | Available at the Space Center, after the recovery from [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/) at Y7 D39 05:47 |
 
 ## Contents
 
@@ -35,9 +35,9 @@ In Kerbal Space Program, Bob Kerman is the scientist among the original four. Of
 
 Bob Kerman was on the roster when Career 1 began, so there was no hire, no hire date and no cost.
 
-## Under way
+## Mission 152
 
-Bob Kerman is the scientist of [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/), with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) and [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) aboard, directed by Jack G, for the contract "Plant a flag on the Mun". The craft rolled out at Y7 D37 01:13 and landed in "East Crater" on the Mun at Y7 D38 05:56 (Jack G's report); Bob Kerman went out and planted the flag, and the contract was paid at the same moment. At the tick of Y7 D38 05:57 the craft is lifting off from the Mun. The flight is not counted in the flights below ("counted from the pages"), and no level is stated for it.
+One more flight, counted from the pages, and the third Mun landing: Bob Kerman was the scientist of [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/), with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) and [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) aboard, directed by Jack G, for the contract "Plant a flag on the Mun". The craft landed in East Crater on the Mun at Y7 D38 05:56 (Jack G's report). Bob Kerman walked 6 m from the lander and planted a flag named "East Crater", and the contract was paid at the same moment; he brought back an EVA report and a surface sample, which gave +32.00 and +30.00 science at the recovery (nothing was transmitted). The craft splashed down in the sea and was recovered at Y7 D39 05:47, and the server reads Bob Kerman available again. The flight is not in the flights listed below, and no level is stated for it.
 
 ## Flight experience
 

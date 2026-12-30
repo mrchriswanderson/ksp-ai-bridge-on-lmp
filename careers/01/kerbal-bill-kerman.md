@@ -11,9 +11,9 @@ permalink: /careers/01/kerbals/bill-kerman/
 | Role | Engineer |
 | Traits (read at Y1 D06 02:21) | Courage 0.5, stupidity 0.8; veteran; "badass" flag not set |
 | Experience (the Flight Directors' reading, as of Y1 D320 05:59) | Level 2 (level 1 as of Y1 D274 03:44; level 0 before the first flight, read at Y1 D06 02:21) |
-| Flights | 4 (3 Mun landings and 1 Minmus landing, the server's record as of Y5 D254 05:36) |
+| Flights | 5, counted from the pages (4 Mun landings and 1 Minmus landing; the first four are the server's record as of Y5 D254 05:36 and the fifth is [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/)) |
 | On the roster | At the start of Career 1 (not hired) |
-| Status | On [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/), at the Mun, at the tick of Y7 D38 05:57 |
+| Status | Available at the Space Center, after the recovery from [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/) at Y7 D39 05:47 |
 
 ## Contents
 
@@ -34,9 +34,9 @@ In Kerbal Space Program, Bill Kerman is the engineer among the original four, th
 
 Bill Kerman was on the roster when Career 1 began, so there was no hire, no hire date and no cost.
 
-## Under way
+## Mission 152
 
-Bill Kerman is the engineer of [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/), with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) and [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) aboard, directed by Jack G, for the contract "Plant a flag on the Mun". The craft rolled out at Y7 D37 01:13 and landed in "East Crater" on the Mun at Y7 D38 05:56 (Jack G's report); Bob Kerman planted the flag. At the tick of Y7 D38 05:57 the craft is lifting off from the Mun. The flight is not counted in the flights below ("counted from the pages"), and no level is stated for it.
+One more flight, counted from the pages, and one more Mun landing: Bill Kerman was the engineer of [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/), with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) and [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) aboard, directed by Jack G, for the contract "Plant a flag on the Mun". The craft landed in East Crater on the Mun at Y7 D38 05:56 (Jack G's report); Bob Kerman planted the flag. The craft splashed down in the sea and was recovered at Y7 D39 05:47, and the server reads Bill Kerman available again. The flight is not in the flights listed below, and no level is stated for it.
 
 ## Flight experience
 
