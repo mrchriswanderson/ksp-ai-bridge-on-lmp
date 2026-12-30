@@ -13,7 +13,7 @@ permalink: /careers/01/kerbals/tangel-kerman/
 | Experience Level | 2 (the Flight Directors' reading, as of Y1 D297 02:33; unchanged after flight 3) |
 | Flights | 3 (2 Mun landings, 1 Minmus landing) |
 | Hired and cost | Y1 D189 00:59, K$99,193 |
-| Status | Available at the Space Center, as of Y2 D85 04:58 |
+| Status | On [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), on its way to the Mun, at the tick of Y6 D235 02:19 |
 
 ## Contents
 
@@ -37,6 +37,10 @@ Tangel Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspacepro
 | 3: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/) | Engineer, with Matgel Kerman in command and Thompdous Kerman aboard, directed by Jack G. Landed in the Mun's Northern Basin by Y2 D84 04:40, went out on the surface after Thompdous Kerman and planted the flag "Northeast Basin" at latitude 30.00, longitude 60.00, which completed the flag contract (+K$145,000, +4.43 reputation) at Y2 D84 04:42; touched down on land in daylight at about 3.2 m/s | Rolled out Y2 D82 04:45; recovered Y2 D85 04:58 |
 
 The flag on the Mun paid the contract "Plant flag on The Mun": K$137,500 and 12.84 reputation. The flight raised Tangel Kerman from level 0 to level 1, the Flight Directors' reading. The flag on Minmus paid the contract "Plant flag on Minmus": +K$199,375 and +8.16 reputation, with a first-time award of +K$13,920. The second flight raised Tangel Kerman to level 2.
+
+## Under way
+
+Tangel Kerman is the engineer of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft rolled out at Y6 D235 01:22, lifted off at Y6 D235 01:23 and was on its way to the Mun at the tick of Y6 D235 02:19. The flight is not counted in the flights above, and no experience and no level are stated for it.
 
 ## Role in the program
 

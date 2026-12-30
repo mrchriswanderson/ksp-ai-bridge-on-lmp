@@ -14,7 +14,7 @@ permalink: /careers/01/kerbals/thompdous-kerman/
 | Minmus landings | 2 (Mission 63, Mission 110) |
 | Mun landings | 1 (Mission 67) |
 | Hired and cost | Y2 D19 01:48, K$104,918 |
-| Status | Available at the Space Center, as of Y4 D286 00:31 |
+| Status | On [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), on its way to the Mun, at the tick of Y6 D235 02:19 |
 
 ## Contents
 
@@ -35,6 +35,10 @@ Thompdous Kerman was recruited from the [Astronaut Complex](https://wiki.kerbals
 | 1: B4J-D v2, [Mission 63](/ksp-ai-bridge-on-lmp/careers/01/minmus-highlands-landing/) | Scientist, with Triger Kerman in command and Photon Kerman aboard, directed by Jack G. Landed at the Highlands of Minmus by Y2 D71 00:26, the first Minmus landing for Thompdous Kerman; went out on the surface for a surface sample and an EVA report, then boarded again; splashed down at sea at dusk at about 3.6 m/s | Rolled out Y2 D63 01:11; recovered Y2 D78 03:53 |
 | 2: B5D2 v2, [Mission 67](/ksp-ai-bridge-on-lmp/careers/01/mun-northern-basin-flag/) | Scientist, with Matgel Kerman in command and Tangel Kerman aboard, directed by Jack G. Landed in the Mun's Northern Basin by Y2 D84 04:40, the first Mun landing for Thompdous Kerman; went out on the surface for a crew report, a surface sample and an EVA report, then boarded again; touched down on land in daylight at about 3.2 m/s. By the Flight Directors' reading, Thompdous Kerman reached level 2 | Rolled out Y2 D82 04:45; recovered Y2 D85 04:58 |
 | 3: B4J-D v2, [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/) | Scientist, with [Valentina Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/valentina-kerman/) in command and Photon Kerman aboard, directed by Jack G. Landed in the Midlands of Minmus by Y4 D278 01:49, the second Minmus landing for Thompdous Kerman; went out first and took a surface sample and an EVA report, and was back aboard at Y4 D278 01:50, before the flag; touched down on land at night. By the Flight Director's reading, Thompdous Kerman gained 0.4 experience and is still level 2 | Rolled out Y4 D263 03:13; recovered Y4 D286 00:19 |
+
+## Under way
+
+Thompdous Kerman is the scientist of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft rolled out at Y6 D235 01:22, lifted off at Y6 D235 01:23 and was on its way to the Mun at the tick of Y6 D235 02:19. The flight is not counted in the flights above, and no experience and no level are stated for it.
 
 ## Role in the program
 

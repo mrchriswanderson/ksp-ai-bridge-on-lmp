@@ -29,10 +29,10 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 | [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) | engineer | 2 | 6 | home | home |
 | [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) | pilot | 2 | 6 | available | Space Center |
 | [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) | scientist | 2 | 6 | home | home |
-| [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 2 | 3 | available | Space Center |
-| [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) | scientist | 2 | 3 | available | Space Center |
+| [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) | engineer | 2 | 3 (counted from the pages; [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) under way) | on mission 147, on its way to the Mun | B5D2 v5 |
+| [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) | scientist | 2 | 3 (counted from the pages; [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) under way) | on mission 147, on its way to the Mun | B5D2 v5 |
 | [Photon Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/photon-kerman/) | engineer | 2 | 4 (counted from the pages) | available | Space Center |
-| [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) | pilot | 2 | 4 | available | Space Center |
+| [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) | pilot | 2 | 4 (counted from the pages; [mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) under way) | on mission 147, on its way to the Mun | B5D2 v5 |
 
 Every kerbal on the roster has now landed on both the Mun and Minmus. The thirteen records on the server, as of Y3 D301 02:38, with the five kerbals of missions 98 and 109 updated to Y4 D263 02:58 and the three of mission 110 to Y4 D286 00:31, and the two of mission 119 to Y5 D181 02:10 (the crew file counts one more entry for Jebediah Kerman); the rows of the three kerbals of mission 129 are as before, and their flight of mission 129 is counted only from the pages, above:
 
@@ -285,3 +285,5 @@ Photon Kerman filled one of the last two places at the Astronaut Complex's old l
 | 4 | Y5 D135 05:02; docked Y5 D152 00:18; recovered Y5 D181 02:08 | [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v4 ([mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/)) | orbit of Kerbin, a fly-by of Minmus, orbit of Minmus, docking with Minmus Station 3, and return | **Docking with Minmus Station 3, which completed the station contract.** Pilot, with Matgel Kerman aboard; nobody went outside and nobody crossed to the station; undocked at Y5 D152 01:40; splashed down at 3.3 m/s (the Flight Director's figure) and was recovered at Y5 D181 02:08 | not read (the Flight Director's read, 12.8, was unchanged at the recovery) | not read |
 
 Triger Kerman is the fourth pilot and the thirteenth kerbal on the roster.
+
+**Flight under way, mission 147.** Triger Kerman, Tangel Kerman and Thompdous Kerman rolled out aboard B5D2 v5 at Y6 D235 01:22, lifted off at Y6 D235 01:23 and were on their way to the Mun at the tick of Y6 D235 02:19 ([mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), for the contract to plant a flag on the Mun). The flight is not counted in the flights above, and no experience and no level are stated for it.
