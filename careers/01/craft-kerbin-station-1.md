@@ -17,9 +17,9 @@ permalink: /careers/01/crafts/kerbin-station-1/
 | Delta-v | Not recorded |
 | Crew | None; seats for six by the contract |
 | Launch site | [Launch Pad](https://wiki.kerbalspaceprogram.com/wiki/Launch_Pad) |
-| Launch history | 1 live flight (rolled out Y6 D155 00:16) |
+| Launch history | 2 live flights: "Kerbin Station 1" (rolled out Y6 D155 00:16) and, under the name "Kerbin Station 2", the same design again (rolled out Y7 D241 03:56) |
 | Outcome | Success: in orbit of Kerbin at 102.0 by 99.2 km, inclination 0.4, by the server's file; contract paid at Y6 D155 00:24 |
-| Flown in | [Mission 133: Kerbin Station 1 reaches orbit of Kerbin and completes a station contract](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/) |
+| Flown in | [Mission 133: Kerbin Station 1 reaches orbit of Kerbin and completes a station contract](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/) and [Mission 153: Kerbin Station 2 reaches orbit and completes the contract for a new orbital station around Kerbin](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-2/) |
 | Craft file | [Kerbin-Station-1-v1.craft](/ksp-ai-bridge-on-lmp/careers/01/craft/Kerbin-Station-1-v1.craft) |
 
 <figure>
@@ -64,6 +64,10 @@ Jack G rolled the station out at Y6 D155 00:16 for K$65,607.06, and the six laun
 | **Net of the flight** | **+K$66,836.14** | |
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). The mission page has the whole record: [Mission 133](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-1/).
+
+### Second flight, Mission 153
+
+The design flew again as "Kerbin Station 2" in [Mission 153](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-2/): 46 parts with 6 launch clamps and 7 seats flying empty, rolled out at Y7 D241 03:56 and lifted off the same minute. By the server's file it is in orbit of Kerbin at 103.6 by 100.9 km, inclination 0.03 degrees, with 19 parts, and its contract was paid at Y7 D241 04:01. The craft file on this page is the design of both flights.
 
 ## Fate
 
