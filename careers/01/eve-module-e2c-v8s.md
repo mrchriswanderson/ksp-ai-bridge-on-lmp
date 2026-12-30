@@ -6,7 +6,7 @@ permalink: /careers/01/eve-module-e2c-v8s/
 
 # Mission 151: Eve Module E2C v8s leaves Kerbin for Eve
 
-- **Flown:** under way: an uncrewed "Eve Module", "Eve Module E2C v8s", with 64 parts on the pad, 6 launch clamps and 11 seats flying empty, was rolled out at Y7 D27 02:37 for K$86,172.54 and lifted off at Y7 D27 02:39. It reached orbit of Kerbin, and after one warp the departure burn for Eve was made. At the tick of Y7 D36 05:15 Jack G is on the server for a mid-course correction of his own. It flies for the contract to enlarge the station in orbit of Eve, [Eve Station 2C](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-station-2c/), to room for 17 kerbals, with a viewing cupola and a Mobile Processing Lab, accepted by Jack G at Y6 D176 01:41 (advance +K$303,600.00; the acceptance is told on the [now-page](/ksp-ai-bridge-on-lmp/careers/01/now/) and on [the timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)): active, objectives not yet done. Nobody is aboard
+- **Flown:** under way: an uncrewed "Eve Module", "Eve Module E2C v8s", with 64 parts on the pad, 6 launch clamps and 11 seats flying empty, was rolled out at Y7 D27 02:37 for K$86,172.54 and lifted off at Y7 D27 02:39. It reached orbit of Kerbin, and after one warp the departure burn for Eve was made. At the tick of Y7 D36 05:15 Jack G was on the server for a mid-course correction of his own; after the tick he made it and left, and the module is in orbit of the Sun, on its way to Eve. It flies for the contract to enlarge the station in orbit of Eve, [Eve Station 2C](/ksp-ai-bridge-on-lmp/careers/01/crafts/eve-station-2c/), to room for 17 kerbals, with a viewing cupola and a Mobile Processing Lab, accepted by Jack G at Y6 D176 01:41 (advance +K$303,600.00; the acceptance is told on the [now-page](/ksp-ai-bridge-on-lmp/careers/01/now/) and on [the timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)): active, objectives not yet done. Nobody is aboard
 - **Craft flown:** "Eve Module E2C v8s", 64 parts at roll-out with 6 launch clamps and 11 seats, all empty (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Senior Flight Director Jack G, in a live flight with no one aboard; joined at Y7 D27 02:37, alone on the server, and rolled out at Y7 D27 02:37
@@ -45,7 +45,8 @@ By the server: the joins, the roll-out, the crew check, the payments, the warp a
 | First visit ends | Jack G left the server at Y7 D27 02:57 |
 | Departure | Jack G joined at Y7 D32 03:30; one warp of 2,725.2 s ended at Y7 D32 04:18; the departure burn for Eve was 1,099.4 m/s, with 2,373 m/s left (Jack G's report) |
 | After the burn | Jack G left at Y7 D32 04:27. By the server's file the module was then escaping Kerbin, 32 parts, no crew |
-| Mid-course correction | Jack G joined again at Y7 D36 05:13 and is on the server at the tick of Y7 D36 05:15 for his own mid-course correction; no figure yet |
+| Mid-course correction | Jack G joined again at Y7 D36 05:13 and was on the server at the tick of Y7 D36 05:15 for his own mid-course correction. After the tick he made two warps, 2,367.3 s (ended at Y7 D36 05:55) and 482.0 s (ended at Y7 D37 00:04); the first took the craft out of Kerbin's sphere, so the correction could be flown in the Sun's sphere. A mid-course correction planned at 30.0 m/s was flown (the flown figure is in Jack G's report, not read yet); 2,343 m/s left by his report |
+| After the correction | Jack G left the server at Y7 D37 00:06. By the server's file the module is in orbit of the Sun, 32 parts, no crew; by his report 2,343 m/s are left. Both this module and the probe of Mission 150 are now cruising to Eve |
 
 ## Flight log, in order
 
@@ -59,12 +60,14 @@ By the server: the joins, the roll-out, the crew check, the payments, the warp a
 | The warp ends | 2,725.2 s | Y7 D32 04:18 |
 | Jack G leaves the server | After the departure burn for Eve | Y7 D32 04:27 |
 | Jack G joins | For a mid-course correction | Y7 D36 05:13 |
+| Two warps after the tick | 2,367.3 s and 482.0 s; a mid-course correction planned at 30.0 m/s was flown in the Sun's sphere (the flown figure is in Jack G's report, not read yet) | Y7 D36 05:55 and Y7 D37 00:04 |
+| Jack G leaves the server | The module in orbit of the Sun, 32 parts, no crew (the server's file); 2,343 m/s left (his report) | Y7 D37 00:06 |
 | The tick | Funds K$27,546,435.96, science 999.84, reputation 857.62; 14 contracts active, none offered | Y7 D36 05:15 (UT 55,984,543) |
 
 ## Mission results so far
 
-- **Result: under way.** The module is on its way to Eve. Nothing is paid by the mission yet, and the contract is active, objectives not yet done.
-- **Warps:** one of 2,725.2 s in the visit of Y7 D32 so far.
+- **Result: under way.** The module is in orbit of the Sun, cruising to Eve, with 32 parts and no crew by the server's file and 2,343 m/s left by Jack G's report. Nothing is paid by the mission yet, and the contract is active, objectives not yet done.
+- **Warps:** one of 2,725.2 s in the visit of Y7 D32, and, after the tick of Y7 D36 05:15, two more, 2,367.3 s and 482.0 s.
 - **The mission's funds so far, from the server:** -K$86,172.54 for the roll-out and six lines of +K$200.00, which make -K$84,972.54.
 - **Program totals, from the server, at the tick of Y7 D36 05:15:** funds K$27,546,435.96 (K$27,546,436), science 999.84, reputation 857.62; 14 contracts active, none offered.
 
