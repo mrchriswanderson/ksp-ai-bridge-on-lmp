@@ -1,6 +1,6 @@
 ship = Sounding Lob 1
 version = 1.12.5
-description = Step 12: lob with apex near 60 km and ~160 m/s horizontal (Flea haul 6527b004), landed readings on Grasslands, Run Test on the 1.25 m shield after touchdown (2b160db3); the Flea sits in the stack above the tanks and leaves with them at the pod decoupler
+description = Lob with apex near 60 km and ~160 m/s horizontal (Flea haul), landed readings on Grasslands, Run Test on the 1.25 m shield after touchdown; the Flea sits in the stack above the tanks and leaves with them at the pod decoupler
 type = VAB
 size = 4.26119804,19.3920898,4.26119804
 steamPublishedFileId = 0

@@ -1,6 +1,6 @@
 ship = Crew Orbiter 1
 version = 1.12.5
-description = Step 6 Crew Orbiter 1 for the server: Z-100 on the pod's upper side, uncrewed first flight
+description = Crew Orbiter 1 for the server: Z-100 on the pod's upper side, uncrewed first flight
 type = VAB
 size = 2.39182472,17.5595016,2.39182472
 steamPublishedFileId = 0

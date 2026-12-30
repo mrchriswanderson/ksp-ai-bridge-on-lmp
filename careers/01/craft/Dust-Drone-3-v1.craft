@@ -1,6 +1,6 @@
 ship = Dust Drone 3
 version = 1.12.5
-description = Wheesley drone with a strong nose gear and three radial chutes at the centre of mass, for a chute landing near Kerman's Dust (5b6cb86b).
+description = Wheesley drone with a strong nose gear and three radial chutes at the centre of mass, for a chute landing near Kerman's Dust.
 type = SPH
 size = 9.03925228,4.90236664,6.05235863
 steamPublishedFileId = 0

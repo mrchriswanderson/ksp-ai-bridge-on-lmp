@@ -1,6 +1,6 @@
 ship = Shield Sounding 1
 version = 1.12.5
-description = Step 16: sea sounding flight east (pitch 82, heading 90) with the 1.875 m heat shield for 88cf3d73; Run Test after the splash; AV-R8 winglets for the aero margin
+description = Sea sounding flight east (pitch 82, heading 90) with the 1.875 m heat shield; Run Test after the splash; AV-R8 winglets for the aero margin
 type = VAB
 size = 4.10899019,18.2930717,4.10899019
 steamPublishedFileId = 0

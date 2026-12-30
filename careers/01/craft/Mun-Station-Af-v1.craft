@@ -1,6 +1,6 @@
 ship = Mun Station Af
 version = 1.12.5
-description = Step 73 module A with the payload fairing in a stage of its own (jettisoned above 60 km after the Skipper stage fires). 7 seats: cupola, MPL-LG-2 lab, Hitchhiker. Uncrewed.
+description = Module A with the payload fairing in a stage of its own (jettisoned above 60 km after the Skipper stage fires). 7 seats: cupola, MPL-LG-2 lab, Hitchhiker. Uncrewed.
 type = VAB
 size = 5.53061342,25.8420506,6.31009197
 steamPublishedFileId = 0

@@ -1,6 +1,6 @@
 ship = TD-25 Hop 1
 version = 1.12.5
-description = Probe, battery, Mk16 + 2 radial chutes; Kickback booster (2,100 units) over the TD-25 cargo at the bottom; TT18-A clamps staged with the engine. For 88f506a3.
+description = Probe, battery, Mk16 + 2 radial chutes; Kickback booster (2,100 units) over the TD-25 cargo at the bottom; TT18-A clamps staged with the engine.
 type = VAB
 size = 2.5,15.7987595,2.5
 steamPublishedFileId = 0

@@ -1,6 +1,6 @@
 ship = Mun Sat Probe 1
 version = 1.12.5
-description = Mun orbit probe for fc435dce: Octo core, M700 scanner and goo inside the shell, SC-9001, thermometer, Communotron 16, panels; Terrier stage on a Skipper stage with clamps
+description = Mun orbit probe: Octo core, M700 scanner and goo inside the shell, SC-9001, thermometer, Communotron 16, panels; Terrier stage on a Skipper stage with clamps
 type = VAB
 size = 4.36911297,16.9141846,4.36911297
 steamPublishedFileId = 0

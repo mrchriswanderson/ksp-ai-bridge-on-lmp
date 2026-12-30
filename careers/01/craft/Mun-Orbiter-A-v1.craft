@@ -1,6 +1,6 @@
 ship = Mun Orbiter A
 version = 1.12.5
-description = Career 1 step 10: Mun orbiter that stays and transmits (Pad 1, no research)
+description = Mun orbiter that stays and transmits (Pad 1, no research)
 type = VAB
 size = 4.26122856,18.4329834,4.26122856
 steamPublishedFileId = 0

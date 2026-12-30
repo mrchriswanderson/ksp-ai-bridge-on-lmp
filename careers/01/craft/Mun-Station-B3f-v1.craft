@@ -1,6 +1,6 @@
 ship = Mun Station B3f
 version = 1.12.5
-description = Step 73 module B v3 with the payload fairing in a stage of its own (jettisoned above 60 km after the Skipper stage fires). 12 seats, X200-8 in the Skipper stage, 8 balanced RCS blocks, free far-end Jr. Uncrewed.
+description = Module B v3 with the payload fairing in a stage of its own (jettisoned above 60 km after the Skipper stage fires). 12 seats, X200-8 in the Skipper stage, 8 balanced RCS blocks, free far-end Jr. Uncrewed.
 type = VAB
 size = 5.53061342,25.8409309,6.31009293
 steamPublishedFileId = 0

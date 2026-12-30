@@ -1,6 +1,6 @@
 ship = Minmus Orbiter M3
 version = 1.12.5
-description = Step 10b: Minmus orbiter, 2 Science Jr., 2HOT, 6 Z-100, no Goo (Pad 1, no research)
+description = Minmus orbiter, 2 Science Jr., 2HOT, 6 Z-100, no Goo (Pad 1, no research)
 type = VAB
 size = 4.26122856,19.518074,4.26122856
 steamPublishedFileId = 0

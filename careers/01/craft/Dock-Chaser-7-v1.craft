@@ -1,6 +1,6 @@
 ship = Dock Chaser 7
 version = 1.12.5
-description = Step 59b: the Sat Probe 8 B3 launcher (flown on the server) carrying a docking chaser in a fairing: 120-unit mono tank, two RCS rings; the fairing has its own stage after the Terrier
+description = The Sat Probe 8 B3 launcher (flown on the server) carrying a docking chaser in a fairing: 120-unit mono tank, two RCS rings; the fairing has its own stage after the Terrier
 type = VAB
 size = 4.15082216,21.5293274,4.15082264
 steamPublishedFileId = 0

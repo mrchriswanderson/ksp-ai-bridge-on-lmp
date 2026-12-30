@@ -1,6 +1,6 @@
 ship = Kerbin Station 1
 version = 1.12.5
-description = New station for Kerbin orbit (375a2119): OKTO, Jr port, cupola, Hitchhiker, MPL-LG-2 lab; fairing in its own stage; Mun Station A parts otherwise, clamps placed as Mun Station A
+description = New station for Kerbin orbit: OKTO, Jr port, cupola, Hitchhiker, MPL-LG-2 lab; fairing in its own stage; Mun Station A parts otherwise, clamps placed as Mun Station A
 type = VAB
 size = 5.53061342,25.8420486,6.31009197
 steamPublishedFileId = 0

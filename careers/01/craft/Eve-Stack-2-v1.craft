@@ -1,6 +1,6 @@
 ship = Eve Stack 2
 version = 1.12.5
-description = Step 32 Eve satellite on H1b: probe (Octo, Z-1k, 88-88, 2 OX-4L, M700 SurveyScanner, thermometer, FL-T400, Terrier) on Decoupler.2 / wheel / fairing / adapter; Rhino departure stage; 9 S3 tanks + Mammoth with 12 basic fins and 4 clamps at 45 (H1b, Eve Stack 1)
+description = Eve satellite on H1b: probe (Octo, Z-1k, 88-88, 2 OX-4L, M700 SurveyScanner, thermometer, FL-T400, Terrier) on Decoupler.2 / wheel / fairing / adapter; Rhino departure stage; 9 S3 tanks + Mammoth with 12 basic fins and 4 clamps at 45 (H1b, Eve Stack 1)
 type = VAB
 size = 4.85000753,36.495163,5.50794792
 steamPublishedFileId = 0

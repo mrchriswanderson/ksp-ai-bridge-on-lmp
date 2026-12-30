@@ -1,6 +1,6 @@
 ship = Gilly Probe 1
 version = 1.12.5
-description = Gilly synchronous probe for 12ad59db: Octo core, SC-9001, thermometer, Communotron 16, panels; Terrier stage on a Skipper stage with clamps; shell in its own stage
+description = Gilly synchronous probe: Octo core, SC-9001, thermometer, Communotron 16, panels; Terrier stage on a Skipper stage with clamps; shell in its own stage
 type = VAB
 size = 3.60003042,14.8810196,3.60003066
 steamPublishedFileId = 0
