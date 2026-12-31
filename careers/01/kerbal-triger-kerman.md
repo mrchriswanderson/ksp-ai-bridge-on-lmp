@@ -11,11 +11,11 @@ permalink: /careers/01/kerbals/triger-kerman/
 | Role | Pilot |
 | Traits (as recruited) | Courage 0.99, stupidity 0.27 |
 | Experience Level | 2 (the Flight Directors' reading, after flight 2; level 0 as recruited) |
-| Flights | 5, counted from the pages (the first four are listed here; the fifth is [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/)): [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; B5D2 v2, [Mission 109](/ksp-ai-bridge-on-lmp/careers/01/b5d2-farside-basin-flag/), Y4 D260 04:38 to Y4 D263 02:58; [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v4, [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/), Y5 D135 05:02 to Y5 D181 02:08 |
+| Flights | 6, by the server's crew files (the first four are listed here; the fifth is [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) and the sixth [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/)): [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [Mission 60](/ksp-ai-bridge-on-lmp/careers/01/northwest-crater-flag/), Y2 D50 01:15 to Y2 D55 00:09; [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, Mission 63, Y2 D63 01:11 to Y2 D78 03:53; B5D2 v2, [Mission 109](/ksp-ai-bridge-on-lmp/careers/01/b5d2-farside-basin-flag/), Y4 D260 04:38 to Y4 D263 02:58; [Crew Ferry 1](/ksp-ai-bridge-on-lmp/careers/01/crafts/crew-ferry-1/) v4, [Mission 119](/ksp-ai-bridge-on-lmp/careers/01/minmus-station-3-crew-docking/), Y5 D135 05:02 to Y5 D181 02:08 |
 | Mun landings | 3 (Mission 60, Mission 109, Mission 147) |
-| Minmus landings | 1 (Mission 63) |
+| Minmus landings | 2 (Mission 63, Mission 155), by the server's crew files; one flag on Minmus (Mission 155) |
 | Hired and cost | Y2 D19 01:49, K$115,268 |
-| Status | On [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), in flight at Minmus, at the tick of Y7 D250 05:16 |
+| Status | Available at the Space Center, after the recovery from [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/) at Y7 D260 05:50 |
 
 ## Contents
 
@@ -42,9 +42,9 @@ Triger Kerman was recruited from the [Astronaut Complex](https://wiki.kerbalspac
 
 Flight 5, counted from the pages, and the third Mun landing: Triger Kerman was the pilot of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft rolled out at Y6 D235 01:22 and landed on the Mun at Y6 D237 00:11. Tangel Kerman went out alone and planted the flag; Triger Kerman stayed aboard. The craft landed on Kerbin at Y6 D237 05:36 and was recovered at Y6 D237 05:37. No level is stated for the flight.
 
-## Mission 155 (under way)
+## Mission 155
 
-Triger Kerman is the pilot of [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), with [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard, directed by Margaret H, for the contract to plant a flag on Minmus. The craft rolled out at Y7 D244 00:24, lifted off at Y7 D244 00:28 and was in flight at Minmus at the tick of Y7 D250 05:16. The flight is not counted in the flights above ("counted from the pages"), and no level is stated for it.
+Triger Kerman was the pilot of [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), with [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard, directed by Margaret H, for the contract to plant a flag on Minmus. By Margaret H's lines the craft landed on the Minmus Flats at Y7 D250 05:41, a flag named "Flats" now stands there, and the craft splashed down safely at Y7 D260 05:49 and was recovered at Y7 D260 05:50. The server reads Triger Kerman available again. The flight is the sixth flight and the second Minmus landing, by the server's crew files, and no level is stated for it.
 
 ## Role in the program
 

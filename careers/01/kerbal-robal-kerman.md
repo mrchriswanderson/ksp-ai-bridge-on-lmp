@@ -11,9 +11,9 @@ permalink: /careers/01/kerbals/robal-kerman/
 | Role | Scientist |
 | Traits (read at Y1 D118 02:59) | Courage 0.44, stupidity 0.70; "badass" flag not set; not a veteran |
 | Experience Level (the Flight Directors' reading, as of Y1 D411 05:29) | Level 2 (the server keeps no level) |
-| Flights | 6 (3 Mun landings and 3 Minmus landings, the server's record as of Y5 D254 05:36) |
+| Flights | 7 (3 Mun landings and 4 Minmus landings, by the server's crew files; the first six are the server's record as of Y5 D254 05:36 and the seventh is [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/)); one flag on Minmus (Mission 155) |
 | Hired and cost | Y1 D118 02:56, K$71,031 |
-| Status | On [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), in flight at Minmus, at the tick of Y7 D250 05:16 |
+| Status | Available at the Space Center, after the recovery from [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/) at Y7 D260 05:50 |
 
 ## Contents
 
@@ -42,9 +42,9 @@ Robal Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprog
 
 After the first flight the Flight Director's report gives Robal Kerman level 1.
 
-## Mission 155 (under way)
+## Mission 155
 
-Robal Kerman is the scientist of [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard, directed by Margaret H, for the contract to plant a flag on Minmus. The craft rolled out at Y7 D244 00:24, lifted off at Y7 D244 00:28 and was in flight at Minmus at the tick of Y7 D250 05:16. The flight is not counted in the flights above ("counted from the pages"), and no level is stated for it.
+Robal Kerman was the scientist of [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard, directed by Margaret H, for the contract to plant a flag on Minmus. By Margaret H's lines the craft landed on the Minmus Flats at Y7 D250 05:41, a flag named "Flats" now stands there, and the craft splashed down safely at Y7 D260 05:49 and was recovered at Y7 D260 05:50. The server reads Robal Kerman available again. The flight is the seventh flight and the fourth Minmus landing, by the server's crew files, and no level is stated for it.
 
 ## Role in the program
 
