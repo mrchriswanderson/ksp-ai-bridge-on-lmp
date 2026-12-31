@@ -13,7 +13,7 @@ permalink: /careers/01/kerbals/robal-kerman/
 | Experience Level (the Flight Directors' reading, as of Y1 D411 05:29) | Level 2 (the server keeps no level) |
 | Flights | 6 (3 Mun landings and 3 Minmus landings, the server's record as of Y5 D254 05:36) |
 | Hired and cost | Y1 D118 02:56, K$71,031 |
-| Status | Available, at the space center, as of Y5 D254 05:36 |
+| Status | On [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), in flight at Minmus, at the tick of Y7 D250 05:16 |
 
 ## Contents
 
@@ -41,6 +41,10 @@ Robal Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprog
 | 6: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v5, [mission 125](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-landing-delta/) | A crewed landing at Site Delta on the Mun, directed by Jack G with [Jebediah Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/jebediah-kerman/) (pilot) and [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) (engineer). By Jack G's chat, Robal Kerman went out, made the report and planted the flag (the server names it "Delta"; the kerbals' records credit it to Robal Kerman and Bill Kerman alike), then walked to a second point and back; that is Jack G's account, and the server records the payments: the first survey point (+K$21,600.00, +4 science) and the flag contract (+K$116,000.00) at Y5 D225 03:12, and the second survey point (+K$21,600.00, +4 science, at latitude -0.73, longitude 0.52) at Y5 D225 03:43. After that Robal Kerman was back aboard and Bill Kerman went out for a third point, by Jack G's post; the server paid the third point (+K$21,600.00, +4 science) at Y5 D225 04:51. The lander lifted off from the Mun at Y5 D225 05:28 with all three aboard and was recovered at Y5 D228 00:28; the recovery paid +K$6,440.28 and 60 science for two surface samples from the Mun. By the server's kerbal files Robal Kerman landed on the Mun, left the craft and came back aboard, and the flag is credited to all three. Robal Kerman is available again. The server shows no experience award line for this flight | Rolled out Y5 D222 00:39; lifted off Y5 D222 00:40; on the Mun at about Y5 D225 03:11; lifted off from the Mun Y5 D225 05:28; recovered Y5 D228 00:28 |
 
 After the first flight the Flight Director's report gives Robal Kerman level 1.
+
+## Mission 155 (under way)
+
+Robal Kerman is the scientist of [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard, directed by Margaret H, for the contract to plant a flag on Minmus. The craft rolled out at Y7 D244 00:24, lifted off at Y7 D244 00:28 and was in flight at Minmus at the tick of Y7 D250 05:16. The flight is not counted in the flights above ("counted from the pages"), and no level is stated for it.
 
 ## Role in the program
 

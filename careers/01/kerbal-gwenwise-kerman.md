@@ -13,7 +13,7 @@ permalink: /careers/01/kerbals/gwenwise-kerman/
 | Experience Level (the Flight Directors' reading, as of Y1 D411 05:29) | Level 2 (the server keeps no level) |
 | Flights | 6 |
 | Hired and cost | Y1 D118 02:56, K$79,054 |
-| Status | Home, as of Y4 D263 02:58 |
+| Status | On [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), in flight at Minmus, at the tick of Y7 D250 05:16 |
 
 ## Contents
 
@@ -41,6 +41,10 @@ Gwenwise Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspacep
 | 6: [B5D2](/ksp-ai-bridge-on-lmp/careers/01/crafts/b5d2/) v2, [mission 109](/ksp-ai-bridge-on-lmp/careers/01/b5d2-farside-basin-flag/) | A landing at Farside Basin and a flag, directed by Jack G with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) in command and [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) (scientist) aboard. Engineer. The second Mun landing for Gwenwise Kerman, and by the server's record the first walk on the Mun and the first flag: walked second, after Nelfield Kerman, and planted the flag "Farside Basin", which completed the contract at Y4 D262 02:58 (the earlier walk was at Minmus at Mission 98, in orbit); recovered | Rolled out Y4 D260 04:38; landed Y4 D262 02:57; recovered Y4 D263 02:58 |
 
 After the first flight the Flight Director's report gives Gwenwise Kerman level 1. The level was not read after the second flight; after the third, at Y1 D383 03:14, the reading is level 1; after the fourth, at Y1 D411 05:29, the Flight Directors read level 2.
+
+## Mission 155 (under way)
+
+Gwenwise Kerman is the engineer of [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), with [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) and [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) aboard, directed by Margaret H, for the contract to plant a flag on Minmus. The craft rolled out at Y7 D244 00:24, lifted off at Y7 D244 00:28 and was in flight at Minmus at the tick of Y7 D250 05:16. The flight is not counted in the flights above ("counted from the pages"), and no level is stated for it.
 
 ## Role in the program
 

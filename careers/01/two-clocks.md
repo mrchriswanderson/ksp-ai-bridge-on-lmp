@@ -49,11 +49,15 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 30 December at 23:15:57 UTC (15:15:57 on 30 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 31 December at 00:13:51 UTC (16:13:51 on 30 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y7 D243 05:54 | 30 Dec 23:15:57 UTC<br>30 Dec 15:15:57 PST | 60,458,067 | the time this table was refreshed |
+| Y7 D250 05:37 | 31 Dec 00:13:51 UTC<br>30 Dec 16:13:51 PST | 60,608,275 | the time this table was refreshed |
+| Y7 D250 05:13 | 31 Dec 00:06:02 UTC<br>30 Dec 16:06:02 PST | 60,606,791 | warp +8,612 s (0.4 Kerbin days) |
+| Y7 D250 02:47 | 31 Dec 00:03:42 UTC<br>30 Dec 16:03:42 PST | 60,598,040 | warp +115,782 s (5.4 Kerbin days) |
+| Y7 D245 00:35 | 31 Dec 00:02:03 UTC<br>30 Dec 16:02:03 PST | 60,482,158 | warp +20,736 s (1.0 Kerbin days) |
+| Y7 D244 00:48 | 31 Dec 00:00:00 UTC<br>30 Dec 16:00:00 PST | 60,461,300 | hour mark |
 | Y7 D243 05:38 | 30 Dec 23:00:00 UTC<br>30 Dec 15:00:00 PST | 60,457,110 | hour mark |
 | Y7 D243 05:30 | 30 Dec 22:51:46 UTC<br>30 Dec 14:51:46 PST | 60,456,616 | warp +5,387 s (0.2 Kerbin days) |
 | Y7 D243 03:58 | 30 Dec 22:49:25 UTC<br>30 Dec 14:49:25 PST | 60,451,086 | warp +26,599 s (1.2 Kerbin days) |

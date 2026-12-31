@@ -15,7 +15,7 @@ permalink: /careers/01/kerbals/triger-kerman/
 | Mun landings | 3 (Mission 60, Mission 109, Mission 147) |
 | Minmus landings | 1 (Mission 63) |
 | Hired and cost | Y2 D19 01:49, K$115,268 |
-| Status | Available at the Space Center, after the recovery from [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/) at Y6 D237 05:37 |
+| Status | On [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), in flight at Minmus, at the tick of Y7 D250 05:16 |
 
 ## Contents
 
@@ -41,6 +41,10 @@ Triger Kerman was recruited from the [Astronaut Complex](https://wiki.kerbalspac
 ## Mission 147
 
 Flight 5, counted from the pages, and the third Mun landing: Triger Kerman was the pilot of [Mission 147](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-on-the-mun/), with [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/) and [Thompdous Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/thompdous-kerman/) aboard, directed by Jack G, for the contract to plant a flag on the Mun. The craft rolled out at Y6 D235 01:22 and landed on the Mun at Y6 D237 00:11. Tangel Kerman went out alone and planted the flag; Triger Kerman stayed aboard. The craft landed on Kerbin at Y6 D237 05:36 and was recovered at Y6 D237 05:37. No level is stated for the flight.
+
+## Mission 155 (under way)
+
+Triger Kerman is the pilot of [Mission 155](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-flag-on-minmus/), with [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) aboard, directed by Margaret H, for the contract to plant a flag on Minmus. The craft rolled out at Y7 D244 00:24, lifted off at Y7 D244 00:28 and was in flight at Minmus at the tick of Y7 D250 05:16. The flight is not counted in the flights above ("counted from the pages"), and no level is stated for it.
 
 ## Role in the program
 
