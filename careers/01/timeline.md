@@ -36,23 +36,23 @@ The moments that matter, each with its Earth time and its Kerbin date. The newes
 | The tick: funds K$29,156,039 (K$29,156,038.76), science 201.84, reputation 863.19; the hour's payment lines (the reward of the second Minmus flag contract and the recovery of B4J-D v2 and its crew) add to +K$159,221.96, +190 science and +0.61 reputation, and the totals moved by the same from the tick of Y7 D262 01:30; 1 contract completed (the second contract to plant a flag on Minmus), 13 contracts active, 1 offered (one offer stands, not accepted); 12 warps, 448,510.2 s, all Jack G's (Mission 156); nobody on the server; six pictures cleared, no craft file | UTC 2026-12-31 03:08:30<br>PST 2026-12-30 19:08:30 | Y7 D283 01:05 (UT 61,304,722) |
 | Jack G leaves the server after Mission 156 | UTC 2026-12-31 02:47:18<br>PST 2026-12-30 18:47:18 | Y7 D283 00:44 |
 | Mission 156: B4J-D v2 and its crew are recovered, +K$5,449.47, science +40, +150 and +0 (+190); Matgel Kerman, Bill Kerman and Nelfield Kerman read available | UTC 2026-12-31 02:46:36<br>PST 2026-12-30 18:46:36 | Y7 D283 00:43 |
-| Mission 156: the warp of 34.4 s, the last of the mission (the newest time after it, UT 61,302,925) | UTC 2026-12-31 02:38:33<br>PST 2026-12-30 18:38:33 | UT 61,302,925 |
-| Mission 156: the warp of 200.3 s | UTC 2026-12-31 02:37:51<br>PST 2026-12-30 18:37:51 | not read |
-| Mission 156: the warp of 195,806.4 s | UTC 2026-12-31 02:37:37<br>PST 2026-12-30 18:37:37 | not read |
+| Mission 156: the warp of 34.4 s, the last of the mission | UTC 2026-12-31 02:38:33<br>PST 2026-12-30 18:38:33 | ends Y7 D283 00:35 (UT 61,302,925) |
+| Mission 156: the warp of 200.3 s | UTC 2026-12-31 02:37:51<br>PST 2026-12-30 18:37:51 | ends Y7 D283 00:34 (UT 61,302,848) |
+| Mission 156: the warp of 195,806.4 s, to Kerbin's air | UTC 2026-12-31 02:37:37<br>PST 2026-12-30 18:37:37 | ends Y7 D283 00:30 (UT 61,302,634) |
 | Mission 156: Jack G's line, "in Kerbin's sphere, periapsis 32.5 km" | UTC 2026-12-31 02:35:43<br>PST 2026-12-30 18:35:43 | Y7 D274 00:05 |
-| Mission 156: the warp of 9,136.1 s | UTC 2026-12-31 02:35:41<br>PST 2026-12-30 18:35:41 | not read |
-| Mission 156: the warp of 3,174.3 s | UTC 2026-12-31 02:33:53<br>PST 2026-12-30 18:33:53 | not read |
-| Mission 156: the warp of 497.9 s | UTC 2026-12-31 02:32:57<br>PST 2026-12-30 18:32:57 | not read |
+| Mission 156: the warp of 9,136.1 s, to Kerbin's sphere | UTC 2026-12-31 02:35:41<br>PST 2026-12-30 18:35:41 | ends Y7 D274 00:05 (UT 61,106,712) |
+| Mission 156: the warp of 3,174.3 s, to the return burn | UTC 2026-12-31 02:33:53<br>PST 2026-12-30 18:33:53 | ends Y7 D273 03:31 (UT 61,097,468) |
+| Mission 156: the warp of 497.9 s (the lift-off from Minmus lies between the flag at Y7 D273 02:27 and its end) | UTC 2026-12-31 02:32:57<br>PST 2026-12-30 18:32:57 | ends Y7 D273 02:37 (UT 61,094,238) |
 | Mission 156: the second contract to plant a flag on Minmus is complete and paid, +K$153,772.49 and +0.61 reputation (K$211,847.49 with the advance of +K$58,075.00 paid at Y7 D260 05:54); the flag "Slopes" planted, placed by Bill Kerman (the server's flag file), planted and standing at the tick of Y7 D283 01:05 | UTC 2026-12-31 02:31:33<br>PST 2026-12-30 18:31:33 | Y7 D273 02:27 |
-| Mission 156: the warp of 1,006.6 s | UTC 2026-12-31 02:20:44<br>PST 2026-12-30 18:20:44 | not read |
-| Mission 156: the warp of 1,814.1 s | UTC 2026-12-31 02:19:00<br>PST 2026-12-30 18:19:00 | not read |
+| Mission 156: the warp of 1,006.6 s (the landing lies between its end and the flag at Y7 D273 02:27) | UTC 2026-12-31 02:20:44<br>PST 2026-12-30 18:20:44 | ends Y7 D273 02:16 (UT 61,093,006) |
+| Mission 156: the warp of 1,814.1 s, to the de-orbit burn | UTC 2026-12-31 02:19:00<br>PST 2026-12-30 18:19:00 | ends Y7 D273 01:58 (UT 61,091,896) |
 | Mission 156: Jack G's line, "warp done (Minmus orbit)", the wait in orbit for daylight at the landing site | UTC 2026-12-31 02:17:41<br>PST 2026-12-30 18:17:41 | Y7 D273 01:26 |
-| Mission 156: the warp of 21,474.1 s | UTC 2026-12-31 02:17:38<br>PST 2026-12-30 18:17:38 | not read |
-| Mission 156: the warp of 9,265.5 s | UTC 2026-12-31 02:15:05<br>PST 2026-12-30 18:15:05 | not read |
+| Mission 156: the warp of 21,474.1 s, the wait for daylight | UTC 2026-12-31 02:17:38<br>PST 2026-12-30 18:17:38 | ends Y7 D273 01:26 (UT 61,090,000) |
+| Mission 156: the warp of 9,265.5 s, to the capture burn | UTC 2026-12-31 02:15:05<br>PST 2026-12-30 18:15:05 | ends Y7 D272 01:26 (UT 61,068,373) |
 | Mission 156: Jack G's line, "in Minmus's sphere, periapsis 24 km" | UTC 2026-12-31 02:13:33<br>PST 2026-12-30 18:13:33 | Y7 D271 04:50 |
-| Mission 156: the warp of 205,633.9 s | UTC 2026-12-31 02:13:30<br>PST 2026-12-30 18:13:30 | not read |
-| Mission 156: the warp of 466.6 s | UTC 2026-12-31 02:11:39<br>PST 2026-12-30 18:11:39 | not read |
-| Mission 156: Jack G's line, a correction burn of 21 m/s toward Minmus (his figure) | UTC 2026-12-31 02:11:19<br>PST 2026-12-30 18:11:19 | not read |
+| Mission 156: the warp of 205,633.9 s, to Minmus' sphere | UTC 2026-12-31 02:13:30<br>PST 2026-12-30 18:13:30 | ends Y7 D271 04:50 (UT 61,059,013) |
+| Mission 156: the warp of 466.6 s (the 21 m/s correction burn follows it) | UTC 2026-12-31 02:11:39<br>PST 2026-12-30 18:11:39 | ends Y7 D262 01:41 (UT 60,853,268) |
+| Mission 156: Jack G's line, a correction burn of 21 m/s toward Minmus (his figure), after the warp of 466.6 s | UTC 2026-12-31 02:11:19<br>PST 2026-12-30 18:11:19 | after Y7 D262 01:41 (UT 60,853,268) |
 | Jack G rejoins the server (Mission 156) | UTC 2026-12-31 02:10:05<br>PST 2026-12-30 18:10:05 | Y7 D262 01:31 |
 | The tick: funds K$28,996,817 (K$28,996,816.80), science 11.84, reputation 862.58; the hour's payment lines (the roll-out of B4J-D v2 and its six launch clamps) add to -K$51,810.18, and the research took -300 science; the totals moved by the same from the tick of Y7 D261 00:17 and the reputation did not move; no contract event; 14 contracts active, none offered; 4 warps, 22,338.1 s (Margaret H's 11,545.0 s; Jack G's three in Mission 156, 10,793.1 s); nobody on the server; two pad pictures, no craft file | UTC 2026-12-31 02:08:30<br>PST 2026-12-30 18:08:30 | Y7 D262 01:30 (UT 60,852,612) |
 | Jack G leaves the server, the craft of Mission 156 staying in its orbit with the crew aboard | UTC 2026-12-31 02:07:30<br>PST 2026-12-30 18:07:30 | Y7 D262 01:29 |

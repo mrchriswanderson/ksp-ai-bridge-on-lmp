@@ -46,10 +46,10 @@ By the server: the join, the research, the roll-out, the crew, the payments, the
 | Roll-out | The craft rolled out at Y7 D261 04:10 for K$53,010.18; 74 parts with six launch clamps; the three crew members aboard, checked on the server |
 | Launch | Lift-off at Y7 D261 04:12; the six launch clamps paid back +K$1,200.00 as six lines of +K$200.00 |
 | Past the Mun | A warp of 120.2 s to the Minmus transfer burn (ended at Y7 D261 04:20); a warp of 9,826.6 s, "a coast into the Mun's sphere of influence (a high, safe pass)" (ended at Y7 D262 01:12), "in the Mun's sphere, 2,196 km from its centre at the closest" at Y7 D262 01:12; a warp of 846.3 s, the coast out of the Mun's sphere (ended at Y7 D262 01:28); "out of the Mun's sphere, in a Kerbin orbit 120 x 52,607 km" at Y7 D262 01:28. Jack G left the server at Y7 D262 01:29 for a short break, the craft staying in its orbit with the crew aboard, and rejoined at Y7 D262 01:31 |
-| The warps after the break | Twelve, all his, in order: 466.6 s, 205,633.9 s, 9,265.5 s, 21,474.1 s, 1,814.1 s, 1,006.6 s, 497.9 s, 3,174.3 s, 9,136.1 s, 195,806.4 s, 200.3 s and 34.4 s (448,510.2 s in all) |
+| The warps after the break | Twelve, all his, read from the server's warp record, with the end of each: 466.6 s (Y7 D262 01:41), 205,633.9 s (Y7 D271 04:50), 9,265.5 s (Y7 D272 01:26), 21,474.1 s (Y7 D273 01:26), 1,814.1 s (Y7 D273 01:58), 1,006.6 s (Y7 D273 02:16), 497.9 s (Y7 D273 02:37), 3,174.3 s (Y7 D273 03:31), 9,136.1 s (Y7 D274 00:05), 195,806.4 s (Y7 D283 00:30), 200.3 s (Y7 D283 00:34) and 34.4 s (Y7 D283 00:35); 448,510.2 s in all |
 | To Minmus | By his lines a correction burn of 21 m/s (his figure) toward Minmus; "in Minmus's sphere, periapsis 24 km" at Y7 D271 04:50 |
 | The capture | By his lines the craft burned to capture into orbit of Minmus and waited in orbit for daylight at the landing site: "warp done (Minmus orbit)" at Y7 D273 01:26 |
-| The landing | By his lines the de-orbit and the landing; by his report the craft landed on the Minmus Slopes at latitude -0.2502, longitude -120.9997 |
+| The landing | By his lines the de-orbit and the landing, between Y7 D273 02:16 and the flag at Y7 D273 02:27; by his report the craft landed on the Minmus Slopes at latitude -0.2502, longitude -120.9997 |
 | The flag | A flag named "Slopes" was planted on Minmus at latitude -0.246, longitude -121.003; the server's flag file names Bill Kerman as the one who placed it. By the server's crew files Bill Kerman and Nelfield Kerman left the craft on Minmus and boarded again, and Matgel Kerman did not leave it |
 | Contract | The second contract to plant a flag on Minmus was complete and paid at Y7 D273 02:27: +K$153,772.49, +0.61 reputation |
 | The way home | By his lines the return burn toward Kerbin, then "in Kerbin's sphere, periapsis 32.5 km" at Y7 D274 00:05, and the coast to Kerbin's air; by his report the capsule splashed down at 3.6 m/s |
@@ -71,13 +71,26 @@ By the server: the join, the research, the roll-out, the crew, the payments, the
 | In a Kerbin orbit 120 x 52,607 km (his line) | Out of the Mun's sphere | Y7 D262 01:28 |
 | Jack G leaves the server for a short break | The craft in its orbit, the crew aboard | Y7 D262 01:29 |
 | Jack G rejoins | | Y7 D262 01:31 |
-| Correction burn toward Minmus (his line) | 21 m/s (his figure) | not read |
+| Warp ends | 466.6 s (UT 60,853,268) | Y7 D262 01:41 |
+| Correction burn toward Minmus (his line) | 21 m/s (his figure), after that warp | after Y7 D262 01:41 |
+| Warp ends | 205,633.9 s, to Minmus' sphere (UT 61,059,013) | Y7 D271 04:50 |
 | In Minmus's sphere (his line) | Periapsis 24 km | Y7 D271 04:50 |
+| Warp ends | 9,265.5 s, to the capture burn (UT 61,068,373) | Y7 D272 01:26 |
+| Warp ends | 21,474.1 s, the wait for daylight (UT 61,090,000) | Y7 D273 01:26 |
 | In Minmus orbit, "warp done (Minmus orbit)" (his line) | The wait in orbit for daylight at the landing site | Y7 D273 01:26 |
-| Landed on the Minmus Slopes (his report) | Latitude -0.2502, longitude -120.9997 | not read |
+| Warp ends | 1,814.1 s, to the de-orbit burn (UT 61,091,896) | Y7 D273 01:58 |
+| Warp ends | 1,006.6 s (UT 61,093,006) | Y7 D273 02:16 |
+| Landed on the Minmus Slopes (his report) | Latitude -0.2502, longitude -120.9997; between the end of that warp and the flag | between Y7 D273 02:16 and Y7 D273 02:27 |
 | Contract paid | +K$153,772.49, +0.61 reputation; the flag "Slopes" planted | Y7 D273 02:27 |
+| Warp ends | 497.9 s (UT 61,094,238) | Y7 D273 02:37 |
+| Lift-off from Minmus | Between the flag and the end of the 497.9 s warp | between Y7 D273 02:27 and Y7 D273 02:37 |
+| Warp ends | 3,174.3 s, to the return burn (UT 61,097,468) | Y7 D273 03:31 |
+| Warp ends | 9,136.1 s, to Kerbin's sphere (UT 61,106,712) | Y7 D274 00:05 |
 | In Kerbin's sphere (his line) | Periapsis 32.5 km | Y7 D274 00:05 |
-| Splashdown (his report) | At 3.6 m/s | not read |
+| Warp ends | 195,806.4 s, to Kerbin's air (UT 61,302,634) | Y7 D283 00:30 |
+| Warp ends | 200.3 s (UT 61,302,848) | Y7 D283 00:34 |
+| Warp ends | 34.4 s, the last of the mission (UT 61,302,925) | Y7 D283 00:35 |
+| Splashdown (his report) | At 3.6 m/s, between the flag and the recovery | not read |
 | Recovered | +K$5,449.47, +190 science | Y7 D283 00:43 |
 | Jack G leaves the server | | Y7 D283 00:44 |
 
