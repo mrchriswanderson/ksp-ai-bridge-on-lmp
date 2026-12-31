@@ -15,10 +15,10 @@ permalink: /careers/01/h2-stack-dd1m-and-tanker-t1c/
   - Jack G rejoined at Y7 D419 01:59, warped 872.4 s from the Space Center, and the joined craft burned to leave Kerbin: by his report about 1,094.3 m/s given for 1,092.8 m/s planned, the burn near UT 64,247,402 (Y7 D419 02:30). The server's file agrees that the craft is escaping Kerbin, with 98 parts, nobody aboard. His public line at Y7 D419 02:31: "the stack is on its way out of Kerbin's sphere, nothing burning". By his report the path meets Duna. He left the server at Y7 D419 02:31.
 - **Craft:** H2 stack DD1m (merged into the joined craft), Tanker T1c, and Duna Crew C1 HECS P, flown twice (no craft pages yet; all are in [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Senior Flight Director Jack G, in several visits (see the flight log)
+- **Directed by:** Senior Flight Director Jack G, in several visits (see the flight log); on the server at the tick of Y8 D251 01:25
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
-Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). Mission 157's visits so far have 20 warps, 53,421.7 s, all Jack G's (34,630.3 + 18,791.4), the clock jump of 2,789,053.9 s not counted.
+Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). Mission 157's visits so far have 34 warps, 4,815,542.1 s, all Jack G's (53,421.7 + 4,762,120.4), the clock jump of 2,789,053.9 s not counted.
 
 ## Before the mission: the clock jump
 
@@ -84,13 +84,18 @@ None is stated here: the page tells the flights, in order.
 | Correction (his report) | A correction of 4.43 m/s on the main engine, 98 parts before and after | not read |
 | Departure (his line) | "the stack is on its way to Duna, nothing burning"; the server's file: the joined craft is in orbit of the Sun, 98 parts | Y7 D422 04:50 |
 | Jack G leaves the server | | Y7 D422 04:50 |
+| Jack G joins again | | Y8 D30 04:01 |
+| Thirteen warps | From the Space Center with no craft flown, 4,556,317.2 s in all; the thirteenth ends at UT 69,610,000.4 | Y8 D241 04:06 |
+| Jack G leaves the server | | Y8 D241 04:10 |
+| Jack G joins again and warps once more | 205,803.2 s from the Space Center, ending at UT 69,816,300.1; he is on the server at the tick; nothing else is told here | Y8 D251 01:25 |
 
 ## Mission results so far
 
 - **Result:** not yet. The mission is under way and not complete.
 - **The mission's sums so far, by the lines:** four roll-outs (-K$143,416.47, -K$50,557.60, -K$54,348.72 and -K$54,348.72) and the clamps (+K$1,600.00, +K$1,200.00, +K$1,200.00 and +K$1,200.00) make -K$297,471.51, unchanged in the hour. No reward and no recovery has been paid.
-- **Warps, by the server:** Mission 157's visits so far have 20 warps, 53,421.7 s, all Jack G's (34,630.3 + 18,791.4), the clock jump of 2,789,053.9 s not counted. By visit (the last visit, 18,791.4 s, is one warp from the Space Center with no craft flown, ending at Y7 D422 04:37): the six short ones of the first hour, 603.2 s; seven of 16,412.3 s up to the damaged craft; two in the climb of the second Duna Crew C1 HECS P (14.3 s and 81.1 s) and three from the Space Center (865.5 s, 574.9 s and 15,206.6 s), 16,742.4 s; and one from the Space Center, 872.4 s.
-- **Program totals, from the server, at the tick of Y7 D422 04:55:** funds K$28,837,741 (K$28,837,741.04), science 201.84, reputation 863.19; 14 contracts active, none offered. The rise in funds since the last tick is the advance of a contract accepted by Jack G at Y7 D422 04:37 (see the now-page); it belongs to no mission yet, and Mission 157's money is unchanged.
+- **Warps, by the server:** Mission 157's visits so far have 34 warps, 4,815,542.1 s, all Jack G's (53,421.7 + 4,762,120.4), the clock jump of 2,789,053.9 s not counted. By visit (the visit of Y7 D421 05:23, 18,791.4 s, is one warp from the Space Center with no craft flown, ending at Y7 D422 04:37; the visits of Y8 D30 and Y8 D241 had fourteen warps from the Space Center with no craft flown, 4,762,120.4 s): the six short ones of the first hour, 603.2 s; seven of 16,412.3 s up to the damaged craft; two in the climb of the second Duna Crew C1 HECS P (14.3 s and 81.1 s) and three from the Space Center (865.5 s, 574.9 s and 15,206.6 s), 16,742.4 s; and one from the Space Center, 872.4 s.
+- **Program totals, from the server, at the tick of Y8 D251 01:25:** funds K$31,413,598 (K$31,413,598.09), science 261.84, reputation 867.86; 14 contracts active, none offered. The changes in funds, science and reputation since the last tick belong to contracts and no flight of this mission (the asteroid-mapping contract of [Mission 128](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/) was paid, and a new contract was accepted), and Mission 157's money is unchanged.
+- **The craft:** the server's file of the joined craft: 98 parts, as last saved in orbit of the Sun. Jack G is on the server at the tick, and the mission is under way.
 
 ### Program funds, from the server's record
 
