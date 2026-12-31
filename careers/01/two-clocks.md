@@ -49,11 +49,16 @@ As a formula: **Kerbin time since the start = Earth time since the server starte
 
 **To convert an Earth time:** do the same the other way: take the nearest row at or before the Earth time and add the Earth minutes and seconds to its Kerbin date, provided no warp falls between them (if one does, add its seconds too).
 
-The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 31 December at 02:14:58 UTC (18:14:58 on 30 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
+The table lists, newest first, one row per Earth hour and every warp of an hour of Kerbin time or longer, up to 31 December at 03:13:59 UTC (19:13:59 on 30 December in Los Angeles). Shorter warps are not listed, so a date near a short warp can be off by the seconds that warp added. The table is updated as the career goes on.
 
 | Kerbin date | Earth UTC and Los Angeles | UT (s) | What |
 | --- | --- | --- | --- |
-| Y7 D271 04:51 | 31 Dec 02:14:58 UTC<br>30 Dec 18:14:58 PST | 61,059,101 | the time this table was refreshed |
+| Y7 D283 01:10 | 31 Dec 03:13:59 UTC<br>30 Dec 19:13:59 PST | 61,305,051 | the time this table was refreshed |
+| Y7 D283 00:56 | 31 Dec 03:00:00 UTC<br>30 Dec 19:00:00 PST | 61,304,212 | hour mark |
+| Y7 D283 00:30 | 31 Dec 02:37:37 UTC<br>30 Dec 18:37:37 PST | 61,302,634 | warp +195,806 s (9.1 Kerbin days) |
+| Y7 D274 00:05 | 31 Dec 02:35:41 UTC<br>30 Dec 18:35:41 PST | 61,106,712 | warp +9,136 s (0.4 Kerbin days) |
+| Y7 D273 01:26 | 31 Dec 02:17:38 UTC<br>30 Dec 18:17:38 PST | 61,090,000 | warp +21,474 s (1.0 Kerbin days) |
+| Y7 D272 01:26 | 31 Dec 02:15:05 UTC<br>30 Dec 18:15:05 PST | 61,068,373 | warp +9,266 s (0.4 Kerbin days) |
 | Y7 D271 04:50 | 31 Dec 02:13:30 UTC<br>30 Dec 18:13:30 PST | 61,059,013 | warp +205,634 s (9.5 Kerbin days) |
 | Y7 D262 01:12 | 31 Dec 02:04:32 UTC<br>30 Dec 18:04:32 PST | 60,851,528 | warp +9,827 s (0.5 Kerbin days) |
 | Y7 D261 04:23 | 31 Dec 02:00:00 UTC<br>30 Dec 18:00:00 PST | 60,841,428 | hour mark |
