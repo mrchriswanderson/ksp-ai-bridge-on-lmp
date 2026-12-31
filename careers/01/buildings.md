@@ -12,7 +12,7 @@ Dates are given as on the [timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)
 
 Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)).
 
-**Last read:** Y7 D40 00:05. No building was upgraded; three research nodes were bought (Advanced Science Tech, 550 science; Field Science, 300; Actuators, 160) and the science bank fell from 1,061.84 to 51.84 (see the last research section below). Before this, Y3 D301 02:49. No building was upgraded; the research nodes Unmanned Tech (300 science) and Ion Propulsion (550 science) were bought, and the science bank fell from 965.53 to 115.53 (see the research sections below). Before this, Y2 D85 04:59. The Tracking Station was raised to level 3 at Y2 D85 04:59, K$563,000, and the research node Very Heavy Rocketry was bought the same minute for 550 science, with no flight involved, a minute after the recovery of Mission 67. Before this, the read at Y2 D55 00:10. Mission Control was raised to level 3 at Y2 D55 00:10, K$282,000, after the recovery of Mission 60 and with no flight involved. Before this, the read at Y2 D19 01:49. The Astronaut Complex and Research and Development were both raised to level 3 at Y2 D19 01:48, no flight involved; funds after the purchases at the Space Center were about K$6,017,590, from K$8,263,456. Before this, the read at Y1 D118 02:59 (UT 2,537,986): six buildings had been upgraded, and funds after the two upgrades at Y1 D118 02:56 were K$1,157,620. The levels of the Runway, the Space Plane Hangar and the Administration Building were last read at Y1 D06 02:21 (UT 116,507).
+**Last read:** Y7 D261 04:10. No building was upgraded; the research node Composites was bought (300 science) and the science bank fell from 311.84 to 11.84 (see the last research section below). Before this, Y7 D40 00:05. No building was upgraded; three research nodes were bought (Advanced Science Tech, 550 science; Field Science, 300; Actuators, 160) and the science bank fell from 1,061.84 to 51.84 (see the last research section below). Before this, Y3 D301 02:49. No building was upgraded; the research nodes Unmanned Tech (300 science) and Ion Propulsion (550 science) were bought, and the science bank fell from 965.53 to 115.53 (see the research sections below). Before this, Y2 D85 04:59. The Tracking Station was raised to level 3 at Y2 D85 04:59, K$563,000, and the research node Very Heavy Rocketry was bought the same minute for 550 science, with no flight involved, a minute after the recovery of Mission 67. Before this, the read at Y2 D55 00:10. Mission Control was raised to level 3 at Y2 D55 00:10, K$282,000, after the recovery of Mission 60 and with no flight involved. Before this, the read at Y2 D19 01:49. The Astronaut Complex and Research and Development were both raised to level 3 at Y2 D19 01:48, no flight involved; funds after the purchases at the Space Center were about K$6,017,590, from K$8,263,456. Before this, the read at Y1 D118 02:59 (UT 2,537,986): six buildings had been upgraded, and funds after the two upgrades at Y1 D118 02:56 were K$1,157,620. The levels of the Runway, the Space Plane Hangar and the Administration Building were last read at Y1 D06 02:21 (UT 116,507).
 
 ## Levels now
 
@@ -84,3 +84,11 @@ Three research nodes were bought by Flight Director Margaret H at Y7 D40 00:05, 
 | Advanced Science Tech | 550 | 511.84 (from 1,061.84) | not read |
 | Field Science | 300 | 211.84 | not read |
 | Actuators | 160 | 51.84 | not read |
+
+## Research bought at the Space Center, Y7 D261 04:10
+
+One research node was bought by Senior Flight Director Jack G at Y7 D261 04:10, as he joined for Mission 156 and before the roll-out, with no building upgraded: Composites for 300 science. The science bank fell from 311.84 to 11.84. The program now owns 46 of the 63 nodes of the tree (45 before this buy; the server's research file lists 46 as available). What the node unlocks is not read.
+
+| Node | Science | Science left | The program's note lists |
+| --- | --- | --- | --- |
+| Composites | 300 | 11.84 (from 311.84) | not read |

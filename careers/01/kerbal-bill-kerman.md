@@ -38,6 +38,10 @@ Bill Kerman was on the roster when Career 1 began, so there was no hire, no hire
 
 One more flight, counted from the pages, and one more Mun landing: Bill Kerman was the engineer of [Mission 152](/ksp-ai-bridge-on-lmp/careers/01/b5d2-v5-flag-east-crater/), with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) and [Bob Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bob-kerman/) aboard, directed by Jack G, for the contract "Plant a flag on the Mun". The craft landed in East Crater on the Mun at Y7 D38 05:56 (Jack G's report); Bob Kerman planted the flag. The craft splashed down in the sea and was recovered at Y7 D39 05:47, and the server reads Bill Kerman available again. The flight is not in the flights listed below, and no level is stated for it.
 
+## Mission 156 (under way)
+
+Bill Kerman is the engineer of [Mission 156](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-second-flag-on-minmus/), with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) (pilot) and [Nelfield Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/nelfield-kerman/) (scientist) aboard, directed by Jack G, for the second contract to plant a flag on Minmus. The crew was checked on the server at the roll-out at Y7 D261 04:10 and the craft lifted off at Y7 D261 04:12. By the server's file the craft is in orbit of Kerbin with the three aboard, and the crew is safe. The flight is not counted in the flights listed below until it ends, and no level is stated for it.
+
 ## Flight experience
 
 | Flight and craft | Result | When (Kerbin) |

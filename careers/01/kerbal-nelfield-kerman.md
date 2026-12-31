@@ -28,6 +28,10 @@ permalink: /careers/01/kerbals/nelfield-kerman/
 
 Nelfield Kerman was hired from the [Astronaut Complex](https://wiki.kerbalspaceprogram.com/wiki/Astronaut_Complex) at Y1 D189 00:59 by Senior Flight Director Jack G, at a cost of K$93,027. The hire came with that of [Tangel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/tangel-kerman/), and the corps grew to ten kerbals. The program rule is that every level adds skills, so the program trains its astronauts from the start: the first crewed flight of a new kind goes to the most experienced pilot, and every flight after a first, and every seat beside the pilot's, goes to the least-experienced astronauts in rotation.
 
+## Mission 156 (under way)
+
+Nelfield Kerman is the scientist of [Mission 156](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-v2-second-flag-on-minmus/), with [Matgel Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/matgel-kerman/) (pilot) and [Bill Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/bill-kerman/) (engineer) aboard, directed by Jack G, for the second contract to plant a flag on Minmus. The crew was checked on the server at the roll-out at Y7 D261 04:10 and the craft lifted off at Y7 D261 04:12. By the server's file the craft is in orbit of Kerbin with the three aboard, and the crew is safe. The flight is not counted in the flights listed below until it ends, and no level is stated for it.
+
 ## Flight experience
 
 | Flight and craft | Result | When (Kerbin) |
