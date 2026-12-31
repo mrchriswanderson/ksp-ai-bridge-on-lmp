@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Mission 157: three craft are launched, one is damaged, and the joined stack leaves Kerbin"
+title: "Mission 157: the joined stack leaves Kerbin and is captured at Duna"
 permalink: /careers/01/h2-stack-dd1m-and-tanker-t1c/
 ---
 
-# Mission 157: three craft are launched, one is damaged, and the joined stack leaves Kerbin
+# Mission 157: the joined stack leaves Kerbin and is captured at Duna
 
-- **Status:** under way, not complete. Three uncrewed craft were launched and the third was damaged in orbit and removed from the server; a fourth was launched and docked with the first, and the joined craft of 98 parts has left Kerbin on a path to Duna (his report; the server's file agrees that it is escaping Kerbin). The tanker stays in orbit of Kerbin. Nobody is aboard any craft. By his report a correction of 4.43 m/s on the main engine has since been made, and the joined craft is on the way to Duna (the server's file: in orbit of the Sun, 98 parts).
+- **Status:** under way, not complete. Three uncrewed craft were launched and the third was damaged in orbit and removed from the server; a fourth was launched and docked with the first, and the joined craft of 98 parts left Kerbin and is now in orbit of Duna (the server's file). The tanker stays in orbit of Kerbin. Nobody is aboard any craft. By his report a correction of 4.43 m/s on the main engine was made, and the joined craft went on to Duna. By his report the capture burn at Duna's periapsis was flown near UT 69,817,268 (Y8 D251 01:41), about 725 m/s given for 724.9 planned on the main engine, 98 parts before and after; he left the server at Y8 D251 01:43. The server's file: the joined craft "Duna Crew C1 HECS P" is in orbit of Duna, 102.3 by 101.9 km at an inclination of 0.68 degrees, 98 parts, nobody aboard. The mission is under way.
 - **Flown so far:** four launches by Senior Flight Director Jack G.
   - "H2 stack DD1m", an uncrewed craft of 121 parts held by eight launch clamps (the server's file lists it as a probe, with no crew line, and no kerbal is assigned to it), rolled out at Y7 D412 03:36 for K$143,416.47 and lifted off at Y7 D412 03:39; by his report it was in orbit of Kerbin at 103.7 by 100.9 km.
   - "Tanker T1c", an uncrewed tanker with six launch clamps (54 parts in its craft file), rolled out at Y7 D412 03:47 for K$50,557.60 and lifted off in the same minute. By his report the tanker met H2 stack DD1m in orbit of Kerbin, docked with it (97 parts together) and was undocked again, both staying in orbit near 100 km. The tanker has 20 parts by the server's file and stays in orbit of Kerbin.
@@ -15,7 +15,7 @@ permalink: /careers/01/h2-stack-dd1m-and-tanker-t1c/
   - Jack G rejoined at Y7 D419 01:59, warped 872.4 s from the Space Center, and the joined craft burned to leave Kerbin: by his report about 1,094.3 m/s given for 1,092.8 m/s planned, the burn near UT 64,247,402 (Y7 D419 02:30). The server's file agrees that the craft is escaping Kerbin, with 98 parts, nobody aboard. His public line at Y7 D419 02:31: "the stack is on its way out of Kerbin's sphere, nothing burning". By his report the path meets Duna. He left the server at Y7 D419 02:31.
 - **Craft:** H2 stack DD1m (merged into the joined craft), Tanker T1c, and Duna Crew C1 HECS P, flown twice (no craft pages yet; all are in [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
-- **Directed by:** Senior Flight Director Jack G, in several visits (see the flight log); on the server at the tick of Y8 D251 01:25
+- **Directed by:** Senior Flight Director Jack G, in several visits (see the flight log); he left the server at Y8 D251 01:43
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
 
 Dates are Kerbin dates, written Y1 D02 00:29 (year 1, day 2, 00:29): a Kerbin day has 6 hours and a year 426 days. How they map to Earth time and date is on [Keeping time on two clocks](/ksp-ai-bridge-on-lmp/careers/01/two-clocks/). Funds are written in K$ (see [Terms and parts](/ksp-ai-bridge-on-lmp/careers/01/game-terms/)). Mission 157's visits so far have 34 warps, 4,815,542.1 s, all Jack G's (53,421.7 + 4,762,120.4), the clock jump of 2,789,053.9 s not counted.
@@ -35,7 +35,7 @@ None is stated here: the page tells the flights, in order.
 | H2 stack DD1m | None; no kerbal assigned | 121 on the pad | 8 | -K$143,416.47 at Y7 D412 03:36 | +K$1,600.00 at Y7 D412 03:39 | Y7 D412 03:39 | Docked with the second Duna Crew C1 HECS P; no longer a craft of its own |
 | Tanker T1c | None | 54 in its craft file; 20 now | 6 | -K$50,557.60 at Y7 D412 03:47 | +K$1,200.00 at Y7 D412 03:47 | Y7 D412 03:47 | In orbit of Kerbin (the server's file) |
 | Duna Crew C1 HECS P (the first; damaged, removed) | None; no kerbal assigned | 58 on the pad; 13 after the damage | 6 | -K$54,348.72 at Y7 D413 02:46 | +K$1,200.00 at Y7 D413 02:48 | Y7 D413 02:48 | Damaged in orbit at Y7 D413 02:57; removed from the server at Y7 D418 02:04 |
-| Duna Crew C1 HECS P (the second; docked, now the joined craft of 98 parts) | None; no kerbal assigned | 58 on the pad; 21 in orbit (his report) | 6 | -K$54,348.72 at Y7 D418 02:26 | +K$1,200.00 at Y7 D418 02:30 | Y7 D418 02:30 | Docked with H2 stack DD1m; the joined craft of 98 parts, carrying the name Duna Crew C1 HECS P, is escaping Kerbin on a path to Duna (his report; the server's file) |
+| Duna Crew C1 HECS P (the second; docked, now the joined craft of 98 parts) | None; no kerbal assigned | 58 on the pad; 21 in orbit (his report) | 6 | -K$54,348.72 at Y7 D418 02:26 | +K$1,200.00 at Y7 D418 02:30 | Y7 D418 02:30 | Docked with H2 stack DD1m; the joined craft of 98 parts, carrying the name Duna Crew C1 HECS P, is in orbit of Duna, 102.3 by 101.9 km (the server's file) |
 
 ## Flight log, in order
 
@@ -87,15 +87,18 @@ None is stated here: the page tells the flights, in order.
 | Jack G joins again | | Y8 D30 04:01 |
 | Thirteen warps | From the Space Center with no craft flown, 4,556,317.2 s in all; the thirteenth ends at UT 69,610,000.4 | Y8 D241 04:06 |
 | Jack G leaves the server | | Y8 D241 04:10 |
-| Jack G joins again and warps once more | 205,803.2 s from the Space Center, ending at UT 69,816,300.1; he is on the server at the tick; nothing else is told here | Y8 D251 01:25 |
+| Jack G joins again and warps once more | 205,803.2 s from the Space Center, ending at UT 69,816,300.1 | Y8 D251 01:25 |
+| Capture burn at Duna (his report) | At Duna's periapsis, near UT 69,817,268: about 725 m/s given for 724.9 planned on the main engine, 98 parts before and after | near Y8 D251 01:41 |
+| Jack G leaves the server | | Y8 D251 01:43 |
+| In orbit of Duna | The server's file: the joined craft Duna Crew C1 HECS P, 102.3 by 101.9 km, inclination 0.68 degrees, 98 parts, nobody aboard | not read |
 
 ## Mission results so far
 
 - **Result:** not yet. The mission is under way and not complete.
 - **The mission's sums so far, by the lines:** four roll-outs (-K$143,416.47, -K$50,557.60, -K$54,348.72 and -K$54,348.72) and the clamps (+K$1,600.00, +K$1,200.00, +K$1,200.00 and +K$1,200.00) make -K$297,471.51, unchanged in the hour. No reward and no recovery has been paid.
 - **Warps, by the server:** Mission 157's visits so far have 34 warps, 4,815,542.1 s, all Jack G's (53,421.7 + 4,762,120.4), the clock jump of 2,789,053.9 s not counted. By visit (the visit of Y7 D421 05:23, 18,791.4 s, is one warp from the Space Center with no craft flown, ending at Y7 D422 04:37; the visits of Y8 D30 and Y8 D241 had fourteen warps from the Space Center with no craft flown, 4,762,120.4 s): the six short ones of the first hour, 603.2 s; seven of 16,412.3 s up to the damaged craft; two in the climb of the second Duna Crew C1 HECS P (14.3 s and 81.1 s) and three from the Space Center (865.5 s, 574.9 s and 15,206.6 s), 16,742.4 s; and one from the Space Center, 872.4 s.
-- **Program totals, from the server, at the tick of Y8 D251 01:25:** funds K$31,413,598 (K$31,413,598.09), science 261.84, reputation 867.86; 14 contracts active, none offered. The changes in funds, science and reputation since the last tick belong to contracts and no flight of this mission (the asteroid-mapping contract of [Mission 128](/ksp-ai-bridge-on-lmp/careers/01/sentinel-probe-1b/) was paid, and a new contract was accepted), and Mission 157's money is unchanged.
-- **The craft:** the server's file of the joined craft: 98 parts, as last saved in orbit of the Sun. Jack G is on the server at the tick, and the mission is under way.
+- **Program totals, from the server, at the tick of Y8 D264 01:39:** funds K$31,528,218 (K$31,528,218.09), science 293.84, reputation 868.16; 13 contracts active, one offer standing, not accepted. The changes in funds, science and reputation belong to contracts and to [Mission 158](/ksp-ai-bridge-on-lmp/careers/01/duna-carrier-1f/), and Mission 157's money is unchanged.
+- **The craft:** the server's file of the joined craft: in orbit of Duna, 102.3 by 101.9 km, inclination 0.68 degrees, 98 parts, nobody aboard. The mission is under way; no completion is claimed.
 
 ### Program funds, from the server's record
 
