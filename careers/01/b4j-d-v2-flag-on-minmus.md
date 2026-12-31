@@ -6,7 +6,7 @@ permalink: /careers/01/b4j-d-v2-flag-on-minmus/
 
 # Mission 155: B4J-D v2 plants a flag on the Minmus Flats and brings a crew of three home
 
-- **Flown:** success: the crewed Minmus lander [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, with 74 parts on the pad and six launch clamps, was rolled out at Y7 D244 00:24 for K$53,010.18 with a crew of three, Triger Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer), lifted off at Y7 D244 00:28, flew to Minmus and, by Margaret H's lines, landed on the Minmus Flats at Y7 D250 05:41. A flag named "Flats" now stands on Minmus in the server's files, and the contract to plant a flag on Minmus, accepted by Margaret H at Y7 D242 01:52 (advance +K$57,500.00; the acceptance is told on the [page of Mission 154](/ksp-ai-bridge-on-lmp/careers/01/mun-station-4/)), was complete and paid at Y7 D250 05:43: +K$145,000.00 and +0.71 reputation, K$202,500.00 with the advance. The crew came home, splashed down safely at 3.5 m/s (her line) and the craft was recovered at Y7 D260 05:50 (+K$2,387.51 and +190 science). All three are home
+- **Flown:** success: the crewed Minmus lander [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, with 74 parts on the pad and six launch clamps, was rolled out at Y7 D244 00:24 for K$53,010.18 with a crew of three, Triger Kerman (pilot), Robal Kerman (scientist) and Gwenwise Kerman (engineer), lifted off at Y7 D244 00:28, flew to Minmus and, by Margaret H's lines, landed on the Minmus Flats at Y7 D250 05:41. A flag named "Flats" now stands on Minmus at latitude 0.006, longitude -40.005; Gwenwise Kerman planted it (the server's flag file). The contract to plant a flag on Minmus, accepted by Margaret H at Y7 D242 01:52 (advance +K$57,500.00; the acceptance is told on the [page of Mission 154](/ksp-ai-bridge-on-lmp/careers/01/mun-station-4/)), was complete and paid at Y7 D250 05:43: +K$145,000.00 and +0.71 reputation, K$202,500.00 with the advance. The crew came home, splashed down safely at 3.5 m/s (her line) and the craft was recovered at Y7 D260 05:50 (+K$2,387.51 and +190 science). An EVA report and a surface sample from Minmus' Flats came home and paid 40 and 150 science at the recovery (the server); by Margaret H's report it was Robal Kerman who took them. All three are home
 - **Craft flown:** [B4J-D](/ksp-ai-bridge-on-lmp/careers/01/crafts/b4j-d/) v2, the crewed Minmus lander of earlier flights such as [Mission 110](/ksp-ai-bridge-on-lmp/careers/01/b4j-d-midlands-flag/) (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
 - **Crew:** [Triger Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/triger-kerman/) (pilot), [Robal Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/robal-kerman/) (scientist) and [Gwenwise Kerman](/ksp-ai-bridge-on-lmp/careers/01/kerbals/gwenwise-kerman/) (engineer), checked on the server at the roll-out
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
@@ -46,11 +46,11 @@ By the server: the join, the roll-out, the crew, the payments, the warps, the fl
 | To Minmus | Warps of 590.2 s to the Minmus transfer burn (ended at Y7 D244 00:44) and 20,736.0 s to the correction burn (ended at Y7 D245 00:35); by her lines the craft was on its way to Minmus, then in Minmus' sphere |
 | The capture | Warps of 115,782.0 s to Minmus' sphere (ended at Y7 D250 02:47) and 8,611.7 s to the capture burn (ended at Y7 D250 05:13); by her lines the craft burned to capture and was "in a 29.9 km Minmus orbit" at Y7 D250 05:15 |
 | The landing | A warp of 25.8 s, the start of the landing coast (ended at UT 60,606,957), and one of 988.4 s (the newest time UT 60,607,989). By her lines the craft "landed on the Minmus Flats" at Y7 D250 05:41 |
-| The flag | A new flag named "Flats" stands on Minmus in the server's files |
+| The flag | A new flag named "Flats" stands on Minmus at latitude 0.006, longitude -40.005; Gwenwise Kerman planted it (the server's flag file). By the server's crew files Gwenwise Kerman and Robal Kerman left the craft on Minmus and boarded again, and Triger Kerman did not leave it |
 | Contract | The contract to plant a flag on Minmus was complete and paid at Y7 D250 05:43: +K$145,000.00, +0.71 reputation |
 | The way home | By her lines the craft was "burning for the return home" at Y7 D251 00:13, after a warp of 1,312.2 s to the return burn at Minmus (UT 60,610,357); a warp of 9,037.3 s to Kerbin's sphere (UT 60,619,583); and "in Kerbin's sphere, periapsis 32.5 km" at Y7 D251 02:46 |
 | Entry | A warp of 204,532.0 s to Kerbin's atmosphere (UT 60,824,232), then warps of 204.7 s (UT 60,824,449) and 34.2 s (UT 60,824,525). By her lines the craft was "240 s before Kerbin's air, starting the entry" at Y7 D260 05:37 and "splashed down safely at 3.5 m/s" at Y7 D260 05:49 |
-| Recovery | The craft was recovered at Y7 D260 05:50: +K$2,387.51 and science lines of +40, +150 and +0 (+190 in all). After it the three kerbals read available on the server, and the crewed craft is gone from the vessel list |
+| Recovery | The craft was recovered at Y7 D260 05:50: +K$2,387.51 and science lines of +40, +150 and +0 (+190 in all): the server names two results, "EVA Report from Minmus' Flats" (40 science) and "Surface Sample from Minmus' Flats" (150 science). The server does not say who took them; by Margaret H's report it was Robal Kerman. After it the three kerbals read available on the server, and the crewed craft is gone from the vessel list |
 | After the recovery | Margaret H left the server at Y7 D260 05:50 |
 
 ## Flight log, in order
@@ -73,7 +73,7 @@ By the server: the join, the roll-out, the crew, the payments, the warps, the fl
 ## Mission results
 
 - **Result: success.** The craft landed on Minmus, the flag was planted, the contract was paid, and the crew of three came home and the craft was recovered.
-- **The crew:** Triger Kerman, Robal Kerman and Gwenwise Kerman are home and read available on the server.
+- **The crew:** Triger Kerman, Robal Kerman and Gwenwise Kerman are home and read available on the server. Gwenwise Kerman planted the flag (the server's flag file; the crew files credit the flag to all three). An EVA report and a surface sample from Minmus' Flats came home and paid 40 and 150 science at the recovery (the server); by Margaret H's report it was Robal Kerman who took them. Triger Kerman did not leave the craft, by the server's crew files.
 - **The mission's sums, by the lines:** roll-out -K$53,010.18, six clamps +K$1,200.00, the reward +K$145,000.00 and the recovery +K$2,387.51 make +K$95,577.33, +190 science and +0.71 reputation. With the advance of +K$57,500.00, paid at the acceptance, the mission nets +K$153,077.33, and the contract alone brought K$202,500.00.
 - **Warps, by the server:** 11 in the mission, 361,854.5 s in all, all Margaret H's.
 - **Program totals, from the server, at the tick of Y7 D261 00:17:** funds K$29,048,626.98 (K$29,048,627), science 311.84, reputation 862.58; 14 contracts active, none offered. (The reputation lines of the hour add to +0.71 and the totals moved +0.70: the log's rounding.)
@@ -96,6 +96,15 @@ Reputation +0.71; science +190.
 ## What went wrong
 
 Nothing, by the server or by Margaret H's lines.
+
+## Pictures
+
+One picture was taken for publishing and has been cleared: the crewed lander stack on the pad in daylight.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-155-pad.png" alt="The crewed lander's stack standing on the launch pad in daylight">
+  <figcaption>The stack of Mission 155 on the pad in daylight, before the lift-off at Y7 D244 00:28.</figcaption>
+</figure>
 
 ## What comes next
 

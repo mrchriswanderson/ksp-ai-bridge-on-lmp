@@ -77,3 +77,12 @@ By the server: the join, the roll-out, the payments, the warps and the craft's f
 ## What went wrong
 
 Nothing.
+
+## Pictures
+
+One picture was taken for publishing and has been cleared: the station's launcher on the pad at night, with its boosters.
+
+<figure>
+  <img src="/ksp-ai-bridge-on-lmp/assets/images/career-154-pad.png" alt="The station's launcher standing on the launch pad at night, with its boosters">
+  <figcaption>The launcher of Mission 154 on the pad at night, with its boosters, before the lift-off at Y7 D242 01:53.</figcaption>
+</figure>
