@@ -213,6 +213,7 @@
     - {url: /careers/01/crafts/minmus-expansion-1-v3f/, title: "Minmus Expansion 1 v3f", what: "The uncrewed five-seat module with two small docking ports that took Mun Station 2 to 19 seats."}
     - {url: /careers/01/crafts/minmus-outpost-m7c10d/, title: "Minmus Outpost M7C10d", what: "The uncrewed seven-seat outpost with a Mobile Processing Lab that landed on Minmus for the outpost contract."}
     - {url: /careers/01/crafts/eve-module-e2c-v8s/, title: "Eve Module E2C v8s", what: "The uncrewed eleven-seat module with a cupola and a lab that enlarged the station at Eve."}
+    - {url: /careers/01/crafts/mun-station-4/, title: "Mun Station 4", what: "The uncrewed thirteen-seat station launched into orbit of the Mun, with its launcher."}
     - {url: /careers/01/crafts/minmus-module-m1k/, title: "Minmus Module M1k", what: "The module built to enlarge the craft parked in Minmus orbit"}
     - {url: /careers/01/crafts/minmus-cheap-lander-2/, title: "Minmus Cheap Lander 2", what: "A small uncrewed lander for science at Minmus, with its core under a fairing"}
     - {url: /careers/01/crafts/kerbin-station-1/, title: "Kerbin Station 1", what: "An uncrewed station with a laboratory, a cupola and a crew cabin for orbit of Kerbin"}

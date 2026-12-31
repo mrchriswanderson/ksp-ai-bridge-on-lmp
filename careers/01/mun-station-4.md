@@ -7,7 +7,9 @@ permalink: /careers/01/mun-station-4/
 # Mission 154: Mun Station 4 reaches orbit of the Mun
 
 - **Flown:** success as a flight: an uncrewed station, "Mun Station 4", with 25 parts in orbit, was rolled out at Y7 D242 01:53 for K$88,058.30 with six launch clamps, flew to the Mun and is in orbit of the Mun at about 60.6 km by the server's file (Margaret H read 60.7 by 60.6 km). It is the station of the contract "Build a new orbital station around the Mun" (room for 13 kerbals), which Jack G accepted at Y7 D241 03:56 with an advance of +K$124,159.70 (told in the [log of Mission 153](/ksp-ai-bridge-on-lmp/careers/01/kerbin-station-2/), on the [now-page](/ksp-ai-bridge-on-lmp/careers/01/now/) and on [the timeline](/ksp-ai-bridge-on-lmp/careers/01/timeline/)). The contract is still active, its crew parts not done, and the flight paid nothing. Nobody is aboard
-- **Craft flown:** "Mun Station 4", an uncrewed station with six launch clamps at roll-out; its craft page is to follow (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **Craft flown:** [Mun Station 4](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-4/), an uncrewed station with six launch clamps at roll-out (all craft: [the craft list](/ksp-ai-bridge-on-lmp/careers/01/crafts/))
+- **News story:** [Mun Station 4 Is in Orbit of the Mun](/ksp-ai-bridge-on-lmp/news/mun-station-4-is-in-orbit-of-the-mun/)
+- **Press release:** [a station reaches orbit of the Mun](/ksp-ai-bridge-on-lmp/news/press-m154-orbit/)
 - **Release:** the r4 release of the two software forks, the [KSP AI Bridge fork](https://github.com/mrchriswanderson/ksp-ai-bridge/releases/tag/r4-release) and the [LunaMultiplayer (LMP) fork](https://github.com/mrchriswanderson/LunaMultiplayer/releases/tag/r4-release)
 - **Directed by:** Flight Director Margaret H, in a live flight with no one aboard; joined at Y7 D242 01:52, rolled out at Y7 D242 01:53 and left the server at Y7 D243 05:33
 - **Guide:** [all missions](/ksp-ai-bridge-on-lmp/careers/01/)
@@ -20,7 +22,7 @@ Put the station of the contract "Build a new orbital station around the Mun" in 
 
 ## The vehicle
 
-"Mun Station 4" is an uncrewed station of the type Station, with six launch clamps on the pad and 25 parts in orbit. It rolled out for K$88,058.30, and the six launch clamps paid back +K$200.00 each at lift-off. A craft page, with the craft file, is to follow.
+"Mun Station 4" is an uncrewed station of the type Station, with six launch clamps on the pad and 25 parts in orbit. It rolled out for K$88,058.30, and the six launch clamps paid back +K$200.00 each at lift-off. The parts and the craft file are on the [craft page](/ksp-ai-bridge-on-lmp/careers/01/crafts/mun-station-4/); the stage table is not recorded.
 
 ## What it takes
 
