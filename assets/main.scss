@@ -51,12 +51,8 @@ figcaption { margin-top: 6px; font-size: 15px; font-style: italic; color: #555; 
 .post-content table, .page-content table { display: block; overflow-x: auto; max-width: 100%; }
 /* Cells start at the top, short columns keep a readable width, and a cell that holds a long text gets room to be read
    instead of being squeezed into a strip one or two words wide. */
-.post-content table th, .post-content table td, .page-content table th, .page-content table td { vertical-align: top; min-width: 6.5em; }
-.post-content table td:last-child, .page-content table td:last-child,
-.post-content table td:nth-child(n+5), .page-content table td:nth-child(n+5) { min-width: 15em; }
-@media (min-width: 900px) {
-  .post-content table td:last-child, .page-content table td:last-child { min-width: 22em; }
-}
+.post-content table th, .post-content table td, .page-content table th, .page-content table td { vertical-align: top; min-width: 5.5em; }
+.post-content table td:last-child, .page-content table td:last-child { min-width: 14em; }
 /* Theme settings: a gear in the bottom right corner, with a small menu above it. */
 .theme-gear { position: fixed; right: 14px; bottom: 14px; z-index: 50; }
 .theme-gear-button { width: 38px; height: 38px; padding: 0; display: flex; align-items: center; justify-content: center; cursor: pointer; color: #424242; background-color: #fdfdfd; border: 1px solid #c8c8c8; border-radius: 50%; opacity: 0.85; }
